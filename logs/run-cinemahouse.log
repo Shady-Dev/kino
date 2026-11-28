@@ -1,16 +1,8 @@
-[kinopiispanristi] film pages: 22 with a synopsis, 1 without, 23 films
-[kinopiispanristi] strand prefix split off 3 showtimes
-[kinopiispanristi] Kino Piispanristi: 83 showtimes, 10 dates
-[kinopiispanristi] synopses merged: 0
-[kinolumo] film pages: 13 with a synopsis, 1 without, 14 films
-[kinolumo] strand prefix split off 2 showtimes
-[kinolumo] Kino Lumo: 44 showtimes, 7 dates
-[kinolumo] synopses merged: 0
-[laitilankino] film pages: 5 with a synopsis, 0 without, 5 films
-[laitilankino] Laitilan Kino: 5 showtimes, 3 dates
-[laitilankino] synopses merged: 0
-[run] http: 0 revalidated (304), 45 full, 0 not stored (origin said no-store), 0 cache entries written
+[kinopiispanristi] FAILED: https://www.kinopiispanristi.fi/: the host served a bot-check page in place of the programme (11998 B served, titled "One moment, please...", Server: openresty/1.31.1.1)
+[kinolumo] FAILED: https://www.kinolumo.fi/: the host served a bot-check page in place of the programme (12009 B served, titled "One moment, please...", Server: openresty/1.31.1.1)
+[laitilankino] FAILED: https://www.laitilankino.fi/: the host served a bot-check page in place of the programme (12013 B served, titled "One moment, please...", Server: openresty/1.31.1.1)
+[run] http: 0 revalidated (304), 3 full, 3 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 3 attempted -- www.kinolumo.fi, www.kinopiispanristi.fi, www.laitilankino.fi
-[run] cinemahouse: 3 venues, 132 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 3 site(s), 70.9s of fetching added up across workers that overlap, longest site 38.8s, longest queue wait 33.5s, 38.8s wall from this module's first fetch starting to its last ending
-exit=0
+[run] cinemahouse: 0 venues, 0 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 3 failures
+[run] timing: 3 site(s), 2.5s of fetching added up across workers that overlap, longest site 0.9s, longest queue wait 45.2s, 1.7s wall from this module's first fetch starting to its last ending
+exit=1
