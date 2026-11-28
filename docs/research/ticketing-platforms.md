@@ -219,21 +219,38 @@ than compared to the whole of it: Leffabuumi prints "Mikkeli Kinolinna" against 
 Live as `scripts/providers/etiketti.py`, twenty-three providers with thirty-three venues.
 Twelve of the providers run on the local half (measured 2026-10-30). No next step.
 
-**Kinopirtti and Kinotar 123, challenged for everyone** (read 2026-11-28 from an ordinary
-connection, with the adapter's User-Agent)
+**Kinopirtti and Kinotar 123: the runner is refused, the repo's client reads them locally**
+(read 2026-11-28 and 2026-11-29 UTC from an ordinary connection, with the adapter's
+User-Agent)
 
-- Every cloud run from 2026-11-25 failed both: `HTTP Error 403` for kinopirtti.fi and 404
-  for jamsankinotar.fi, from `logs/run-etiketti.log`.
-- Both apexes redirect to `www.`, and `www.kinopirtti.fi/` and `www.jamsankinotar.fi/`
-  answer 403 with `server: cloudflare` and `cf-mitigated: challenge`, the "Just a
-  moment..." page. `/wp-json/` on both answers a 302 from Cloudflare.
-- `kinopirtti.etiketti.app` and `kinotar.etiketti.app` answer 403 from Cloudflare.
-- Inference: the challenge is not aimed at datacenter addresses, unlike the sites moved
-  local on 2026-10-24, so the local half reads no better. Both providers are parked (see
-  the provider-coverage entry in `IDEAS.md`, and registry `parked`). The next step is a
-  plain read of `/elokuvat/ohjelmistossa` on each host, and unparking when it answers
-  200: drop `parked` from both entries and from the lists in `tests/test_run_routing.py`.
-  Asking the cinemas or eTiketti to let the reader through is the maintainer's call.
+- Every cloud run from 2026-11-25 failed both: `HTTP Error 403` from Cloudflare for
+  kinopirtti.fi, and for jamsankinotar.fi a 404 on 11-26 and 11-27 and from 11-28 a 200
+  with no film container, from `logs/run-etiketti.log`.
+- `common.fetch`, which is urllib over HTTP/1.1, read both `www.` hosts at 23:33Z on
+  2026-11-28. `www.kinopirtti.fi/elokuvat/ohjelmistossa` answered 200 with 15 film links
+  and the film container, and one film page answered 200 with its showtimes.
+  `www.jamsankinotar.fi/elokuvat/ohjelmistossa` answered 200 with 10 film links and the
+  container, and one film page answered 200 with its showtimes.
+- curl 8.7.1, which negotiates HTTP/2 by default, got 403 with `cf-mitigated: challenge`
+  on the same listing a minute later, and `curl --http1.1` got 200. The 403s first recorded
+  here on 2026-11-28, on both `www.` hosts, on `/wp-json/` and on `kinopirtti.etiketti.app`
+  and `kinotar.etiketti.app`, were all curl over HTTP/2. They describe that client, not the
+  adapter's.
+- Neither cinema left eTiketti (DNS, read 2026-11-29). `www.jamsankinotar.fi` and
+  `www.kinopirtti.fi` are CNAMEs of `customers.etiketti.app` on Cloudflare. The apex
+  `jamsankinotar.fi` sits on a hostingpalvelu.fi nginx (31.217.193.160). It answers `/`
+  with a 301 to `https://www.jamsankinotar.fi/` over both http and https, and
+  `/elokuvat/ohjelmistossa` with a 404 and no redirect. The apex `kinopirtti.fi` answers
+  both paths with a 301 to the same path on `www.`. `www.jamsankinotar.fi/robots.txt`
+  disallows only `/salikartta`, `/tili` and `/ostoskori`.
+- Inference: the runner's refusal is the datacenter case already seen on the sites moved
+  local on 2026-10-24, and the local half reads both. Kinotar's cloud 404 comes from its
+  `base` naming the apex. Its empty 200 of 2026-11-28 is not explained.
+- Status: both were parked on 2026-11-28 on the curl reading (registry `parked`, the
+  provider-coverage entry in `IDEAS.md`). Next step, on the maintainer's word: unpark both
+  routed local, with Kinotar's `base` moved to `https://www.jamsankinotar.fi`, dropping
+  `parked` and the lists in `tests/test_run_routing.py` in the same commit. That also
+  removes the theatre-page notice, which states a restriction the adapter does not meet.
 
 ---
 

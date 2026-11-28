@@ -37,11 +37,11 @@ Fields:
           `reads` when adding a provider: run.py blanks a link to any other host and logs
           it as `undeclared link host`, and tests/test_link_hosts.py fails on the
           committed data until the host is declared or the link is gone
-  parked  optional ISO date. From that day neither half reads the provider: its site
-          challenges every visitor, an ordinary connection included, and getting past a
-          bot check is off limits. Its venues and last data stay published, and its
-          theatre pages say why they no longer update. Removed the day the site answers
-          a plain read again (docs/research/ticketing-platforms.md, eTiketti)
+  parked  optional ISO date. From that day neither half reads the provider. It is for a
+          site the repo's client cannot read from either half within the access rules.
+          Its venues and last data stay published, and its theatre pages say why they no
+          longer update. Removed the day a half reads the site again
+          (docs/research/ticketing-platforms.md, eTiketti)
 """
 
 PROVIDERS = [
@@ -98,8 +98,8 @@ PROVIDERS = [
     # that already had a chain, and those three accents are the only ones the marker rule
     # constrains -- see the sweep entry in docs/archive/2026-09-providers.md. Every one
     # publishes a per-show booking link, so `buy`.
-    # Parked 2026-11-28 with Kinotar 123: both hosts answer every visitor with a Cloudflare
-    # challenge, this repo's own connection included, from 2026-11-25 on.
+    # Parked 2026-11-28 with Kinotar 123 on a curl reading over HTTP/2. common.fetch reads
+    # both www hosts from an ordinary connection (2026-11-28), and only the runner is refused.
     dict(id="kinopirtti", label="Kinopirtti", host="kinopirtti.fi", accent="#8E44AD",
          accentDark="#9349B1", book="buy", module="etiketti", where="cloud",
          parked="2026-11-28"),
