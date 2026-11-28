@@ -4655,3 +4655,14 @@ the `www.` host the listing is served from: Kinotar's apex answers the listing w
 Kinopirtti's with a redirect. The `parked` mechanism stays, with no provider in it. Lesson
 kept in the research note: a probe states its client and protocol, because Cloudflare
 answered the two differently. Evidence: [docs/research/ticketing-platforms.md](../research/ticketing-platforms.md), eTiketti.
+
+### The local eTiketti sites read as one upstream (2026-11-28 UTC)
+From 2026-11-25 eight local eTiketti sites failed every run on a Cloudflare 429 on a film
+page. The pool read up to eight hosts at once, each paced by its own adapter sleep, and
+every one of those hosts ends at eTiketti's Cloudflare edge, which counts the client across
+all of them. Read one at a time, 12 sites passed with no 429; eight at a time, 9 of 14
+failed. `run.SHARED_UPSTREAMS` now maps the 14 local eTiketti hosts to one key, so the
+local half reads them one after the other while other modules' hosts still run beside
+them. The run takes about seven minutes instead of two and a half, and the number of
+requests a cinema sees is unchanged. Headers, client and retries are untouched. The cloud
+pool keeps its own empty map. Evidence: [docs/research/ticketing-platforms.md](../research/ticketing-platforms.md), eTiketti.

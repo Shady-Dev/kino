@@ -251,6 +251,23 @@ Twelve of the providers run on the local half (measured 2026-10-30). No next ste
   theatre-page notice went with the parking. Record:
   [docs/archive/2026-09-providers.md](../archive/2026-09-providers.md).
 
+**The local eTiketti hosts share one Cloudflare rate limit** (runs of `run.py etiketti
+--half local` from an ordinary connection, 2026-11-28 UTC, logs kept outside the repo)
+
+- From 2026-11-25 every committed local run failed eight sites on a Cloudflare 429 on a
+  film page (`logs/run-etiketti-local.log`, `check_runs.py`: carried for 4 to 6 runs).
+- The local hosts resolve either to eTiketti's Cloudflare front (`customers.etiketti.app`,
+  `proxy-fallback.etiketti.app`, `etiketti.app` or Cloudflare addresses) or to
+  37.27.133.175. Hosts of both kinds answered 429 with `Server: cloudflare` and a CF-Ray.
+- 23:33Z, `KINO_MAX_HOSTS=1`, 12 sites: 211 requests in 6 min 3 s, no 429, every site read.
+- 23:40Z, default 8 hosts at a time, 14 sites: 110 requests in 2 min 29 s, 9 sites failed
+  on a 429.
+- 23:46Z, default 8 hosts, the 14 local hosts grouped as one upstream
+  (`run.SHARED_UPSTREAMS`): 253 requests in 7 min 12 s, no 429, all 14 sites read.
+- Inference: the limit counts one client across all of eTiketti's customer hosts, and the
+  per-site sleep only paces a site, not the platform. The cloud half's eTiketti sites are
+  not grouped, because the runner has not met the 429.
+
 ---
 
 ## Vista, public XML services

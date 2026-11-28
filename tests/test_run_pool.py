@@ -225,6 +225,24 @@ class HostPacingTest(PoolTestCase):
                                 h.spans("alone")),
                         "unrelated hosts were still read one after the other")
 
+    def test_two_hosts_recorded_as_one_upstream_never_overlap(self):
+        """eTiketti's local hosts are many names in front of one rate limit (2026-11-28).
+        `run.SHARED_UPSTREAMS` folds them into one group on the local half as well."""
+        h = self.hosts(3)
+        saved = dict(run.SHARED_UPSTREAMS)
+        self.addCleanup(lambda: (run.SHARED_UPSTREAMS.clear(),
+                                 run.SHARED_UPSTREAMS.update(saved)))
+        netloc = lambda i: h.base(i).split("//", 1)[1]
+        run.SHARED_UPSTREAMS[netloc(1)] = netloc(0)
+        mod = PoolMod([site("front_a", h.base(0)),
+                       site("front_b", h.base(1)),
+                       site("alone", h.base(2))])
+        self.drain(mod)
+        self.assertFalse(overlap(h.spans("front_a"), h.spans("front_b")),
+                         "two hosts recorded as one upstream were read at the same time")
+        self.assertTrue(overlap(h.spans("front_a") + h.spans("front_b"), h.spans("alone")),
+                        "an unrelated host was serialised with them")
+
     def test_the_shared_host_is_still_read_in_sites_order(self):
         """A group is one thread, so its sites keep the order SITES gives them."""
         h = self.hosts(2)
@@ -376,12 +394,21 @@ class HostGroupsAgainstTheRealSitesTest(unittest.TestCase):
         self.assertIn(frozenset({"biosalo", "biostara"}), together)
 
     def test_every_etiketti_site_is_its_own_host(self):
-        """The property the pool size is argued from: no eTiketti site shares a host
-        with another, so the module's sites are all read concurrently. Asserted as
-        one group per site rather than against a number, which went stale twice as
-        the sweep grew."""
+        """No eTiketti site names another's host. Asserted as one host per site rather
+        than against a number, which went stale twice as the sweep grew."""
         etiketti = importlib.import_module("etiketti")
-        self.assertEqual(len(run.host_groups(etiketti.SITES)), len(etiketti.SITES))
+        hosts = [run.hosts_of(s) for s in etiketti.SITES]
+        self.assertEqual(len(set(hosts)), len(etiketti.SITES))
+
+    def test_only_the_recorded_upstream_joins_etiketti_sites(self):
+        """Since 2026-11-28 the hosts in run.SHARED_UPSTREAMS form one group and every
+        other eTiketti site keeps its own, so the cloud half still reads them at once."""
+        etiketti = importlib.import_module("etiketti")
+        shared = [s for s in etiketti.SITES
+                  if all(h in run.SHARED_UPSTREAMS for h in run.hosts_of(s))]
+        self.assertGreaterEqual(len(shared), 10)
+        self.assertEqual(len(run.host_groups(etiketti.SITES)),
+                         len(etiketti.SITES) - len(shared) + 1)
 
 
 # --- the counters are the committed log's evidence -----------------------------------

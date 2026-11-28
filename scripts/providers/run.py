@@ -379,6 +379,25 @@ def confirmed_empty_site(site, pending):
 # the same files and prints the same summary line.
 MAX_HOSTS = int(os.environ.get("KINO_MAX_HOSTS") or 8)
 
+# Hosts measured to sit behind one upstream, each mapped to one key so the grouping below
+# reads them one after the other. This is the run.py pool's map, which the local half
+# uses. The cloud pool keeps its own, `run_cloud.SHARED_UPSTREAMS`. An entry is a finding
+# with a source, never a guess.
+#
+# eTiketti's local hosts, 2026-11-28 UTC. Every one resolves to eTiketti's Cloudflare
+# front (customers.etiketti.app, proxy-fallback.etiketti.app, etiketti.app or Cloudflare
+# addresses) or to 37.27.133.175, and hosts of both kinds answered 429 with
+# `Server: cloudflare` and a CF-Ray on the same run. Read from an ordinary connection
+# eight hosts at a time, 9 of 14 sites failed on a 429 within 110 requests. Read one at a
+# time, 12 sites took 211 requests in 6 minutes with no 429. The cloud half's eTiketti
+# hosts are not listed, because the runner has not been refused that way.
+ETIKETTI_UPSTREAM = "etiketti.app"
+SHARED_UPSTREAMS = {h: ETIKETTI_UPSTREAM for h in (
+    "kotkanleffat.fi", "www.savonkinot.fi", "www.kinopirtti.fi", "www.leffabuumi.fi",
+    "studiot123.com", "studio123.fi", "ihmekompleksi.fi", "kino123.fi",
+    "www.jamsankinotar.fi", "biogrand.fi", "kino.joutsa.fi", "kiertue.cine.fi",
+    "lippu.elokuvateatteristar.fi", "haapamaenelokuvat.fi")}
+
 
 def host_of(site):
     """The host a site is read from. -> netloc, or "" when the adapter holds it.
@@ -451,6 +470,11 @@ def group_indices(host_sets):
     return [order[g] for g in at]
 
 
+def upstreams_of(site):
+    """`hosts_of` with the shared upstreams folded in. -> (key, ...). The grouping key."""
+    return tuple(SHARED_UPSTREAMS.get(h, h) for h in hosts_of(site))
+
+
 def host_groups(sites):
     """Sites grouped so that no two groups read a host in common.
 
@@ -464,7 +488,7 @@ def host_groups(sites):
     server at twice the rate its adapter paces for -- which is the courtesy the whole
     access story rests on. One thread per host is what keeps that pacing accurate.
     """
-    at = group_indices([hosts_of(s) for s in sites])
+    at = group_indices([upstreams_of(s) for s in sites])
     groups = {}
     for i, (site, g) in enumerate(zip(sites, at)):
         groups.setdefault(g, []).append((i, site))

@@ -181,6 +181,18 @@ class LiveRegistryTest(unittest.TestCase):
         """build_pages reads data/providers.json, which registry.frontend() writes."""
         self.assertEqual(sorted(p["id"] for p in registry.frontend() if p.get("parked")), [])
 
+    def test_the_local_etiketti_sites_are_read_as_one_upstream(self):
+        """Eight hosts at a time drew Cloudflare's 429 on 9 of 14 sites; one at a time drew
+        none (2026-11-28 UTC, run.SHARED_UPSTREAMS). Every local eTiketti site, Kinopirtti
+        and Kinotar 123 included, sits in one group, so a new local one is a decision."""
+        etiketti = importlib.import_module("etiketti")
+        groups = run.host_groups(run.sites_for(etiketti, "local"))
+        self.assertEqual(len(groups), 1)
+        got = [s["provider"] for _, s in groups[0]]
+        self.assertGreaterEqual(len(got), 10)
+        self.assertIn("kinopirtti", got)
+        self.assertIn("kinotar", got)
+
     def test_joutsan_kino_is_routed_local_and_shares_its_module(self):
         """The case this exists for: a local site inside an otherwise cloud module."""
         p = registry.by_id("joutsankino")
