@@ -73,7 +73,10 @@ LANG = {"fi": "FI", "suomi": "FI", "en": "EN", "englanti": "EN", "sv": "SV",
         "no": "NO", "et": "ET", "viro": "ET", "pl": "PL", "puola": "PL",
         # Japan's country code for Japanese, as `se` is Sweden's for Swedish: Two Seasons,
         # Two Strangers came as `jp` on 2026-10-12 and published JP-A, which no table names.
-        "jp": "JA"}
+        "jp": "JA",
+        # Korea's and Denmark's, the same way: Hope came as `kr` and No Rest for the Wicked
+        # as `dk` by 2026-11-28, published KR-A and DK-A.
+        "kr": "KO", "dk": "DA"}
 # version_* flags worth showing as a format pill; the rest are noise
 FORMATS = {"version_70mm": "70mm", "version_35mm": "35mm", "version_16mm": "16mm",
            "version_imax": "IMAX", "version_3d": "3D", "version_4k": "4K",
