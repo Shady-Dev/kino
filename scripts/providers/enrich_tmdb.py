@@ -115,6 +115,10 @@ TRAIL_DUB = re.compile(r"\s+dup\.\s*$", re.I)
 # match while the plain title matched 1781923 at fourteen cinemas. The same claim as the
 # bracketed "(Puhumme suomea!)", after a dash and last on the line.
 TRAIL_SPEAK = re.compile(r"\s+[-\u2013]\s*puhumme\s+suomea!?\s*$", re.I)
+# Ihme Kompleksi's "George Michael: The Faith Tour - YKSITTÄISNÄYTÖS!" (2026-11-28), a
+# one-off screening, drew no match while the plain title matched 1649403. After a dash and
+# last on the line, like the marker above.
+TRAIL_SINGLE = re.compile(r"\s+[-\u2013]\s*yksitt[\u00e4a]isn[\u00e4a]yt[\u00f6o]s!?\s*$", re.I)
 
 # Two terminal version markers still reaching TMDB, measured 2026-09-20 in the committed
 # data. TMB publishes "Kojootti vs ACME Orginaali äänillä" with no brackets and with
@@ -185,10 +189,12 @@ TRAIL_FORMAT = re.compile(r"(?<=\w)(?:\s+(?:2d|3d|imax|4k)\b)+\s*$", re.I)
 # TMDB record either way, and leaving the noise on its search string would be wrong even
 # where the answer does not change.
 # 2026-11-20: Kino Tapiola's "Yön lapsi (tekijävierailu!)" brackets the visit with no "+".
+# 2026-11-28: Kino Aurora's "Minotaur (+alustus)", an introduction before the film, drew no
+# match while the plain title matched 848700 at seventeen cinemas.
 TRAIL_EVENT = re.compile(
     r"(?<!\s)\s*(?:\(\s*tekij[\u00e4a]vierailu\s*(?:!\s*)?\)\s*$|"
     r"(?:\(\s*)?\+\s*(?:tekij[\u00e4a]vierailu|ohjaajavierailu|leffalukupiiri"
-    r"|keskustelutilaisuus|keskustelu)\s*(?:\)\s*)?$)",
+    r"|keskustelutilaisuus|keskustelu|alustus)\s*(?:\)\s*)?$)",
     re.I)
 # The same visit as a bare last word, no "+": Kino Lumo's and Kino Piispanristi's "Pirjo i
 # Sverige TEKIJ\u00c4VIERAILULLA" (2026-09-29) drew an initials tile while every other
@@ -268,6 +274,7 @@ def clean(title):
     t = TRAIL_FORMAT.sub(" ", t)
     t = TRAIL_DUB.sub(" ", t)
     t = TRAIL_SPEAK.sub(" ", t)
+    t = TRAIL_SINGLE.sub(" ", t)
     t = TRAIL_AUDIO.sub(" ", t)
     t = TRAIL_NOISE.sub(" ", PAREN_NOISE.sub(" ", TRAIL_VERSION.sub(" ", t)))
     return re.sub(r"\s{2,}", " ", t).strip(" -–:,")

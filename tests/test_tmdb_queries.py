@@ -196,6 +196,23 @@ class SubtitledMarkerTest(unittest.TestCase):
         self.assertEqual(enrich_tmdb.clean("Rokumentti: Hacking Hate + paneelikeskustelu"),
                          "Rokumentti: Hacking Hate + paneelikeskustelu")
 
+    def test_an_introduction_before_the_film_comes_off(self):
+        # Kino Aurora, 2026-11-28.
+        self.assertEqual(enrich_tmdb.clean("Minotaur (+alustus)"), "Minotaur")
+        self.assertEqual(enrich_tmdb.clean("Minotaur + alustus"), "Minotaur")
+        self.assertEqual(enrich_tmdb.clean("Alustus elokuvaan"), "Alustus elokuvaan")
+
+    def test_a_dashed_one_off_screening_comes_off(self):
+        """Ihme Kompleksi, 2026-11-28. Only after a dash, and only last."""
+        for published in ("George Michael: The Faith Tour - YKSITT\u00c4ISN\u00c4YT\u00d6S!",
+                          "George Michael: The Faith Tour \u2013 yksitt\u00e4isn\u00e4yt\u00f6s"):
+            with self.subTest(published=published):
+                self.assertEqual(enrich_tmdb.clean(published), "George Michael: The Faith Tour")
+        for title in ("Yksitt\u00e4isn\u00e4yt\u00f6s - dokumentti",
+                      "X - yksitt\u00e4isn\u00e4yt\u00f6s ja keskustelu"):
+            with self.subTest(title=title):
+                self.assertEqual(enrich_tmdb.clean(title), title)
+
 
 class LastWeekMarkerTest(unittest.TestCase):
     """Bio Marilyn's "(Poistuu ohjelmistosta)" is a programme note, as "(Neulekino)" is a

@@ -645,6 +645,19 @@
     "en"
    ]
   },
+  "berliinin sankari der held vom bahnhof friedrichstraße": {
+   "id": 1248217,
+   "img": "data/posters/dd69f81e2218dd55.jpg",
+   "r": 0,
+   "s": {
+    "en": "",
+    "fi": "Berliiniläinen videovuokraamon omistaja Micha Hartung on ajautumassa konkurssiin, kun hänestä tulee tahtomattaan sankari yhdessä yössä. Berliinin muurin murtumisen 30-vuotispäivänä kunnianhimoinen toimittaja Alexander Landmann esittää Michan nerona, joka oli vastuussa Itä-Saksan historian suurimmasta joukkopaosta. Michasta tulee huijari vasten tahtoaan, ja hän ajautuu julkisuuden valokeilaan. Huomiolla on kuitenkin hyvätkin puolensa, sillä hän tapaa unelmiensa naisen Paulan. Tämä orastava rakkaustarina uhkaa kuitenkin kaatua väärinkäsitysten ja valheiden myllerrykseen."
+   },
+   "tr": "",
+   "ts": [
+    "fi"
+   ]
+  },
   "billie maailmojen välissä": {
    "id": 1538497,
    "img": "data/posters/4634d78853ec8f0d.jpg",
@@ -2215,6 +2228,10 @@
   "george michael the faith tour": {
    "id": 1649403,
    "img": "data/posters/ab35e373af42f3c1.jpg",
+   "kr": "S",
+   "krs": [
+    "ihmekompleksi"
+   ],
    "r": 0,
    "s": {
     "en": "George Michael was one of the most influential stars of his generation; his voice and songwriting defined an era. Assembled from rediscovered, previously unseen and unheard 35mm footage of his 1988 performance at the Palais Omnisports de Paris-Bercy, this new concert film captures George at the height of his creative power during the record-breaking Faith Tour. Expertly restored and remastered, the film transforms a defining cultural moment into a spectacular cinema experience. An original short film by Mary McCartney opens the feature, using newly discovered audio and imagery from 1986–1988 – the Faith era – creating a rare and intimate ‘time capsule’, offering a vivid insight into George’s mindset at this pivotal moment in his life.",
@@ -2224,12 +2241,17 @@
    "tr": "https://www.youtube.com/watch?v=H_NwyHRY9yk"
   },
   "george michael the faith tour yksittäisnäytös": {
+   "id": 1649403,
+   "img": "data/posters/ab35e373af42f3c1.jpg",
    "r": 0,
    "s": {
-    "en": "",
+    "en": "A stunning delve into George Michael's 1988 Faith Tour, as shot live at the famous Palais Omnisports de Paris-Bercy. This exclusive footage, assembled from a 14-camera shoot captured on 35mm over two nights (30–31 May 1988), features the 24-year-old pop star at the height of his powers.",
     "fi": "George Michael oli sukupolvensa vaikutusvaltaisimpia tähtiä. Hänen äänensä ja lahjakkuutensa lauluntekijänä määrittelivät kokonaisen aikakauden. Ennennäkemättömästä 35 mm:n filmimateriaalista koottu konserttielokuva vangitsee George Michaelin vuoden 1988 esiintymisen Pariisin Palais Omnisports de Paris-Bercyssä. Upeasti restauroitu ja uudelleen masteroitu elokuva tallentaa yhden populaarikulttuurin merkittävimmistä hetkistä vaikuttavaksi elokuvateatterikokemukseksi. Elokuvan avaa Mary McCartneyn ohjaama alkuperäinen lyhytelokuva, joka hyödyntää vastikään löydettyä ääni- ja kuvamateriaalia vuosilta 1986-1988, tarjoten intiimin katsauksen Georgen ajatusmaailmaan hänen elämänsä käänteentekevällä hetkellä."
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=H_NwyHRY9yk",
+   "ts": [
+    "en"
+   ]
   },
   "ghost in the machine": {
    "id": 1596315,
@@ -4713,10 +4735,13 @@
    "img": "data/posters/9275877f9b88f057.jpg",
    "r": 7.4,
    "s": {
-    "en": "",
+    "en": "Sex always gets in the way of friendships between men and women. At least, that's what Harry Burns believes. So when Harry meets Sally Albright and a deep friendship blossoms between them, Harry's determined not to let his attraction to Sally destroy it. But when a night of weakness ends in a morning of panic, can the pair avoid succumbing to Harry's fears by remaining friends and admitting they just might be the perfect match for each other?",
     "fi": "Romanttisen komedian klassikko, joka uudelleenmääritteli genren ja hurmaa yhä vuosikymmenienkin jälkeen, pohtii voivatko mies ja nainen koskaan olla vain ystäviä. Nora Ephronin terävä käsikirjoitus, Billy Crystalin ja Meg Ryanin loistava kemia, ikimuistoiset kohtaukset ja naseva dialogi ovat tehneet elokuvasta yhden kaikkien aikojen rakastetuimmista romanttisista komedioista."
    },
-   "tr": "https://www.youtube.com/watch?v=Lv8W7PPpkdo"
+   "tr": "https://www.youtube.com/watch?v=Lv8W7PPpkdo",
+   "ts": [
+    "en"
+   ]
   },
   "kun silmäni mä auki saan": {
    "id": 36956,
@@ -5906,6 +5931,7 @@
    "krs": [
     "bioforum",
     "biorex",
+    "kinoaurora",
     "kinokilta",
     "kinokonepaja",
     "tapiola"
@@ -5921,12 +5947,17 @@
    ]
   },
   "minotaur alustus": {
-   "r": 0,
+   "id": 848700,
+   "img": "data/posters/0b29dd4a9aa21110.jpg",
+   "r": 7.4,
    "s": {
-    "en": "",
+    "en": "When Gleb, a successful company director, finds himself under siege from mounting corporate pressures, an increasingly unstable world, and the discovery of his wife's affair, the collapse of his carefully ordered life accelerates toward violence.",
     "fi": "MINOTAUR on venäläisohjaaja Andrei Zvjagintsevin odotettu uusi elokuva. Se kertoo menestyneestä venäläisestä liikemiehestä Glebistä. Ammatillisten paineiden kasautuessa ja avioliiton rakoillessa Glebin huolellisessa järjestyksessä oleva elämä alkaa romahtaa väkivaltaisesti kiihtyen. Rikosdraaman pääosissa nähdään Dmitri Mazurov ja Iris Lebedeva. Zvjagintsevin elokuva Loveless voitti Cannesissa tuomariston palkinnon (2017) ja elokuva Leviathan puolestaan parhaan käsikirjoituksen palkinnon (2014). Kumpikin elokuva oli ehdolla parhaan kansainvälisen elokuvan Oscar-palkinnon saajaksi."
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=wdFIMrC4oW8",
+   "ts": [
+    "en"
+   ]
   },
   "minä ja riikka purra": {
    "id": 1789735,
@@ -6351,12 +6382,14 @@
    "tr": "https://www.youtube.com/watch?v=sRqWbsdACzg"
   },
   "nox": {
+   "id": 1599242,
+   "img": "data/posters/3878b4d3a1278371.jpg",
    "r": 0,
    "s": {
     "en": "A working man calls in sick. His legs are so sore that he can barely manage to work. Before long, an old friend invites himself over, and despite being asked to stay away, he simply refuses to leave. The two men talk, both to each other and to themselves, as the harsh twilight of the suburbs seeps through the windows. Later, one of the men disappears after a hazy night. The oppressive darkness gives way to a high-contrast summer. His friend must be found: the ice cream is melting, and revenge is alive. Nox is a captivating film that blends an idiosyncratic form of neo-noir with existential thriller and the moss-covered ruins of a buddy comedy. Its deadpan humour is intertwined with beautifully poetic language, spoken by antiheroes battered by life. Written, shot, directed and edited by Matti Harju (Natura), Nox had its world premiere at the International Film Festival Rotterdam. In Finland, the film was first screened at the Love & Anarchy (Helsinki International Film Festival). “The true pride of Finnish cinema are its outlaws and mavericks, a loose band of moving image artists whose aesthetics are totally at odds with the nation’s official film culture. The internationally – so far – most widely recognised of these is Matti Harju whose modernist melancholia of slinging genre tropes with a wry frown always leaves viewers dazzled – for something like his films you’ve never seen. Nox sports the airs of a backwoods noir, with seriously determined men being busy with stuff – the kind of stuff men do after they have driven their nondescript cars to places where then things happen. This stuff could be brutal, because things could go out of hand, pronto. For which someone always has to pay, sure. Don’t expect any heist or bloodshed, though, and forget as well the initial buddy movie intimations, for Nox is all about attitude: the expectations evoked by certain images and gestures, which Harju fulfils in just a casually flippant, jocular yet deeply felt fashion. A truly cool movie!” – Olaf Möller / International Film Festival Rotterdam",
     "fi": "Työmies soittaa sairaslomaa. Jalat ovat niin kipeät, ettei työnteosta tule mitään. Pian kylään kutsuu itsensä vanha kaveri, joka ei pyynnöstä huolimatta pysty pysymään poissa. Miehet keskustelevat keskenään ja yksinään, samalla kun ikkunoista hohkaa lähiön ankara hämärä. Myöhemmin toinen miehistä katoaa huuruisen yön päätteeksi. Painostava pimeys vaihtuu korkean kontrastin kesään. Kaveri on löydettävä: jäätelö sulaa ja kosto elää. Nox on vangitseva elokuva, jossa sekoittuu omalakinen neo-noir, eksistentiaalinen trilleri ja kaverikomedian sammaloituneet rauniot. Lakoninen huumori yhdistyy kauniin poeettiseen kieleen, jota lausuvat elämän kolhimat antisankarit. Matti Harjun (Natura) käsikirjoittama, kuvaama, ohjaama ja leikkaama Nox sai maailmanensi-iltansa Rotterdamin elokuvajuhlilla. Suomessa elokuva nähtiin ensi kertaa Rakkautta & Anarkiaa -festivaalilla. ”Suomalaisen elokuvan todellinen ylpeys ovat sen kapinalliset ja omaperäiset tekijät – löyhä joukko elokuvataiteilijoita, joiden estetiikka on täysin ristiriidassa maan virallisen elokuvakulttuurin kanssa. Heistä kansainvälisesti tunnetuin on toistaiseksi Matti Harju, jonka modernistinen melankolia – lajityypin kliseiden pyörittelyä vino hymy huulilla – saa katsojat aina häkeltymään; mitään vastaavaa ei ole aiemmin nähty. Nox asettuu takametsien noirin muottiin: vakavailmeiset miehet puuhailevat omiaan – sellaista, mitä miehet tekevät ajettuaan huomiota herättämättömät autonsa paikkoihin, joissa alkaa verenvuodatusta tapahtua. Touhu voi muuttua raa’aksi, sillä tilanne voi karata käsistä silmänräpäyksessä. Ja siitä joku joutuu tietysti aina maksamaan. Älä kuitenkaan odota ryöstöjä tai, äläkä myöskään anna alun viittausten buddy-elokuvaan hämätä; Nox on ennen kaikkea asennetta. Tietyt kuvat ja eleet luovat odotuksia, jotka Harju täyttää rennon huolettomalla, leikkisällä, mutta samalla syvästi koetulla otteella. Todella cool elokuva!” – Olaf Möller / International Film Festival Rotterdam Suomen elokuvasäätiön markkinointi- ja levitystuki 2026 PE 27.11. KLO 17:00 näytöksessä vieraana ohjaaja Matti Harju."
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=IMJf4jyVvC4"
   },
   "nox ohjaajavierailu": {
    "id": 1599242,
@@ -6877,11 +6910,12 @@
    "img": "data/posters/6e6b1231ff934741.jpg",
    "r": 0,
    "s": {
-    "en": "",
+    "en": "The documentary team follows two happiness agents in their forties who spend a month and a half on the road twice a year, going door-to-door with their questionnaires in isolated villages in the Himalayas. The filmmakers undertake to provide an intimate insight into the daily lives and desires of Bhutanese people, and also seek the answer to the universal question of whether happiness can really be measured. Gross National Happiness promises a heart-warming journey into a mysterious, fairytale-like world, which is the exact opposite of the social order dominated by consumption and desires.",
     "fi": "Buddhistimunkki Amberin tehtävänä on kiertää Himalajan vuoristokyliä Bhutanissa ja raportoida kansalaisten onnellisuudesta. Tapauskohtaisiin laskelmiin vaikuttavat niin kylän vuohien lukumäärä, kuin tuntemukset puolison poismenosta. Amberin omia sydämen asioita ei voi niitäkään unohtaa. ONNEN ASIAMIES on syvälle luotaava kuvaus inhimillisyydestä huikaisevissa vuoristomaisemissa. Elokuva vie katsojan universaalin äärelle erikoislaatuisessa maassa, jonka kuningas on historiallisesti pitänyt kansansa erillään muusta maailmasta. Tarinasta muodostuu sarja lämpimiä kohtaamisia toinen toistaan syrjäisemmissä kylissä."
    },
    "tr": "https://www.youtube.com/watch?v=JFyJaql9R_Y",
    "ts": [
+    "en",
     "fi"
    ]
   },
@@ -11235,5 +11269,5 @@
    "tr": ""
   }
  },
- "generated": "2026-11-28"
+ "generated": "2026-11-29"
 }
