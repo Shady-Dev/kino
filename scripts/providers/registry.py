@@ -98,11 +98,11 @@ PROVIDERS = [
     # that already had a chain, and those three accents are the only ones the marker rule
     # constrains -- see the sweep entry in docs/archive/2026-09-providers.md. Every one
     # publishes a per-show booking link, so `buy`.
-    # Parked 2026-11-28 with Kinotar 123 on a curl reading over HTTP/2. common.fetch reads
-    # both www hosts from an ordinary connection (2026-11-28), and only the runner is refused.
+    # Local since 2026-11-28 UTC with Kinotar 123: from 2026-11-25 Cloudflare refuses the
+    # runner on both www hosts, while common.fetch reads them from an ordinary connection.
+    # Parked for a day on a curl reading over HTTP/2 that the adapter's client does not share.
     dict(id="kinopirtti", label="Kinopirtti", host="kinopirtti.fi", accent="#8E44AD",
-         accentDark="#9349B1", book="buy", module="etiketti", where="cloud",
-         parked="2026-11-28"),
+         accentDark="#9349B1", book="buy", module="etiketti", where="local"),
     # Kino Kaustinen (2026-10-21), alone in Kaustinen and in no region, so no pair binds;
     # 5.2:1 or better against every surface in both themes.
     dict(id="kinokaustinen", label="Kino Kaustinen", host="kinokaustinen.fi",
@@ -131,8 +131,7 @@ PROVIDERS = [
     dict(id="ihmekompleksi", label="Ihme Kompleksi", host="ihmekompleksi.fi",
          accent="#7A5CD0", accentDark="#7A5CD0", book="buy", module="etiketti", where="local"),
     dict(id="kinotar", label="Kinotar 123", host="jamsankinotar.fi", accent="#2E7D5B",
-         accentDark="#2E7D5B", book="buy", module="etiketti", where="cloud",
-         parked="2026-11-28"),
+         accentDark="#2E7D5B", book="buy", module="etiketti", where="local"),
     dict(id="kinojuha", label="Kino Juha", host="kinojuha.fi", accent="#A6431F",
          accentDark="#A2533A", book="buy", module="etiketti", where="cloud"),
     # Vantaa already has Finnkino Flamingo, so this one is measured against Finnkino's

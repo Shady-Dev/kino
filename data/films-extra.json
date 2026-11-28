@@ -820,12 +820,16 @@
   },
   "billie maailmojen välissä orig": {
    "id": 1538497,
+   "img": "data/posters/4634d78853ec8f0d.jpg",
    "r": 0,
    "s": {
-    "en": "",
+    "en": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
     "fi": "BILLIE MAAILMOJEN VÄLISSÄ esittelee meille impulsiivisen ja omintakeisen teinitytön nimeltä Billie ja tämän ylisuojelevan äidin Alicen. Kun Billie saa yllättäen käyttöönsä salaisia taikavoimia, hän tempautuu saman tien kotoaan maagiseen Hexen valtakuntaan, missä häntä ovat vastaanottamassa Ms. Quill ja Elias Quire. Huikean matkansa edetessä Billie saa selville perhesalaisuuksia, jotka voivat mullistaa noitien taikamaailman ikiajoiksi. Elokuvan edessä nähdään Malcon Piercen ja Fawn Veerasunthornin ohjaama lyhytelokuva \"Lilo & Scratch\", kesto: 00:06:10. Elokuvan \"Billie maailmojen välissä\" kesto on 01:43:17."
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=9ke5KSOUl-U",
+   "ts": [
+    "en"
+   ]
   },
   "billie maailmojen välissä puhumme suomea": {
    "id": 1538497,
@@ -1523,6 +1527,7 @@
     "kinokulma",
     "kinolumo",
     "kinomania",
+    "kinopirtti",
     "kinosampo",
     "kinotar",
     "kinotoijala",
@@ -1558,6 +1563,7 @@
     "kinokulma",
     "kinolumo",
     "kinomania",
+    "kinopirtti",
     "kinosampo",
     "kinotar",
     "kinotoijala",
@@ -1615,6 +1621,7 @@
     "kinokulma",
     "kinolumo",
     "kinomania",
+    "kinopirtti",
     "kinosampo",
     "kinotar",
     "kinotoijala",
@@ -7777,7 +7784,6 @@
     "kinopiispanristi",
     "kinopirtti",
     "kinoset",
-    "kinotar",
     "korjaamo",
     "kotkanleffat",
     "kuvakukko",
@@ -11041,7 +11047,6 @@
     "kinojuha",
     "kinopiispanristi",
     "kinopirtti",
-    "kinotar",
     "korjaamo",
     "kotkanleffat",
     "kuvakukko",
@@ -11085,7 +11090,6 @@
     "kinomyyri",
     "kinopiispanristi",
     "kinopirtti",
-    "kinotar",
     "kotkanleffat",
     "kuvakukko",
     "leffabuumi",

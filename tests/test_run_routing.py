@@ -173,15 +173,13 @@ class LiveRegistryTest(unittest.TestCase):
                                  "a site in neither half and not parked is never fetched")
 
     def test_the_parked_providers_are_named(self):
-        """Parked 2026-11-28 by the maintainer's decision: both sites challenge every
-        visitor. Explicit, so parking or unparking one is a failing test and a decision."""
-        self.assertEqual(sorted(p["id"] for p in registry.PROVIDERS if p.get("parked")),
-                         ["kinopirtti", "kinotar"])
+        """None since 2026-11-29: Kinopirtti and Kinotar 123, parked on 2026-11-28, read
+        locally. Explicit, so parking or unparking one is a failing test and a decision."""
+        self.assertEqual(sorted(p["id"] for p in registry.PROVIDERS if p.get("parked")), [])
 
     def test_the_pages_are_told_which_providers_are_parked(self):
         """build_pages reads data/providers.json, which registry.frontend() writes."""
-        self.assertEqual(sorted(p["id"] for p in registry.frontend() if p.get("parked")),
-                         ["kinopirtti", "kinotar"])
+        self.assertEqual(sorted(p["id"] for p in registry.frontend() if p.get("parked")), [])
 
     def test_joutsan_kino_is_routed_local_and_shares_its_module(self):
         """The case this exists for: a local site inside an otherwise cloud module."""
@@ -199,16 +197,17 @@ class LiveRegistryTest(unittest.TestCase):
         Cloudflare, which answers a datacenter address 403 at the edge while an ordinary
         connection gets 200. Haapamäen Elokuvat came with its move from Johku on
         2026-09-29, local as it was there until a committed run log shows a runner reads
-        it. The list is explicit so a site drifting between halves is a failing test and a
+        it. Kinopirtti and Kinotar 123 followed on 2026-11-29, for the same 403 at the
+        edge. The list is explicit so a site drifting between halves is a failing test and a
         decision, never a side effect of a registry edit."""
         etiketti = importlib.import_module("etiketti")
         self.assertEqual(ids(run.sites_for(etiketti, "local")),
-                         ["kotkanleffat", "savonkinot", "leffabuumi", "studio123jarvenpaa",
-                          "studio123kouvola", "ihmekompleksi", "kino123", "biogrand",
-                          "joutsankino", "cine", "star", "haapamaki"])
+                         ["kotkanleffat", "savonkinot", "kinopirtti", "leffabuumi",
+                          "studio123jarvenpaa", "studio123kouvola", "ihmekompleksi", "kino123",
+                          "kinotar", "biogrand", "joutsankino", "cine", "star", "haapamaki"])
         for pid in ("savonkinot", "cine", "star", "kotkanleffat", "leffabuumi",
                     "studio123jarvenpaa", "studio123kouvola", "ihmekompleksi", "kino123",
-                    "biogrand"):
+                    "biogrand", "kinopirtti", "kinotar"):
             with self.subTest(provider=pid):
                 self.assertEqual(registry.by_id(pid)["where"], "local")
                 self.assertNotIn(pid, ids(run.sites_for(etiketti, "cloud")))

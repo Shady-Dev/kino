@@ -4642,3 +4642,16 @@ run log names the host on an `undeclared link host` line that `check_runs.py` li
 or carried without failing. The client draws such a ticket without a link, and the generated
 pages draw it as a plain stub. `tests/test_link_hosts.py` also holds the committed data to the
 rule, so a provider that ships an undeclared host fails the suite. Seven mutations red.
+
+### Kinopirtti and Kinotar 123 parked and unparked (2026-11-28 UTC)
+Both failed every cloud run from 2026-11-25. A probe with curl got Cloudflare's challenge on
+both `www.` hosts, and the maintainer parked them: the registry field `parked` keeps a
+provider out of both halves, and its theatre pages explain why in three languages. The same
+night the adapter's own client, `common.fetch`, read both listings and a film page each from
+an ordinary connection, and so did `curl --http1.1`. The challenge had met curl's HTTP/2,
+not the adapter. On the maintainer's word that working domains are not parked, both moved to
+the local half, where the runner's refusal does not reach, and both `base` values moved to
+the `www.` host the listing is served from: Kinotar's apex answers the listing with a 404,
+Kinopirtti's with a redirect. The `parked` mechanism stays, with no provider in it. Lesson
+kept in the research note: a probe states its client and protocol, because Cloudflare
+answered the two differently. Evidence: [docs/research/ticketing-platforms.md](../research/ticketing-platforms.md), eTiketti.

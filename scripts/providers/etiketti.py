@@ -115,7 +115,9 @@ SITES = [
     # The 2026-08-30 sweep. Fourteen more hosts serving this same listing, verified
     # against it rather than against the etiketti.app signature in their HTML. Most are
     # one cinema on one host, so `match` is the place name the screening block prints.
-    {"provider": "kinopirtti", "base": "https://kinopirtti.fi", "label": "Kinopirtti",
+    # Both apexes answer the listing with a redirect to www or a 404 (2026-11-28 UTC), so the
+    # www host the listing is served from is the one read, for Kinotar 123 below as well.
+    {"provider": "kinopirtti", "base": "https://www.kinopirtti.fi", "label": "Kinopirtti",
      "venues": [
          {"id": "kp-kemi", "match": "kinopirtti", "name": "Kinopirtti",
           "short": "Kinopirtti", "city": "Kemi"},
@@ -161,7 +163,7 @@ SITES = [
          {"id": "k3-kouvola", "match": "kino 123", "name": "Kino 123",
           "short": "Kino 123", "city": "Kouvola"},
      ]},
-    {"provider": "kinotar", "base": "https://jamsankinotar.fi", "label": "Kinotar 123",
+    {"provider": "kinotar", "base": "https://www.jamsankinotar.fi", "label": "Kinotar 123",
      "venues": [
          {"id": "kt-jamsa", "match": "kinotar", "name": "Kinotar 123",
           "short": "Kinotar 123", "city": "Jämsä"},
