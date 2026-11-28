@@ -37,6 +37,11 @@ Fields:
           `reads` when adding a provider: run.py blanks a link to any other host and logs
           it as `undeclared link host`, and tests/test_link_hosts.py fails on the
           committed data until the host is declared or the link is gone
+  parked  optional ISO date. From that day neither half reads the provider: its site
+          challenges every visitor, an ordinary connection included, and getting past a
+          bot check is off limits. Its venues and last data stay published, and its
+          theatre pages say why they no longer update. Removed the day the site answers
+          a plain read again (docs/research/ticketing-platforms.md, eTiketti)
 """
 
 PROVIDERS = [
@@ -93,8 +98,11 @@ PROVIDERS = [
     # that already had a chain, and those three accents are the only ones the marker rule
     # constrains -- see the sweep entry in docs/archive/2026-09-providers.md. Every one
     # publishes a per-show booking link, so `buy`.
+    # Parked 2026-11-28 with Kinotar 123: both hosts answer every visitor with a Cloudflare
+    # challenge, this repo's own connection included, from 2026-11-25 on.
     dict(id="kinopirtti", label="Kinopirtti", host="kinopirtti.fi", accent="#8E44AD",
-         accentDark="#9349B1", book="buy", module="etiketti", where="cloud"),
+         accentDark="#9349B1", book="buy", module="etiketti", where="cloud",
+         parked="2026-11-28"),
     # Kino Kaustinen (2026-10-21), alone in Kaustinen and in no region, so no pair binds;
     # 5.2:1 or better against every surface in both themes.
     dict(id="kinokaustinen", label="Kino Kaustinen", host="kinokaustinen.fi",
@@ -123,7 +131,8 @@ PROVIDERS = [
     dict(id="ihmekompleksi", label="Ihme Kompleksi", host="ihmekompleksi.fi",
          accent="#7A5CD0", accentDark="#7A5CD0", book="buy", module="etiketti", where="local"),
     dict(id="kinotar", label="Kinotar 123", host="jamsankinotar.fi", accent="#2E7D5B",
-         accentDark="#2E7D5B", book="buy", module="etiketti", where="cloud"),
+         accentDark="#2E7D5B", book="buy", module="etiketti", where="cloud",
+         parked="2026-11-28"),
     dict(id="kinojuha", label="Kino Juha", host="kinojuha.fi", accent="#A6431F",
          accentDark="#A2533A", book="buy", module="etiketti", where="cloud"),
     # Vantaa already has Finnkino Flamingo, so this one is measured against Finnkino's
@@ -781,7 +790,9 @@ FRONTEND_KEYS = ("id", "label", "host", "accent", "accentDark", "book")
 # CLAUDE.md (docs/research/adapter-http.md). Read 2026-10-04, biosavoy.ax refuses 443 and
 # moviecompanyalatalo.fi has no address record, so both links built from `host` failed.
 # `tests/test_registry_sites.py` holds every `site` to its adapter's `http://` base.
-FRONTEND_OPTIONAL = ("site",)
+# `parked` is published so the pages built from data/providers.json can say why a
+# programme stopped updating.
+FRONTEND_OPTIONAL = ("site", "parked")
 
 # Areas the picker offers beside the cities, generated into data/regions.json by
 # scripts/build_regions.py. Kept here rather than in index.html because that is the one

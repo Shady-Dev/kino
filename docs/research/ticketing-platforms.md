@@ -219,6 +219,22 @@ than compared to the whole of it: Leffabuumi prints "Mikkeli Kinolinna" against 
 Live as `scripts/providers/etiketti.py`, twenty-three providers with thirty-three venues.
 Twelve of the providers run on the local half (measured 2026-10-30). No next step.
 
+**Kinopirtti and Kinotar 123, challenged for everyone** (read 2026-11-28 from an ordinary
+connection, with the adapter's User-Agent)
+
+- Every cloud run from 2026-11-25 failed both: `HTTP Error 403` for kinopirtti.fi and 404
+  for jamsankinotar.fi, from `logs/run-etiketti.log`.
+- Both apexes redirect to `www.`, and `www.kinopirtti.fi/` and `www.jamsankinotar.fi/`
+  answer 403 with `server: cloudflare` and `cf-mitigated: challenge`, the "Just a
+  moment..." page. `/wp-json/` on both answers a 302 from Cloudflare.
+- `kinopirtti.etiketti.app` and `kinotar.etiketti.app` answer 403 from Cloudflare.
+- Inference: the challenge is not aimed at datacenter addresses, unlike the sites moved
+  local on 2026-10-24, so the local half reads no better. Both providers are parked (see
+  the provider-coverage entry in `IDEAS.md`, and registry `parked`). The next step is a
+  plain read of `/elokuvat/ohjelmistossa` on each host, and unparking when it answers
+  200: drop `parked` from both entries and from the lists in `tests/test_run_routing.py`.
+  Asking the cinemas or eTiketti to let the reader through is the maintainer's call.
+
 ---
 
 ## Vista, public XML services

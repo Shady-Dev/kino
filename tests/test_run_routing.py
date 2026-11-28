@@ -76,6 +76,32 @@ class SitesForTest(unittest.TestCase):
         self.assertEqual(len(run.sites_for(OrphanMod, "all")), 3)
 
 
+class ParkedTest(unittest.TestCase):
+    """A parked provider is read by neither half and still by `all`. The registry is
+    patched, so this holds whichever providers are parked today."""
+
+    def setUp(self):
+        self._by_id = registry.by_id
+
+        def by_id(pid):
+            p = self._by_id(pid)
+            return {**p, "parked": "2026-11-28"} if pid in ("biorexkokkola", "joutsankino") \
+                else p
+        registry.by_id = by_id
+
+    def tearDown(self):
+        registry.by_id = self._by_id
+
+    def test_neither_half_reads_a_parked_site(self):
+        for half in ("cloud", "local"):
+            with self.subTest(half=half):
+                self.assertEqual(run.sites_for(FakeMod, half), [])
+
+    def test_all_still_reads_it(self):
+        self.assertEqual(ids(run.sites_for(FakeMod, "all")),
+                         ["biorexkokkola", "joutsankino"])
+
+
 class HalfOfTest(unittest.TestCase):
     def setUp(self):
         self._saved = os.environ.pop("GITHUB_ACTIONS", None)
@@ -141,8 +167,21 @@ class LiveRegistryTest(unittest.TestCase):
                 self.assertEqual(set(cloud) & set(local), set(),
                                  "a provider fetched by both halves has two writers "
                                  "on its venues file")
-                self.assertEqual(sorted(cloud + local), sorted(ids(mod.SITES)),
-                                 "a site in neither half is never fetched")
+                parked = [pid for pid in ids(mod.SITES)
+                          if (registry.by_id(pid) or {}).get("parked")]
+                self.assertEqual(sorted(cloud + local + parked), sorted(ids(mod.SITES)),
+                                 "a site in neither half and not parked is never fetched")
+
+    def test_the_parked_providers_are_named(self):
+        """Parked 2026-11-28 by the maintainer's decision: both sites challenge every
+        visitor. Explicit, so parking or unparking one is a failing test and a decision."""
+        self.assertEqual(sorted(p["id"] for p in registry.PROVIDERS if p.get("parked")),
+                         ["kinopirtti", "kinotar"])
+
+    def test_the_pages_are_told_which_providers_are_parked(self):
+        """build_pages reads data/providers.json, which registry.frontend() writes."""
+        self.assertEqual(sorted(p["id"] for p in registry.frontend() if p.get("parked")),
+                         ["kinopirtti", "kinotar"])
 
     def test_joutsan_kino_is_routed_local_and_shares_its_module(self):
         """The case this exists for: a local site inside an otherwise cloud module."""

@@ -94,7 +94,8 @@
    "host": "kinopirtti.fi",
    "accent": "#8E44AD",
    "accentDark": "#9349B1",
-   "book": "buy"
+   "book": "buy",
+   "parked": "2026-11-28"
   },
   {
    "id": "kinokaustinen",
@@ -150,7 +151,8 @@
    "host": "jamsankinotar.fi",
    "accent": "#2E7D5B",
    "accentDark": "#2E7D5B",
-   "book": "buy"
+   "book": "buy",
+   "parked": "2026-11-28"
   },
   {
    "id": "kinojuha",

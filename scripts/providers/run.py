@@ -756,6 +756,9 @@ class UnregisteredProvider(Exception):
 def sites_for(mod, half):
     """The sites in this module that belong to `half`, in SITES order.
 
+    A parked provider belongs to neither half. `all` still reads it, which is how to check
+    by hand whether its site answers again.
+
     A site whose provider has no registry entry was kept here until 2026-09-19, on the
     argument that tests/test_registry_sites.py is where a misconfiguration should be
     reported. It is, and it still is; what that left behind was the *consequence* when
@@ -777,7 +780,7 @@ def sites_for(mod, half):
         p = registry.by_id(pid)
         if p is None:
             orphans.append(pid or "<no provider id>")
-        elif p.get("where") == half:
+        elif p.get("where") == half and not p.get("parked"):
             out.append(site)
     if orphans:
         raise UnregisteredProvider(

@@ -31,7 +31,7 @@ contract change is explained here, never in `docs/research/`.
 Check for an existing platform first. Every candidate assessed, with its evidence, is in
 [docs/research/ticketing-platforms.md](docs/research/ticketing-platforms.md).
 
-- **Eventio:** closed 2026-09-19. Its one known tenant is Kino Regina, already built.
+- **Parked 2026-11-28:** Kinopirtti and Kinotar 123, until `/elokuvat/ohjelmistossa` answers 200.
 - **Complete:** eTiketti (twenty-one), Nexxo (eight), Kinola (five), Johku (seven),
   Cinemahouse (three), TMB (four), MyCloudCinema's two, Vista's one, the parser-shaped.
 - **Next action:** decide what to publish for Kino K13's Serbian film days, 6.-8.11.2026.

@@ -1690,8 +1690,9 @@ class LatePopulatedPageTest(unittest.TestCase):
                 by_city.setdefault(v["city"], []).append(v)
             multi = {c: vs for c, vs in by_city.items() if len(vs) > 1}
             single = sorted(p for p, vs in by_prov.items() if p != "finnkino" and len(vs) == 1
-                            and vs[0]["city"] not in multi and providers[p].get("host"))
-            used, cities = set(single[:5]), []
+                            and vs[0]["city"] not in multi and providers[p].get("host")
+                            and not providers[p].get("parked"))
+            used, cities = set(single[:6]), []
             for c in sorted(multi):
                 provs = {v["provider"] for v in multi[c]}
                 if "finnkino" in provs or provs & used or len(provs) != len(multi[c]):
@@ -1702,6 +1703,7 @@ class LatePopulatedPageTest(unittest.TestCase):
                     break
             cls.retained, cls.fresh, cls.old_area, cls.unverified, cls.pending = (
                 by_prov[p][0] for p in single[:5])
+            cls.parked = by_prov[single[5]][0]
             cls.mixed, cls.both = cities
             cls.providers = providers
             fresh = datetime.combine(today, time(6), tzinfo=bp.FI).isoformat()
@@ -1723,6 +1725,13 @@ class LatePopulatedPageTest(unittest.TestCase):
                 f.write_text(json.dumps(d))
 
             area(cls.retained, cls.kept_at.isoformat())
+            area(cls.parked, cls.kept_at.isoformat())
+            provider(cls.parked)
+            for p in providers.values():
+                p.pop("parked", None)
+            providers[cls.parked["provider"]]["parked"] = "2026-11-28"
+            (data / "providers.json").write_text(json.dumps(
+                {"providers": list(providers.values())}))
             provider(cls.retained, stale=[cls.retained["id"]])
             area(cls.fresh, fresh)
             provider(cls.fresh)
@@ -1788,6 +1797,21 @@ class LatePopulatedPageTest(unittest.TestCase):
                 self.assertIn(t["late_since"].format(d=at.day, m=at.month, h=at.hour,
                                                      mi=f"{at.minute:02d}"), note)
                 self.assertIn(t["late_site"].format(host=host), note)
+
+    def test_a_parked_provider_says_why_instead_of_the_late_warning(self):
+        at = self.kept_at
+        host = self.providers[self.parked["provider"]]["host"]
+        for lang in bp.LANGS:
+            with self.subTest(lang=lang):
+                t = bp.L[lang]
+                note = self.note(self.venue_path(self.parked, lang))
+                self.assertIsNotNone(note)
+                self.assertTrue(note.startswith(t["parked"].format(who=self.parked["label"])),
+                                note)
+                self.assertIn(t["parked_since"].format(d=at.day, m=at.month), note)
+                self.assertTrue(note.endswith(f'>{t["late_site"].format(host=host)}</a><br>'
+                                              f'{t["parked_sign"]}'), note)
+                self.assertNotIn(t["late"].format(who=self.parked["label"]), note)
 
     def test_a_fresh_programme_carries_no_warning(self):
         for lang in bp.LANGS:
