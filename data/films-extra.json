@@ -664,7 +664,6 @@
    "krs": [
     "bioforum",
     "biogrand",
-    "biograni",
     "biokaari",
     "biomarilyn",
     "biomarlon",
@@ -743,7 +742,6 @@
    "krs": [
     "bioforum",
     "biogrand",
-    "biograni",
     "biokaari",
     "biomarilyn",
     "biomarlon",
@@ -1501,6 +1499,7 @@
     "bioforum",
     "biorex",
     "biorexkokkola",
+    "cinemantsala",
     "gilda",
     "ihmekompleksi",
     "kino123",
@@ -1536,6 +1535,7 @@
     "bioforum",
     "biorex",
     "biorexkokkola",
+    "cinemantsala",
     "gilda",
     "ihmekompleksi",
     "kino123",
@@ -1593,6 +1593,7 @@
     "bioforum",
     "biorex",
     "biorexkokkola",
+    "cinemantsala",
     "gilda",
     "ihmekompleksi",
     "kino123",
@@ -1835,16 +1836,12 @@
   },
   "ekenäs filmfest minotaur": {
    "id": 848700,
-   "img": "data/posters/b01a276bcbd05b0d.jpg",
-   "r": 7.4,
+   "r": 0,
    "s": {
-    "en": "When Gleb, a successful company director, finds himself under siege from mounting corporate pressures, an increasingly unstable world, and the discovery of his wife's affair, the collapse of his carefully ordered life accelerates toward violence.",
+    "en": "",
     "fi": "MINOTAUR on venäläisohjaaja Andrei Zvjagintsevin odotettu uusi elokuva. Se kertoo menestyneestä venäläisestä liikemiehestä Glebistä. Ammatillisten paineiden kasautuessa ja avioliiton rakoillessa Glebin huolellisessa järjestyksessä oleva elämä alkaa romahtaa väkivaltaisesti kiihtyen. Rikosdraaman pääosissa nähdään Dmitri Mazurov ja Iris Lebedeva."
    },
-   "tr": "https://www.youtube.com/watch?v=wdFIMrC4oW8",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "el espíritu de la colmena mehiläispesän henki": {
    "id": 4495,
@@ -3517,6 +3514,7 @@
     "biokaari",
     "ihmekompleksi",
     "isohannu",
+    "jarvelankino",
     "kinoelo",
     "kinohamina",
     "kinohannikainen",
@@ -4902,16 +4900,12 @@
   },
   "kätyrit monsterit": {
    "id": 1315772,
-   "img": "data/posters/67059865db3405c0.jpg",
-   "r": 7.5,
+   "r": 0,
    "s": {
-    "en": "This is the rambunctious, ridiculous and totally true story of how the Minions conquered Hollywood, became movie stars, lost everything, unleashed monsters onto the world and then banded together to try and save the planet from the mayhem they had just created.",
+    "en": "",
     "fi": "llumination johdattaa meidät jälleen hulvattomaan animaatiomaailmaansa uudella elokuvallaan Kätyrit & Monsterit, joka tuo maailman suosituimpaan animaatio-franchiseen kokonaan uusia hahmoja. Hillitön, riehakas ja täysin tositapahtumiin perustuva elokuva kertoo, miten Kätyrit valloittavat Hollywoodin ja nousevat elokuvatähdiksi, menettävät kaiken, tulevat päästäneeksi hirviöitä maailmaan ja lopulta yhdistävät voimansa pelastaakseen planeetan itse aiheuttamaltaan kaaokselta."
    },
-   "tr": "https://www.youtube.com/watch?v=V-O-uBaHk3c",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "kätyrit monsterit dub": {
    "id": 1315772,
@@ -5267,6 +5261,19 @@
     "fi": "TALK TO ME- ja BRING HER BACK -elokuvien tuottajilta uusi, omaperäinen painajainen. Kahden teinipojan on paettava väkivaltaista olentoa, joka ottaa sen ihmisen hahmon, jota he eniten haluavat – eli toisensa."
    },
    "tr": ""
+  },
+  "lex julia": {
+   "id": 1450457,
+   "img": "data/posters/c7eca1af3b9c6236.jpg",
+   "r": 0,
+   "s": {
+    "en": "Julia travels to her new friend Anna's private island and meets Anna's husband JP, whom she recognises from a past traumatic encounter.",
+    "fi": ""
+   },
+   "tr": "",
+   "ts": [
+    "en"
+   ]
   },
   "liekki ja nuoli": {
    "id": 32563,
@@ -5887,7 +5894,6 @@
    "img": "data/posters/b01a276bcbd05b0d.jpg",
    "kr": "K-12",
    "krs": [
-    "bioforum",
     "biorex",
     "kinoaurora",
     "kinokilta",
@@ -6433,7 +6439,6 @@
     "kinoelo",
     "kinohamina",
     "kinohirvi",
-    "kinokulma",
     "kinolaika",
     "kinolumo",
     "kinomania",
