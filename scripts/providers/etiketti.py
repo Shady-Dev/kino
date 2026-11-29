@@ -281,8 +281,10 @@ SITES = [
           "name": "Haapamäen Elokuvat", "short": "Haapamäen Elokuvat", "city": "Haapamäki"},
      ]},
     # Moved from Nexxo when its endpoint began answering 404, read 2026-10-30. The place line
-    # reads "KINO MARILYN | SALI". The venue id is Nexxo's.
-    {"provider": "kinomarilyn", "base": "https://www.kinomarilyn.fi", "label": "Kino Marilyn",
+    # reads "KINO MARILYN | SALI". The venue id is Nexxo's. Behind eTiketti's Cloudflare
+    # front since 2026-11-29, so read locally through the browser like the sites above.
+    {"provider": "kinomarilyn", "base": "https://www.kinomarilyn.fi", "transport": "browser",
+     "label": "Kino Marilyn",
      "venues": [
          {"id": "ma-loviisa", "match": "kino marilyn", "name": "Kino Marilyn",
           "short": "Kino Marilyn", "city": "Loviisa"},

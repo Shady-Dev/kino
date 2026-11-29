@@ -4708,3 +4708,13 @@ between requests to a front in `run.CHALLENGE_FRONTS`, measured from when each r
 leaves and counted across the front's sites (`run.FRONT_GAP`, `common._pace`). Sites off the
 front keep their pacing. A run's eTiketti local step takes about 21 minutes instead of 7.
 Evidence: [docs/research/browser-transport.md](../research/browser-transport.md).
+
+### Kino Marilyn moves to the local half on the browser route (2026-11-29)
+The cloud half read Kino Marilyn last at 15:00Z; from the 18:35Z run its host answered the
+runner `403` with `Server: cloudflare`, and from the home connection urllib got a
+`cf-mitigated: challenge` while the browser route read the listing. `www.kinomarilyn.fi` is a
+CNAME to eTiketti's Cloudflare front, so the coordinating session moved it beside the other
+13: `where="local"`, `"transport": "browser"`, and its host in `run.SHARED_UPSTREAMS` and
+`run.CHALLENGE_FRONTS`, so it is paced and stopped with that front. The local step's estimate
+rises to about 23 minutes. Evidence: finding 13 in
+[docs/research/browser-transport.md](../research/browser-transport.md).

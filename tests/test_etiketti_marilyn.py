@@ -47,6 +47,15 @@ class MarilynTest(Stubbed):
                                              "city": "Loviisa"}])
         self.assertEqual(site()["base"], "https://www.kinomarilyn.fi")
 
+    def test_it_is_read_locally_through_the_browser_behind_the_front(self):
+        """Since 2026-11-29, when its host joined eTiketti's Cloudflare front and
+        refused the runner: paced and stopped with the other sites behind it."""
+        import run
+        self.assertEqual(registry.by_id("kinomarilyn")["where"], "local")
+        self.assertEqual(site()["transport"], "browser")
+        self.assertEqual(run.fronts_of(site()),
+                         ((run.ETIKETTI_UPSTREAM, run.ETIKETTI_CLOUDFLARE),))
+
     def test_only_etiketti_reads_it(self):
         self.assertNotIn("kinomarilyn", [s["provider"] for s in nexxo.SITES])
         self.assertNotIn("kinomarilyn.fi",

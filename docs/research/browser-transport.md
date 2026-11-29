@@ -81,6 +81,15 @@ local eTiketti sites are read by a headless browser (2026-11-29)". The open item
    period of 10 s to 1 h and then apply their action for a mitigation timeout at least as
    long as the period: developers.cloudflare.com/waf/rate-limiting-rules/parameters/,
    read by the coordinating session on 2026-11-29.
+13. **Kino Marilyn joined the front, 2026-11-29.** On the cloud half `www.kinomarilyn.fi`
+   answered `403` with `Server: cloudflare` from the 18:35Z run on, two runs in a row
+   (`logs/run-etiketti.log` at `6fee9059de` and `b0a47dfe44`); the 15:00Z run at
+   `185879ebfc` read 37 showtimes. Measured by the coordinating session at 23:25Z from the
+   home connection: `common.fetch` got `403` with `cf-mitigated: challenge`, and
+   `etiketti.fetch_site` through the browser read 35 showtimes for `ma-loviisa`. Read on
+   2026-11-30: `www.kinomarilyn.fi` is a CNAME to `customers.etiketti.app` on Cloudflare
+   addresses, as `www.savonkinot.fi` is to `proxy-fallback.etiketti.app`; the apex
+   `kinomarilyn.fi` resolves to 37.27.133.175, as `kotkanleffat.fi` does.
 
 ## Inferences
 
@@ -100,18 +109,18 @@ local eTiketti sites are read by a headless browser (2026-11-29)". The open item
 - Whether a later local run at the normal cadence is served throughout.
 - Whether a GitHub runner could use the route: no, as of finding 8.
 - The rule's real period and limit. Requests to the front now go out 5 s apart, 12 a
-  minute (`run.FRONT_GAP`). If the next run reads all 13 with no challenge, a rule near 50
+  minute (`run.FRONT_GAP`). If the next run reads all 14 with no challenge, a rule near 50
   to 60 a minute fits. A challenge later in the sequence, at a count the log names, means a
   longer period or a lower limit, and that count bounds it.
 
 ## Implementation status
 
-`common.browser_session` is the route; the 13 Cloudflare-fronted local sites declare
+`common.browser_session` is the route; the 14 Cloudflare-fronted local sites declare
 `"transport": "browser"` in `etiketti.SITES`, and Haapamäki stays on urllib. Since the same
 day a challenge stops the later sites behind the same front (`run.CHALLENGE_FRONTS`) on a
 shared upstream before they send anything (`run.stop_at_challenge`); Haapamäki, on that
 upstream behind nginx, is read regardless. Requests to that front go out at least 5 s apart,
-measured from when each one leaves and across its sites, so about 250 requests take about 21
+measured from when each one leaves and across its sites, so about 270 requests take about 23
 minutes against about 7 before; nothing in `run.py` bounds the local half's time, and the
 wrapper's step has no timeout. Next step: read
 the next local run's `logs/run-etiketti-local.log` once the local wrapper's interpreter has

@@ -186,9 +186,10 @@ PROVIDERS = [
          accentDark="#0F7B9C", book="reserve", module="nexxo", where="cloud"),
     dict(id="biosade", label="Bio Säde", host="kinohirvi.fi", accent="#8C3B7A",
          accentDark="#9D4C89", book="reserve", module="nexxo", where="cloud"),
-    # On eTiketti since 2026-10-30, with a ticket page per screening.
+    # On eTiketti since 2026-10-30, with a ticket page per screening. Local since
+    # 2026-11-29, when its host joined eTiketti's Cloudflare front and refused the runner.
     dict(id="kinomarilyn", label="Kino Marilyn", host="kinomarilyn.fi", accent="#1A6E4A",
-         accentDark="#297833", book="buy", module="etiketti", where="cloud"),
+         accentDark="#297833", book="buy", module="etiketti", where="local"),
     dict(id="kinoolympia", label="Kino Olympia", host="kino-olympia.fi", accent="#9C5518",
          accentDark="#9E571A", book="reserve", module="nexxo", where="cloud"),
     dict(id="jarvelankino", label="Järvelän Kino", host="jarvelankino.fi", accent="#7A6A1E",
