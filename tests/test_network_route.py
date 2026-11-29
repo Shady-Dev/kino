@@ -32,9 +32,6 @@ ALLOWED = {
                            "endpoint, never a URL a provider supplied",
     "scripts/ci_verified.py": "reads this repository's own check runs from the GitHub API, "
                               "never a URL a provider supplied",
-    "scripts/providers/reach_trial.py": "a handler that only records the status and headers "
-                                        "of its one response, mounted through "
-                                        "common.make_opener beside the redirect policy",
     "scripts/providers/johku.py": "an HTTPS connection that skips Johku's interim responses; "
                                   "it is mounted through common.make_opener, so the redirect "
                                   "policy still holds",

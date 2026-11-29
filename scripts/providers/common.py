@@ -1180,6 +1180,50 @@ def fetch(url, headers=None, data=None, tries=3, backoff=5, timeout=30, opener=N
     raise last
 
 
+class Answer(typing.NamedTuple):
+    status: int
+    headers: object
+    body: bytes
+
+
+class _Recorded(urllib.request.BaseHandler):
+    """Keeps the status and headers of the one response, 2xx included: `fetch` returns only
+    the body, and a 202 challenge is a 2xx."""
+    handler_order = 900         # before HTTPErrorProcessor, which raises on non-2xx
+
+    def __init__(self):
+        self.status = self.headers = None
+
+    def http_response(self, req, response):
+        self.status, self.headers = response.status, response.headers
+        return response
+
+    https_response = http_response
+
+
+class _NoFollow(NoDowngradeRedirect):
+    """A redirect is the answer rather than a hop: urllib raises the 3xx as an HTTPError."""
+
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        return None
+
+
+def one_answer(url, headers=None, data=None, timeout=30):
+    """Exactly one request, as the reach trial needs it. -> Answer(status, headers, body).
+
+    `fetch` with `tries=1`, no validator cache and no redirect followed, so the host claim,
+    the deadline and the body cap hold as for any read. A non-2xx answer is returned, not
+    raised, and its body is not read.
+    """
+    seen = _Recorded()
+    try:
+        body = fetch(url, headers=headers, data=data, tries=1, timeout=timeout, cache=False,
+                     opener=make_opener(seen, _NoFollow))
+    except urllib.error.HTTPError as e:
+        return Answer(e.code, e.headers, b"")
+    return Answer(seen.status, seen.headers, body)
+
+
 # Per-site ceiling on secondary page fetches -- the film pages an adapter reads after
 # the listing tells it what is showing. Those loops iterate whatever the listing
 # contains, so the request count is bounded in practice by how many films a cinema is

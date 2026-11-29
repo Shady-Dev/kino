@@ -42,7 +42,6 @@ import subprocess
 import sys
 import urllib.error
 import urllib.parse
-import urllib.request
 from zoneinfo import ZoneInfo
 
 HERE = pathlib.Path(__file__).resolve().parent
@@ -139,29 +138,6 @@ BUILDERS = {"elavienkuvien": _elavienkuvien, "engel": _engel, "etiketti": _etike
             "kinohuovi": _kinohuovi, "regina": _regina}
 
 
-class _Status(urllib.request.BaseHandler):
-    """Keeps the status and headers of the one response, 2xx included: `common.fetch`
-    returns only the body, and a 202 challenge is a 2xx."""
-    handler_order = 900         # before HTTPErrorProcessor, which raises on non-2xx
-
-    def __init__(self):
-        self.status = self.headers = None
-
-    def http_response(self, req, response):
-        self.status, self.headers = response.status, response.headers
-        return response
-
-    https_response = http_response
-
-
-class _NoRedirect(common.NoDowngradeRedirect):
-    """A redirect is recorded as the answer rather than followed, so a probe is one
-    request. urllib raises the 3xx as an HTTPError when this returns None."""
-
-    def redirect_request(self, req, fp, code, msg, headers, newurl):
-        return None
-
-
 def _value(headers, name):
     """One response header as a log token: no spaces, at most 60 characters, "-" if absent."""
     v = (headers.get(name) if headers is not None else None) or ""
@@ -207,22 +183,17 @@ class Probe:
         self.line = None
 
     def _outcome(self):
-        r, seen = self.request, _Status()
+        r = self.request
+        a = common.one_answer(r.url, headers=r.headers, data=r.data, timeout=r.timeout)
+        if 300 <= a.status < 400:
+            return _redirected(a.status, a.headers, r.url)
+        if a.status != 200:
+            return _refused(a.status, a.headers)
         try:
-            body = common.fetch(r.url, headers=r.headers, data=r.data, tries=1,
-                                timeout=r.timeout, cache=False,
-                                opener=common.make_opener(seen, _NoRedirect))
-        except urllib.error.HTTPError as e:
-            if 300 <= e.code < 400:
-                return _redirected(e.code, e.headers, r.url)
-            return _refused(e.code, e.headers)
-        if seen.status != 200:
-            return _refused(seen.status, seen.headers)
-        try:
-            found = bool(r.marker(body.decode("utf-8", "replace")))
+            found = bool(r.marker(a.body.decode("utf-8", "replace")))
         except Exception:
             found = False
-        return "ok" if found else _refused(seen.status, seen.headers, marker_absent=True)
+        return "ok" if found else _refused(a.status, a.headers, marker_absent=True)
 
     def read(self, rec=None, deadline=DEADLINE):
         """Make the request and keep one line. Never raises an ordinary exception.

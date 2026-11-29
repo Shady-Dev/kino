@@ -137,6 +137,48 @@ def probe(netloc, path, pid="cand", marker=lambda p: "MARK" in p, data=None):
     return reach_trial.Probe(pid, {"base": f"http://{netloc}"}, req, [netloc])
 
 
+class OneAnswerTest(unittest.TestCase):
+    """`common.one_answer`, the trial's one request: never retried, never followed, and
+    the host claimed like any read."""
+
+    def setUp(self):
+        common.reset_accounting()
+        self.addCleanup(common.reset_accounting)
+        self.srv, self.netloc = serve(self)
+
+    def answer(self, path):
+        with contextlib.redirect_stdout(io.StringIO()):
+            return common.one_answer(f"http://{self.netloc}{path}")
+
+    def hits(self, path):
+        return [h for h in self.srv.hits if h[0] == path]
+
+    def test_a_200_returns_its_status_and_body(self):
+        a = self.answer("/ok")
+        self.assertEqual((a.status, a.body), (200, b"<div>MARK</div>"))
+
+    def test_a_redirect_is_the_answer_and_is_not_followed(self):
+        a = self.answer("/moved")
+        self.assertEqual((a.status, a.headers.get("Location")), (302, "/ok"))
+        self.assertEqual((len(self.hits("/moved")), self.hits("/ok")), (1, []))
+
+    def test_a_refusal_is_returned_after_one_request(self):
+        for path, code in (("/down", 503), ("/cf", 403), ("/sg", 202)):
+            with self.subTest(path=path):
+                self.assertEqual(self.answer(path).status, code)
+                self.assertEqual(len(self.hits(path)), 1)
+
+    def test_a_host_another_site_holds_is_not_requested(self):
+        wait = common.HOST_CLAIM_WAIT
+        common.HOST_CLAIM_WAIT = 0.1
+        self.addCleanup(setattr, common, "HOST_CLAIM_WAIT", wait)
+        common._host_owner[self.netloc] = "other"
+        with self.assertRaises(common.HostBusy):
+            with common.reading("trial"):
+                self.answer("/ok")
+        self.assertEqual(self.srv.hits, [])
+
+
 class ProbeOutcomeTest(unittest.TestCase):
     def setUp(self):
         common.reset_accounting()
