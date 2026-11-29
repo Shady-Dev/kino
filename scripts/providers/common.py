@@ -1282,6 +1282,11 @@ def _http_error(url, status, reason, hdrs):
     return e
 
 
+# What a DevTools call answers when its page or request has already gone.
+_EXPECTED_AT_CLOSE = ("has been closed", "Target closed", "Session closed",
+                      "Invalid InterceptionId")
+
+
 def _retryable(e):
     """Whether a browser read error is one `fetch` would retry: a timeout, or a network
     error the browser names `net::ERR_*`, less its own refusals of a request."""
@@ -1302,6 +1307,7 @@ class _BrowserPages:
         self._refused = None        # why a hop was failed, raised after the navigation
         self._limit = MAX_BODY
         self._got = 0               # body bytes Chromium has reported for this navigation
+        self._closing = False       # set when the session ends; late events are expected
         self.page = None
         self._open()
 
@@ -1314,11 +1320,11 @@ class _BrowserPages:
         self.page = self.context.new_page()
         self.cdp = self.context.new_cdp_session(self.page)
         self.frame_id = self.cdp.send("Page.getFrameTree")["frameTree"]["frame"]["id"]
-        self.cdp.on("Fetch.requestPaused", self._paused)
+        self.cdp.on("Fetch.requestPaused", self._guarded(self._paused))
         # A body with no Content-Length is only seen arriving, so the cap is held on the
         # bytes as Chromium reports them and the page is closed past it. Without this a
         # chunked answer to a 1,000-byte cap delivered 26 MB (review, 2026-11-29).
-        self.cdp.on("Network.dataReceived", self._received)
+        self.cdp.on("Network.dataReceived", self._guarded(self._received))
         self.cdp.send("Network.enable")
         self.cdp.send("Fetch.enable", {"patterns": [
             {"urlPattern": "*", "requestStage": "Request"},
@@ -1329,6 +1335,24 @@ class _BrowserPages:
             self._refused = why
         self.cdp.send("Fetch.failRequest", {"requestId": ev["requestId"],
                                             "errorReason": "BlockedByClient"})
+
+    def _guarded(self, handler):
+        """`handler` with its errors kept out of the run log's tracebacks. A closed page or
+        a request already gone is expected once a page is closed or the session ends, and
+        is dropped. Anything else fails the read with a normal failure line."""
+        def run(ev):
+            try:
+                handler(ev)
+            except Exception as e:
+                text = str(e)
+                if (self._closing or type(e).__name__ == "TargetClosedError"
+                        or any(m in text for m in _EXPECTED_AT_CLOSE)):
+                    return
+                if self._refused is None:
+                    self._refused = RuntimeError(
+                        f"the browser's request handling failed ({type(e).__name__}: "
+                        f"{text.splitlines()[0][:200] if text else ''}); the site fails")
+        return run
 
     def _received(self, ev):
         self._got += int(ev.get("dataLength") or 0)
@@ -1466,7 +1490,9 @@ def browser_session(accept_language="fi-FI,fi;q=0.9"):
         context = browser.new_context(
             java_script_enabled=False, service_workers="block", accept_downloads=False,
             extra_http_headers={"user-agent": UA, "accept-language": accept_language})
-        yield _BrowserPages(context)
+        pages = _BrowserPages(context)
+        stack.callback(setattr, pages, "_closing", True)    # runs before browser.close
+        yield pages
 
 
 PAGE_BUDGET = int(os.environ.get("KINO_PAGE_BUDGET") or 120)

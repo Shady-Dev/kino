@@ -203,6 +203,53 @@ class RequestDecisionTest(unittest.TestCase):
         self.assertFalse(common._hop_allowed("http://a.fi/", "ftp://a.fi/"))
 
 
+class HandlerErrorTest(unittest.TestCase):
+    """The DevTools handlers run inside Playwright's event dispatch, where an exception
+    printed a traceback into the run log (review, 2026-11-29)."""
+
+    def pages(self, raising):
+        with fake_playwright():
+            with common.browser_session() as pages:
+                pass
+        pages._closing = False
+
+        def send(method, params=None):
+            if method.startswith("Fetch."):
+                raise raising
+            return {}
+        pages.cdp.send = send
+        return pages, pages.cdp.handlers["Fetch.requestPaused"]
+
+    def test_expected_errors_are_dropped_quietly(self):
+        class TargetClosedError(Exception):
+            pass
+        for e in (RuntimeError("Protocol error (Fetch.continueRequest): Invalid InterceptionId."),
+                  TargetClosedError("Target page, context or browser has been closed")):
+            with self.subTest(e=e):
+                pages, handler = self.pages(e)
+                handler(event("https://a.fi/x"))
+                self.assertIsNone(pages._refused)
+
+    def test_any_other_error_fails_the_read(self):
+        pages, handler = self.pages(ValueError("boom"))
+        handler(event("https://a.fi/x"))
+        self.assertIsInstance(pages._refused, RuntimeError)
+        self.assertIn("request handling failed (ValueError: boom)", str(pages._refused))
+        self.assertFalse(common._retryable(pages._refused))
+
+    def test_after_the_session_ends_nothing_is_recorded(self):
+        pages, handler = self.pages(ValueError("late"))
+        pages._closing = True
+        handler(event("https://a.fi/x"))
+        self.assertIsNone(pages._refused)
+
+    def test_the_session_marks_itself_closing(self):
+        with fake_playwright():
+            with common.browser_session() as pages:
+                self.assertFalse(pages._closing)
+        self.assertTrue(pages._closing)
+
+
 class RetryTest(unittest.TestCase):
 
     def test_only_what_fetch_would_retry_is_retried(self):
