@@ -53,6 +53,14 @@ local eTiketti sites are read by a headless browser (2026-11-29)". The open item
    titled "Just a moment...", to `common.fetch` and to a scripts-off Chromium carrying the
    Leffavuoro user agent alike. The route is of use from an ordinary connection only, so
    the declared sites stay on the local half.
+9. **How far a streamed body runs past the cap.** Loopback, 2026-11-29, a chunked answer
+   in 64 KiB pieces with no Content-Length. Chromium reported the body in batches and the
+   first was 1,048,576 B in 10 of 10 runs at caps from 1 kB to 1 MB; the page closed on it.
+   By then the server had written 5.2 to 7.9 MB into its socket and Chromium's read-ahead.
+   `common.fetch` reads at most the cap plus one 64 KiB chunk, by its code; against the
+   same server 0.46 to 0.52 MB was written into the socket, five runs. The batch size is Chromium's: none of the five
+   DevTools methods the route may call reads a body in smaller pieces, so the bound is one
+   batch past the cap in what Chromium holds, and nothing past the cap reaches Python.
 
 ## Inferences
 

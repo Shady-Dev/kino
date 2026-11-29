@@ -8,6 +8,7 @@ decisions go over Chromium's DevTools Fetch domain; the WebKit leg checks that c
 import http.server
 import os
 import platform
+import re
 import threading
 import time
 import unittest
@@ -255,7 +256,13 @@ else:
                 self.get(self.base + "/chunked", max_bytes=1000, backoff=0)
             self.assertIn("1000-byte cap", str(cm.exception))
             self.assertEqual(self.paths(), ["/chunked"], "never retried")
-            self.assertLess(Handler.chunks, 400, "the download was cut short")
+            # Measured 2026-11-29 on loopback, ten runs: Chromium reports body bytes in
+            # batches and the first was 1,048,576 B every time, so the page closed at that
+            # count; the server had written 5.2 to 7.9 MB into its socket and Chromium's
+            # read-ahead by then. Bounded here at 2 MiB reported and 16 MiB written.
+            reported = int(re.search(r"\((\d+)\+ bytes", str(cm.exception)).group(1))
+            self.assertLessEqual(reported, 2 * 1024 * 1024)
+            self.assertLess(Handler.chunks * 65536, 16 * 1024 * 1024)
             self.assertEqual(self.get(self.base + "/list"), PAGE % b"/list")
 
         def test_a_body_past_the_cap_is_refused(self):

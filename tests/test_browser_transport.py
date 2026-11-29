@@ -38,7 +38,9 @@ class FakeContext:
         self.browser, self.kw, self.cdps = browser, kw, []
 
     def new_page(self):
-        return types.SimpleNamespace(close=lambda: None)
+        page = types.SimpleNamespace(closed=False)
+        page.close = lambda: setattr(page, "closed", True)
+        return page
 
     def new_cdp_session(self, page):
         self.cdps.append(FakeCDP())
@@ -221,6 +223,17 @@ class RequestDecisionTest(unittest.TestCase):
                    responseHeaders=[{"name": "Content-Length", "value": "5000"}])
         self.assertEqual(self.decided(p, ev), ["Fetch.failRequest"])
         self.assertIsInstance(p._refused, common.BodyTooLarge)
+
+    def test_a_body_streaming_past_the_cap_closes_the_page(self):
+        p = self.pages()
+        p._limit, p._from = 1000, "https://a.fi/x"
+        received = p.cdp.handlers["Network.dataReceived"]
+        received({"requestId": "r1", "dataLength": 600})
+        self.assertFalse(p.page.closed)
+        received({"requestId": "r1", "dataLength": 600})
+        self.assertTrue(p.page.closed)
+        self.assertIsInstance(p._refused, common.BodyTooLarge)
+        self.assertIn("(1200+ bytes read)", str(p._refused))
 
     def test_hop_rule_matches_the_openers(self):
         self.assertTrue(common._hop_allowed(None, "https://a.fi/"))
