@@ -215,6 +215,20 @@ class ChallengeTest(unittest.TestCase):
         self.assertEqual(common._challenge(404, {}, page), "")
 
 
+class ChallengeRecordTest(unittest.TestCase):
+
+    def test_a_bot_check_page_is_recorded_for_the_site(self):
+        with self.assertRaises(common.BotCheck):
+            with common.reading("met"):
+                common.bot_check(f"<title>{common.BOT_CHECK_TITLE}</title>", "https://a.fi/")
+        self.assertIn("a.fi", common.take_challenge("met") or "")
+
+    def test_nothing_is_recorded_outside_a_site(self):
+        with self.assertRaises(common.BotCheck):
+            common.bot_check(f"<title>{common.BOT_CHECK_TITLE}</title>", "https://a.fi/")
+        self.assertEqual(common._challenged, {})
+
+
 class MissingPlaywrightTest(unittest.TestCase):
 
     def test_the_session_says_what_is_missing(self):

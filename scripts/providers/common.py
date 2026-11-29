@@ -173,6 +173,7 @@ def bot_check(page, url):
     """
     m = _TITLE_RE.search(page or "")
     if m and " ".join(html_mod.unescape(m.group(1)).split()) == BOT_CHECK_TITLE:
+        _met_challenge(url, f'titled "{BOT_CHECK_TITLE}"')
         raise BotCheck(f"{url}: the host served a bot-check page in place of the programme "
                        f"({served(page)})")
 
@@ -219,6 +220,7 @@ def reset_accounting():
         _host_refused.clear()
         _diag_seen.clear()
         _unread_counts.clear()
+        _challenged.clear()
     with _host_cv:
         _host_owner.clear()
         _host_cv.notify_all()
@@ -356,6 +358,33 @@ class HostBusy(RuntimeError):
     """
 
 
+# Challenges met, by site label, 2026-11-29. A site on an upstream in `run.SHARED_UPSTREAMS`
+# that is answered with a challenge stops that upstream's later sites in the same run before
+# they send anything: on eTiketti's edge on 2026-11-29 each of them spent one request to be
+# told the same thing. Recorded here, where the response arrives, because the adapter may
+# wrap or swallow the exception; `run.run_sites` takes it when the site ends.
+_challenged = {}
+
+
+class UpstreamChallenged(RuntimeError):
+    """An earlier site on this shared upstream met a challenge in this run, so this site
+    sent nothing. A failure like HostBusy: the site keeps its previous files."""
+
+
+def _met_challenge(url, why):
+    """Record that this thread's site was answered with a challenge at `url`."""
+    owner = getattr(_scopes, "owner", None)
+    if owner is not None:
+        with _lock:
+            _challenged.setdefault(owner, f"{urllib.parse.urlsplit(url).netloc}, {why}")
+
+
+def take_challenge(label):
+    """-> what challenged site `label` since its `reading` began, or None; forgets it."""
+    with _lock:
+        return _challenged.pop(label, None)
+
+
 @contextlib.contextmanager
 def reading(label):
     """Claim hosts for one site's fetch, and release them all when it ends. -> context.
@@ -368,6 +397,7 @@ def reading(label):
     _scopes.owner = label
     with _lock:
         _host_refused.pop(label, None)
+        _challenged.pop(label, None)
 
     def release():
         _scopes.owner = prev
@@ -790,6 +820,9 @@ def _log_refusal(e, url, attempts):
     ray id is unique per request by design, so it cannot be part of the key -- presence
     is what identifies the layer, and the line carries the first value seen.
     """
+    mitigated = (getattr(e, "headers", None) or {}).get("cf-mitigated") or ""
+    if mitigated.strip():
+        _met_challenge(url, f"HTTP {e.code}, cf-mitigated: {mitigated.strip()[:40]}")
     hint = _server_hint(e)
     if not hint:
         return
@@ -1345,6 +1378,7 @@ class _BrowserPages:
             if why:
                 if not 200 <= status < 300:
                     _log_refusal(_http_error(url, status, reason, hdrs), url, n + 1)
+                _met_challenge(url, why)
                 raise BrowserChallenge(
                     f"{url}: the host answered the browser with a challenge ({why}; "
                     f"{served(page)}). It is not executed, waited on or retried, and the "

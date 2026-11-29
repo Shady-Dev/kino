@@ -40,12 +40,12 @@ Check for an existing platform first. Every candidate assessed, with its evidenc
 
 Since 2026-11-29 the 13 Cloudflare-fronted local eTiketti sites declare `"transport":
 "browser"`, by the maintainer's decision of that day. The first run read Kotkan Leffat in
-full; then every other host answered 429 with a challenge and failed on it. Record:
+full; then every other host answered 429 with a challenge and failed on it. A challenge now
+stops the rest of a shared upstream for the run. Record:
 [docs/archive/2026-09-providers.md](docs/archive/2026-09-providers.md); evidence:
 [docs/research/browser-transport.md](docs/research/browser-transport.md).
-**Next action:** read the next local run's log once the wrapper's interpreter has
-Playwright. If the challenge holds, decide on slower pacing for the shared upstream or
-stopping its remaining sites at the first challenge.
+**Next action:** read the next local runs' logs once the wrapper's interpreter has
+Playwright; pacing stays as it is until they give a measured reason.
 
 ### Heureka's own posters still wait for written permission
 

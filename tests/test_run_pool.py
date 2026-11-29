@@ -830,5 +830,90 @@ class PoolOfOneTest(PoolTestCase):
             importlib.reload(run)
 
 
+# --- a challenge on a shared upstream stops the rest of it ------------------------------
+
+class Challenging(Handler):
+    """Answers every request 403 with `cf-mitigated: challenge`, as eTiketti's edge did."""
+
+    def do_GET(self):
+        with self.server.lock:
+            self.server.log.append((self.server.netloc, self.path, 0.0, 0.0))
+        body = b"<title>Just a moment...</title>"
+        self.send_response(403)
+        self.send_header("cf-mitigated", "challenge")
+        self.send_header("Server", "cloudflare")
+        self.send_header("Content-Length", str(len(body)))
+        self.end_headers()
+        self.wfile.write(body)
+
+
+class ChallengeStopTest(PoolTestCase):
+    """2026-11-29: after the first eTiketti site met a challenge, eleven more on the same
+    edge each spent a request to meet it again. A shared upstream's later sites now fail
+    before sending anything, and a site off that upstream is read as before."""
+
+    def setUp(self):
+        super().setUp()
+        saved = dict(run.SHARED_UPSTREAMS)
+        self.addCleanup(lambda: (run.SHARED_UPSTREAMS.clear(),
+                                 run.SHARED_UPSTREAMS.update(saved)))
+        no_sleep.patch(self, common)            # fetch's backoff is counted, not sat out
+        self.h = self.hosts(4, delay=0)
+        net = lambda i: self.h.base(i).split("//", 1)[1]
+        for i in (0, 1, 2):
+            run.SHARED_UPSTREAMS[net(i)] = "edge.test"
+
+    def mod(self, challenged=(0,)):
+        for i in challenged:
+            self.h.servers[i].RequestHandlerClass = Challenging
+        return PoolMod([site("front_a", self.h.base(0)), site("front_b", self.h.base(1)),
+                        site("front_c", self.h.base(2)), site("alone", self.h.base(3))],
+                       requests=1)
+
+    def asked(self):
+        return [path.split("/")[1] for _, path, _, _ in self.h.log]
+
+    def test_later_sites_on_the_upstream_send_nothing(self):
+        got, _ = self.drain(self.mod())
+        errors = {label: e for label, _, e in got}
+        self.assertEqual(sorted(set(self.asked())), ["alone", "front_a"])
+        for label in ("front_b", "front_c"):
+            with self.subTest(site=label):
+                e = errors[label]
+                self.assertIsInstance(e, common.UpstreamChallenged)
+                self.assertIn(f"edge.test refused to {label}: front_a met a challenge", str(e))
+                self.assertIn("cf-mitigated: challenge", str(e))
+        self.assertIsNone(errors["alone"])
+
+    def test_they_fail_and_keep_their_files(self):
+        self.drain(self.mod(challenged=()))
+        before = {p.name: p.read_bytes() for p in self.out.glob("venues-front_*.json")}
+        self.assertEqual(len(before), 3)
+        code, text = self.main(self.mod())
+        self.assertEqual(code, 1)
+        self.assertIn("[front_b] FAILED: edge.test refused to front_b", text)
+        self.assertIn("3 failures", text)
+        self.assertNotIn("no screenings", text)
+        self.assertEqual({p.name: p.read_bytes()
+                          for p in self.out.glob("venues-front_*.json")}, before)
+
+    def test_without_a_challenge_every_site_is_read(self):
+        got, _ = self.drain(self.mod(challenged=()))
+        self.assertEqual([e for _, _, e in got], [None] * 4)
+        self.assertEqual(sorted(set(self.asked())),
+                         ["alone", "front_a", "front_b", "front_c"])
+
+    def test_a_host_not_in_the_map_is_not_stopped(self):
+        """Scoped to `SHARED_UPSTREAMS`: two sites on one unrecorded host are each asked."""
+        run.SHARED_UPSTREAMS.clear()
+        self.h.servers[0].RequestHandlerClass = Challenging
+        mod = PoolMod([site("front_a", self.h.base(0)), site("front_b", self.h.base(0))],
+                      requests=1)
+        got, _ = self.drain(mod)
+        self.assertEqual(sorted(set(self.asked())), ["front_a", "front_b"])
+        self.assertNotIsInstance(dict((l, e) for l, _, e in got)["front_b"],
+                                 common.UpstreamChallenged)
+
+
 if __name__ == "__main__":
     unittest.main()

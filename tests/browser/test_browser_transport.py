@@ -117,6 +117,13 @@ else:
             self.assertEqual(self.paths(), ["/moment"])
             self.assertIn("Just a moment...", str(cm.exception))
 
+        def test_a_challenge_is_recorded_for_the_site_that_met_it(self):
+            with self.assertRaises(common.BrowserChallenge):
+                with common.reading("met"):
+                    self.get(self.base + "/moment", backoff=0)
+            self.assertIn("Just a moment...", common.take_challenge("met") or "")
+            self.assertIsNone(common.take_challenge("met"))
+
         def test_an_http_error_is_retried_and_raised_as_fetch_raises_it(self):
             with self.assertRaises(urllib.error.HTTPError) as cm:
                 self.get(self.base + "/gone", tries=2, backoff=0)

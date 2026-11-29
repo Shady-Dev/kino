@@ -66,13 +66,18 @@ local eTiketti sites are read by a headless browser (2026-11-29)". The open item
 ## Open questions
 
 - Whether a later local run at the normal cadence is served throughout.
-- None on the runner: finding 8 settles it for now.
-- Whether to stop a shared upstream's remaining sites at the first challenge. Today each
-  later site spends one request to learn the same answer.
+- Whether a GitHub runner could use the route: no, as of finding 8.
+- Whether the shared upstream needs slower pacing. Left open, with no change made: the clean
+  urllib run `1252c0a658` sent 253 requests at today's pacing with no 429, so there is no
+  measured basis for a slower figure, and the 429 of finding 6 came from an address that had
+  already sent many refused requests that day. Answer it from the next local runs'
+  committed logs.
 
 ## Implementation status
 
 `common.browser_session` is the route; the 13 Cloudflare-fronted local sites declare
-`"transport": "browser"` in `etiketti.SITES`, and Haapamäki stays on urllib. Next step: read
+`"transport": "browser"` in `etiketti.SITES`, and Haapamäki stays on urllib. Since the same
+day a challenge on an upstream in `run.SHARED_UPSTREAMS` stops that upstream's later sites in
+the run before they send anything (`run.stop_at_challenge`). Next step: read
 the next local run's `logs/run-etiketti-local.log` once the local wrapper's interpreter has
 Playwright and its Chromium.

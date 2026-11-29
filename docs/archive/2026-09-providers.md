@@ -4688,3 +4688,13 @@ script, and a challenge fails the site on its first response. A site opts in wit
 refused requests a page first. Haapamäki, not fronted, stays on urllib. The first run read
 Kotkan Leffat in full and then met a 429 challenge on every other host.
 Evidence: [docs/research/browser-transport.md](../research/browser-transport.md).
+
+### A challenge stops the rest of a shared upstream for the run (2026-11-29)
+In the first browser run, eleven sites on eTiketti's edge each spent one request to meet the
+challenge the site before them had met. Decided by the coordinating session the same day:
+when a site on an upstream in `run.SHARED_UPSTREAMS` is answered with a challenge (a
+`cf-mitigated` header, a 403 in the browser, or a challenge title), every later site on that
+upstream in the same run fails before sending anything, with a `refused to` line naming the
+upstream and the site that met it. It is a failure and the files stay. The cloud pool is not
+touched. Pacing was left unchanged: no measurement supports a slower figure. Evidence:
+[docs/research/browser-transport.md](../research/browser-transport.md).
