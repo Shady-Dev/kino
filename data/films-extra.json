@@ -42,8 +42,7 @@
   },
   "a couch in new york": {
    "id": 47434,
-   "img": "data/posters/3e8101384f6c919d.jpg",
-   "r": 5.8,
+   "r": 0,
    "s": {
     "en": "",
     "fi": "Taideohjaajana tunnetun Chantal Akermanin tuotannossa poikkeuksellisen epätyypillinen elokuva nojaa romanttisen screwball-komedian perinteeseen sen keinotekoisuuden tiedostaen. William Hurtin esittämä newyorkilainen psykoanalyytikko vaihtaa asuntoa pariisilaistanssijattaren (Juliette Binoche) kanssa päätyen ennen pitkää itse sohvan toiselle puolelle potilaan roolissa."
@@ -1730,7 +1729,6 @@
     "kinolumo",
     "kinomania",
     "kinomarilyn",
-    "kinoolympia",
     "kinopiispanristi",
     "kinopirtti",
     "kinosampo",
@@ -1787,7 +1785,6 @@
     "kinolumo",
     "kinomania",
     "kinomarilyn",
-    "kinoolympia",
     "kinopiispanristi",
     "kinopirtti",
     "kinosampo",
@@ -1918,13 +1915,12 @@
   },
   "epic elvis presley in concert": {
    "id": 1445363,
-   "img": "data/posters/4f761cb7d0a593d3.jpg",
-   "r": 8.2,
+   "r": 0,
    "s": {
     "en": "",
     "fi": "EPiC: Elvis Presley in Concert on enemmän kuin konserttitaltiointi. Baz Luhrmannin ainutlaatuisessa elokuvaelämyksessä Elvis laulaa ja kertoo tarinansa tavalla, jollaista ei ole koettu aiemmin."
    },
-   "tr": "https://www.youtube.com/watch?v=2s_dCvUgOBI"
+   "tr": ""
   },
   "eraserhead 1977 night visions": {
    "id": 985,
@@ -2017,13 +2013,12 @@
   },
   "famine 33": {
    "id": 204022,
-   "img": "data/posters/2c9b69d51f9bf8d9.jpg",
    "r": 0,
    "s": {
     "en": "Famine-33 is a Ukrainian feature film directed by Oles Yanchuk, based on Vasyl Barka’s novel The Yellow Prince. It is one of the first feature films to depict the Holodomor of 1932–1933 — the man-made famine orchestrated by Stalin’s regime in Ukraine. The story follows the tragic fate of an ordinary Ukrainian peasant family struggling to survive forced collectivization, the confiscation of food supplies, and widespread starvation. As they gradually lose their loved ones, the family endures unimaginable suffering. Seen through the eyes of a starving child, the film reveals the horrors of the Holodomor and the tragedy experienced by millions of Ukrainians. The screening is organized in collaboration with the Association of Ukrainians in Finland. Admission is free with prior registration. Register here.",
     "fi": "Famine-33 on ukrainalainen näytelmäelokuva, jonka on ohjannut Oles Jantšuk. Elokuva perustuu Vasyl Barkan romaaniin Keltainen ruhtinas. Se on yksi ensimmäisistä elokuvista, jotka käsittelevät vuosien 1932–1933 holodomoria – Stalinin hallinnon Ukrainassa tarkoituksellisesti aiheuttamaa nälänhätää. Elokuva kertoo tavallisen ukrainalaisen talonpoikaisperheen traagisesta kohtalosta. Perhe yrittää selviytyä pakkokollektivisoinnin, elintarvikkeiden takavarikoinnin ja laajalle levinneen nälänhädän keskellä. Menettäessään vähitellen läheisiään perheenjäsenet joutuvat kokemaan käsittämätöntä kärsimystä. Nälkää näkevän lapsen silmin kerrottu tarina paljastaa holodomorin kauhut ja miljoonien ukrainalaisten kokeman tragedian. Varaa vapaalippusi täältä."
    },
-   "tr": "https://www.youtube.com/watch?v=MpgfNSscyrU"
+   "tr": ""
   },
   "fantom": {
    "id": 28480,
@@ -3341,12 +3336,9 @@
     "cinemantsala",
     "kinometso",
     "kinomyyri",
-    "kotkanleffat",
     "kuvakukko",
-    "leffabuumi",
     "savonkinot",
-    "star",
-    "studio123kouvola"
+    "star"
    ],
    "r": 7.2,
    "s": {
@@ -3770,16 +3762,13 @@
     "kinomarilyn",
     "kinomyyri",
     "kinopiispanristi",
-    "kotkanleffat",
     "kuvakukko",
     "kuvatahti",
-    "leffabuumi",
     "niagara",
     "orion",
     "regina",
     "savonkinot",
     "star",
-    "studio123jarvenpaa",
     "vaakuna"
    ],
    "r": 0,
@@ -3836,16 +3825,13 @@
     "kinomarilyn",
     "kinomyyri",
     "kinopiispanristi",
-    "kotkanleffat",
     "kuvakukko",
     "kuvatahti",
-    "leffabuumi",
     "niagara",
     "orion",
     "regina",
     "savonkinot",
     "star",
-    "studio123jarvenpaa",
     "vaakuna"
    ],
    "r": 0,
@@ -5029,7 +5015,6 @@
     "kinokonepaja",
     "kinomarilyn",
     "kinomyyri",
-    "kotkanleffat",
     "kulttuurimylly",
     "kuvakukko",
     "niagara",
@@ -7263,16 +7248,12 @@
   },
   "pikku kummitus lapanen keppostelee suomeksi": {
    "id": 1781923,
-   "img": "data/posters/8a9129f55b1b3d43.jpg",
    "r": 0,
    "s": {
-    "en": "Laban the Little Ghost is back with a new collection of cozy and just-spooky-enough adventures at the Good Morning Sun Castle. Together with his little sister Labolina and his best friend, the Little Prince, their days are filled with everything from trick-or-treating, birthday celebrations, and lost Christmas presents to unexpected guests and many other fun experiences.",
+    "en": "",
     "fi": "Pikku Kummitus Lapanen palaa uusien seikkailujen pariin Hyvänhuomenen linnassa. Yhdessä Lapaniinan, Pikkuprinssin ja ystäviensä kanssa hän joutuu hauskoihin, jännittäviin ja välillä hieman pelottaviinkin tilanteisiin, joissa ystävyys, rohkeus ja mielikuvitus ovat aina keskiössä. Lämmin ja humoristinen elokuvaelämys perheen pienimmille elokuvissakävijöille. Elokuva on saanut Euroopan unionin Luova Eurooppa -ohjelman tuen."
    },
-   "tr": "",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "pikkuli ja tähtipeura": {
    "id": 1403476,
@@ -7628,16 +7609,12 @@
   },
   "primavera matinea": {
    "id": 1365683,
-   "img": "data/posters/8fe80e3891276876.jpg",
-   "r": 7.0,
+   "r": 0,
    "s": {
-    "en": "A talented violinist, Cecilia, confined in an orphanage, meets Vivaldi who becomes her teacher. Under his mentorship and through his music, she gains courage to break free from the life she was destined for and pursue her passion.",
+    "en": "",
     "fi": "Venetsia 1700-luvun alussa. Pietan orpokodissa kasvatetaan hylätyistä tytöistä muusikoita. Pietan orkesteri on kuulu kautta Euroopan, onhan orpokoti kouluttanut muusikoita jo satoja vuosia. Orpotytöt soittavat kirkon parvella ristikon takana, jotta äveriäs seurapiiriyleisö voi paremmin keskittyä musiikkiin. Pietan johtokunta pestaa säveltäjän uransa kanssa kamppailevan Antonio Vivaldin (Michele Rondino) orkesterin opettajaksi. Poikkeuksellisen lahjakas Cecilia (Primaveran pääosassa hehkuva Tecla Insolia) nousee ykkösviulistiksi. Euroopan aateliset ja kruunupäät matkustavat Venetsiaan kuullakseen Vivaldin sävellyksiä ja Pietan orkesteria - mutta musiikki ei avaa orpokodin lukittuja portteja. Cecilia haluaa maailmalle, eikä anna vastoinkäymisten lannistaa vapaudenkaipuutaan. Oopperaohjaajana tunnetun Damiano Michieletton esikoiselokuva PRIMAVERA elää ja hengittää Venetsian kevään, kanavien ja musiikin ehdoilla. Michieletton oopperaohjauksia on juhlittu Milanon La Scalassa sekä Lontoon, Pariisin ja Berliinin oopperataloissa. Ludovica Rampoldin käsikirjoitus pohjaa vapaasti Tiziano Scarpan romaaniin Stabat mater. Venetsialainen Antonio Vivaldi (1678 – 1741) sävelsi kymmeniä oopperoita, kuoro- ja kamariteoksia sekä lukuisia sonaatteja. Konserttoja syntyi vähintään satoja. Vivaldi opetti Pietan orpokodissa 40 vuoden ajan. Hänen tunnetuin teoksensa Neljä vuodenaikaa syntyi noina vuosina."
    },
-   "tr": "https://www.youtube.com/watch?v=J-fEjuVy5cQ",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "primetime": {
    "id": 1375441,
@@ -7659,7 +7636,6 @@
     "kotkanleffat",
     "leffabuumi",
     "niagara",
-    "orion",
     "savonkinot",
     "sheryl",
     "star",
@@ -7770,7 +7746,6 @@
     "biostara",
     "biovuoksi",
     "cinemantsala",
-    "gilda",
     "helios",
     "isohannu",
     "kino123",
@@ -9084,13 +9059,12 @@
   },
   "spider man brand new day": {
    "id": 969681,
-   "img": "data/posters/45f3e2165fbd29bb.jpg",
-   "r": 8.5,
+   "r": 0,
    "s": {
     "en": "",
     "fi": "Maailmanlaajuisen menestyksen saavuttaneen ja ennätyksiä rikkoneen Spider-Man: No Way Home -elokuvan jälkeen Spider-Man: Brand New Day aloittaa täysin uuden luvun Peter Parkerin ja Spider-Manin tarinassa. On kulunut neljä vuotta No Way Home -elokuvan tapahtumista, ja Peter on nyt aikuinen, joka elää täysin yksin poistettuaan itsensä vapaaehtoisesti rakastamiensa ihmisten elämästä ja muistoista. Taistellessaan rikollisuutta vastaan New Yorkissa, joka ei enää tunne hänen nimeään, hän on omistautunut täysin kaupungin suojelemiselle — täysipäiväisenä Spider-Manina. Mutta kun vaatimukset häntä kohtaan kasvavat, paine käynnistää yllättävän fyysisen muutoksen, joka uhkaa hänen olemassaoloaan. Samalla uusi outo rikosaalto synnyttää yhden voimakkaimmista uhista, jonka hän on koskaan kohdannut."
    },
-   "tr": "https://www.youtube.com/watch?v=P3uI5sLosKU"
+   "tr": ""
   },
   "spider man brand new day 2d": {
    "id": 969681,
@@ -9311,16 +9285,12 @@
   },
   "syyssonaatti": {
    "id": 12761,
-   "img": "data/posters/bb560d59e50ab359.jpg",
-   "r": 8.0,
+   "r": 0,
    "s": {
-    "en": "After a seven-year absence, Charlotte Andergast travels to Sweden to reunite with her daughter Eva. The pair have a troubled relationship: Charlotte sacrificed the responsibilities of motherhood for a career as a classical pianist. Over an emotional night, the pair reopen the wounds of the past. Charlotte gets another shock when she finds out that her mentally impaired daughter, Helena, is out of the asylum and living with Eva.",
+    "en": "",
     "fi": "Mestarillisessa kamaridraamassa Ingrid Bergman esittää maailmankuulua pianistia, joka kohtaa vieraantuneen tyttärensä vuosien jälkeen. Suljetussa tilassa purkautuva tunteiden vyöry paljastaa syyllisyyden, kaipuun ja tukahdutetun rakkauden kerrokset. Hiljainen räjähdys perhesuhteiden kipupisteistä ja Ingmar Bergmanin armottomuus tekevät elokuvasta intensiivisen tutkielman äidin ja tyttären suhteesta ja huikean uran huipentuman."
    },
-   "tr": "https://www.youtube.com/watch?v=WDOTDB2cTSg",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "syystarina": {
    "id": 10239,
@@ -10136,13 +10106,12 @@
   },
   "the super mario galaxy movie suomeksi puhuttu": {
    "id": 1226863,
-   "img": "data/posters/64818bb8457cfb63.jpg",
-   "r": 8.2,
+   "r": 0,
    "s": {
     "en": "",
     "fi": "Animaatioelokuva The Super Mario Galaxy Movie perustuu Super Mario Bros. -pelisarjan maailmaan. Elokuva jatkaa vuonna 2023 ensi-iltansa saaneen ja yli 1,3 miljardia dollaria tuottaneen The Super Mario Bros. Movie -elokuvan tarinaa. Sekä vuoden 2023 elokuva että The Super Mario Galaxy Movie -elokuva ovat Illuminationin Chris Meledandrin ja Nintendon Shigeru Miyamoton yhteistuotantoja. Elokuvan rahoituksesta vastaavat yhdessä Universal Pictures ja Nintendo ja sen kansainvälinen levittäjä on Universal Pictures. The Super Mario Galaxy Movien ohjaajina ovat The Super Mario Bros. Movie -elokuvasta tutut nimet, Aaron Horvath ja Michael Jelenic. Edellisen elokuvan tapaan käsikirjoittajana on Matthew Fogel ja elokuvan musiikin on säveltänyt Brian Tyler."
    },
-   "tr": "https://www.youtube.com/watch?v=En5QZmL5R1s"
+   "tr": ""
   },
   "the time that remains": {
    "id": 44898,
@@ -10281,13 +10250,12 @@
   },
   "tommy": {
    "id": 11326,
-   "img": "data/posters/3b459542135290b3.jpg",
-   "r": 6.4,
+   "r": 0,
    "s": {
     "en": "",
     "fi": "Ken Russell muokkasi The Who -yhtyeen rock-oopperan ylettömäksi poptaideteokseksi. Nimiosan sokeana ja kuuromykkänä flipperimestarina esitti Roger Daltrey. Muissa rooleissa nähdään Ann-Margret, Oliver Reed, Jack Nicholson, Elton John, Tina Turner, Eric Clapton, Arthur Brown ja Keith Moon, jonka suoritusta sensuroitiin takavuosien Suomessa. Arkistokopion magneettiääni kruunaa hulppean elämyksen."
    },
-   "tr": "https://www.youtube.com/watch?v=QaFIq3dbu4U"
+   "tr": ""
   },
   "tonttu puhutaan suomea ilmaisnäytös": {
    "id": 1286995,
@@ -11037,7 +11005,6 @@
    "img": "data/posters/aca6e1cdaad07a60.jpg",
    "kr": "K-12",
    "krs": [
-    "biogrand",
     "biopallas",
     "biorex",
     "biosavoy",
@@ -11050,12 +11017,10 @@
     "korjaamo",
     "kotkanleffat",
     "kuvakukko",
-    "leffabuumi",
     "niagara",
     "orion",
     "savonkinot",
     "star",
-    "studio123jarvenpaa",
     "studio123kouvola",
     "tapiola"
    ],
@@ -11090,9 +11055,7 @@
     "kinomyyri",
     "kinopiispanristi",
     "kinopirtti",
-    "kotkanleffat",
     "kuvakukko",
-    "leffabuumi",
     "niagara",
     "savonkinot",
     "studio123jarvenpaa",

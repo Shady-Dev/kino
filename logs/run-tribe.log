@@ -5,14 +5,14 @@
 [ritzvaasa] strand prefix split off 1 showtimes
 [ritzvaasa] Ritz Vaasa: 21 showtimes, 9 dates
 [ritzvaasa] synopses merged: 0
-[tahtikino] 12 event(s) in category elokuvat, 1 page(s) read
-[tahtikino] 0 of 12 screening(s) carry a portrait poster
-[tahtikino] Tähti Kino: 12 showtimes, 5 dates
-[tahtikino] Tähti Kino: 12 showtimes, 5 dates
+[tahtikino] 10 event(s) in category elokuvat, 1 page(s) read
+[tahtikino] 0 of 10 screening(s) carry a portrait poster
+[tahtikino] Tähti Kino: 10 showtimes, 4 dates
+[tahtikino] Tähti Kino: 10 showtimes, 4 dates
 [tahtikino] synopses merged: 0
-[tahtikino] synopses skipped as screening notes: 11
+[tahtikino] synopses skipped as screening notes: 9
 [run] http: 0 revalidated (304), 2 full, 0 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 2 attempted -- muhos.fi, ritz.fi
-[run] tribe: 2 venues, 33 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 2 site(s), 6.8s of fetching added up across workers that overlap, longest site 5.4s, longest queue wait 130.6s, 6.8s wall from this module's first fetch starting to its last ending
+[run] tribe: 2 venues, 31 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
+[run] timing: 2 site(s), 6.3s of fetching added up across workers that overlap, longest site 4.8s, longest queue wait 135.0s, 4.8s wall from this module's first fetch starting to its last ending
 exit=0

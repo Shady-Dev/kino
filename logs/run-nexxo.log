@@ -21,11 +21,11 @@
 [biosade] no screenings: every venue came back empty and nothing confirms it; 1 venue file(s) kept, 0 published empty with no day left ahead
 [http] 403 from kino-olympia.fi, gave up after 3 attempt(s) -- Server: Apache
 [kinoolympia] locationid 1 FAILED: HTTP Error 403: Forbidden
-[kinoolympia] Kino Olympia: no showtimes, keeping previous data from 2026-11-28T18:14:40+00:00
+[kinoolympia] Kino Olympia: no showtimes and nothing left ahead in the previous file from 2026-11-28T18:14:40+00:00; publishing an empty file
 [kinoolympia] synopses merged: 0
-[kinoolympia] no screenings: every venue came back empty and nothing confirms it; 1 venue file(s) kept, 0 published empty with no day left ahead
-[jarvelankino] Järvelän Kino (Järvelä): 11 showtimes
-[jarvelankino] Järvelän Kino: 11 showtimes, 10 dates
+[kinoolympia] no screenings: every venue came back empty and nothing confirms it; 0 venue file(s) kept, 1 published empty with no day left ahead
+[jarvelankino] Järvelän Kino (Järvelä): 10 showtimes
+[jarvelankino] Järvelän Kino: 10 showtimes, 9 dates
 [jarvelankino] synopses merged: 0
 [kinometso] Muurame (Muurame): 13 showtimes
 [kinometso] Petäjävesi (Petäjävesi): 2 showtimes
@@ -44,11 +44,11 @@
 [kinometso] Toivakka: no programme at the moment (adapter confirmed the venue empty); publishing an empty file
 [kinometso] Hankasalmi: no programme at the moment (adapter confirmed the venue empty); publishing an empty file
 [kinometso] synopses merged: 0
-[biosalo] Bio-Salo (Salo): 40 showtimes
-[biosalo] Bio-Salo: 40 showtimes, 6 dates
+[biosalo] Bio-Salo (Salo): 29 showtimes
+[biosalo] Bio-Salo: 29 showtimes, 5 dates
 [biosalo] synopses merged: 0
-[biostara] Bio Stara (Paimio): 17 showtimes
-[biostara] Bio Stara: 17 showtimes, 5 dates
+[biostara] Bio Stara (Paimio): 13 showtimes
+[biostara] Bio Stara: 13 showtimes, 4 dates
 [biostara] synopses merged: 0
 [run] http: 0 revalidated (304), 5 full, 5 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 6 attempted -- biosalo.fi, jarvelankino.fi, kino-olympia.fi, kinoaurora.fi, kinohirvi.fi, kinoset.fi
@@ -56,8 +56,8 @@
 [run] partial: kinoset kept previous data for 3 venue(s): ks-huittinen, ks-loimaa, ks-sastamala
 [run] partial: kinohirvi kept previous data for 1 venue(s): hi-aanekoski
 [run] partial: biosade kept previous data for 1 venue(s): sa-mantta
-[run] partial: kinoolympia kept previous data for 1 venue(s): ol-hanko
-[run] no screenings: 4 site(s), previous files kept or emptied: kinoset, kinohirvi, biosade, kinoolympia
-[run] nexxo: 7 venues, 97 showtimes, 6 stale, 0 unverified, 5 pending, 0 with no programme, 0 failures
-[run] timing: 9 site(s), 149.9s of fetching added up across workers that overlap, longest site 66.4s, longest queue wait 0.0s, 66.4s wall from this module's first fetch starting to its last ending
+[run] partial: kinoolympia has 1 venue(s) that have never produced a showtime: ol-hanko
+[run] no screenings: 4 site(s), previous files kept or emptied: kinoset, kinohirvi, biosade, kinoolympia (1 published empty)
+[run] nexxo: 7 venues, 81 showtimes, 5 stale, 1 unverified, 5 pending, 0 with no programme, 0 failures
+[run] timing: 9 site(s), 150.4s of fetching added up across workers that overlap, longest site 67.1s, longest queue wait 0.0s, 67.1s wall from this module's first fetch starting to its last ending
 exit=0
