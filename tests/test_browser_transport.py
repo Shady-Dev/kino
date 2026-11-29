@@ -345,6 +345,21 @@ class RetryLoopTest(unittest.TestCase):
     def test_a_network_error_is_tried_three_times(self):
         self.assertEqual(self.attempts(RuntimeError("net::ERR_CONNECTION_RESET at x")), 3)
 
+    def test_a_failure_is_one_line_and_says_no_response_came(self):
+        with fake_playwright():
+            with common.browser_session() as pages:
+                pass
+
+        def goto(url, **kw):
+            raise RuntimeError("Page.goto: net::ERR_ABORTED at https://a.fi/x\nCall log:\n"
+                               '  - navigating to "https://a.fi/x"')
+        pages.context.goto = goto
+        with self.assertRaises(common.BrowserFailed) as cm:
+            pages("https://a.fi/x", tries=1, backoff=0)
+        self.assertEqual(str(cm.exception),
+                         "https://a.fi/x: the browser's navigation failed (Page.goto: "
+                         "net::ERR_ABORTED at https://a.fi/x); no response arrived")
+
     def test_a_browser_fault_is_raised_at_once(self):
         self.assertEqual(self.attempts(
             RuntimeError("Protocol error: Request content was evicted from inspector cache")), 1)

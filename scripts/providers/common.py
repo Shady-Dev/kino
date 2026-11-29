@@ -1291,6 +1291,10 @@ class BrowserChallenge(RuntimeError):
     """The host answered the browser with a challenge. Fails the site; never retried."""
 
 
+class BrowserFailed(RuntimeError):
+    """A navigation the browser itself failed, in one line with what the server answered."""
+
+
 class BrowserTimeout(RuntimeError):
     """A page, body included, did not arrive within the read's timeout. Retried like a
     socket timeout in `fetch`, and the site fails once the tries are spent."""
@@ -1424,6 +1428,7 @@ class _BrowserPages:
             for h in ev.get("responseHeaders") or ():
                 hdrs[h["name"]] = h["value"]
             _note_headers(hdrs)
+            self._answer = (status, hdrs)
             # Judged on the headers, before Chromium acts on them: a Cloudflare challenge
             # sends Critical-CH, and Chromium's restart for it was refused by the gate below
             # and surfaced as a bare ERR_ABORTED (wrapper run, 2026-11-29 14:53Z).
@@ -1488,7 +1493,7 @@ class _BrowserPages:
         if self._used:
             self._open()
         self._used = True
-        self._from, self._refused, self._got = None, None, 0
+        self._from, self._refused, self._got, self._answer = None, None, 0, None
         self._navigating, self._started, self._restarted = True, False, False
         # DOMContentLoaded needs the whole document parsed, so the timeout bounds the body
         # as well as the headers: a server that sends half a page and stalls ends here.
@@ -1502,8 +1507,9 @@ class _BrowserPages:
                 raise self._refused from None
             if type(e).__name__ == "TimeoutError":
                 raise BrowserTimeout(f"{url}: the page did not arrive within {timeout:.0f}s, "
-                                     f"body included; nothing more is read from it") from None
-            raise
+                                     f"body included; nothing more is read from it"
+                                     f"{self._answer_note()}") from None
+            raise self._failed(url, e) from None
         self._navigating = False
         if self._refused is not None:
             raise self._refused
@@ -1513,8 +1519,27 @@ class _BrowserPages:
         for k, v in resp.all_headers().items():
             hdrs[k] = v
         _note_headers(hdrs)
-        body = resp.body()
+        try:
+            body = resp.body()
+        except Exception as e:
+            raise self._failed(url, e) from None
         return resp.status, resp.status_text, hdrs, body
+
+    def _answer_note(self):
+        """-> "; the server answered HTTP 429, Server: x, cf-mitigated: y", or that none came."""
+        if self._answer is None:
+            return "; no response arrived"
+        status, hdrs = self._answer
+        named = "".join(f", {k}: {' '.join(str(hdrs.get(k)).split())[:60]}"
+                        for k in ("Server", "CF-Ray", "cf-mitigated") if hdrs.get(k))
+        return f"; the server answered HTTP {status}{named}"
+
+    def _failed(self, url, e):
+        """Playwright's error as one line in `fetch`'s shape: its first line, never its call
+        log, with what the server answered (wrapper run, 2026-11-29 14:53Z)."""
+        first = (str(e).strip().splitlines() or [type(e).__name__])[0][:200]
+        return BrowserFailed(f"{url}: the browser's navigation failed ({first})"
+                             f"{self._answer_note()}")
 
     def __call__(self, url, tries=3, backoff=5, timeout=30, max_bytes=None, **_):
         """GET one document. -> bytes. `fetch`'s retry, minus anything a challenge earns."""

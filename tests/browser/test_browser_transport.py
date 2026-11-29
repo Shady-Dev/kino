@@ -105,6 +105,8 @@ class Handler(http.server.BaseHTTPRequestHandler):
             except OSError:
                 pass
             return
+        if p == "/nobody":
+            return self._send(204, b"")
         if p == "/big":
             return self._send(200, b"x" * 5000)
         self._send(404, b"")
@@ -234,6 +236,22 @@ else:
             self.assertIn(b"<body>kept</body>", self.get(self.base + "/selfrefresh"))
             self.get.page.wait_for_timeout(1500)
             self.assertEqual(self.paths(), ["/selfrefresh"])
+
+        def test_every_failure_is_one_line_naming_what_the_server_answered(self):
+            cases = (("/nobody", common.BrowserFailed, "HTTP 204"),
+                     ("/gone", urllib.error.HTTPError, "404"),
+                     ("/cf", common.BrowserChallenge, "HTTP 403"),
+                     ("/cf_hints", common.BrowserChallenge, "HTTP 429"),
+                     ("/moment", common.BrowserChallenge, "Just a moment..."),
+                     ("/stall", common.BrowserTimeout, "HTTP 200"))
+            for path, kind, answered in cases:
+                with self.subTest(path=path):
+                    with self.assertRaises(kind) as cm:
+                        self.get(self.base + path, tries=1, timeout=2, backoff=0)
+                    text = str(cm.exception)
+                    self.assertNotIn("\n", text)
+                    self.assertNotIn("Call log", text)
+                    self.assertIn(answered, text)
 
         def test_a_challenge_title_fails_at_once(self):
             with self.assertRaises(common.BrowserChallenge) as cm:
