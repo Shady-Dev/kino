@@ -1,44 +1,33 @@
-[kotkanleffat] Kinopalatsi Kotka: 34 showtimes, 18 dates
-[kotkanleffat] Trio 123: 43 showtimes, 5 dates
-[kotkanleffat] synopses merged: 0
-[savonkinot] Tapio Joensuu: 49 showtimes, 12 dates
-[savonkinot] Killa Savonlinna: 9 showtimes, 5 dates
-[savonkinot] Kuvalinna Savonlinna: 14 showtimes, 9 dates
-[savonkinot] Kuvalipas Iisalmi: 25 showtimes, 9 dates
-[savonkinot] Maxim Varkaus: 28 showtimes, 10 dates
-[savonkinot] Kino-Hovi Kitee: 7 showtimes, 6 dates
-[savonkinot] synopses merged: 0
-[kinopirtti] Kinopirtti: 56 showtimes, 14 dates
-[kinopirtti] synopses merged: 0
-[leffabuumi] Kinolinna: 43 showtimes, 9 dates
-[leffabuumi] Kino Ritz: 20 showtimes, 16 dates
-[leffabuumi] Kino Saimaa: 4 showtimes, 3 dates
-[leffabuumi] synopses merged: 0
-[studio123jarvenpaa] Studio 123 Järvenpää: 40 showtimes, 11 dates
-[studio123jarvenpaa] synopses merged: 0
-[studio123kouvola] Studio 123 Kouvola: 46 showtimes, 18 dates
-[studio123kouvola] synopses merged: 0
-[ihmekompleksi] Ihme Kompleksi: 19 showtimes, 11 dates
-[ihmekompleksi] synopses merged: 0
-[kino123] Kino 123: 51 showtimes, 7 dates
-[kino123] synopses merged: 0
-[kinotar] Kinotar 123: 30 showtimes, 16 dates
-[kinotar] synopses merged: 0
-[biogrand] Bio Grand: 12 showtimes, 4 dates
-[biogrand] synopses merged: 0
-[joutsankino] Joutsan Kino: 7 showtimes, 6 dates
-[joutsankino] synopses merged: 0
-[cine] Cine Keuda-Talo: no programme at the moment (adapter confirmed the venue empty); publishing an empty file
-[cine] Cine Nikkilä: 7 showtimes, 3 dates
-[cine] synopses merged: 0
-[star] strand prefix split off 3 showtimes
-[star] Elokuvateatteri Star: 62 showtimes, 6 dates
-[star] synopses merged: 0
+[http] 403 from kotkanleffat.fi, gave up after 3 attempt(s) -- Server: cloudflare; CF-Ray: a62182ecbaf42b2d-HEL
+[kotkanleffat] FAILED: HTTP Error 403: Forbidden
+[http] 403 from www.savonkinot.fi, gave up after 3 attempt(s) -- Server: cloudflare; CF-Ray: a621834bad3c1d53-HEL
+[savonkinot] FAILED: HTTP Error 403: Forbidden
+[http] 403 from www.kinopirtti.fi, gave up after 3 attempt(s) -- Server: cloudflare; CF-Ray: a62183aad9d6fa69-HEL
+[kinopirtti] FAILED: HTTP Error 403: Forbidden
+[http] 403 from www.leffabuumi.fi, gave up after 3 attempt(s) -- Server: cloudflare; CF-Ray: a6218409ce01d88f-HEL
+[leffabuumi] FAILED: HTTP Error 403: Forbidden
+[http] 403 from studiot123.com, gave up after 3 attempt(s) -- Server: cloudflare; CF-Ray: a62184696d0e3f3c-HEL
+[studio123jarvenpaa] FAILED: HTTP Error 403: Forbidden
+[http] 403 from studio123.fi, gave up after 3 attempt(s) -- Server: cloudflare; CF-Ray: a62184ca0e230b51-HEL
+[studio123kouvola] FAILED: HTTP Error 403: Forbidden
+[http] 403 from ihmekompleksi.fi, gave up after 3 attempt(s) -- Server: cloudflare; CF-Ray: a621852a4abaad33-HEL
+[ihmekompleksi] FAILED: HTTP Error 403: Forbidden
+[http] 403 from kino123.fi, gave up after 3 attempt(s) -- Server: cloudflare; CF-Ray: a621858d0ad5f4ad-HEL
+[kino123] FAILED: HTTP Error 403: Forbidden
+[http] 403 from www.jamsankinotar.fi, gave up after 3 attempt(s) -- Server: cloudflare; CF-Ray: a62185edcdcd8dd5-HEL
+[kinotar] FAILED: HTTP Error 403: Forbidden
+[http] 403 from biogrand.fi, gave up after 3 attempt(s) -- Server: cloudflare; CF-Ray: a621864e88631d53-HEL
+[biogrand] FAILED: HTTP Error 403: Forbidden
+[http] 403 from kino.joutsa.fi, gave up after 3 attempt(s) -- Server: cloudflare; CF-Ray: a62186af2c62f4b2-HEL
+[joutsankino] FAILED: HTTP Error 403: Forbidden
+[http] 403 from kiertue.cine.fi, gave up after 3 attempt(s) -- Server: cloudflare; CF-Ray: a621870f5cbd0706-HEL
+[cine] FAILED: HTTP Error 403: Forbidden
+[http] 403 from lippu.elokuvateatteristar.fi, gave up after 3 attempt(s) -- Server: cloudflare; CF-Ray: a621876f8ec4ffe9-HEL
+[star] FAILED: HTTP Error 403: Forbidden
 [haapamaki] Haapamäen Elokuvat: 9 showtimes, 7 dates
 [haapamaki] synopses merged: 0
 [run] venuelists-local.json rewritten
-[run] http: 0 revalidated (304), 253 full, 253 not stored (origin said no-store), 0 cache entries written
+[run] http: 0 revalidated (304), 11 full, 11 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 14 attempted -- biogrand.fi, haapamaenelokuvat.fi, ihmekompleksi.fi, kiertue.cine.fi, kino.joutsa.fi, kino123.fi, kotkanleffat.fi, lippu.elokuvateatteristar.fi, studio123.fi, studiot123.com, www.jamsankinotar.fi, www.kinopirtti.fi, www.leffabuumi.fi, www.savonkinot.fi
-[run] pending: cine has 1 venue(s) with no programme yet: cine-keuda
-[run] etiketti: 22 venues, 615 showtimes, 0 stale, 0 unverified, 1 pending, 0 with no programme, 0 failures
-exit=0
+[run] etiketti: 1 venues, 9 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 13 failures
+exit=1
