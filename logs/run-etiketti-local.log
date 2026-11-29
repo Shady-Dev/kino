@@ -1,19 +1,31 @@
-[http] 429 from kotkanleffat.fi, gave up after 3 attempt(s) -- Server: cloudflare; CF-Ray: a61b55120b1bf96d-HEL
-[kotkanleffat] FAILED: kotkanleffat: movie 3317 did not answer (HTTP Error 429: Too Many Requests); its screenings are on that page, so no venue of this site publishes a partial schedule
-[http] 429 from www.savonkinot.fi, gave up after 3 attempt(s) -- Server: cloudflare; CF-Ray: a61b55104fe05140-HEL
-[savonkinot] FAILED: savonkinot: movie 232 did not answer (HTTP Error 429: Too Many Requests); its screenings are on that page, so no venue of this site publishes a partial schedule
-[http] 429 from www.leffabuumi.fi, gave up after 3 attempt(s) -- Server: cloudflare; CF-Ray: a61b55104ce037d9-HEL
-[leffabuumi] FAILED: leffabuumi: movie 3343 did not answer (HTTP Error 429: Too Many Requests); its screenings are on that page, so no venue of this site publishes a partial schedule
-[http] 429 from studiot123.com, gave up after 3 attempt(s) -- Server: cloudflare; CF-Ray: a61b55138b1433ca-HEL
-[studio123jarvenpaa] FAILED: studio123jarvenpaa: movie 3350 did not answer (HTTP Error 429: Too Many Requests); its screenings are on that page, so no venue of this site publishes a partial schedule
-[http] 429 from studio123.fi, gave up after 3 attempt(s) -- Server: cloudflare; CF-Ray: a61b55120f588d8f-HEL
-[studio123kouvola] FAILED: studio123kouvola: movie 3247 did not answer (HTTP Error 429: Too Many Requests); its screenings are on that page, so no venue of this site publishes a partial schedule
-[http] 429 from ihmekompleksi.fi, gave up after 3 attempt(s) -- Server: cloudflare; CF-Ray: a61b55120fa78d6b-HEL
-[ihmekompleksi] FAILED: ihmekompleksi: movie 3304 did not answer (HTTP Error 429: Too Many Requests); its screenings are on that page, so no venue of this site publishes a partial schedule
-[http] 429 from kino123.fi, gave up after 3 attempt(s) -- Server: cloudflare; CF-Ray: a61b55141f328d86-HEL
-[kino123] FAILED: kino123: movie 3275 did not answer (HTTP Error 429: Too Many Requests); its screenings are on that page, so no venue of this site publishes a partial schedule
-[http] 429 from biogrand.fi, gave up after 3 attempt(s) -- Server: cloudflare; CF-Ray: a61b55106fa43425-HEL
-[biogrand] FAILED: biogrand: movie 3281 did not answer (HTTP Error 429: Too Many Requests); its screenings are on that page, so no venue of this site publishes a partial schedule
+[kotkanleffat] Kinopalatsi Kotka: 34 showtimes, 18 dates
+[kotkanleffat] Trio 123: 43 showtimes, 5 dates
+[kotkanleffat] synopses merged: 0
+[savonkinot] Tapio Joensuu: 49 showtimes, 12 dates
+[savonkinot] Killa Savonlinna: 9 showtimes, 5 dates
+[savonkinot] Kuvalinna Savonlinna: 14 showtimes, 9 dates
+[savonkinot] Kuvalipas Iisalmi: 25 showtimes, 9 dates
+[savonkinot] Maxim Varkaus: 28 showtimes, 10 dates
+[savonkinot] Kino-Hovi Kitee: 7 showtimes, 6 dates
+[savonkinot] synopses merged: 0
+[kinopirtti] Kinopirtti: 56 showtimes, 14 dates
+[kinopirtti] synopses merged: 0
+[leffabuumi] Kinolinna: 43 showtimes, 9 dates
+[leffabuumi] Kino Ritz: 20 showtimes, 16 dates
+[leffabuumi] Kino Saimaa: 4 showtimes, 3 dates
+[leffabuumi] synopses merged: 0
+[studio123jarvenpaa] Studio 123 Järvenpää: 40 showtimes, 11 dates
+[studio123jarvenpaa] synopses merged: 0
+[studio123kouvola] Studio 123 Kouvola: 46 showtimes, 18 dates
+[studio123kouvola] synopses merged: 0
+[ihmekompleksi] Ihme Kompleksi: 19 showtimes, 11 dates
+[ihmekompleksi] synopses merged: 0
+[kino123] Kino 123: 51 showtimes, 7 dates
+[kino123] synopses merged: 0
+[kinotar] Kinotar 123: 30 showtimes, 16 dates
+[kinotar] synopses merged: 0
+[biogrand] Bio Grand: 12 showtimes, 4 dates
+[biogrand] synopses merged: 0
 [joutsankino] Joutsan Kino: 7 showtimes, 6 dates
 [joutsankino] synopses merged: 0
 [cine] Cine Keuda-Talo: no programme at the moment (adapter confirmed the venue empty); publishing an empty file
@@ -25,8 +37,8 @@
 [haapamaki] Haapamäen Elokuvat: 9 showtimes, 7 dates
 [haapamaki] synopses merged: 0
 [run] venuelists-local.json rewritten
-[run] http: 0 revalidated (304), 88 full, 88 not stored (origin said no-store), 0 cache entries written
-[run] hosts: 12 attempted -- biogrand.fi, haapamaenelokuvat.fi, ihmekompleksi.fi, kiertue.cine.fi, kino.joutsa.fi, kino123.fi, kotkanleffat.fi, lippu.elokuvateatteristar.fi, studio123.fi, studiot123.com, www.leffabuumi.fi, www.savonkinot.fi
+[run] http: 0 revalidated (304), 253 full, 253 not stored (origin said no-store), 0 cache entries written
+[run] hosts: 14 attempted -- biogrand.fi, haapamaenelokuvat.fi, ihmekompleksi.fi, kiertue.cine.fi, kino.joutsa.fi, kino123.fi, kotkanleffat.fi, lippu.elokuvateatteristar.fi, studio123.fi, studiot123.com, www.jamsankinotar.fi, www.kinopirtti.fi, www.leffabuumi.fi, www.savonkinot.fi
 [run] pending: cine has 1 venue(s) with no programme yet: cine-keuda
-[run] etiketti: 4 venues, 85 showtimes, 0 stale, 0 unverified, 1 pending, 0 with no programme, 8 failures
-exit=1
+[run] etiketti: 22 venues, 615 showtimes, 0 stale, 0 unverified, 1 pending, 0 with no programme, 0 failures
+exit=0
