@@ -1353,6 +1353,7 @@ class _BrowserPages:
         self._limit = MAX_BODY
         self._got = 0               # body bytes Chromium has reported for this navigation
         self._closing = False       # set when the session ends; late events are expected
+        self._attempt = 1           # which try of the current read, for the log line
         # The one navigation a read asked for. A document request is let out only while a
         # read is in progress, once for the URL asked and then as that request's redirect
         # hops; a meta refresh, zero-delay or later, is refused (re-review, 2026-11-29).
@@ -1418,6 +1419,23 @@ class _BrowserPages:
         if ev.get("frameId") != self.frame_id or ev.get("resourceType") != "Document":
             return self._fail(ev)
         if "responseStatusCode" in ev:
+            status, hdrs = ev["responseStatusCode"], email.message.Message()
+            for h in ev.get("responseHeaders") or ():
+                hdrs[h["name"]] = h["value"]
+            _note_headers(hdrs)
+            # Judged on the headers, before Chromium acts on them: a Cloudflare challenge
+            # sends Critical-CH, and Chromium's restart for it was refused by the gate below
+            # and surfaced as a bare ERR_ABORTED (wrapper run, 2026-11-29 14:53Z).
+            why = _challenge(status, hdrs, "")
+            if why:
+                if not 200 <= status < 300:
+                    _log_refusal(_http_error(url, status, ev.get("responseStatusText") or "",
+                                             hdrs), url, self._attempt)
+                _met_challenge(url, why)
+                return self._fail(ev, BrowserChallenge(
+                    f"{url}: the host answered the browser with a challenge ({why}, HTTP "
+                    f"{status}{_header_note()}). It is not executed, waited on or retried, "
+                    f"and the site fails"))
             cl = next((h["value"] for h in ev.get("responseHeaders") or ()
                        if h["name"].lower() == "content-length"), "").strip()
             if cl.isdigit() and int(cl) > self._limit:
@@ -1501,6 +1519,7 @@ class _BrowserPages:
             if left is not None and left <= 0:
                 _deadline_passed(url, "next request")
             t = timeout if left is None else max(0.05, min(timeout, left))
+            self._attempt = n + 1
             try:
                 status, reason, hdrs, body = self._once(url, t)
             except Exception as e:

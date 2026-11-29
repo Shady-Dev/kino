@@ -58,6 +58,16 @@ class Handler(http.server.BaseHTTPRequestHandler):
         if p == "/cf":
             return self._send(403, b"<title>Just a moment...</title>",
                               {"cf-mitigated": "challenge", "Server": "cloudflare"})
+        if p in ("/cf_hints", "/ok_hints"):
+            # What a Cloudflare challenge sends besides cf-mitigated: Accept-CH and
+            # Critical-CH, which make Chromium restart the request to add those hints.
+            hints = "Sec-CH-UA-Arch, Sec-CH-UA-Bitness, Sec-CH-UA-Platform-Version"
+            extra = {"Accept-CH": hints, "Critical-CH": hints}
+            if p == "/cf_hints":
+                extra.update({"cf-mitigated": "challenge", "Server": "cloudflare"})
+                return self._send(429, b"<title>Just a moment...</title><meta "
+                                       b'http-equiv="refresh" content="360">', extra)
+            return self._send(200, PAGE % b"/ok_hints", extra)
         if p == "/moment":
             return self._send(200, b"<html><title>Just a moment...</title></html>")
         if p == "/gone":
@@ -193,6 +203,16 @@ else:
                 self.get(self.base + "/cf", backoff=0)
             self.assertEqual(self.paths(), ["/cf"])
             self.assertIn("cf-mitigated: challenge", str(cm.exception))
+
+        def test_a_challenge_that_asks_for_client_hints_is_still_a_challenge(self):
+            with self.assertRaises(common.BrowserChallenge) as cm:
+                with common.reading("hinted"):
+                    self.get(self.base + "/cf_hints", backoff=0)
+            self.assertEqual(self.paths(), ["/cf_hints"], "no restart, no retry")
+            for part in ("cf-mitigated: challenge", "HTTP 429", "Server: "):
+                self.assertIn(part, str(cm.exception))
+            self.assertIn("cf-mitigated", common.take_challenge("hinted") or "",
+                          "recorded, so the front stop engages")
 
         def test_a_challenge_title_fails_at_once(self):
             with self.assertRaises(common.BrowserChallenge) as cm:
