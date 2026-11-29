@@ -1,0 +1,301 @@
+"""The browser route's limits, held without a browser.
+
+`tests/browser/test_browser_transport.py` drives the route in a real Chromium against a local
+server. This file holds what has to stay true on the unit suite's runner, which has no
+Playwright: how the browser is launched and configured, which requests it lets out, what
+counts as a challenge, what happens where Playwright is missing, and that nothing under
+scripts/ disguises the browser.
+"""
+import ast
+import contextlib
+import sys
+import types
+import unittest
+
+import _ctx
+import common
+
+SCRIPTS = _ctx.ROOT / "scripts"
+
+
+class FakeCDP:
+    def __init__(self):
+        self.sent, self.handlers = [], {}
+
+    def on(self, name, fn):
+        self.handlers[name] = fn
+
+    def send(self, method, params=None):
+        self.sent.append((method, params))
+        if method == "Page.getFrameTree":
+            return {"frameTree": {"frame": {"id": "MAIN"}}}
+        return {}
+
+
+class FakeContext:
+    def __init__(self, browser, kw):
+        self.browser, self.kw, self.cdps = browser, kw, []
+
+    def new_page(self):
+        return types.SimpleNamespace(close=lambda: None)
+
+    def new_cdp_session(self, page):
+        self.cdps.append(FakeCDP())
+        return self.cdps[-1]
+
+    def add_init_script(self, *a, **kw):
+        raise AssertionError("an init script is never added")
+
+    def route(self, *a, **kw):
+        raise AssertionError("request decisions go over Fetch, not routes")
+
+
+class FakeBrowser:
+    def __init__(self, kw):
+        self.kw, self.contexts, self.closed = kw, [], False
+
+    def new_context(self, **kw):
+        self.contexts.append(FakeContext(self, kw))
+        return self.contexts[-1]
+
+    def close(self):
+        self.closed = True
+
+
+class FakePlaywright:
+    launched = []
+
+    def __init__(self):
+        self.chromium = types.SimpleNamespace(launch=self._launch)
+
+    def _launch(self, **kw):
+        FakePlaywright.launched.append(FakeBrowser(kw))
+        return FakePlaywright.launched[-1]
+
+    def __enter__(self):
+        return self
+
+    def __exit__(self, *a):
+        return False
+
+
+@contextlib.contextmanager
+def fake_playwright():
+    FakePlaywright.launched = []
+    mod = types.ModuleType("playwright.sync_api")
+    mod.sync_playwright = FakePlaywright
+    pkg = types.ModuleType("playwright")
+    saved = {k: sys.modules.get(k) for k in ("playwright", "playwright.sync_api")}
+    sys.modules.update({"playwright": pkg, "playwright.sync_api": mod})
+    try:
+        yield FakePlaywright
+    finally:
+        for k, v in saved.items():
+            if v is None:
+                sys.modules.pop(k, None)
+            else:
+                sys.modules[k] = v
+
+
+@contextlib.contextmanager
+def no_playwright():
+    saved = {k: sys.modules.get(k) for k in ("playwright", "playwright.sync_api")}
+    sys.modules.update({"playwright": None, "playwright.sync_api": None})
+    try:
+        yield
+    finally:
+        for k, v in saved.items():
+            if v is None:
+                sys.modules.pop(k, None)
+            else:
+                sys.modules[k] = v
+
+
+def event(url, rtype="Document", frame="MAIN", **extra):
+    return {"requestId": "r1", "request": {"url": url}, "resourceType": rtype,
+            "frameId": frame, **extra}
+
+
+class LaunchTest(unittest.TestCase):
+
+    def session(self):
+        with fake_playwright() as fp:
+            with common.browser_session() as pages:
+                return fp.launched[0], pages
+
+    def test_chromium_is_launched_headless_with_no_argument(self):
+        browser, _ = self.session()
+        self.assertEqual(browser.kw, {"headless": True},
+                         "no launch argument, ignored default or channel that changes how "
+                         "the browser presents itself")
+        self.assertTrue(browser.closed)
+
+    def test_the_context_names_leffavuoro_and_runs_no_script(self):
+        browser, _ = self.session()
+        kw = browser.contexts[0].kw
+        self.assertEqual(kw["user_agent"], common.UA)
+        self.assertEqual(common.UA, "Leffavuoro/1.0 (+https://leffavuoro.fi)")
+        self.assertIs(kw["java_script_enabled"], False)
+        self.assertEqual(kw["service_workers"], "block")
+        self.assertEqual(set(kw), {"user_agent", "java_script_enabled", "service_workers",
+                                   "accept_downloads", "extra_http_headers"})
+        self.assertEqual(set(kw["extra_http_headers"]), {"accept-language"})
+
+    def test_every_request_is_paused_before_it_is_sent(self):
+        _, pages = self.session()
+        enable = [p for m, p in pages.cdp.sent if m == "Fetch.enable"][0]
+        self.assertIn({"urlPattern": "*", "requestStage": "Request"}, enable["patterns"])
+
+    def test_the_browser_is_closed_when_the_site_fails(self):
+        with fake_playwright() as fp:
+            with self.assertRaises(ValueError):
+                with common.browser_session():
+                    raise ValueError("site failed")
+            self.assertTrue(fp.launched[0].closed)
+
+
+class RequestDecisionTest(unittest.TestCase):
+
+    def pages(self):
+        with fake_playwright():
+            with common.browser_session() as pages:
+                pass
+        pages.cdp.sent.clear()
+        return pages
+
+    def decided(self, pages, ev):
+        pages.cdp.sent.clear()
+        pages._paused(ev)
+        return [m for m, _ in pages.cdp.sent]
+
+    def test_only_the_main_frame_document_goes_out(self):
+        p = self.pages()
+        self.assertEqual(self.decided(p, event("https://a.fi/x")), ["Fetch.continueRequest"])
+        for ev in (event("https://a.fi/s.css", "Stylesheet"), event("https://a.fi/a.js", "Script"),
+                   event("https://a.fi/i.png", "Image"),
+                   event("https://www.youtube-nocookie.com/embed/x", frame="CHILD")):
+            with self.subTest(url=ev["request"]["url"]):
+                self.assertEqual(self.decided(p, ev), ["Fetch.failRequest"])
+
+    def test_a_redirect_off_https_is_failed_before_it_is_sent(self):
+        p = self.pages()
+        p._from = "https://a.fi/x"
+        self.assertEqual(self.decided(p, event("http://a.fi/y")), ["Fetch.failRequest"])
+        self.assertIsInstance(p._refused, common.DowngradeRefused)
+
+    def test_a_document_past_the_cap_is_failed_on_its_headers(self):
+        p = self.pages()
+        p._limit = 100
+        ev = event("https://a.fi/x", responseStatusCode=200,
+                   responseHeaders=[{"name": "Content-Length", "value": "5000"}])
+        self.assertEqual(self.decided(p, ev), ["Fetch.failRequest"])
+        self.assertIsInstance(p._refused, common.BodyTooLarge)
+
+    def test_hop_rule_matches_the_openers(self):
+        self.assertTrue(common._hop_allowed(None, "https://a.fi/"))
+        self.assertTrue(common._hop_allowed(None, "http://a.fi/"))
+        self.assertFalse(common._hop_allowed(None, "file:///etc/passwd"))
+        self.assertTrue(common._hop_allowed("https://a.fi/", "https://b.fi/"))
+        self.assertFalse(common._hop_allowed("https://a.fi/", "http://a.fi/"))
+        self.assertTrue(common._hop_allowed("http://a.fi/", "https://a.fi/"))
+        self.assertFalse(common._hop_allowed("http://a.fi/", "ftp://a.fi/"))
+
+
+class ChallengeTest(unittest.TestCase):
+
+    def test_what_counts_as_a_challenge(self):
+        page = "<html><title>Elokuvat - Ohjelmistossa nyt</title></html>"
+        self.assertEqual(common._challenge(200, {}, page), "")
+        self.assertIn("cf-mitigated", common._challenge(200, {"cf-mitigated": "challenge"}, page))
+        self.assertEqual(common._challenge(403, {}, page), "HTTP 403")
+        for title in ("Just a moment...", "Attention Required! | Cloudflare",
+                      "One moment, please..."):
+            with self.subTest(title=title):
+                self.assertTrue(common._challenge(200, {}, f"<title>{title}</title>"))
+        self.assertEqual(common._challenge(404, {}, page), "")
+
+
+class MissingPlaywrightTest(unittest.TestCase):
+
+    def test_the_session_says_what_is_missing(self):
+        with no_playwright():
+            with self.assertRaises(RuntimeError) as cm:
+                with common.browser_session():
+                    pass
+        self.assertEqual(type(cm.exception).__name__, "BrowserMissing")
+        self.assertIn("Playwright is not installed", str(cm.exception))
+
+
+
+def code_tokens(path):
+    """Every identifier, import name and non-docstring string literal in one file: what the
+    code does, not what its comments and docstrings say about it."""
+    tree = ast.parse(path.read_text(encoding="utf-8"))
+    docs = {id(n.value) for n in ast.walk(tree) if isinstance(n, ast.Expr)
+            and isinstance(n.value, ast.Constant) and isinstance(n.value.value, str)}
+    for n in ast.walk(tree):
+        if isinstance(n, ast.Name):
+            yield n.id
+        elif isinstance(n, ast.Attribute):
+            yield n.attr
+        elif isinstance(n, ast.keyword) and n.arg:
+            yield n.arg
+        elif isinstance(n, ast.alias):
+            yield n.name
+        elif isinstance(n, ast.ImportFrom) and n.module:
+            yield n.module
+        elif (isinstance(n, ast.Constant) and isinstance(n.value, str)
+              and id(n) not in docs):
+            yield n.value
+
+
+# Words that would make the browser pass for something it is not.
+DISGUISE = ("stealth", "add_init_script", "AutomationControlled", "ignore_default_args",
+            "--disable-blink-features", "navigator.webdriver", "undetected")
+
+
+class NoDisguiseTest(unittest.TestCase):
+
+    def test_nothing_under_scripts_disguises_the_browser(self):
+        found = []
+        for path in sorted(SCRIPTS.rglob("*.py")):
+            for token in code_tokens(path):
+                found += [(path.name, w) for w in DISGUISE if w.lower() in token.lower()]
+        self.assertEqual(found, [])
+
+    def test_the_scan_sees_code_and_skips_prose(self):
+        import tempfile, pathlib
+        with tempfile.TemporaryDirectory() as d:
+            src = pathlib.Path(d) / "a.py"
+            src.write_text('"""no stealth here"""\n# nor add_init_script\n'
+                           'from playwright_stealth import stealth_sync\n'
+                           'ctx.add_init_script("x")\nb.launch(args=["--disable-blink-features"])\n',
+                           encoding="utf-8")
+            hits = {w for t in code_tokens(src) for w in DISGUISE if w.lower() in t.lower()}
+        self.assertEqual(hits, {"stealth", "add_init_script", "--disable-blink-features"})
+
+    def test_playwright_is_imported_only_inside_the_session(self):
+        found = []
+        for path in sorted(SCRIPTS.rglob("*.py")):
+            tree = ast.parse(path.read_text(encoding="utf-8"))
+            parents = {c: n for n in ast.walk(tree) for c in ast.iter_child_nodes(n)}
+            for node in ast.walk(tree):
+                names = ([a.name for a in node.names] if isinstance(node, ast.Import)
+                         else [node.module or ""] if isinstance(node, ast.ImportFrom) else [])
+                if any(n.split(".")[0] == "playwright" for n in names):
+                    fn = parents.get(node)
+                    while fn is not None and not isinstance(fn, ast.FunctionDef):
+                        fn = parents.get(fn)
+                    found.append((path.relative_to(_ctx.ROOT).as_posix(),
+                                  fn.name if fn else None))
+        self.assertEqual(found, [("scripts/providers/common.py", "browser_session")])
+
+    def test_the_only_user_agent_the_browser_is_given_is_leffavuoro(self):
+        tree = ast.parse((SCRIPTS / "providers" / "common.py").read_text(encoding="utf-8"))
+        given = [ast.unparse(k.value) for n in ast.walk(tree) if isinstance(n, ast.Call)
+                 for k in n.keywords if k.arg == "user_agent"]
+        self.assertEqual(given, ["UA"])
+
+
+if __name__ == "__main__":
+    unittest.main()

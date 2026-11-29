@@ -253,7 +253,9 @@ provider missing from it loses its venues, not just its label.
   follow a redirect only within http(s) and never off https, and they carry no FTP, file or
   data handler. `tests/test_network_route.py` fails on a direct `urlopen`, `build_opener` or
   connection anywhere under `scripts/`, and a file that needs one is named with its reason
-  in that test's `ALLOWED`.
+  in that test's `ALLOWED`. A site whose entry declares `"transport": "browser"` is read
+  through `common.browser_session` instead, the one browser route, under the same rules: a
+  headless Chromium with scripts off, one document per page, and a challenge fails the site.
 - **A published link's host is declared.** A ticket or trailer link must point to the
   registry `host`, a host the site entry names in `base`, `site` or `reads`, or one listed
   in the registry's `links`. `run.py` blanks any other and logs it as `undeclared link

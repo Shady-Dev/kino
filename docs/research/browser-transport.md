@@ -1,0 +1,73 @@
+# Reading eTiketti's Cloudflare-fronted sites with a headless browser
+
+What was served to which client on 2026-11-29, all from one ordinary home connection in
+Finland. The decision this fed is in
+[docs/archive/2026-09-providers.md](../archive/2026-09-providers.md), "The Cloudflare-fronted
+local eTiketti sites are read by a headless browser (2026-11-29)". The open item is in
+[IDEAS.md](../../IDEAS.md). No page body is kept anywhere: sizes, titles and headers only.
+
+## Findings
+
+1. **urllib refused, 12:16Z.** The local run committed as `c1deab8897`
+   (`logs/run-etiketti-local.log`): 13 of the 14 local eTiketti sites answered
+   `common.fetch` with `HTTP Error 403` and `Server: cloudflare`, three attempts each.
+   `haapamaenelokuvat.fi`, served by nginx and not fronted, read 9 showtimes. The local run
+   at 06:19Z had read all 14.
+2. **A browser served, 11:48Z to 11:53Z.** Read by the coordinating session, outside this
+   repository: Playwright 1.62 Chromium with the Leffavuoro user agent, scripts on, no
+   stealth, `navigator.webdriver` true, loaded `https://www.kotkanleffat.fi/elokuvat/ohjelmistossa`
+   headless with status 200, no challenge page and 85 links. curl over HTTP/2 to the same URL
+   got 403 with `cf-mitigated: challenge`.
+3. **Scripts off, documents only, 12:30:57Z.** Playwright 1.62.0, headless Chromium,
+   user agent `Leffavuoro/1.0 (+https://leffavuoro.fi)`, `java_script_enabled=False`, every
+   request but the document aborted. The listing on `www.kotkanleffat.fi`: 200,
+   `Server: cloudflare`, no `cf-mitigated`, titled "Elokuvat - Ohjelmistossa nyt", 40,955 B,
+   11 film links, one document request, 30 other requests aborted, 0.16 s.
+4. **A film page the same way, 12:31:09Z, 5 s later.** `/elokuvat/3384/billie-maailmojen-valissa-englanniksi`:
+   200, 19,388 B. `etiketti.parse_movie` read two rows from it (Trio 123, SALI 2, 30.11. and
+   1.12. at 16.30, 13 EUR), the title, 109 minutes and `EN-A, FI-S, SV-S`, with nothing
+   skipped; the listing read gave its film container and both registered venues. The page
+   carries a YouTube iframe whose document request this probe let out; the transport fails
+   every document that is not the main frame's.
+5. **A Playwright route never sees a redirect hop.** Local server, Chromium and WebKit: a
+   302 from `/a` to `/b` reached `/b` without the route handler being called for it. With
+   Chromium's DevTools `Fetch` domain enabled at the request stage, the hop pauses before it
+   is sent and can be failed; `Network.setBlockedURLs` with `http://*` did not stop an
+   https-to-http hop. So the transport decides requests over `Fetch`.
+6. **The first run through the transport, 12:40:04Z to 12:41:09Z.** `run.py etiketti --half
+   local`, sites read one after another as `run.SHARED_UPSTREAMS` sets. Kotkan Leffat read in
+   full: 73 showtimes, 19 films, both venues. Its rows equal the 06:10Z urllib read field for
+   field, except four screenings that had started in between and `img`, which the poster step
+   rewrites after a run. Savon Kinot's listing and film pages were served until film 221,
+   which answered `429` with `cf-mitigated: challenge`, `Server: cloudflare`, 6,018 B titled
+   "Just a moment...". Each of the next eleven sites answered its listing the same way. Every
+   challenged site failed on that one response, with nothing retried. Haapamäki read by
+   urllib. The run log counted 51 documents served across the three sites read; the clean
+   urllib run `1252c0a658` counted 253 for all 14.
+7. **Apex hosts redirect in the browser.** The same run attempted `www.` hosts for five
+   apex bases: kotkanleffat.fi, biogrand.fi, ihmekompleksi.fi, kino123.fi and studio123.fi.
+   Whether each page costs a redirect hop, or Chromium caches a permanent redirect after the
+   first, was not measured.
+
+## Inferences
+
+- The 403 of finding 1 keys on urllib's connection, not on the user agent: the browser
+  carrying the same string was served (findings 2 to 4).
+- The 429 challenge of finding 6 is a second rule, applied to the browser too, after a few
+  dozen requests across the shared edge. eTiketti's local hosts already answered urllib with
+  429s on film pages from 2026-11-25 when read eight at a time. Not verified: what it counts,
+  over what window, and whether it was this address's earlier requests today that tipped it.
+
+## Open questions
+
+- Whether a later local run at the normal cadence is served throughout.
+- Whether a GitHub runner is served the same pages; measured separately.
+- Whether to stop a shared upstream's remaining sites at the first challenge. Today each
+  later site spends one request to learn the same answer.
+
+## Implementation status
+
+`common.browser_session` is the route; the 13 Cloudflare-fronted local sites declare
+`"transport": "browser"` in `etiketti.SITES`, and Haapamäki stays on urllib. Next step: read
+the next local run's `logs/run-etiketti-local.log` once the local wrapper's interpreter has
+Playwright and its Chromium.

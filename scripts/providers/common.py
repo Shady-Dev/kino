@@ -9,6 +9,7 @@ a site failure, and the worst case is 3*backoff seconds of extra wait per reques
 import contextlib
 import datetime
 import html as html_mod
+import email.message
 import email.utils
 import hashlib
 import json
@@ -978,6 +979,51 @@ def _write_slot(path, meta, body):
         pass          # a cache that cannot be written must never fail a run
 
 
+def _throttle_wait(e, url, n, tries):
+    """How long to sit out an HTTP error before attempt `n + 2`. -> seconds, or None for
+    the caller's fixed backoff. Raises `e` when its Retry-After is past a ceiling. Shared by
+    `fetch` and the browser route, so both charge one budget the same way."""
+    # 429 and 503 are the two codes RFC 9110 lets carry Retry-After, and both
+    # mean "not now" rather than "never". Wait the stated time instead of ours.
+    hh = getattr(e, "headers", None)
+    _note_headers(hh)
+    wait = (_retry_after(hh.get("Retry-After"))
+            if e.code in (429, 503) and hh is not None else None)
+    if wait is not None:
+        # Counted, checked against the budget and charged to it in one step. The
+        # budget bounds the whole process, so with hosts running in parallel a
+        # check that read `waited` and charged it later would let several threads
+        # each pass the same remaining budget and then all sleep against it. The
+        # seconds are reserved before the sleep rather than after, and only when
+        # there is a retry left to sleep for -- which is what the sequential code
+        # did too, since the last attempt never slept.
+        sleeping = n + 1 < tries
+        with _lock:
+            # Charged to the scope as well, and the ceiling is read from whichever
+            # of the two is in force: RETRY_AFTER_BUDGET bounds one module's run,
+            # which is what it bounded when each module was its own process. A
+            # coordinator reading twenty modules must not let the first one to be
+            # throttled spend the budget the other nineteen have not touched.
+            box = _scope_throttle.get(_scope())
+            _throttle["asked"] += 1
+            if box is not None:
+                box["asked"] += 1
+            spent = _throttle["waited"] if box is None else box["waited"]
+            over = wait > RETRY_AFTER_MAX or spent + wait > RETRY_AFTER_BUDGET
+            if over:
+                _throttle["refused"] += 1
+                if box is not None:
+                    box["refused"] += 1
+            elif sleeping:
+                _throttle["waited"] += wait
+                if box is not None:
+                    box["waited"] += wait
+        if over:
+            _log_refusal(e, url, n + 1)
+            raise e
+    return wait
+
+
 def fetch(url, headers=None, data=None, tries=3, backoff=5, timeout=30, opener=None,
           cache=False, max_bytes=None, keep_body_on=()):
     """GET (or POST when `data` is given) with retry. -> bytes.
@@ -1087,44 +1133,7 @@ def fetch(url, headers=None, data=None, tries=3, backoff=5, timeout=30, opener=N
                 _bump(_stats, "hit")
                 return cached_body
             last = e
-            # 429 and 503 are the two codes RFC 9110 lets carry Retry-After, and both
-            # mean "not now" rather than "never". Wait the stated time instead of ours.
-            hh = getattr(e, "headers", None)
-            _note_headers(hh)
-            wait = (_retry_after(hh.get("Retry-After"))
-                    if e.code in (429, 503) and hh is not None else None)
-            if wait is not None:
-                # Counted, checked against the budget and charged to it in one step. The
-                # budget bounds the whole process, so with hosts running in parallel a
-                # check that read `waited` and charged it later would let several threads
-                # each pass the same remaining budget and then all sleep against it. The
-                # seconds are reserved before the sleep rather than after, and only when
-                # there is a retry left to sleep for -- which is what the sequential code
-                # did too, since the last attempt never slept.
-                sleeping = n + 1 < tries
-                with _lock:
-                    # Charged to the scope as well, and the ceiling is read from whichever
-                    # of the two is in force: RETRY_AFTER_BUDGET bounds one module's run,
-                    # which is what it bounded when each module was its own process. A
-                    # coordinator reading twenty modules must not let the first one to be
-                    # throttled spend the budget the other nineteen have not touched.
-                    box = _scope_throttle.get(_scope())
-                    _throttle["asked"] += 1
-                    if box is not None:
-                        box["asked"] += 1
-                    spent = _throttle["waited"] if box is None else box["waited"]
-                    over = wait > RETRY_AFTER_MAX or spent + wait > RETRY_AFTER_BUDGET
-                    if over:
-                        _throttle["refused"] += 1
-                        if box is not None:
-                            box["refused"] += 1
-                    elif sleeping:
-                        _throttle["waited"] += wait
-                        if box is not None:
-                            box["waited"] += wait
-                if over:
-                    _log_refusal(e, url, n + 1)
-                    raise
+            wait = _throttle_wait(e, url, n, tries)
             if n + 1 < tries:
                 _pause(backoff * (n + 1) if wait is None else wait, url)
         except (BodyTooLarge, DowngradeRefused, SiteDeadline):
@@ -1174,6 +1183,214 @@ def get_text(url, fetcher=None, **kw):
     kw.setdefault("headers", dict(TEXT_HEADERS))
     kw.setdefault("timeout", 30)
     return (fetcher or fetch)(url, **kw).decode("utf-8", "replace")
+
+
+# The browser route, 2026-11-29. eTiketti's Cloudflare front began refusing urllib's
+# connection with a 403 while serving the same page, same user agent, to a headless
+# Chromium; findings in docs/research/browser-transport.md. The maintainer's decision: a
+# headless browser carrying the Leffavuoro user agent is acceptable where the site serves it
+# the page, and it is never a tool to get through a challenge.
+#
+# So the browser here reads exactly what `fetch` reads and nothing more: one document per
+# page, scripts off, every other request (stylesheets, images, scripts, frames) failed
+# before it is sent, the same user agent, no stealth plugin, no launch argument and no init
+# script. A response that is a challenge fails the site at once: nothing waits for it to
+# clear, nothing retries it in the browser and nothing on the page is touched.
+#
+# Request decisions are made over Chromium's DevTools Fetch domain rather than Playwright's
+# routes, because a route never sees a redirect hop (measured in Chromium and WebKit): the
+# hop would be sent before anything could refuse it, which is the downgrade `fetch` never
+# follows. Fetch pauses every hop before it goes out.
+BROWSER_ENGINE = "chromium"
+CHALLENGE_TITLES = ("Just a moment...", "Attention Required! | Cloudflare", BOT_CHECK_TITLE)
+
+
+class BrowserMissing(RuntimeError):
+    """Playwright or its Chromium is not installed where a browser site is read. The site
+    fails; it never falls back to urllib and never reads as an empty programme."""
+
+
+class BrowserChallenge(RuntimeError):
+    """The host answered the browser with a challenge. Fails the site; never retried."""
+
+
+def _hop_allowed(frm, to):
+    """Whether a document request may go from `frm` to `to`: `NoDowngradeRedirect`'s rule.
+    `frm` is None for the first request, which has to be http(s)."""
+    to_s = urllib.parse.urlsplit(to).scheme.lower()
+    if frm is None:
+        return to_s in ("http", "https")
+    frm_s = urllib.parse.urlsplit(frm).scheme.lower()
+    return to_s in (("https",) if frm_s == "https" else ("http", "https"))
+
+
+def _challenge(status, headers, page):
+    """-> why a response is a challenge, or "" when it is the page."""
+    if (headers.get("cf-mitigated") or "").strip():
+        return f"cf-mitigated: {headers.get('cf-mitigated').strip()[:40]}"
+    if status == 403:
+        return "HTTP 403"
+    m = _TITLE_RE.search(page or "")
+    title = " ".join(html_mod.unescape(m.group(1)).split()) if m else ""
+    if title in CHALLENGE_TITLES:
+        return f'titled "{title}"'
+    return ""
+
+
+def _http_error(url, status, reason, hdrs):
+    """The HTTPError `fetch` would raise for this response, closed: nothing reads its body."""
+    e = urllib.error.HTTPError(url, status, reason, hdrs, None)
+    e.close()
+    return e
+
+
+class _BrowserPages:
+    """One headless Chromium page that reads documents for one site. Built by
+    `browser_session`; call it like `fetch`."""
+
+    def __init__(self, context):
+        self.context = context
+        self._from = None           # the last document URL this navigation sent
+        self._refused = None        # why a hop was failed, raised after the navigation
+        self._limit = MAX_BODY
+        self.page = None
+        self._open()
+
+    def _open(self):
+        """A fresh page with its own Fetch interception. After a failed navigation the old
+        page is still loading Chromium's error page, which would interrupt the next goto."""
+        if self.page is not None:
+            with contextlib.suppress(Exception):
+                self.page.close()
+        self.page = self.context.new_page()
+        self.cdp = self.context.new_cdp_session(self.page)
+        self.frame_id = self.cdp.send("Page.getFrameTree")["frameTree"]["frame"]["id"]
+        self.cdp.on("Fetch.requestPaused", self._paused)
+        self.cdp.send("Fetch.enable", {"patterns": [
+            {"urlPattern": "*", "requestStage": "Request"},
+            {"urlPattern": "*", "resourceType": "Document", "requestStage": "Response"}]})
+
+    def _fail(self, ev, why=None):
+        if why and self._refused is None:
+            self._refused = why
+        self.cdp.send("Fetch.failRequest", {"requestId": ev["requestId"],
+                                            "errorReason": "BlockedByClient"})
+
+    def _paused(self, ev):
+        url = ev["request"]["url"]
+        if ev.get("frameId") != self.frame_id or ev.get("resourceType") != "Document":
+            return self._fail(ev)
+        if "responseStatusCode" in ev:
+            cl = next((h["value"] for h in ev.get("responseHeaders") or ()
+                       if h["name"].lower() == "content-length"), "").strip()
+            if cl.isdigit() and int(cl) > self._limit:
+                return self._fail(ev, BodyTooLarge(
+                    f"{url}: Content-Length {cl} is past the {self._limit}-byte cap"))
+            return self.cdp.send("Fetch.continueRequest", {"requestId": ev["requestId"]})
+        if not _hop_allowed(self._from, url):
+            return self._fail(ev, DowngradeRefused(
+                f"{self._from}: refused a redirect to {url}; the programme is read over "
+                f"http(s) only, and never over cleartext once it was asked for over TLS"))
+        try:
+            _claim(url)
+        except HostBusy as e:
+            return self._fail(ev, e)
+        self._from = url
+        self.cdp.send("Fetch.continueRequest", {"requestId": ev["requestId"]})
+
+    def _once(self, url, timeout):
+        self._from, self._refused = None, None
+        try:
+            resp = self.page.goto(url, wait_until="commit", timeout=timeout * 1000)
+        except Exception:
+            self._open()
+            if self._refused is not None:
+                raise self._refused from None
+            raise
+        if self._refused is not None:
+            raise self._refused
+        if resp is None:
+            raise RuntimeError(f"{url}: the browser returned no response")
+        hdrs = email.message.Message()
+        for k, v in resp.all_headers().items():
+            hdrs[k] = v
+        _note_headers(hdrs)
+        body = resp.body()
+        return resp.status, resp.status_text, hdrs, body
+
+    def __call__(self, url, tries=3, backoff=5, timeout=30, max_bytes=None, **_):
+        """GET one document. -> bytes. `fetch`'s retry, minus anything a challenge earns."""
+        self._limit = MAX_BODY if max_bytes is None else max_bytes
+        if not _hop_allowed(None, url):
+            raise DowngradeRefused(f"{url}: only http(s) is read")
+        last = None
+        for n in range(tries):
+            left = _deadline_left()
+            if left is not None and left <= 0:
+                _deadline_passed(url, "next request")
+            t = timeout if left is None else max(0.05, min(timeout, left))
+            try:
+                status, reason, hdrs, body = self._once(url, t)
+            except (BodyTooLarge, DowngradeRefused, SiteDeadline, HostBusy):
+                raise
+            except Exception as e:
+                last = e
+                if n + 1 < tries:
+                    _pause(backoff * (n + 1), url)
+                continue
+            if len(body) > self._limit:
+                raise BodyTooLarge(f"{url}: body passed the {self._limit}-byte cap")
+            page = body.decode("utf-8", "replace")
+            why = _challenge(status, hdrs, page)
+            if why:
+                if not 200 <= status < 300:
+                    _log_refusal(_http_error(url, status, reason, hdrs), url, n + 1)
+                raise BrowserChallenge(
+                    f"{url}: the host answered the browser with a challenge ({why}; "
+                    f"{served(page)}). It is not executed, waited on or retried, and the "
+                    f"site fails")
+            if 200 <= status < 300:
+                _bump(_stats, "miss")
+                cc = (hdrs.get("Cache-Control") or "").lower()
+                if "no-store" in cc or "no-cache" in cc:
+                    _bump(_stats, "nostore")
+                return body
+            last = _http_error(url, status, reason, hdrs)
+            wait = _throttle_wait(last, url, n, tries)
+            if n + 1 < tries:
+                _pause(backoff * (n + 1) if wait is None else wait, url)
+        if isinstance(last, urllib.error.HTTPError):
+            _log_refusal(last, url, tries)
+        raise last
+
+
+@contextlib.contextmanager
+def browser_session(accept_language="fi-FI,fi;q=0.9"):
+    """A headless Chromium for one site's reads. -> context yielding a `fetch`-like callable.
+
+    One browser, one context and one page for the whole site, closed when the site ends
+    however it ends. Playwright is imported here and nowhere else, so the stdlib paths and
+    the cloud half never load it; a site that names this route where Playwright is missing
+    fails with BrowserMissing.
+    """
+    try:
+        from playwright.sync_api import sync_playwright
+    except ImportError as e:
+        raise BrowserMissing(f"this site is read with a headless {BROWSER_ENGINE} and "
+                             f"Playwright is not installed for this interpreter ({e}); "
+                             f"the site fails and keeps its previous files") from None
+    with contextlib.ExitStack() as stack:
+        pw = stack.enter_context(sync_playwright())
+        try:
+            browser = getattr(pw, BROWSER_ENGINE).launch(headless=True)
+        except Exception as e:
+            raise BrowserMissing(f"headless {BROWSER_ENGINE} did not start ({e}); the site "
+                                 f"fails and keeps its previous files") from None
+        stack.callback(browser.close)
+        context = browser.new_context(
+            user_agent=UA, java_script_enabled=False, service_workers="block",
+            accept_downloads=False, extra_http_headers={"accept-language": accept_language})
+        yield _BrowserPages(context)
 
 
 PAGE_BUDGET = int(os.environ.get("KINO_PAGE_BUDGET") or 120)

@@ -1,0 +1,172 @@
+"""`common.browser_session` against a local server, in a real headless Chromium.
+
+The route reads one document per page with scripts off and fails every other request before
+it is sent, so the server's own log is the evidence: each test asserts the exact paths it
+was asked for. Chromium only, because the transport drives Chromium alone and its request
+decisions go over Chromium's DevTools Fetch domain; the WebKit leg checks that choice.
+"""
+import http.server
+import os
+import threading
+import unittest
+import urllib.error
+
+import _harness
+
+import sys
+import pathlib
+ROOT = pathlib.Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "scripts" / "providers"))
+import common  # noqa: E402
+
+ENGINE = os.environ.get("KINO_BROWSER_ENGINE", "chromium")
+
+PAGE = (b'<!doctype html><html><head><title>%s</title><link rel="stylesheet" href="/s.css">'
+        b'<script src="/app.js"></script><script>fetch("/js")</script></head><body>'
+        b'<img src="/i.png"><iframe src="/frame"></iframe>'
+        b'<a href="/elokuvat/1/a">a</a></body></html>')
+
+
+class Handler(http.server.BaseHTTPRequestHandler):
+    log = []
+
+    def do_GET(self):
+        Handler.log.append((self.path, self.headers.get("user-agent")))
+        p = self.path
+        if p in ("/list", "/film/1", "/target"):
+            return self._send(200, PAGE % p.encode(), {"Cache-Control": "no-store"})
+        if p == "/cf":
+            return self._send(403, b"<title>Just a moment...</title>",
+                              {"cf-mitigated": "challenge", "Server": "cloudflare"})
+        if p == "/moment":
+            return self._send(200, b"<html><title>Just a moment...</title></html>")
+        if p == "/gone":
+            return self._send(404, b"<title>Not here</title>")
+        if p == "/hop":
+            return self._send(302, b"", {"Location": "/target"})
+        if p == "/big":
+            return self._send(200, b"x" * 5000)
+        self._send(404, b"")
+
+    def _send(self, code, body, extra=None):
+        self.send_response(code)
+        self.send_header("Content-Type", "text/html; charset=utf-8")
+        self.send_header("Content-Length", str(len(body)))
+        for k, v in (extra or {}).items():
+            self.send_header(k, v)
+        self.end_headers()
+        self.wfile.write(body)
+
+    def log_message(self, *a):
+        pass
+
+
+if ENGINE != "chromium":
+    class EngineTest(unittest.TestCase):
+        def test_the_transport_drives_chromium_alone(self):
+            self.assertEqual(common.BROWSER_ENGINE, "chromium")
+
+else:
+    class BrowserTransportTest(unittest.TestCase):
+
+        @classmethod
+        def setUpClass(cls):
+            cls.srv = _harness.start(http.server.ThreadingHTTPServer(("127.0.0.1", 0),
+                                                                     Handler))
+            cls.base = f"http://127.0.0.1:{cls.srv.server_port}"
+            cls.host = f"127.0.0.1:{cls.srv.server_port}"
+            cls.stack = __import__("contextlib").ExitStack()
+            cls.get = cls.stack.enter_context(common.browser_session())
+
+        @classmethod
+        def tearDownClass(cls):
+            cls.stack.close()
+            _harness.stop(cls.srv)
+
+        def setUp(self):
+            Handler.log.clear()
+            common.reset_accounting()
+
+        def paths(self):
+            return [p for p, _ in Handler.log]
+
+        def test_two_pages_cost_one_document_request_each(self):
+            before = common.cache_stats()
+            a = self.get(self.base + "/list")
+            b = self.get(self.base + "/film/1")
+            # Scripts, stylesheets, images and the frame are failed before they are sent.
+            self.assertEqual(self.paths(), ["/list", "/film/1"])
+            self.assertEqual({ua for _, ua in Handler.log}, {common.UA})
+            # The bytes as served, not the browser's re-serialised DOM.
+            self.assertEqual(a, PAGE % b"/list")
+            self.assertEqual(b, PAGE % b"/film/1")
+            after = common.cache_stats()
+            self.assertEqual(after["miss"] - before["miss"], 2)
+            self.assertEqual(after["nostore"] - before["nostore"], 2)
+            self.assertIn(self.host, common.hosts_attempted())
+
+        def test_a_challenge_header_fails_at_once(self):
+            with self.assertRaises(common.BrowserChallenge) as cm:
+                self.get(self.base + "/cf", backoff=0)
+            self.assertEqual(self.paths(), ["/cf"])
+            self.assertIn("cf-mitigated: challenge", str(cm.exception))
+
+        def test_a_challenge_title_fails_at_once(self):
+            with self.assertRaises(common.BrowserChallenge) as cm:
+                self.get(self.base + "/moment", backoff=0)
+            self.assertEqual(self.paths(), ["/moment"])
+            self.assertIn("Just a moment...", str(cm.exception))
+
+        def test_an_http_error_is_retried_and_raised_as_fetch_raises_it(self):
+            with self.assertRaises(urllib.error.HTTPError) as cm:
+                self.get(self.base + "/gone", tries=2, backoff=0)
+            self.assertEqual(cm.exception.code, 404)
+            self.assertEqual(self.paths(), ["/gone", "/gone"])
+
+        def test_an_allowed_redirect_is_followed(self):
+            self.assertEqual(self.get(self.base + "/hop"), PAGE % b"/target")
+            self.assertEqual(self.paths(), ["/hop", "/target"])
+
+        def test_a_redirect_hop_is_refused_before_it_is_sent(self):
+            real = common._hop_allowed
+            common._hop_allowed = lambda frm, to: frm is None or not to.endswith("/target")
+            try:
+                with self.assertRaises(common.DowngradeRefused):
+                    self.get(self.base + "/hop", backoff=0)
+            finally:
+                common._hop_allowed = real
+            self.assertEqual(self.paths(), ["/hop"])
+
+        def test_a_host_another_site_holds_is_not_requested(self):
+            wait = common.HOST_CLAIM_WAIT
+            common.HOST_CLAIM_WAIT = 0.1
+            common._host_owner[self.host] = "other"
+            try:
+                with self.assertRaises(common.HostBusy):
+                    with common.reading("this"):
+                        self.get(self.base + "/list", backoff=0)
+            finally:
+                common.HOST_CLAIM_WAIT = wait
+                common.reset_accounting()
+            self.assertEqual(self.paths(), [])
+
+        def test_a_body_past_the_cap_is_refused(self):
+            with self.assertRaises(common.BodyTooLarge):
+                self.get(self.base + "/big", max_bytes=1000, backoff=0)
+
+    class SessionCloseTest(unittest.TestCase):
+
+        def test_the_session_closes_its_browser_when_the_site_fails(self):
+            srv = _harness.start(http.server.ThreadingHTTPServer(("127.0.0.1", 0), Handler))
+            try:
+                with self.assertRaises(common.BrowserChallenge):
+                    with common.browser_session() as get:
+                        browser = get.context.browser
+                        get(f"http://127.0.0.1:{srv.server_port}/cf")
+                self.assertFalse(browser.is_connected())
+            finally:
+                _harness.stop(srv)
+
+
+if __name__ == "__main__":
+    unittest.main()

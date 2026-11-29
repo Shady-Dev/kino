@@ -6,6 +6,10 @@ handler (review L1, 2026-11-22). A module that calls `urlopen` or builds its own
 skips all of that without any test noticing, which is why this scans the tree rather
 than the modules that exist today. A file that has to open a connection itself is named
 in ALLOWED with the reason.
+
+A browser is a connection too. `common.browser_session` is the one route for it
+(2026-11-29) and lives in common.py, which the scan treats as the route; starting
+Playwright anywhere else is caught like a direct `urlopen`.
 """
 import ast
 import pathlib
@@ -18,7 +22,7 @@ ROUTE = SCRIPTS / "providers" / "common.py"
 
 # Calls that open a connection or build an opener outside common.
 CALLS = {"urlopen", "build_opener", "OpenerDirector", "HTTPConnection", "HTTPSConnection",
-         "create_connection"}
+         "create_connection", "sync_playwright", "async_playwright", "new_cdp_session"}
 # Classes whose subclass is a connection or a handler of its own.
 BASES = {"HTTPConnection", "HTTPSConnection", "HTTPHandler", "HTTPSHandler", "BaseHandler",
          "OpenerDirector"}
@@ -85,7 +89,9 @@ class NetworkRouteTest(unittest.TestCase):
                          "from urllib.request import build_opener\nbuild_opener()\n",
                          "import http.client\nhttp.client.HTTPSConnection('x')\n",
                          "import urllib.request\nclass H(urllib.request.HTTPSHandler):\n"
-                         "    pass\n"):
+                         "    pass\n",
+                         "from playwright.sync_api import sync_playwright\n"
+                         "with sync_playwright() as p:\n    pass\n"):
                 with self.subTest(code=code):
                     src.write_text(code, encoding="utf-8")
                     self.assertTrue(direct_uses(src))
