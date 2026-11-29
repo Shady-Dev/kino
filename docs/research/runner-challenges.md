@@ -315,6 +315,10 @@ measured to 2026-11-28 below).
   three name 4, 6 and 7 modules. The last six each name the same nine: biomarlon,
   cinemahouse, kinotour, kirkkonummi, lieksa, matintupa, navetta, tmb and vpk. In the other
   223 none of them logs the page. Nexxo's three hosts answered 403 on the same days.
+- **The latest day is the worst.** Of the six cloud data commits from 2026-11-28 06:18Z to
+  2026-11-29 00:23Z, four carry the page in nine logs each: `0f97b08587`, `63f599619d`,
+  `5611cafa50` and `0b4b24355b`. `4ea7eaf94c` and `054afa754d` carry none. This is the
+  figure to re-examine the routing decision against.
 - **Gaps of more than 8 h between good reads** of lieksa, tmb and kirkkonummi together:
   14. Five had a refused run between the two reads, at 8.3, 8.5, 8.6, 10.0 and 11.9 h.
   Nine had no cloud run between them at all, at 8.6 to 15.3 h. Six of those nine fall in
