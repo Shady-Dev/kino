@@ -711,8 +711,7 @@
     "star",
     "studio123jarvenpaa",
     "tapiola",
-    "vaakuna",
-    "vihdinkino"
+    "vaakuna"
    ],
    "r": 0,
    "s": {
@@ -791,8 +790,7 @@
     "star",
     "studio123jarvenpaa",
     "tapiola",
-    "vaakuna",
-    "vihdinkino"
+    "vaakuna"
    ],
    "r": 0,
    "s": {
@@ -1486,19 +1484,6 @@
    },
    "tr": ""
   },
-  "dua": {
-   "id": 1472825,
-   "img": "data/posters/36959fb74ffeef65.jpg",
-   "r": 0,
-   "s": {
-    "en": "Prishtina, Kosova, late 1990s. As war looms and ethnic tensions escalate, 13-year-old Dua struggles to find her place among her peers and within her changing body. After an incident shakes her community, she becomes a target herself and bonds with a fearless girl, Maki, who draws her toward an unexpected form of resistance. Between the daily violence and the growing threat of exile, there is little room for quiet awakenings.",
-    "fi": ""
-   },
-   "tr": "https://www.youtube.com/watch?v=QDB0sdqEJLg",
-   "ts": [
-    "en"
-   ]
-  },
   "dumbo": {
    "id": 11360,
    "r": 0,
@@ -1516,7 +1501,6 @@
     "bioforum",
     "biorex",
     "biorexkokkola",
-    "cinemantsala",
     "gilda",
     "ihmekompleksi",
     "kino123",
@@ -1552,7 +1536,6 @@
     "bioforum",
     "biorex",
     "biorexkokkola",
-    "cinemantsala",
     "gilda",
     "ihmekompleksi",
     "kino123",
@@ -1610,7 +1593,6 @@
     "bioforum",
     "biorex",
     "biorexkokkola",
-    "cinemantsala",
     "gilda",
     "ihmekompleksi",
     "kino123",
@@ -3532,6 +3514,7 @@
    "img": "data/posters/0a4381fbfe4b427a.jpg",
    "kr": "K-7",
    "krs": [
+    "biokaari",
     "ihmekompleksi",
     "isohannu",
     "kinoelo",
@@ -4910,16 +4893,12 @@
   },
   "kätyrit ja monsterit suomeksi": {
    "id": 1315772,
-   "img": "data/posters/67059865db3405c0.jpg",
-   "r": 7.5,
+   "r": 0,
    "s": {
-    "en": "This is the rambunctious, ridiculous and totally true story of how the Minions conquered Hollywood, became movie stars, lost everything, unleashed monsters onto the world and then banded together to try and save the planet from the mayhem they had just created.",
+    "en": "",
     "fi": "Suosithan paikkavarausta! Illumination johdattaa meidät jälleen hulvattomaan animaatiomaailmaansa uudella elokuvallaan Kätyrit & Monsterit, joka tuo maailman suosituimpaan animaatio-franchiseen kokonaan uusia hahmoja. Hillitön, riehakas ja täysin tositapahtumiin perustuva elokuva kertoo, miten Kätyrit valloittavat Hollywoodin ja nousevat elokuvatähdiksi, menettävät kaiken, tulevat päästäneeksi hirviöitä maailmaan ja lopulta yhdistävät … voimansa pelastaakseen planeetan itse aiheuttamaltaan kaaokselta. Alkuperäisissä äänirooleissa kuullaan muun muassa Oscar®-voittaja Allison Janney, kaksinkertainen Oscar®-voittaja Christoph Waltz, Oscar®-voittaja Jeff Bridges, kaksinkertainen Oscar®-ehdokas Jesse Eisenberg, Zoey Deutch (Nouvelle Vague) sekä Oscar®-ehdokas Trey Parker, joka tunnetaan myös yhtenä South Parkin luojista. Näyttelijäkaartia täydentävät myös entinen Saturday Night Live -tähti Bobby Moynihan ja Phil LaMarr (Futurama, Kukkulan kuningas). Kätyrit & Monsterit -elokuvan on ohjannut Oscar-ehdokkuuden saanut Pierre Coffin, jonka ohjaustöihin lukeutuvat myös kolme ensimmäistä Itse ilkimys -elokuvaa ja ensimmäinen Kätyrit-elokuva. Coffin on myös ääninäytellyt itse Kätyreitä niiden elokuvadebyytistä 2010 alkaen. Elokuvan käsikirjoittajat ovat Brian Lynch (Kätyrit, Lemmikkien salainen elämä -elokuvat) ja Pierre Coffin. Elokuvan ovat tuottaneet myös Oscar-ehdokkuuden saanut Illuminationin perustaja ja pääjohtaja Chris Meledandri sekä Bill Ryan (The Super Mario Bros. Movie -elokuvan vastaava tuottaja ). Kätyrit & Monsterit -elokuvan vastaava tuottaja on Brian Lynch. Yli 15 vuotta on kulunut Kätyreiden luomisesta, ja niistä on tullut sukupolvensa ikonisimpia animaatiohahmoja. Kaikenikäisten fanien rakastamat Kätyrit ovat siivittäneet Illuminationin Itse ilkimys- ja Kätyrit-elokuvatuotannot yli 5,6 miljardia dollaria tuottaneiksi maailmanlaajuisiksi jymymenestyksiksi."
    },
-   "tr": "https://www.youtube.com/watch?v=V-O-uBaHk3c",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "kätyrit monsterit": {
    "id": 1315772,
@@ -5288,19 +5267,6 @@
     "fi": "TALK TO ME- ja BRING HER BACK -elokuvien tuottajilta uusi, omaperäinen painajainen. Kahden teinipojan on paettava väkivaltaista olentoa, joka ottaa sen ihmisen hahmon, jota he eniten haluavat – eli toisensa."
    },
    "tr": ""
-  },
-  "lex julia": {
-   "id": 1450457,
-   "img": "data/posters/c7eca1af3b9c6236.jpg",
-   "r": 0,
-   "s": {
-    "en": "Julia travels to her new friend Anna's private island and meets Anna's husband JP, whom she recognises from a past traumatic encounter.",
-    "fi": ""
-   },
-   "tr": "",
-   "ts": [
-    "en"
-   ]
   },
   "liekki ja nuoli": {
    "id": 32563,
