@@ -1,1 +1,1 @@
-{"generated": "2026-11-29T00:20:42+00:00", "oldest": "2026-11-28T18:14:40+00:00", "status": "partial", "stale": ["sa-mantta"], "unverified": [], "pending": [], "provider": "biosade", "venues": [{"id": "sa-mantta", "name": "Bio Säde", "short": "Bio Säde", "city": "Mänttä"}]}
+{"generated": "2026-11-29T06:19:56+00:00", "oldest": "2026-11-29T06:19:56+00:00", "status": "ok", "stale": [], "unverified": [], "pending": [], "provider": "biosade", "venues": [{"id": "sa-mantta", "name": "Bio Säde", "short": "Bio Säde", "city": "Mänttä"}]}
