@@ -1381,11 +1381,11 @@ class _BrowserPages:
             {"urlPattern": "*", "requestStage": "Request"},
             {"urlPattern": "*", "resourceType": "Document", "requestStage": "Response"}]})
 
-    def _fail(self, ev, why=None):
+    def _fail(self, ev, why=None, reason="BlockedByClient"):
         if why and self._refused is None:
             self._refused = why
         self.cdp.send("Fetch.failRequest", {"requestId": ev["requestId"],
-                                            "errorReason": "BlockedByClient"})
+                                            "errorReason": reason})
 
     def _guarded(self, handler):
         """`handler` with its errors kept out of the run log's tracebacks. A closed page or
@@ -1429,7 +1429,11 @@ class _BrowserPages:
         else:
             asked = self._navigating and not self._started
         if not asked:
-            return self._fail(ev)
+            # Aborted, not BlockedByClient: a blocked navigation commits Chromium's error
+            # page over the document just read, and its body is then gone ("navigated away
+            # from", 1 in 200 locally, more often on the Linux runner). An aborted one
+            # commits nothing and the read keeps its page.
+            return self._fail(ev, reason="Aborted")
         self._started = True
         if not _hop_allowed(self._from, url):
             return self._fail(ev, DowngradeRefused(

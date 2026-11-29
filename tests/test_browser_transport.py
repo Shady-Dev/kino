@@ -212,6 +212,8 @@ class RequestDecisionTest(unittest.TestCase):
             p.cdp.sent.clear()
             p._paused(ev)
             self.assertEqual([m for m, _ in p.cdp.sent], [want], ev["request"]["url"])
+        # Aborted commits nothing; BlockedByClient commits an error page over the read.
+        self.assertEqual(p.cdp.sent[0][1]["errorReason"], "Aborted")
         self.assertIsNone(p._refused, "refused quietly; the read keeps its page")
 
     def test_a_redirect_off_https_is_failed_before_it_is_sent(self):

@@ -43,6 +43,9 @@ class Handler(http.server.BaseHTTPRequestHandler):
         p = self.path
         if p in ("/list", "/film/1", "/target"):
             return self._send(200, PAGE % p.encode(), {"Cache-Control": "no-store"})
+        if p == "/refreshh":
+            return self._send(200, b"<html><head><title>r</title></head><body>kept</body></html>",
+                              {"Refresh": "0;url=/afterh"})
         if p in ("/refresh0", "/refresh1"):
             delay = p[-1].encode()
             return self._send(200, b'<html><head><title>r</title><meta http-equiv="refresh" '
@@ -160,8 +163,9 @@ else:
                      "Windows": '"Windows"'}[platform.system()]
             self.assertIn(platform_hint, (None, truth))
 
-        def test_a_meta_refresh_never_leaves(self):
-            for path, after in (("/refresh0", "/after0"), ("/refresh1", "/after1")):
+        def test_a_refresh_never_leaves_and_the_read_keeps_its_page(self):
+            for path, after in (("/refresh0", "/after0"), ("/refresh1", "/after1"),
+                                ("/refreshh", "/afterh")):
                 with self.subTest(path=path):
                     Handler.log.clear()
                     body = self.get(self.base + path)
@@ -169,6 +173,11 @@ else:
                     # Long enough for either refresh to fire while events are processed.
                     self.get.page.wait_for_timeout(1500)
                     self.assertEqual(self.paths(), [path], f"{after} reached the server")
+                    # The refused navigation commits nothing. Refused as BlockedByClient it
+                    # committed Chromium's error page over the document every time, and the
+                    # read's body was gone whenever that came first (CI, 2026-11-29): this
+                    # holds the cause, not the race.
+                    self.assertEqual(self.get.page.url, self.base + path)
             # And nothing left over reaches it when the next read starts.
             Handler.log.clear()
             self.get(self.base + "/list")
