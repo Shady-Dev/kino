@@ -1459,9 +1459,13 @@ def browser_session(accept_language="fi-FI,fi;q=0.9"):
             raise BrowserMissing(f"headless {BROWSER_ENGINE} did not start ({e}); the site "
                                  f"fails and keeps its previous files") from None
         stack.callback(browser.close)
+        # The user agent goes out as a request header, not as Playwright's `user_agent`
+        # override: from that override Playwright derives client hints, and it told a site
+        # `sec-ch-ua-platform: "Windows"` from a Mac (review, 2026-11-29). As a header the
+        # hints stay Chromium's own, the true platform and the HeadlessChrome brand.
         context = browser.new_context(
-            user_agent=UA, java_script_enabled=False, service_workers="block",
-            accept_downloads=False, extra_http_headers={"accept-language": accept_language})
+            java_script_enabled=False, service_workers="block", accept_downloads=False,
+            extra_http_headers={"user-agent": UA, "accept-language": accept_language})
         yield _BrowserPages(context)
 
 

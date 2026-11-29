@@ -7,6 +7,7 @@ decisions go over Chromium's DevTools Fetch domain; the WebKit leg checks that c
 """
 import http.server
 import os
+import platform
 import threading
 import time
 import unittest
@@ -30,11 +31,14 @@ PAGE = (b'<!doctype html><html><head><title>%s</title><link rel="stylesheet" hre
 
 class Handler(http.server.BaseHTTPRequestHandler):
     log = []
+    hints = []                      # (sec-ch-ua, sec-ch-ua-platform) per request
     release = threading.Event()     # set at teardown so a stalled answer ends
     chunks = 0                      # chunks of /chunked written before the reader left
 
     def do_GET(self):
         Handler.log.append((self.path, self.headers.get("user-agent")))
+        Handler.hints.append((self.headers.get("sec-ch-ua"),
+                              self.headers.get("sec-ch-ua-platform")))
         p = self.path
         if p in ("/list", "/film/1", "/target"):
             return self._send(200, PAGE % p.encode(), {"Cache-Control": "no-store"})
@@ -138,6 +142,17 @@ else:
             self.assertEqual(after["miss"] - before["miss"], 2)
             self.assertEqual(after["nostore"] - before["nostore"], 2)
             self.assertIn(self.host, common.hosts_attempted())
+
+        def test_client_hints_are_true_and_name_headless_chrome(self):
+            Handler.hints.clear()
+            self.get(self.base + "/list")
+            [(brands, platform_hint)] = Handler.hints
+            self.assertEqual(Handler.log[0][1], common.UA)
+            self.assertIn('"HeadlessChrome"', brands or "")
+            # Absent is true as well; a value has to name the system actually running.
+            truth = {"Darwin": '"macOS"', "Linux": '"Linux"',
+                     "Windows": '"Windows"'}[platform.system()]
+            self.assertIn(platform_hint, (None, truth))
 
         def test_scripts_do_not_run(self):
             self.get(self.base + "/scripted")

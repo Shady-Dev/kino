@@ -134,13 +134,14 @@ class LaunchTest(unittest.TestCase):
     def test_the_context_names_leffavuoro_and_runs_no_script(self):
         browser, _ = self.session()
         kw = browser.contexts[0].kw
-        self.assertEqual(kw["user_agent"], common.UA)
         self.assertEqual(common.UA, "Leffavuoro/1.0 (+https://leffavuoro.fi)")
+        self.assertEqual(kw["extra_http_headers"]["user-agent"], common.UA)
         self.assertIs(kw["java_script_enabled"], False)
         self.assertEqual(kw["service_workers"], "block")
-        self.assertEqual(set(kw), {"user_agent", "java_script_enabled", "service_workers",
+        # No `user_agent` override: Playwright derives client hints from it, falsely.
+        self.assertEqual(set(kw), {"java_script_enabled", "service_workers",
                                    "accept_downloads", "extra_http_headers"})
-        self.assertEqual(set(kw["extra_http_headers"]), {"accept-language"})
+        self.assertEqual(set(kw["extra_http_headers"]), {"user-agent", "accept-language"})
 
     def test_every_request_is_paused_before_it_is_sent(self):
         _, pages = self.session()
@@ -371,10 +372,18 @@ class NoDisguiseTest(unittest.TestCase):
         self.assertEqual(found, [("scripts/providers/common.py", "browser_session")])
 
     def test_the_only_user_agent_the_browser_is_given_is_leffavuoro(self):
-        tree = ast.parse((SCRIPTS / "providers" / "common.py").read_text(encoding="utf-8"))
-        given = [ast.unparse(k.value) for n in ast.walk(tree) if isinstance(n, ast.Call)
-                 for k in n.keywords if k.arg == "user_agent"]
-        self.assertEqual(given, ["UA"])
+        overrides, headers = [], []
+        for path in sorted(SCRIPTS.rglob("*.py")):
+            tree = ast.parse(path.read_text(encoding="utf-8"))
+            overrides += [path.name for n in ast.walk(tree) if isinstance(n, ast.Call)
+                          for k in n.keywords if k.arg == "user_agent"]
+            if path.name == "common.py":
+                headers = [ast.unparse(v) for n in ast.walk(tree) if isinstance(n, ast.Call)
+                           for k in n.keywords if k.arg == "extra_http_headers"
+                           for key, v in zip(k.value.keys, k.value.values)
+                           if isinstance(key, ast.Constant) and key.value == "user-agent"]
+        self.assertEqual(overrides, [], "Playwright's user_agent override derives false hints")
+        self.assertEqual(headers, ["UA"])
 
 
 if __name__ == "__main__":
