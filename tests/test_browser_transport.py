@@ -112,9 +112,9 @@ def no_playwright():
                 sys.modules[k] = v
 
 
-def event(url, rtype="Document", frame="MAIN", **extra):
-    return {"requestId": "r1", "request": {"url": url}, "resourceType": rtype,
-            "frameId": frame, **extra}
+def event(url, rtype="Document", frame="MAIN", request_headers=None, **extra):
+    return {"requestId": "r1", "request": {"url": url, "headers": request_headers or {}},
+            "resourceType": rtype, "frameId": frame, **extra}
 
 
 class LaunchTest(unittest.TestCase):
@@ -178,6 +178,18 @@ class RequestDecisionTest(unittest.TestCase):
                    event("https://www.youtube-nocookie.com/embed/x", frame="CHILD")):
             with self.subTest(url=ev["request"]["url"]):
                 self.assertEqual(self.decided(p, ev), ["Fetch.failRequest"])
+
+    def test_a_continued_document_carries_the_leffavuoro_agent(self):
+        p = self.pages()
+        p.cdp.sent.clear()
+        p._paused(event("https://a.fi/x", request_headers={"User-Agent": "Mozilla/5.0 x",
+                                                           "Accept": "text/html"}))
+        [(method, params)] = p.cdp.sent
+        self.assertEqual(method, "Fetch.continueRequest")
+        sent = {h["name"].lower(): h["value"] for h in params["headers"]}
+        self.assertEqual(sent["user-agent"], common.UA)
+        self.assertEqual(sent["accept"], "text/html")
+        self.assertEqual([h["name"].lower() for h in params["headers"]].count("user-agent"), 1)
 
     def test_a_redirect_off_https_is_failed_before_it_is_sent(self):
         p = self.pages()
@@ -425,12 +437,11 @@ class NoDisguiseTest(unittest.TestCase):
             overrides += [path.name for n in ast.walk(tree) if isinstance(n, ast.Call)
                           for k in n.keywords if k.arg == "user_agent"]
             if path.name == "common.py":
-                headers = [ast.unparse(v) for n in ast.walk(tree) if isinstance(n, ast.Call)
-                           for k in n.keywords if k.arg == "extra_http_headers"
-                           for key, v in zip(k.value.keys, k.value.values)
-                           if isinstance(key, ast.Constant) and key.value == "user-agent"]
+                headers = {ast.unparse(v) for n in ast.walk(tree) if isinstance(n, ast.Dict)
+                           for key, v in zip(n.keys, n.values)
+                           if isinstance(key, ast.Constant) and key.value == "user-agent"}
         self.assertEqual(overrides, [], "Playwright's user_agent override derives false hints")
-        self.assertEqual(headers, ["UA"])
+        self.assertEqual(headers, {"UA"})
 
 
 if __name__ == "__main__":

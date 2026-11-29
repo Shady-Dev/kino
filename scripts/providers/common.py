@@ -1301,8 +1301,9 @@ class _BrowserPages:
     """One headless Chromium page that reads documents for one site. Built by
     `browser_session`; call it like `fetch`."""
 
-    def __init__(self, context):
+    def __init__(self, context, headers):
         self.context = context
+        self.headers = dict(headers)    # set on every document request that goes out
         self._from = None           # the last document URL this navigation sent
         self._refused = None        # why a hop was failed, raised after the navigation
         self._limit = MAX_BODY
@@ -1382,7 +1383,18 @@ class _BrowserPages:
         except HostBusy as e:
             return self._fail(ev, e)
         self._from = url
-        self.cdp.send("Fetch.continueRequest", {"requestId": ev["requestId"]})
+        self.cdp.send("Fetch.continueRequest", {"requestId": ev["requestId"],
+                                                "headers": self._identified(ev)})
+
+    def _identified(self, ev):
+        """The request's headers with ours set, as Fetch takes them. The context's extra
+        headers do not reach a redirect hop: after a 302 the hop went out with Chromium's
+        own user agent (review, 2026-11-29). Set here on every hop, the user agent is the
+        Leffavuoro one on each, and the client hints stay Chromium's own."""
+        ours = {k.lower() for k in self.headers}
+        out = [{"name": k, "value": v} for k, v in (ev["request"].get("headers") or {}).items()
+               if k.lower() not in ours]
+        return out + [{"name": k, "value": v} for k, v in self.headers.items()]
 
     def _once(self, url, timeout):
         self._from, self._refused, self._got = None, None, 0
@@ -1487,10 +1499,11 @@ def browser_session(accept_language="fi-FI,fi;q=0.9"):
         # override: from that override Playwright derives client hints, and it told a site
         # `sec-ch-ua-platform: "Windows"` from a Mac (review, 2026-11-29). As a header the
         # hints stay Chromium's own, the true platform and the HeadlessChrome brand.
+        headers = {"user-agent": UA, "accept-language": accept_language}
         context = browser.new_context(
             java_script_enabled=False, service_workers="block", accept_downloads=False,
-            extra_http_headers={"user-agent": UA, "accept-language": accept_language})
-        pages = _BrowserPages(context)
+            extra_http_headers=headers)
+        pages = _BrowserPages(context, headers)
         stack.callback(setattr, pages, "_closing", True)    # runs before browser.close
         yield pages
 

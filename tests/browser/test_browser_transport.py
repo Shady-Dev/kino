@@ -188,6 +188,16 @@ else:
             self.assertEqual(self.get(self.base + "/hop"), PAGE % b"/target")
             self.assertEqual(self.paths(), ["/hop", "/target"])
 
+        def test_every_request_a_hop_included_carries_the_leffavuoro_agent(self):
+            Handler.hints.clear()
+            self.get(self.base + "/hop")
+            self.assertEqual(Handler.log, [("/hop", common.UA), ("/target", common.UA)])
+            truth = {"Darwin": '"macOS"', "Linux": '"Linux"',
+                     "Windows": '"Windows"'}[platform.system()]
+            for brands, platform_hint in Handler.hints:
+                self.assertIn('"HeadlessChrome"', brands or "")
+                self.assertIn(platform_hint, (None, truth))
+
         def test_a_redirect_hop_is_refused_before_it_is_sent(self):
             real = common._hop_allowed
             common._hop_allowed = lambda frm, to: frm is None or not to.endswith("/target")
