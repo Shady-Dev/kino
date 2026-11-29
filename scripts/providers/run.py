@@ -512,10 +512,12 @@ def stop_at_challenge(site, label, stopped):
         if key in stopped:
             first, met = stopped[key]
             upstream, front = key
+            # Not worded "refused to": CLAUDE.md reads that phrase as a `reads` entry waiting
+            # to be written, which this is not.
             raise common.UpstreamChallenged(
-                f"{upstream} refused to {label}: {first} met a challenge from {front} "
-                f"earlier in this run ({met}), so no request was sent and the site keeps "
-                f"its previous files")
+                f"{label} not read: {first} met a challenge from {front} on {upstream} "
+                f"earlier in this run ({met}). No request was sent and the site keeps its "
+                f"previous files")
 
 
 def host_groups(sites):

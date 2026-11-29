@@ -883,7 +883,10 @@ class ChallengeStopTest(PoolTestCase):
         self.assertEqual(self.asked(), ["alone", "front_a", "offfront"])
         e = errors["front_b"]
         self.assertIsInstance(e, common.UpstreamChallenged)
-        self.assertIn("front_a met a challenge from the edge front", str(e))
+        self.assertIn("front_b not read: front_a met a challenge from the edge front on "
+                      "edge.test", str(e))
+        # CLAUDE.md reads "refused to" as a `reads` entry waiting to be written.
+        self.assertNotIn("refused to", str(e))
         self.assertIn("cf-mitigated: challenge", str(e))
         self.assertIsNone(errors["offfront"], "same upstream, another front: read")
         self.assertIsNone(errors["alone"])
@@ -893,7 +896,7 @@ class ChallengeStopTest(PoolTestCase):
         before = (self.out / "venues-front_b.json").read_bytes()
         code, text = self.main(self.mod())
         self.assertEqual(code, 1)
-        self.assertIn("[front_b] FAILED: ", text)
+        self.assertIn("[front_b] FAILED: front_b not read: ", text)
         self.assertIn("2 failures", text)
         self.assertNotIn("no screenings", text)
         self.assertEqual((self.out / "venues-front_b.json").read_bytes(), before)
