@@ -38,6 +38,10 @@ class Handler(http.server.BaseHTTPRequestHandler):
         p = self.path
         if p in ("/list", "/film/1", "/target"):
             return self._send(200, PAGE % p.encode(), {"Cache-Control": "no-store"})
+        if p == "/scripted":
+            # What a page with scripts on would do at once: navigate to /ran.
+            return self._send(200, b'<html><title>s</title><script>location.replace("/ran")'
+                                   b'</script></html>')
         if p == "/cf":
             return self._send(403, b"<title>Just a moment...</title>",
                               {"cf-mitigated": "challenge", "Server": "cloudflare"})
@@ -134,6 +138,11 @@ else:
             self.assertEqual(after["miss"] - before["miss"], 2)
             self.assertEqual(after["nostore"] - before["nostore"], 2)
             self.assertIn(self.host, common.hosts_attempted())
+
+        def test_scripts_do_not_run(self):
+            self.get(self.base + "/scripted")
+            self.get.page.wait_for_timeout(500)
+            self.assertEqual(self.paths(), ["/scripted"], "an inline script ran")
 
         def test_a_challenge_header_fails_at_once(self):
             with self.assertRaises(common.BrowserChallenge) as cm:

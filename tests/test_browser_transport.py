@@ -8,6 +8,7 @@ scripts/ disguises the browser.
 """
 import ast
 import contextlib
+import re
 import sys
 import types
 import unittest
@@ -277,9 +278,29 @@ def code_tokens(path):
             yield n.value
 
 
-# Words that would make the browser pass for something it is not.
+# Words that would make the browser pass for something it is not, or run code in the page.
 DISGUISE = ("stealth", "add_init_script", "AutomationControlled", "ignore_default_args",
-            "--disable-blink-features", "navigator.webdriver", "undetected")
+            "--disable-blink-features", "navigator.webdriver", "undetected", "evaluate",
+            "add_script_tag", "expose_function", "expose_binding", "set_extra_http_headers",
+            "bypass_csp")
+
+# The DevTools methods the transport may call and the events it may listen to. Anything
+# else -- Emulation.setAutomationOverride, Page.addScriptToEvaluateOnNewDocument,
+# Network.setUserAgentOverride, Runtime.evaluate -- fails the guard below, wherever it is
+# written under scripts/.
+CDP_SEND = {"Page.getFrameTree", "Network.enable", "Fetch.enable", "Fetch.continueRequest",
+            "Fetch.failRequest"}
+CDP_EVENTS = {"Fetch.requestPaused", "Network.dataReceived"}
+CDP_DOMAINS = ("Accessibility", "Animation", "Audits", "Autofill", "BackgroundService",
+               "Browser", "CacheStorage", "Cast", "CSS", "Database", "Debugger",
+               "DeviceAccess", "DeviceOrientation", "DOM", "DOMDebugger", "DOMSnapshot",
+               "DOMStorage", "Emulation", "EventBreakpoints", "Extensions", "FedCm", "Fetch",
+               "HeadlessExperimental", "HeapProfiler", "IndexedDB", "Input", "Inspector",
+               "IO", "LayerTree", "Log", "Media", "Memory", "Network", "Overlay", "Page",
+               "Performance", "PerformanceTimeline", "Preload", "Profiler", "PWA", "Runtime",
+               "Schema", "Security", "ServiceWorker", "Storage", "SystemInfo", "Target",
+               "Tethering", "Tracing", "WebAudio", "WebAuthn")
+CDP_NAME = re.compile(r"^(?:%s)\.[a-z][A-Za-z]*$" % "|".join(CDP_DOMAINS))
 
 
 class NoDisguiseTest(unittest.TestCase):
@@ -301,6 +322,37 @@ class NoDisguiseTest(unittest.TestCase):
                            encoding="utf-8")
             hits = {w for t in code_tokens(src) for w in DISGUISE if w.lower() in t.lower()}
         self.assertEqual(hits, {"stealth", "add_init_script", "--disable-blink-features"})
+
+    def test_only_the_allowed_devtools_methods_are_named(self):
+        found = []
+        for path in sorted(SCRIPTS.rglob("*.py")):
+            for token in code_tokens(path):
+                if CDP_NAME.match(token) and (token not in CDP_SEND | CDP_EVENTS
+                                              or path.name != "common.py"):
+                    found.append((path.name, token))
+        self.assertEqual(found, [])
+
+    def test_every_devtools_call_names_its_method_literally(self):
+        tree = ast.parse((SCRIPTS / "providers" / "common.py").read_text(encoding="utf-8"))
+        calls = [n for n in ast.walk(tree) if isinstance(n, ast.Call)
+                 and isinstance(n.func, ast.Attribute) and n.func.attr in ("send", "on")
+                 and ast.unparse(n.func.value) == "self.cdp"]
+        self.assertTrue(calls)
+        for call in calls:
+            with self.subTest(line=call.lineno):
+                arg = call.args[0]
+                self.assertIsInstance(arg, ast.Constant)
+                allowed = CDP_SEND if call.func.attr == "send" else CDP_EVENTS
+                self.assertIn(arg.value, allowed)
+
+    def test_the_guard_sees_a_devtools_method_it_does_not_allow(self):
+        for name in ("Emulation.setAutomationOverride", "Network.setUserAgentOverride",
+                     "Page.addScriptToEvaluateOnNewDocument",
+                     "Emulation.setScriptExecutionDisabled"):
+            with self.subTest(name=name):
+                self.assertTrue(CDP_NAME.match(name))
+                self.assertNotIn(name, CDP_SEND | CDP_EVENTS)
+        self.assertFalse(CDP_NAME.match("common.fetch"))
 
     def test_playwright_is_imported_only_inside_the_session(self):
         found = []
