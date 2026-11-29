@@ -337,6 +337,23 @@ else:
             with self.assertRaises(common.BodyTooLarge):
                 self.get(self.base + "/big", max_bytes=1000, backoff=0)
 
+    class SessionSequenceTest(unittest.TestCase):
+        """Sites read one after another in one process, as run.py reads a front's group."""
+
+        def test_two_good_sites_then_a_challenge_then_a_good_one(self):
+            srv = _harness.start(http.server.ThreadingHTTPServer(("127.0.0.1", 0), Handler))
+            self.addCleanup(_harness.stop, srv)
+            base = f"http://127.0.0.1:{srv.server_port}"
+            got = []
+            for path in ("/list", "/film/1", "/cf_hints", "/target"):
+                with common.browser_session() as get:
+                    try:
+                        get(base + path, backoff=0)
+                        got.append("ok")
+                    except Exception as e:
+                        got.append(type(e).__name__)
+            self.assertEqual(got, ["ok", "ok", "BrowserChallenge", "ok"])
+
     class SessionCloseTest(unittest.TestCase):
 
         def test_the_session_closes_its_browser_when_the_site_fails(self):
