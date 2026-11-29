@@ -41,6 +41,7 @@ import re
 import subprocess
 import sys
 import urllib.error
+import urllib.parse
 import urllib.request
 from zoneinfo import ZoneInfo
 
@@ -175,6 +176,16 @@ def _refused(status, headers, marker_absent=False):
                        f"sg-captcha={_value(headers, 'sg-captcha')}"])
 
 
+def _redirected(status, headers, url):
+    """A 3xx is its own outcome: the path moved, which says nothing about whether the
+    runner is let in. Where it points is logged as the same host or another, not as a URL."""
+    loc = (headers.get("Location") if headers is not None else None) or ""
+    to = urllib.parse.urlsplit(urllib.parse.urljoin(url, loc)).netloc.lower()
+    where = ("none" if not loc else
+             "same-host" if to == urllib.parse.urlsplit(url).netloc.lower() else "other-host")
+    return f"redirected status={status} to={where} server={_value(headers, 'Server')}"
+
+
 def _kind(e):
     """-> the exception's type, with the wrapped one for a URLError."""
     reason = getattr(e, "reason", None)
@@ -202,6 +213,8 @@ class Probe:
                                 timeout=r.timeout, cache=False,
                                 opener=common.make_opener(seen, _NoRedirect))
         except urllib.error.HTTPError as e:
+            if 300 <= e.code < 400:
+                return _redirected(e.code, e.headers, r.url)
             return _refused(e.code, e.headers)
         if seen.status != 200:
             return _refused(seen.status, seen.headers)
@@ -290,7 +303,7 @@ def trial_for(half, fold=None):
 
 # ---------------------------------------------------------------- the tally
 
-LINE_RE = re.compile(r"^(\S+) (\S+) (ok|refused|error|skipped)\b ?(.*?)\s*$")
+LINE_RE = re.compile(r"^(\S+) (\S+) (ok|redirected|refused|error|skipped)\b ?(.*?)\s*$")
 
 
 def readings(texts):
@@ -308,15 +321,17 @@ def readings(texts):
 
 
 def tally(rows):
-    """-> {pid: {"reads", "ok", "refused", "error", "skipped", "notes": [line]}}."""
+    """-> {pid: {"reads", "ok", "redirected", "refused", "error", "skipped", "notes"}}.
+
+    A redirect is a read that is neither ok nor refused: the site's path moved."""
     out = {}
     for stamp, pid, kind, rest in rows:
-        t = out.setdefault(pid, {"reads": 0, "ok": 0, "refused": 0, "error": 0,
-                                 "skipped": 0, "notes": []})
+        t = out.setdefault(pid, {"reads": 0, "ok": 0, "redirected": 0, "refused": 0,
+                                 "error": 0, "skipped": 0, "notes": []})
         t[kind] += 1
         if kind != "skipped":
             t["reads"] += 1
-        if kind in ("refused", "error"):
+        if kind in ("redirected", "refused", "error"):
             t["notes"].append(f"{stamp[:16]} {kind} {rest}".rstrip())
     return out
 
@@ -346,10 +361,11 @@ def report(texts, shallow=False):
     head = (f"reach trial since {STARTED}: {len(texts)} committed version(s), {runs} run(s) "
             f"with a reading; the end condition asks for {RUNS_WANTED}"
             + (" (shallow clone: older versions are missing)" if shallow else ""))
-    lines = [head, f"{'site':16}{'reads':>6}{'ok':>5}{'refused':>9}{'error':>7}{'skipped':>9}"]
+    lines = [head, f"{'site':16}{'reads':>6}{'ok':>5}{'redirected':>11}{'refused':>9}"
+                   f"{'error':>7}{'skipped':>9}"]
     for pid, t in sorted(tally(rows).items()):
-        lines.append(f"{pid:16}{t['reads']:>6}{t['ok']:>5}{t['refused']:>9}{t['error']:>7}"
-                     f"{t['skipped']:>9}")
+        lines.append(f"{pid:16}{t['reads']:>6}{t['ok']:>5}{t['redirected']:>11}"
+                     f"{t['refused']:>9}{t['error']:>7}{t['skipped']:>9}")
         lines += [f"    {n}" for n in t["notes"]]
     return lines
 

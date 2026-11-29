@@ -177,7 +177,9 @@ class ProbeOutcomeTest(unittest.TestCase):
                          "refused status=202 server=test cf-mitigated=- sg-captcha=challenge")
 
     def test_a_redirect_is_recorded_and_not_followed(self):
-        self.assertTrue(self.outcome("/moved").startswith("refused status=302 "))
+        # Its own outcome: a moved path is neither a refusal nor a read of the page.
+        self.assertEqual(self.outcome("/moved"),
+                         "redirected status=302 to=same-host server=test")
         self.assertEqual(len(self.hits("/moved")), 1)
         self.assertEqual(self.hits("/ok"), [])
 
@@ -273,6 +275,7 @@ V2 = """# reach trial
 2026-11-29T06:31:05+00:00 engel error URLError(TimeoutError)
 2026-11-29T06:31:06+00:00 regina ok
 2026-11-29T06:31:07+00:00 heureka skipped not-reached
+2026-11-29T06:31:08+00:00 kinohuovi redirected status=301 to=same-host server=nginx
 """
 
 
@@ -288,6 +291,9 @@ class TallyTest(unittest.TestCase):
                          ["2026-11-29T02:31 refused status=202 server=nginx cf-mitigated=- "
                           "sg-captcha=challenge"])
         self.assertEqual((t["heureka"]["reads"], t["heureka"]["skipped"]), (0, 1))
+        self.assertEqual({k: t["kinohuovi"][k] for k in ("reads", "ok", "redirected",
+                                                         "refused")},
+                         {"reads": 1, "ok": 0, "redirected": 1, "refused": 0})
 
     def test_reads_the_committed_history(self):
         with tempfile.TemporaryDirectory() as d:
@@ -312,8 +318,9 @@ class TallyTest(unittest.TestCase):
                 self.assertEqual(reach_trial.main(["--tally", "--file", str(log)]), 0)
             text = out.getvalue()
             self.assertIn("2 committed version(s), 2 run(s) with a reading", text)
-            self.assertRegex(text, r"(?m)^engel\s+2\s+1\s+0\s+1\s+0$")
-            self.assertRegex(text, r"(?m)^regina\s+2\s+1\s+1\s+0\s+0$")
+            self.assertRegex(text, r"(?m)^engel\s+2\s+1\s+0\s+0\s+1\s+0$")
+            self.assertRegex(text, r"(?m)^regina\s+2\s+1\s+0\s+1\s+0\s+0$")
+            self.assertRegex(text, r"(?m)^kinohuovi\s+1\s+0\s+1\s+0\s+0\s+0$")
             self.assertIn("    2026-11-29T02:31 refused status=202", text)
 
 
