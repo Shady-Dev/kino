@@ -212,6 +212,19 @@ class RequestDecisionTest(unittest.TestCase):
             p.cdp.sent.clear()
             p._paused(ev)
             self.assertEqual([m for m, _ in p.cdp.sent], [want], ev["request"]["url"])
+        # Chromium's Critical-CH restart: the same URL once more before any body arrived.
+        p._started, p._restarted, p._got, p._from = True, False, 0, "https://a.fi/x"
+        for want in ("Fetch.continueRequest", "Fetch.failRequest"):
+            p.cdp.sent.clear()
+            p._paused(event("https://a.fi/x"))
+            self.assertEqual([m for m, _ in p.cdp.sent], [want], "one restart, never two")
+        p._restarted, p._got = False, 100
+        p.cdp.sent.clear()
+        p._paused(event("https://a.fi/x"))
+        self.assertEqual([m for m, _ in p.cdp.sent], ["Fetch.failRequest"],
+                         "after body bytes it is a refresh, not a restart")
+        p.cdp.sent.clear()
+        p._paused(event("https://a.fi/after"))
         # Aborted commits nothing; BlockedByClient commits an error page over the read.
         self.assertEqual(p.cdp.sent[0][1]["errorReason"], "Aborted")
         self.assertIsNone(p._refused, "refused quietly; the read keeps its page")

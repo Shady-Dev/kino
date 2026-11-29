@@ -33,6 +33,7 @@ PAGE = (b'<!doctype html><html><head><title>%s</title><link rel="stylesheet" hre
 class Handler(http.server.BaseHTTPRequestHandler):
     log = []
     hints = []                      # (sec-ch-ua, sec-ch-ua-platform) per request
+    arch = []                       # sec-ch-ua-arch per request: sent only once asked for
     release = threading.Event()     # set at teardown so a stalled answer ends
     chunks = 0                      # chunks of /chunked written before the reader left
 
@@ -40,12 +41,16 @@ class Handler(http.server.BaseHTTPRequestHandler):
         Handler.log.append((self.path, self.headers.get("user-agent")))
         Handler.hints.append((self.headers.get("sec-ch-ua"),
                               self.headers.get("sec-ch-ua-platform")))
+        Handler.arch.append(self.headers.get("sec-ch-ua-arch"))
         p = self.path
         if p in ("/list", "/film/1", "/target"):
             return self._send(200, PAGE % p.encode(), {"Cache-Control": "no-store"})
         if p == "/refreshh":
             return self._send(200, b"<html><head><title>r</title></head><body>kept</body></html>",
                               {"Refresh": "0;url=/afterh"})
+        if p == "/selfrefresh":
+            return self._send(200, b'<html><head><title>r</title><meta http-equiv="refresh" '
+                                   b'content="0"></head><body>kept</body></html>')
         if p in ("/refresh0", "/refresh1"):
             delay = p[-1].encode()
             return self._send(200, b'<html><head><title>r</title><meta http-equiv="refresh" '
@@ -213,6 +218,22 @@ else:
                 self.assertIn(part, str(cm.exception))
             self.assertIn("cf-mitigated", common.take_challenge("hinted") or "",
                           "recorded, so the front stop engages")
+
+        def test_a_page_asking_for_client_hints_is_read_after_one_restart(self):
+            Handler.arch.clear()
+            self.assertEqual(self.get(self.base + "/ok_hints"), PAGE % b"/ok_hints")
+            # What any Chromium does on Critical-CH: the same request once more, with the
+            # hints the page asked for. Never a third time.
+            self.assertEqual(self.paths(), ["/ok_hints", "/ok_hints"])
+            self.assertIsNone(Handler.arch[0])
+            self.assertIsNotNone(Handler.arch[1])
+            for _, ua in Handler.log:
+                self.assertEqual(ua, common.UA)
+
+        def test_a_refresh_to_the_same_page_is_not_a_restart(self):
+            self.assertIn(b"<body>kept</body>", self.get(self.base + "/selfrefresh"))
+            self.get.page.wait_for_timeout(1500)
+            self.assertEqual(self.paths(), ["/selfrefresh"])
 
         def test_a_challenge_title_fails_at_once(self):
             with self.assertRaises(common.BrowserChallenge) as cm:

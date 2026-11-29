@@ -1359,6 +1359,7 @@ class _BrowserPages:
         # hops; a meta refresh, zero-delay or later, is refused (re-review, 2026-11-29).
         self._navigating = False
         self._started = False
+        self._restarted = False
         self._used = False          # a read has used the current page
         self.page = None
         self._open()
@@ -1444,8 +1445,15 @@ class _BrowserPages:
             return self.cdp.send("Fetch.continueRequest", {"requestId": ev["requestId"]})
         if ev.get("redirectedRequestId"):
             asked = self._navigating and self._from is not None
+        elif self._navigating and not self._started:
+            asked = True
         else:
-            asked = self._navigating and not self._started
+            # Chromium's one restart for Critical-CH: the same URL again, on the response
+            # headers, before any body arrived. A refresh needs a parsed body, so it never
+            # passes as one.
+            asked = (self._navigating and url == self._from and not self._restarted
+                     and self._got == 0)
+            self._restarted = self._restarted or asked
         if not asked:
             # Aborted, not BlockedByClient: a blocked navigation commits Chromium's error
             # page over the document just read, and its body is then gone ("navigated away
@@ -1481,7 +1489,7 @@ class _BrowserPages:
             self._open()
         self._used = True
         self._from, self._refused, self._got = None, None, 0
-        self._navigating, self._started = True, False
+        self._navigating, self._started, self._restarted = True, False, False
         # DOMContentLoaded needs the whole document parsed, so the timeout bounds the body
         # as well as the headers: a server that sends half a page and stalls ends here.
         # `fetch` bounds every read the same way.
