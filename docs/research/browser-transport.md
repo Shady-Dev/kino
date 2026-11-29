@@ -73,6 +73,14 @@ local eTiketti sites are read by a headless browser (2026-11-29)". The open item
    the gate off the server saw the repeat, carrying `sec-ch-ua-arch`. Since then a
    challenge is judged on the response headers, the one repeat is let through before any
    body, and a failed navigation names what the server answered.
+11. **Both browser runs were challenged at about the same count.** 51 documents in 65 s at
+   12:40Z and 64 in about 95 s at 14:53Z, each right after two sites, with
+   `etiketti.fetch_site`'s 1.2 s pause between requests. The clean urllib run `1252c0a658`
+   sent 253 at that pace, before the front tightened at about 12:00Z.
+12. **How Cloudflare counts.** Its rate limiting rules count requests per client over a
+   period of 10 s to 1 h and then apply their action for a mitigation timeout at least as
+   long as the period: developers.cloudflare.com/waf/rate-limiting-rules/parameters/,
+   read by the coordinating session on 2026-11-29.
 
 ## Inferences
 
@@ -80,6 +88,8 @@ local eTiketti sites are read by a headless browser (2026-11-29)". The open item
   carrying the same string was served (findings 2 to 4).
 - eTiketti's challenge responses carry `Critical-CH`. Inferred from finding 10, which gives
   the wrapper's exact line only with that header; their headers were not read.
+- A rate rule near 50 to 60 requests a minute on the shared front, counted across its hosts,
+  from findings 11 and 12. Not established: the period and the limit were not read anywhere.
 - The 429 challenge of finding 6 is a second rule, applied to the browser too, after a few
   dozen requests across the shared edge. eTiketti's local hosts already answered urllib with
   429s on film pages from 2026-11-25 when read eight at a time. Not verified: what it counts,
@@ -89,11 +99,10 @@ local eTiketti sites are read by a headless browser (2026-11-29)". The open item
 
 - Whether a later local run at the normal cadence is served throughout.
 - Whether a GitHub runner could use the route: no, as of finding 8.
-- Whether the shared upstream needs slower pacing. Left open, with no change made: the clean
-  urllib run `1252c0a658` sent 253 requests at today's pacing with no 429, so there is no
-  measured basis for a slower figure, and the 429 of finding 6 came from an address that had
-  already sent many refused requests that day. Answer it from the next local runs'
-  committed logs.
+- The rule's real period and limit. Requests to the front now go out 5 s apart, 12 a
+  minute (`run.FRONT_GAP`). If the next run reads all 13 with no challenge, a rule near 50
+  to 60 a minute fits. A challenge later in the sequence, at a count the log names, means a
+  longer period or a lower limit, and that count bounds it.
 
 ## Implementation status
 
@@ -101,6 +110,9 @@ local eTiketti sites are read by a headless browser (2026-11-29)". The open item
 `"transport": "browser"` in `etiketti.SITES`, and Haapamäki stays on urllib. Since the same
 day a challenge stops the later sites behind the same front (`run.CHALLENGE_FRONTS`) on a
 shared upstream before they send anything (`run.stop_at_challenge`); Haapamäki, on that
-upstream behind nginx, is read regardless. Next step: read
+upstream behind nginx, is read regardless. Requests to that front go out at least 5 s apart,
+measured from when each one leaves and across its sites, so about 250 requests take about 21
+minutes against about 7 before; nothing in `run.py` bounds the local half's time, and the
+wrapper's step has no timeout. Next step: read
 the next local run's `logs/run-etiketti-local.log` once the local wrapper's interpreter has
 Playwright and its Chromium.

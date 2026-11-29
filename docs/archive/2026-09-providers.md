@@ -4700,3 +4700,11 @@ same day after review: the stop applies only behind the front that challenged
 (`run.CHALLENGE_FRONTS`), because Haapamäki shares the upstream behind nginx and read
 normally while the other hosts were challenged. Pacing was left unchanged: no measurement supports a slower figure. Evidence:
 [docs/research/browser-transport.md](../research/browser-transport.md).
+
+### Requests to eTiketti's Cloudflare front go out 5 s apart (2026-11-29)
+Both browser runs that day were challenged after two sites, at 51 and 64 documents. The
+maintainer asked "can't we just make it slower?", and the coordinating session set 5 s
+between requests to a front in `run.CHALLENGE_FRONTS`, measured from when each request
+leaves and counted across the front's sites (`run.FRONT_GAP`, `common._pace`). Sites off the
+front keep their pacing. A run's eTiketti local step takes about 21 minutes instead of 7.
+Evidence: [docs/research/browser-transport.md](../research/browser-transport.md).

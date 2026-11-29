@@ -220,6 +220,7 @@ def reset_accounting():
         _host_refused.clear()
         _diag_seen.clear()
         _unread_counts.clear()
+        _front_last.clear()
         _challenged.clear()
     with _host_cv:
         _host_owner.clear()
@@ -426,6 +427,33 @@ def reading(label):
     refused = release()
     if refused:
         raise HostBusy(refused)
+
+
+# Hosts read through a paced front -> (front, seconds between requests to it). Filled by
+# run.py from its CHALLENGE_FRONTS; empty everywhere else, where nothing is paced here.
+FRONT_PACE = {}
+_front_last = {}            # front -> monotonic time the last request to it went out
+
+
+def _pace(url):
+    """Wait until the front `url`'s host sits behind last saw a request at least its gap ago.
+
+    Measured from when the previous request went out, so a slow answer or an adapter's own
+    sleep counts toward the gap rather than adding to it, and across every site behind the
+    front, so one site's last request and the next site's first are paced too."""
+    entry = FRONT_PACE.get(urllib.parse.urlsplit(url).netloc)
+    if entry is None:
+        return
+    front, gap = entry
+    # The slot is reserved under the lock, so two threads behind one front cannot both read
+    # the same last time and go out together.
+    with _lock:
+        now = time.monotonic()
+        last = _front_last.get(front)
+        start = now if last is None else max(now, last + gap)
+        _front_last[front] = start
+    if start > now:
+        _pause(start - now, url)
 
 
 def _claim(url):
@@ -1117,6 +1145,7 @@ def fetch(url, headers=None, data=None, tries=3, backoff=5, timeout=30, opener=N
 
     last = None
     for n in range(tries):
+        _pace(url)
         left = _deadline_left()
         if left is not None and left <= 0:
             _deadline_passed(url, "next request")
@@ -1548,6 +1577,7 @@ class _BrowserPages:
             raise DowngradeRefused(f"{url}: only http(s) is read")
         last = None
         for n in range(tries):
+            _pace(url)
             left = _deadline_left()
             if left is not None and left <= 0:
                 _deadline_passed(url, "next request")

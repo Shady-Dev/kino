@@ -413,6 +413,15 @@ CHALLENGE_FRONTS = {h: ETIKETTI_CLOUDFLARE for h in (
     "www.jamsankinotar.fi", "biogrand.fi", "kino.joutsa.fi", "kiertue.cine.fi",
     "lippu.elokuvateatteristar.fi")}
 
+# Seconds between requests to a front in CHALLENGE_FRONTS, counted across its sites, from
+# when each request goes out (common._pace). On 2026-11-29 both browser runs were challenged
+# after two sites, at 51 documents in 65 s (12:40Z) and 64 in about 95 s (14:53Z), with
+# fetch_site's own 1.2 s pause. Cloudflare's rate limiting rules count requests per client
+# over 10 s to 1 h (developers.cloudflare.com/waf/rate-limiting-rules/parameters/, read
+# 2026-11-29). A rule near 50 to 60 a minute across the front is an inference, not
+# established; 5 s is 12 a minute. About 250 requests then take about 21 minutes.
+FRONT_GAP = 5.0
+
 
 def host_of(site):
     """The host a site is read from. -> netloc, or "" when the adapter holds it.
@@ -682,6 +691,9 @@ def run_sites(mod, sites, now, workers=None):
     """
     workers = MAX_HOSTS if workers is None else workers
     synmerge.reset()          # this module's sites decide their own synopsis winners
+    # The fronts this half paces, from the map as it stands when the run starts.
+    common.FRONT_PACE.clear()
+    common.FRONT_PACE.update({h: (f, FRONT_GAP) for h, f in CHALLENGE_FRONTS.items()})
     groups = host_groups(sites)
     slots = [None] * len(sites)
     done = [threading.Event() for _ in sites]
