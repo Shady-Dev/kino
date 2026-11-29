@@ -40,7 +40,11 @@ class FakeContext:
     def new_page(self):
         page = types.SimpleNamespace(closed=False)
         page.close = lambda: setattr(page, "closed", True)
+        page.goto = lambda *a, **kw: self.goto(*a, **kw)
         return page
+
+    def goto(self, *a, **kw):
+        raise AssertionError("set the context's goto for a test that navigates")
 
     def new_cdp_session(self, page):
         self.cdps.append(FakeCDP())
@@ -304,6 +308,31 @@ class RetryTest(unittest.TestCase):
                   common.DowngradeRefused("http"), common.HostBusy("held")):
             with self.subTest(e=e):
                 self.assertFalse(common._retryable(e))
+
+
+class RetryLoopTest(unittest.TestCase):
+    """The read's own loop, not just `_retryable`: what it does with each error."""
+
+    def attempts(self, error):
+        with fake_playwright():
+            with common.browser_session() as pages:
+                pass
+        calls = []
+
+        def goto(url, **kw):
+            calls.append(url)
+            raise error
+        pages.context.goto = goto
+        with self.assertRaises(type(error)):
+            pages("https://a.fi/x", tries=3, backoff=0)
+        return len(calls)
+
+    def test_a_network_error_is_tried_three_times(self):
+        self.assertEqual(self.attempts(RuntimeError("net::ERR_CONNECTION_RESET at x")), 3)
+
+    def test_a_browser_fault_is_raised_at_once(self):
+        self.assertEqual(self.attempts(
+            RuntimeError("Protocol error: Request content was evicted from inspector cache")), 1)
 
 
 class ChallengeTest(unittest.TestCase):
