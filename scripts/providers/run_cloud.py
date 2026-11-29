@@ -62,6 +62,7 @@ import time
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import common              # noqa: E402
+import reach_trial         # noqa: E402
 import registry            # noqa: E402
 import run                 # noqa: E402
 import synmerge            # noqa: E402
@@ -202,7 +203,7 @@ def host_groups(items):
 
 
 def read_host(group, rec, done, fatal):
-    """One host's sites, one after the other, on one pool thread.
+    """One host's sites, one after the other, on one pool thread, then its trial probes.
 
     The same two-tier handling `run.run_sites` uses and for the same reasons. An ordinary
     failure is caught per site and travels back as that site's error, so one cinema refusing
@@ -213,7 +214,12 @@ def read_host(group, rec, done, fatal):
 
     A site is released only once it has an outcome. Releasing it while its thread is being
     unwound would hand the coordinator an empty result before `fatal` was there to be seen.
+
+    A `reach_trial.Probe` in the group is read after the group's sites, so it follows them
+    on this host as another site would, and it publishes nothing.
     """
+    probes = [it for it in group if isinstance(it, reach_trial.Probe)]
+    group = [it for it in group if not isinstance(it, reach_trial.Probe)]
     try:
         ready = None
         for it in group:
@@ -243,6 +249,8 @@ def read_host(group, rec, done, fatal):
                 ready = it.finished
                 if it.settled:
                     done[it.index].set()
+        for probe in probes:
+            probe.read(rec)
     except BaseException as e:          # noqa: BLE001 -- forwarded, not handled
         fatal.append(e)
     finally:
@@ -388,7 +396,10 @@ def main(argv) -> int:
 
     mods = collect(names, half)
     items = work_items(mods)
-    groups = host_groups(items)
+    # The reachability trial: one request per candidate, in the same host groups, written
+    # to its own log and never to a module's. See reach_trial.py.
+    trial = reach_trial.trial_for(half, SHARED_UPSTREAMS)
+    groups = host_groups(items + trial.probes)
     done = [threading.Event() for _ in items]
     fatal = []
     held = Held(items)
@@ -439,6 +450,13 @@ def main(argv) -> int:
             # stand, whatever this run managed to publish, an aborted run included.
             run.write_venuelists(run.OUT, venuelists.halves_of([it.site for it in items]),
                                  stream=top)
+            # After the pool has stopped, so every probe that ran has its line. A trial
+            # that cannot write its log says so here and costs the run nothing.
+            try:
+                if trial.write(LOGS):
+                    print(trial.summary(), file=top)
+            except Exception as e:
+                print(f"[cloud] reach trial: log not written: {e!r}", file=top)
             report(top, mods, items, groups, workers, started, held, aborted)
     return 0 if all(m.tally.code() == 0 for m in mods) else 1
 

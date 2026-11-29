@@ -370,3 +370,29 @@ eTiketti or Cloudflare's own defaults set it, or whether it targets GitHub's ran
 wrapper's existing `etiketti --half local` block fetches them into
 `logs/run-etiketti-local.log`. Next: read that log and the ten venues' `generated` stamps
 after the first scheduled local run.
+
+## Nine local-half sites read from a runner, and a trial (2026-11-29)
+
+**Findings.**
+- **One runner read, about 12:35 UTC.** One `common.fetch` per site from one GitHub runner,
+  reported by the session that ran it: `elavienkuvien`, `engel`, `haapamaki`, `heureka`,
+  `huvimylly`, `kinoakseli`, `kinohuovi`, `sheryl` and `regina` answered 200 with content.
+  Finnkino and the thirteen Cloudflare-fronted eTiketti hosts got 403 challenges.
+- **From an ordinary connection at 12:43 UTC**, `reach_trial.py --read`, one request each
+  with redirects not followed: the eight trial candidates read `ok`, a 200 with the
+  adapter's own listing marker. Regina's read is the adapter's POST to
+  `getShowtimesMoviesV2.php`, not a GET.
+- **sheryl.fi/ answers 302** to `/fi/kotisivu/`, `Server: LiteSpeed`, read at 12:43 UTC.
+  The Kinola adapter's listing read is that redirect and the page it points to.
+
+**Inferences, not verified.** The 12:35 read of Sheryl followed the redirect, since
+`common.fetch` follows one by default, so its 200 was two requests. One clean read from one
+runner says nothing about the next address: the earlier refusals of these sites are
+recorded above and in [docs/archive/2026-09-ops.md](../archive/2026-09-ops.md). The trial
+reads only the first request, so a refusal triggered by a site's later film-page reads would
+not show in it.
+
+**Status and next step.** `scripts/providers/reach_trial.py` reads eight candidates once per
+cloud run into `logs/reach-trial.log`, publishing nothing. Sheryl is left out, because no
+single request is its listing read. After 40 cloud runs, `reach_trial.py --tally`: a site
+with no refusal moves to `where="cloud"` as its own task, and any refusal keeps it local.

@@ -117,6 +117,10 @@ below 4.3:1 without opacity changes, proposed in
 [docs/research/dark-theme.md](docs/research/dark-theme.md).
 **Next action:** the maintainer's look and release decision, then the archive record.
 
+### A reachability trial for eight local-half sites
+
+Since 2026-11-29 in `logs/reach-trial.log`. **Next action:** after 40 cloud runs, `reach_trial.py --tally`, and a site with zero refusals moves to `where="cloud"`.
+
 ## Blocked
 
 ### A way to read a generated page's full synopsis
