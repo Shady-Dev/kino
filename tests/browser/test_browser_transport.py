@@ -8,6 +8,7 @@ decisions go over Chromium's DevTools Fetch domain; the WebKit leg checks that c
 import http.server
 import os
 import threading
+import time
 import unittest
 import urllib.error
 
@@ -29,6 +30,7 @@ PAGE = (b'<!doctype html><html><head><title>%s</title><link rel="stylesheet" hre
 
 class Handler(http.server.BaseHTTPRequestHandler):
     log = []
+    release = threading.Event()     # set at teardown so a stalled answer ends
 
     def do_GET(self):
         Handler.log.append((self.path, self.headers.get("user-agent")))
@@ -44,6 +46,16 @@ class Handler(http.server.BaseHTTPRequestHandler):
             return self._send(404, b"<title>Not here</title>")
         if p == "/hop":
             return self._send(302, b"", {"Location": "/target"})
+        if p == "/stall":
+            # Headers and part of the body, then nothing for longer than any test waits.
+            self.send_response(200)
+            self.send_header("Content-Type", "text/html")
+            self.send_header("Content-Length", "100000")
+            self.end_headers()
+            self.wfile.write(b"<html><title>slow</title>" + b"a" * 1000)
+            self.wfile.flush()
+            Handler.release.wait(30)
+            return
         if p == "/big":
             return self._send(200, b"x" * 5000)
         self._send(404, b"")
@@ -80,6 +92,7 @@ else:
 
         @classmethod
         def tearDownClass(cls):
+            Handler.release.set()
             cls.stack.close()
             _harness.stop(cls.srv)
 
@@ -156,6 +169,15 @@ else:
                 common.HOST_CLAIM_WAIT = wait
                 common.reset_accounting()
             self.assertEqual(self.paths(), [])
+
+        def test_a_body_that_stalls_ends_within_the_timeout(self):
+            started = time.monotonic()
+            with self.assertRaises(common.BrowserTimeout) as cm:
+                self.get(self.base + "/stall", tries=1, timeout=2)
+            self.assertLess(time.monotonic() - started, 6)
+            self.assertIn("did not arrive within 2s", str(cm.exception))
+            # The session reads the next page normally.
+            self.assertEqual(self.get(self.base + "/list"), PAGE % b"/list")
 
         def test_a_body_past_the_cap_is_refused(self):
             with self.assertRaises(common.BodyTooLarge):

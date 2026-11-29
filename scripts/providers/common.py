@@ -1247,6 +1247,11 @@ class BrowserChallenge(RuntimeError):
     """The host answered the browser with a challenge. Fails the site; never retried."""
 
 
+class BrowserTimeout(RuntimeError):
+    """A page, body included, did not arrive within the read's timeout. Retried like a
+    socket timeout in `fetch`, and the site fails once the tries are spent."""
+
+
 def _hop_allowed(frm, to):
     """Whether a document request may go from `frm` to `to`: `NoDowngradeRedirect`'s rule.
     `frm` is None for the first request, which has to be http(s)."""
@@ -1333,12 +1338,18 @@ class _BrowserPages:
 
     def _once(self, url, timeout):
         self._from, self._refused = None, None
+        # DOMContentLoaded needs the whole document parsed, so the timeout bounds the body
+        # as well as the headers: a server that sends half a page and stalls ends here.
+        # `fetch` bounds every read the same way.
         try:
-            resp = self.page.goto(url, wait_until="commit", timeout=timeout * 1000)
-        except Exception:
+            resp = self.page.goto(url, wait_until="domcontentloaded", timeout=timeout * 1000)
+        except Exception as e:
             self._open()
             if self._refused is not None:
                 raise self._refused from None
+            if type(e).__name__ == "TimeoutError":
+                raise BrowserTimeout(f"{url}: the page did not arrive within {timeout:.0f}s, "
+                                     f"body included; nothing more is read from it") from None
             raise
         if self._refused is not None:
             raise self._refused
