@@ -193,12 +193,21 @@ class NexxoEmptyTest(unittest.TestCase):
             nexxo.fetch_site(self.SITE, sleep=0)
 
     def test_a_failed_request_is_a_failure_not_an_empty_programme(self):
-        """If a locationid never answered we do not know what the site holds, so this
-        must stay a plain empty result and fail the run the way it always did."""
+        """If no locationid answered we do not know what the site holds. An empty result
+        would be filed as no screenings since 2026-11-02, so the site fails and names
+        every location's error (2026-11-28)."""
         def boom(site, loc, **kw):
             raise RuntimeError("403")
         nexxo = self.patch(boom)
-        self.assertEqual(nexxo.fetch_site(self.SITE, sleep=0), {})
+        with self.assertRaises(RuntimeError) as cm:
+            nexxo.fetch_site(self.SITE, sleep=0)
+        self.assertIn("locationid 1: 403", str(cm.exception))
+        self.assertIn("locationid 2: 403", str(cm.exception))
+
+    def test_every_venue_failing_its_parse_fails_the_site_too(self):
+        nexxo = self.patch(lambda site, loc, **kw: {"shows": {"d": [{"movieId": "9"}]}})
+        with self.assertRaises(RuntimeError):
+            nexxo.fetch_site(self.SITE, sleep=0)
 
     def test_one_answering_and_one_failing_is_not_an_empty_programme(self):
         def half(site, loc, **kw):
@@ -408,6 +417,53 @@ class EtikettiThroughRunTest(unittest.TestCase):
         importlib.import_module = lambda n: mod if n == "fakemod" else realimp(n)
         self.addCleanup(lambda: setattr(importlib, "import_module", realimp))
         self.assertEqual(run.main(["fakemod", "--half", "all"]), 1)
+
+
+class NexxoRefusedOverHttpTest(unittest.TestCase):
+    """The 403 is urllib's to raise, so it comes from a real local server (2026-11-28:
+    kinoset.fi, kinohirvi.fi and kino-olympia.fi refused the runner on every location and
+    the run read `no screenings`, exit 0)."""
+
+    def setUp(self):
+        import http.server
+        import threading
+        import _no_sleep
+        import nexxo
+
+        class Refuse(http.server.BaseHTTPRequestHandler):
+            hits = []
+
+            def do_GET(self):
+                Refuse.hits.append(self.path)
+                self.send_response(403)
+                self.send_header("Content-Length", "0")
+                self.end_headers()
+
+            def log_message(self, *a):
+                pass
+        self.Refuse = Refuse
+        srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), Refuse)
+        threading.Thread(target=srv.serve_forever, daemon=True).start()
+        self.addCleanup(srv.server_close)
+        self.addCleanup(srv.shutdown)
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        saved = common.CACHE_DIR
+        common.CACHE_DIR = pathlib.Path(tmp.name)
+        self.addCleanup(setattr, common, "CACHE_DIR", saved)
+        _no_sleep.patch(self, common)
+        _no_sleep.patch(self, nexxo)
+        self.nexxo = nexxo
+        self.site = {**NexxoEmptyTest.SITE,
+                     "base": f"http://127.0.0.1:{srv.server_address[1]}"}
+
+    def test_a_site_refused_on_every_location_fails_with_the_http_error(self):
+        with self.assertRaises(RuntimeError) as cm:
+            self.nexxo.fetch_site(self.site, sleep=0)
+        self.assertIn("no venue answered", str(cm.exception))
+        self.assertIn("403", str(cm.exception))
+        self.assertEqual(sorted({h.split("locationid=")[1].split("&")[0]
+                                 for h in self.Refuse.hits}), ["1", "2"])
 
 
 if __name__ == "__main__":

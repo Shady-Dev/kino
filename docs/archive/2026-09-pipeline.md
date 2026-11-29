@@ -3186,3 +3186,15 @@ more CPU time on the same work, so the limit rose to 10 CPU seconds. The growth 
 unchanged and the 120 s wall-clock child timeout stays as the backstop. Five runs under that
 load passed. The old Alatalo heading pattern, a 0.01 s limit and a missing `SIGVTALRM`
 handler each turned it red.
+
+### Nexxo fails a site that no location answered (2026-11-28 UTC)
+Three cloud runs on 2026-11-28 had kinoset.fi, kinohirvi.fi and kino-olympia.fi answer the
+runner 403 on every location, and each run ended `no screenings: 4 site(s)`, `0 failures`,
+`exit=0`. `nexxo.fetch_site` printed each failed location and returned an empty result,
+which run.py files as no screenings since 2026-11-02, against the rule that zero output
+never overrides an error the adapter saw. It now raises with every location's error when
+no venue answered, and a venue whose parse fails counts the same way. Kept as it was: a
+site where some venues answered publishes them and the failed ones keep their file, and an
+answer on every location with no show is still `EmptyProgramme`, so Kino Metso's venues
+publish empty. Routing stays cloud, which means a refused run now shows red. Tests: a real
+local server answering 403 on two locations, and the stubbed seam; three mutations red.

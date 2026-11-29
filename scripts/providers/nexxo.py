@@ -428,6 +428,7 @@ def fetch_venue(site, venue, days=21, tries=3):
 def fetch_site(site, sleep=2.5):
     out = {}
     answered = shows = 0
+    failed = []
     # Venues sharing a locationid ride one request: Kino Metso is four venues on
     # locationid 2, and asking four times for one payload is three wasted requests
     # at someone else's expense.
@@ -439,6 +440,7 @@ def fetch_site(site, sleep=2.5):
             payload = fetch_payload(site, loc, days=site.get("days", 21))
         except Exception as e:
             print(f"[{site['provider']}] locationid {loc} FAILED: {e}")
+            failed.append(f"locationid {loc}: {e}")
             time.sleep(sleep)
             continue
         lost = orphaned(payload, venues)
@@ -468,6 +470,7 @@ def fetch_site(site, sleep=2.5):
                 print(f"[{site['provider']}] {v['name']} ({v['city']}): {len(out[v['id']])} showtimes")
             except Exception as e:
                 print(f"[{site['provider']}] {v['name']} FAILED: {e}")
+                failed.append(f"{v['name']}: {e}")
         for (rid, title), n in sorted(unclaimed(payload, venues).items()):
             print(f"[{site['provider']}] unclaimed room {rid} \"{title}\": "
                   f"{n} showtime(s) not published -- add a venue or a rooms entry")
@@ -479,4 +482,10 @@ def fetch_site(site, sleep=2.5):
     if answered == len(site["venues"]) and not shows:
         raise common.EmptyProgramme(
             f"{site['base']} answered for {answered} locationid(s) and listed no shows")
+    # Nothing answered and something failed: an error this adapter saw, which an empty
+    # result would let run.py file as no screenings (2026-11-28: kinoset.fi, kinohirvi.fi and
+    # kino-olympia.fi refused the runner on every location and the run read green). A site
+    # where some venues answered keeps publishing them, and the failed ones keep their file.
+    if not out and failed:
+        raise RuntimeError(f"{site['base']}: no venue answered -- " + "; ".join(failed))
     return out
