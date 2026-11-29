@@ -58,14 +58,28 @@ local eTiketti sites are read by a headless browser (2026-11-29)". The open item
    first was 1,048,576 B in 10 of 10 runs at caps from 1 kB to 1 MB; the page closed on it.
    By then the server had written 5.2 to 7.9 MB into its socket and Chromium's read-ahead.
    `common.fetch` reads at most the cap plus one 64 KiB chunk, by its code; against the
-   same server 0.46 to 0.52 MB was written into the socket, five runs. The batch size is Chromium's: none of the five
-   DevTools methods the route may call reads a body in smaller pieces, so the bound is one
-   batch past the cap in what Chromium holds, and nothing past the cap reaches Python.
+   same server 0.46 to 0.52 MB was written into the socket, five runs. The batch size is
+   Chromium's: none of the five DevTools methods the route may call reads a body in smaller
+   pieces, so the bound is one batch past the cap in what Chromium holds, and nothing past
+   the cap reaches Python.
+10. **A bare ERR_ABORTED, the maintainer's wrapper run at 14:53Z.** Its
+   `logs/run-etiketti-local.log`: Kotkan Leffat and Savon Kinot read in full, 64
+   documents, then 11 sites failed with `Page.goto: net::ERR_ABORTED` and no status or
+   header. Reproduced on a local server the same day: a response carrying `Critical-CH`
+   makes Chromium send the same request again with the client hints it names, and the
+   navigation gate refused that repeat as an unasked navigation, which gave the identical
+   line with one request at the server. A 429 with `cf-mitigated: challenge` and
+   `Critical-CH` did the same; without `Critical-CH` the challenge was recognised. With
+   the gate off the server saw the repeat, carrying `sec-ch-ua-arch`. Since then a
+   challenge is judged on the response headers, the one repeat is let through before any
+   body, and a failed navigation names what the server answered.
 
 ## Inferences
 
 - The 403 of finding 1 keys on urllib's connection, not on the user agent: the browser
   carrying the same string was served (findings 2 to 4).
+- eTiketti's challenge responses carry `Critical-CH`. Inferred from finding 10, which gives
+  the wrapper's exact line only with that header; their headers were not read.
 - The 429 challenge of finding 6 is a second rule, applied to the browser too, after a few
   dozen requests across the shared edge. eTiketti's local hosts already answered urllib with
   429s on film pages from 2026-11-25 when read eight at a time. Not verified: what it counts,
