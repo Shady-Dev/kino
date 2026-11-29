@@ -67,19 +67,6 @@
    },
    "tr": ""
   },
-  "a shelter among the clouds": {
-   "id": 560696,
-   "img": "data/posters/8a853d8555dae196.jpg",
-   "r": 0,
-   "s": {
-    "en": "Besnik is a lonely shepherd and devoted Muslim, haunted by unfulfilled love. He is the son of a Catholic mother and formerly Communist father whom he takes care of in an Albanian village in the mountains. Up here, Christians and Muslims have found a way to co-exist peacefully. Even after the discovery that the old mosque used to be a church and that the building was actually shared by the two religions in the past, the calm of daily life can be preserved - with Besnik's help. After the death of his father, however, drastic changes threaten Besnik's multi-faith family and the shepherd is forced to seek his own path.",
-    "fi": ""
-   },
-   "tr": "",
-   "ts": [
-    "en"
-   ]
-  },
   "aamiainen tiffanylla": {
    "id": 164,
    "r": 0,
@@ -424,6 +411,14 @@
    },
    "tr": ""
   },
+  "aveners doomsday": {
+   "r": 0,
+   "s": {
+    "en": "",
+    "fi": "Marvel Studiosin Avengers: Doomsday -elokuvan ohjaavat Anthony ja Joe Russo. Tuottajina toimivat Kevin Feige, Louis D’Esposito ja Jonathan Schwartz. Elokuvan näyttelijäkaartiin kuuluvat Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie, Florence Pugh, Vanessa Kirby, Ebon Moss-Bachrach, Wyatt Russell, Channing Tatum, Simu Liu, Ian McKellen, Hayley Atwell, Tom Hiddleston, James Marsden, Patrick Stewart, Joseph Quinn, Sebastian Stan, David Harbour, Letitia Wright, Lewis Pullman, Kelsey Grammer, Kathryn Newton, Danny Ramirez, Winston Duke, Alan Cumming, Hannah John-Kamen, Rebecca Romijn, Mabel Cadena ja Tenoch Huerta Mejia. Elokuvassa Avengers: Doomsday kolmen eri universumin rakastetut sankarit ajautuvat kohtalokkaalle törmäyskurssille ja kohtaavat koko olemassaoloaan uhkaavan vaaran, jollaista he eivät ole koskaan ennen kohdanneet. Avengers: Doomsday saa ensi-iltansa vain elokuvateattereissa 16. joulukuuta 2026"
+   },
+   "tr": ""
+  },
   "avengers doomsday": {
    "id": 1003596,
    "img": "data/posters/b1eae52d6a765de3.jpg",
@@ -676,8 +671,6 @@
     "biovuoksi",
     "cinemantsala",
     "elavienkuvien",
-    "elokuviin",
-    "engel",
     "helios",
     "ihmekompleksi",
     "isohannu",
@@ -699,13 +692,13 @@
     "kinotar",
     "kinotervakoski",
     "kinotoijala",
+    "kinovirta",
     "kkino",
     "kotkanleffat",
     "kurikankino",
     "kuvatahti",
     "leffabuumi",
     "levisummit",
-    "lieksankino",
     "savonkinot",
     "star",
     "studio123jarvenpaa",
@@ -754,8 +747,6 @@
     "biovuoksi",
     "cinemantsala",
     "elavienkuvien",
-    "elokuviin",
-    "engel",
     "helios",
     "ihmekompleksi",
     "isohannu",
@@ -777,13 +768,13 @@
     "kinotar",
     "kinotervakoski",
     "kinotoijala",
+    "kinovirta",
     "kkino",
     "kotkanleffat",
     "kurikankino",
     "kuvatahti",
     "leffabuumi",
     "levisummit",
-    "lieksankino",
     "savonkinot",
     "star",
     "studio123jarvenpaa",
@@ -3352,6 +3343,19 @@
    },
    "tr": ""
   },
+  "jävla karlar miehenpuolet": {
+   "id": 1481789,
+   "img": "data/posters/3387dca3b41ca836.jpg",
+   "r": 0,
+   "s": {
+    "en": "In 1980s Sweden, we follow a boy’s love for a mother who tries her best, all the bloody men who come and go, and about not becoming one yourself.",
+    "fi": "Jälleen yhden rajun riidan jälkeen seitsemänvuotiaan Andrevin äiti paljastaa hänelle salaisuuden: hänen isänsä ei todellisuudessa olekaan hänen isänsä. Sen sijaan että Andrev järkyttyisi, hän innostuu paljastuksen avaamista mahdollisuuksista. Lapsen sitkeydellä hän luovii läpi elämän ja äitinsä enemmän tai vähemmän tuhoisien miessuhteiden."
+   },
+   "tr": "https://www.youtube.com/watch?v=tJLobkre14Y",
+   "ts": [
+    "en"
+   ]
+  },
   "jääkärin morsian 1931": {
    "id": 680487,
    "img": "data/posters/c8da899025a50b34.jpg",
@@ -3523,7 +3527,8 @@
     "kinosampo",
     "kinoset",
     "kinotoijala",
-    "korjaamo"
+    "korjaamo",
+    "lieksankino"
    ],
    "r": 7.3,
    "s": {
@@ -4988,7 +4993,6 @@
     "kinokonepaja",
     "kinomarilyn",
     "kinomyyri",
-    "kulttuurimylly",
     "kuvakukko",
     "niagara",
     "orion",
@@ -5894,6 +5898,7 @@
    "img": "data/posters/b01a276bcbd05b0d.jpg",
    "kr": "K-12",
    "krs": [
+    "bioforum",
     "biorex",
     "kinoaurora",
     "kinokilta",
@@ -6164,6 +6169,19 @@
     "fi": "Kun Nelli tapaa jälleen äitinsä, hän saa tietää, että ikivanha vampyyri aikoo avata portin varjomaailmaan, jossa uinuva pahuus odottaa vapautumistaan. Yhdessä Vallen ja Londonin kanssa heidän on pysäytettävä vampyyri ennen kuin on liian myöhäistä. Elokuva on saanut Euroopan unionin Luova Eurooppa -ohjelman tuen."
    },
    "tr": ""
+  },
+  "nelly rapp porten till underjorden nelli rapp portti varjomaailmaan": {
+   "id": 1749531,
+   "img": "data/posters/de9fb7507a1aa79e.jpg",
+   "r": 0,
+   "s": {
+    "en": "When Nelly reunites with her mother, she learns that an ancient vampire intends to open the gateway to the underworld—where a slumbering evil waits to be unleashed. Together with Valle and London, they must stop the vampire before disaster strikes.",
+    "fi": "Kun Nelli tapaa jälleen äitinsä, hän saa tietää, että ikivanha vampyyri aikoo avata portin varjomaailmaan, jossa uinuva pahuus odottaa vapautumistaan. Yhdessä Vallen ja Londonin kanssa heidän on pysäytettävä vampyyri ennen kuin on liian myöhäistä."
+   },
+   "tr": "",
+   "ts": [
+    "en"
+   ]
   },
   "neulekino järki ja tunteet": {
    "r": 0,
@@ -7240,7 +7258,6 @@
     "kinopirtti",
     "korjaamo",
     "kuvakukko",
-    "savonkinot",
     "star",
     "studio123jarvenpaa"
    ],
@@ -7265,7 +7282,6 @@
     "kinopirtti",
     "korjaamo",
     "kuvakukko",
-    "savonkinot",
     "star",
     "studio123jarvenpaa"
    ],
@@ -7731,6 +7747,7 @@
     "kotkanleffat",
     "kuvakukko",
     "leffabuumi",
+    "pajakkakino",
     "savonkinot",
     "star",
     "studio123jarvenpaa"
@@ -10973,6 +10990,7 @@
    "img": "data/posters/aca6e1cdaad07a60.jpg",
    "kr": "K-12",
    "krs": [
+    "bioforum",
     "biopallas",
     "biorex",
     "biosavoy",
@@ -10985,6 +11003,7 @@
     "korjaamo",
     "kotkanleffat",
     "kuvakukko",
+    "lieksankino",
     "niagara",
     "orion",
     "savonkinot",
