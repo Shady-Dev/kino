@@ -1282,6 +1282,16 @@ def _http_error(url, status, reason, hdrs):
     return e
 
 
+def _retryable(e):
+    """Whether a browser read error is one `fetch` would retry: a timeout, or a network
+    error the browser names `net::ERR_*`, less its own refusals of a request."""
+    if isinstance(e, BrowserTimeout):
+        return True
+    text = str(e)
+    return ("net::ERR_" in text and "ERR_BLOCKED_BY_CLIENT" not in text
+            and "ERR_ABORTED" not in text)
+
+
 class _BrowserPages:
     """One headless Chromium page that reads documents for one site. Built by
     `browser_session`; call it like `fetch`."""
@@ -1291,6 +1301,7 @@ class _BrowserPages:
         self._from = None           # the last document URL this navigation sent
         self._refused = None        # why a hop was failed, raised after the navigation
         self._limit = MAX_BODY
+        self._got = 0               # body bytes Chromium has reported for this navigation
         self.page = None
         self._open()
 
@@ -1304,6 +1315,11 @@ class _BrowserPages:
         self.cdp = self.context.new_cdp_session(self.page)
         self.frame_id = self.cdp.send("Page.getFrameTree")["frameTree"]["frame"]["id"]
         self.cdp.on("Fetch.requestPaused", self._paused)
+        # A body with no Content-Length is only seen arriving, so the cap is held on the
+        # bytes as Chromium reports them and the page is closed past it. Without this a
+        # chunked answer to a 1,000-byte cap delivered 26 MB (review, 2026-11-29).
+        self.cdp.on("Network.dataReceived", self._received)
+        self.cdp.send("Network.enable")
         self.cdp.send("Fetch.enable", {"patterns": [
             {"urlPattern": "*", "requestStage": "Request"},
             {"urlPattern": "*", "resourceType": "Document", "requestStage": "Response"}]})
@@ -1313,6 +1329,14 @@ class _BrowserPages:
             self._refused = why
         self.cdp.send("Fetch.failRequest", {"requestId": ev["requestId"],
                                             "errorReason": "BlockedByClient"})
+
+    def _received(self, ev):
+        self._got += int(ev.get("dataLength") or 0)
+        if self._got > self._limit and self._refused is None:
+            self._refused = BodyTooLarge(
+                f"{self._from}: body passed the {self._limit}-byte cap ({self._got}+ bytes "
+                f"read); the read stopped there")
+            self.page.close()
 
     def _paused(self, ev):
         url = ev["request"]["url"]
@@ -1337,7 +1361,7 @@ class _BrowserPages:
         self.cdp.send("Fetch.continueRequest", {"requestId": ev["requestId"]})
 
     def _once(self, url, timeout):
-        self._from, self._refused = None, None
+        self._from, self._refused, self._got = None, None, 0
         # DOMContentLoaded needs the whole document parsed, so the timeout bounds the body
         # as well as the headers: a server that sends half a page and stalls ends here.
         # `fetch` bounds every read the same way.
@@ -1375,9 +1399,12 @@ class _BrowserPages:
             t = timeout if left is None else max(0.05, min(timeout, left))
             try:
                 status, reason, hdrs, body = self._once(url, t)
-            except (BodyTooLarge, DowngradeRefused, SiteDeadline, HostBusy):
-                raise
             except Exception as e:
+                # Only what `fetch` would retry: a timeout or a network error. A refusal of
+                # ours, a cap, a challenge or a browser fault is deterministic, and asking
+                # again would repeat it at the host's expense.
+                if not _retryable(e):
+                    raise
                 last = e
                 if n + 1 < tries:
                     _pause(backoff * (n + 1), url)

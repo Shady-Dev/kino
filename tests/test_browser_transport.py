@@ -201,6 +201,20 @@ class RequestDecisionTest(unittest.TestCase):
         self.assertFalse(common._hop_allowed("http://a.fi/", "ftp://a.fi/"))
 
 
+class RetryTest(unittest.TestCase):
+
+    def test_only_what_fetch_would_retry_is_retried(self):
+        self.assertTrue(common._retryable(common.BrowserTimeout("slow")))
+        self.assertTrue(common._retryable(RuntimeError("net::ERR_CONNECTION_RESET at x")))
+        for e in (RuntimeError("net::ERR_BLOCKED_BY_CLIENT at x"),
+                  RuntimeError("net::ERR_ABORTED at x"),
+                  RuntimeError("Protocol error: Request content was evicted"),
+                  common.BodyTooLarge("cap"), common.BrowserChallenge("cf"),
+                  common.DowngradeRefused("http"), common.HostBusy("held")):
+            with self.subTest(e=e):
+                self.assertFalse(common._retryable(e))
+
+
 class ChallengeTest(unittest.TestCase):
 
     def test_what_counts_as_a_challenge(self):

@@ -31,6 +31,7 @@ PAGE = (b'<!doctype html><html><head><title>%s</title><link rel="stylesheet" hre
 class Handler(http.server.BaseHTTPRequestHandler):
     log = []
     release = threading.Event()     # set at teardown so a stalled answer ends
+    chunks = 0                      # chunks of /chunked written before the reader left
 
     def do_GET(self):
         Handler.log.append((self.path, self.headers.get("user-agent")))
@@ -55,6 +56,22 @@ class Handler(http.server.BaseHTTPRequestHandler):
             self.wfile.write(b"<html><title>slow</title>" + b"a" * 1000)
             self.wfile.flush()
             Handler.release.wait(30)
+            return
+        if p == "/chunked":
+            # No Content-Length: the cap can only be held on the bytes as they arrive.
+            self.send_response(200)
+            self.send_header("Content-Type", "text/html")
+            self.send_header("Transfer-Encoding", "chunked")
+            self.end_headers()
+            try:
+                for _ in range(400):
+                    chunk = b"x" * 65536
+                    self.wfile.write(b"%x\r\n%s\r\n" % (len(chunk), chunk))
+                    self.wfile.flush()
+                    Handler.chunks += 1
+                self.wfile.write(b"0\r\n\r\n")
+            except OSError:
+                pass
             return
         if p == "/big":
             return self._send(200, b"x" * 5000)
@@ -177,6 +194,15 @@ else:
             self.assertLess(time.monotonic() - started, 6)
             self.assertIn("did not arrive within 2s", str(cm.exception))
             # The session reads the next page normally.
+            self.assertEqual(self.get(self.base + "/list"), PAGE % b"/list")
+
+        def test_a_chunked_body_past_the_cap_is_refused_once(self):
+            Handler.chunks = 0
+            with self.assertRaises(common.BodyTooLarge) as cm:
+                self.get(self.base + "/chunked", max_bytes=1000, backoff=0)
+            self.assertIn("1000-byte cap", str(cm.exception))
+            self.assertEqual(self.paths(), ["/chunked"], "never retried")
+            self.assertLess(Handler.chunks, 400, "the download was cut short")
             self.assertEqual(self.get(self.base + "/list"), PAGE % b"/list")
 
         def test_a_body_past_the_cap_is_refused(self):
