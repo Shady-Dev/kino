@@ -658,7 +658,6 @@
    "kr": "K-7",
    "krs": [
     "bioforum",
-    "biogrand",
     "biokaari",
     "biomarilyn",
     "biomarlon",
@@ -699,6 +698,7 @@
     "kuvatahti",
     "leffabuumi",
     "levisummit",
+    "matintupa",
     "savonkinot",
     "star",
     "studio123jarvenpaa",
@@ -734,7 +734,6 @@
    "kr": "K-7",
    "krs": [
     "bioforum",
-    "biogrand",
     "biokaari",
     "biomarilyn",
     "biomarlon",
@@ -775,6 +774,7 @@
     "kuvatahti",
     "leffabuumi",
     "levisummit",
+    "matintupa",
     "savonkinot",
     "star",
     "studio123jarvenpaa",
@@ -1677,7 +1677,6 @@
    "img": "data/posters/445a6b495360d819.jpg",
    "kr": "K-12",
    "krs": [
-    "biogrand",
     "biomarlon",
     "biorex",
     "biorexkokkola",
@@ -1733,7 +1732,6 @@
    "img": "data/posters/445a6b495360d819.jpg",
    "kr": "K-12",
    "krs": [
-    "biogrand",
     "biomarlon",
     "biorex",
     "biorexkokkola",
@@ -3485,12 +3483,17 @@
    ]
   },
   "katti hatussa englanniksi": {
-   "r": 0,
+   "id": 1117898,
+   "img": "data/posters/661a16f929041273.jpg",
+   "r": 7.4,
    "s": {
-    "en": "",
+    "en": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
     "fi": "Tapaa vertaansa vailla oleva Hattukatti! Dr. Seussin vinkeään tyyliin temmeltävä Hattukatti saapuu valkokankaalle ensi kertaa animaatioversiona uudessa huikeassa seikkailussa, jossa Hattukatin koiruudet, taikuus ja vauhti pääsevät valloilleen. Katti on mestari tuomaan iloa lapsille hilpeällä, omintakeisella ja anarkistisella meiningillään, kiidättäen heidät ja yleisön ennen kokemattomalle mielikuvitukselliselle matkalle. Mielikuvituksen ja innoituksen instituutin instituutti heittää sankarimme eteen toistaiseksi hankalimman haasteen: hän saa tehtäväkseen piristää sisaruksia nimeltään Gabby ja Sebastian, jotka eivät tahdo sopeutua uuteen kotikaupunkiinsa. Katti, tuo ylilyönneistään tunnettu kaaoksen kätyri, saa kenties viimeisen tilaisuuden näyttää kyntensä... tai hän on vaarassa menettää taikahattunsa! Alessandro Carlonin ja Erica Rivinojan ohjaaman ja käsikirjoittaman elokuvan tarina on Caroline Williamsin käsialaa ja sen on tuottanut Daniela Mazzucato. Warner Bros. Pictures Animationin ensimmäinen pitkä animaatioelokuva Katti hatussa saa ensi-iltansa 4. joulukuuta. Elokuvan levittää maailmanlaajuisesti Warner Bros. Pictures."
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=tkZpcypT8Z4",
+   "ts": [
+    "en"
+   ]
   },
   "katti hatussa puhumme suomea": {
    "id": 1117898,
@@ -3531,11 +3534,13 @@
     "kinohamina",
     "kinohannikainen",
     "kinokulma",
+    "kinokuva",
     "kinomania",
     "kinosampo",
     "kinoset",
     "kinotoijala",
     "korjaamo",
+    "leffabuumi",
     "lieksankino"
    ],
    "r": 7.3,
@@ -4990,7 +4995,6 @@
     "biogrand",
     "biopallas",
     "biorex",
-    "biorexkokkola",
     "cine",
     "cinemantsala",
     "engel",
@@ -6969,8 +6973,7 @@
     "kinojuha",
     "kinokonepaja",
     "niagara",
-    "orion",
-    "tapiola"
+    "orion"
    ],
    "r": 0,
    "s": {
@@ -7266,7 +7269,6 @@
     "kinopirtti",
     "korjaamo",
     "kuvakukko",
-    "star",
     "studio123jarvenpaa"
    ],
    "r": 0,
@@ -7290,7 +7292,6 @@
     "kinopirtti",
     "korjaamo",
     "kuvakukko",
-    "star",
     "studio123jarvenpaa"
    ],
    "r": 0,
@@ -7744,7 +7745,7 @@
     "kino123",
     "kinohamina",
     "kinokilta",
-    "kinokulma",
+    "kinokuva",
     "kinolaika",
     "kinolumo",
     "kinomarilyn",
@@ -8867,19 +8868,6 @@
     "fi": "Kun Alex, David ja Juliet löytävät uuden kämppiksensä kuolleena, heidän yllätyksekseen löytyy myös salkullinen käteistä. Päätös pitää rahat johtaa heidät tuhoisaan tapahtumaketjuun, jonka lopputulosta kukaan ei olisi voinut aavistaa."
    },
    "tr": "https://www.youtube.com/watch?v=xKrfUAho5as",
-   "ts": [
-    "en"
-   ]
-  },
-  "shame and money": {
-   "id": 1553591,
-   "img": "data/posters/4d0c2a78bbefd9fc.jpg",
-   "r": 0,
-   "s": {
-    "en": "After losing their livelihood in a village, a Kosovar family is forced to move to the capital in pursuit of a place in a hypercapitalist society.",
-    "fi": ""
-   },
-   "tr": "",
    "ts": [
     "en"
    ]
@@ -11004,7 +10992,6 @@
     "biosavoy",
     "gilda",
     "helios",
-    "joutsankino",
     "kinojuha",
     "kinopiispanristi",
     "kinopirtti",
@@ -11052,7 +11039,6 @@
     "kinopirtti",
     "kuvakukko",
     "niagara",
-    "savonkinot",
     "studio123jarvenpaa",
     "tapiola"
    ],
