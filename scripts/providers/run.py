@@ -398,6 +398,21 @@ SHARED_UPSTREAMS = {h: ETIKETTI_UPSTREAM for h in (
     "www.jamsankinotar.fi", "biogrand.fi", "kino.joutsa.fi", "kiertue.cine.fi",
     "lippu.elokuvateatteristar.fi", "haapamaenelokuvat.fi")}
 
+# The front each host sits behind, where that front has challenged this pipeline. A
+# challenge is the front's answer, not the upstream's: on 2026-11-29 at 12:40Z eTiketti's
+# Cloudflare front challenged 12 of these hosts while haapamaenelokuvat.fi, on the same
+# upstream but served by nginx, read normally. So a challenge stops only the later sites
+# behind the same front (`stop_at_challenge`). Keyed on the host's front rather than on the
+# site's transport, because the front is what issued it: a urllib site behind it would be
+# challenged too, and a browser site off it would not. Evidence:
+# docs/research/browser-transport.md.
+ETIKETTI_CLOUDFLARE = "eTiketti's Cloudflare front"
+CHALLENGE_FRONTS = {h: ETIKETTI_CLOUDFLARE for h in (
+    "kotkanleffat.fi", "www.savonkinot.fi", "www.kinopirtti.fi", "www.leffabuumi.fi",
+    "studiot123.com", "studio123.fi", "ihmekompleksi.fi", "kino123.fi",
+    "www.jamsankinotar.fi", "biogrand.fi", "kino.joutsa.fi", "kiertue.cine.fi",
+    "lippu.elokuvateatteristar.fi")}
+
 
 def host_of(site):
     """The host a site is read from. -> netloc, or "" when the adapter holds it.
@@ -475,26 +490,32 @@ def upstreams_of(site):
     return tuple(SHARED_UPSTREAMS.get(h, h) for h in hosts_of(site))
 
 
-def shared_upstreams_of(site):
-    """The keys of `SHARED_UPSTREAMS` a site is read through. -> (key, ...)"""
-    shared = set(SHARED_UPSTREAMS.values())
-    return tuple(k for k in upstreams_of(site) if k in shared)
+def fronts_of(site):
+    """The (shared upstream, front) pairs a site is read through, for hosts named in both
+    `SHARED_UPSTREAMS` and `CHALLENGE_FRONTS`. -> ((upstream, front), ...)"""
+    return tuple(dict.fromkeys((SHARED_UPSTREAMS[h], CHALLENGE_FRONTS[h])
+                               for h in hosts_of(site)
+                               if h in SHARED_UPSTREAMS and h in CHALLENGE_FRONTS))
 
 
 def stop_at_challenge(site, label, stopped):
     """Raise UpstreamChallenged, before anything is sent, when an earlier site in this run
-    met a challenge on an upstream this site shares. `stopped` is the group's record.
+    met a challenge from a front this site sits behind on a shared upstream. `stopped` is the
+    group's record.
 
-    eTiketti's edge answered the first challenged site of 2026-11-29's run and then each of
-    eleven more with the same challenge, one request apiece. A challenge on a shared
-    upstream is the upstream's answer, so the rest of it is not asked again that run.
+    eTiketti's front answered the first challenged site of 2026-11-29's run and then each of
+    eleven more with the same challenge, one request apiece. A challenge is the front's
+    answer, so the rest of the sites behind it are not asked again that run. A site on the
+    same upstream behind another front is read as usual.
     """
-    for key in shared_upstreams_of(site):
+    for key in fronts_of(site):
         if key in stopped:
             first, met = stopped[key]
+            upstream, front = key
             raise common.UpstreamChallenged(
-                f"{key} refused to {label}: {first} met a challenge on it earlier in this "
-                f"run ({met}), so no request was sent and the site keeps its previous files")
+                f"{upstream} refused to {label}: {first} met a challenge from {front} "
+                f"earlier in this run ({met}), so no request was sent and the site keeps "
+                f"its previous files")
 
 
 def host_groups(sites):
@@ -685,7 +706,7 @@ def run_sites(mod, sites, now, workers=None):
         releases everything still held, and runs *after* `fatal` is recorded, so the
         reader always sees the exception before it can reach an empty slot.
         """
-        # Shared upstream -> (the site that met a challenge there, what it met). Local to
+        # (Shared upstream, front) -> (the site that met a challenge there, what). Local to
         # this group's thread: every site on one upstream is in one group, so nothing is
         # shared between threads or kept past the run. The cloud pool reads its groups in
         # run_cloud.read_host and is unaffected.
@@ -707,7 +728,7 @@ def run_sites(mod, sites, now, workers=None):
                 finally:
                     met = common.take_challenge(label)
                     if met:
-                        for key in shared_upstreams_of(site):
+                        for key in fronts_of(site):
                             stopped.setdefault(key, (label, met))
                     rec.release()
                     # Set only once there is an outcome to read. A site whose thread is

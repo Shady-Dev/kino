@@ -102,6 +102,13 @@ class DeclarationTest(unittest.TestCase):
                     self.assertEqual(s["transport"], "browser")
                     self.assertEqual(registry.by_id(s["provider"])["where"], "local")
 
+    def test_the_front_map_covers_the_browser_sites_and_not_haapamaki(self):
+        import run
+        browser = {run.host_of(s) for s in etiketti.SITES if s.get("transport") == "browser"}
+        self.assertEqual(set(run.CHALLENGE_FRONTS), browser)
+        self.assertLessEqual(set(run.CHALLENGE_FRONTS), set(run.SHARED_UPSTREAMS))
+        self.assertNotIn("haapamaenelokuvat.fi", run.CHALLENGE_FRONTS)
+
     def test_haapamaki_keeps_urllib(self):
         site = next(s for s in etiketti.SITES if s["provider"] == "haapamaki")
         self.assertNotIn("transport", site)

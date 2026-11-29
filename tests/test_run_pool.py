@@ -848,69 +848,70 @@ class Challenging(Handler):
 
 
 class ChallengeStopTest(PoolTestCase):
-    """2026-11-29: after the first eTiketti site met a challenge, eleven more on the same
-    edge each spent a request to meet it again. A shared upstream's later sites now fail
-    before sending anything, and a site off that upstream is read as before."""
+    """2026-11-29: after the first eTiketti site met a challenge, eleven more behind the same
+    front each spent a request to meet it again. Later sites behind that front now fail
+    before sending anything. A site on the same upstream behind another front -- Haapamäki,
+    served by nginx -- and a site off the upstream are read as before."""
 
     def setUp(self):
         super().setUp()
-        saved = dict(run.SHARED_UPSTREAMS)
-        self.addCleanup(lambda: (run.SHARED_UPSTREAMS.clear(),
-                                 run.SHARED_UPSTREAMS.update(saved)))
+        for name in ("SHARED_UPSTREAMS", "CHALLENGE_FRONTS"):
+            saved = dict(getattr(run, name))
+            self.addCleanup(lambda n=name, v=saved: (getattr(run, n).clear(),
+                                                     getattr(run, n).update(v)))
         no_sleep.patch(self, common)            # fetch's backoff is counted, not sat out
         self.h = self.hosts(4, delay=0)
         net = lambda i: self.h.base(i).split("//", 1)[1]
         for i in (0, 1, 2):
             run.SHARED_UPSTREAMS[net(i)] = "edge.test"
+        for i in (0, 1):
+            run.CHALLENGE_FRONTS[net(i)] = "the edge front"
 
     def mod(self, challenged=(0,)):
         for i in challenged:
             self.h.servers[i].RequestHandlerClass = Challenging
         return PoolMod([site("front_a", self.h.base(0)), site("front_b", self.h.base(1)),
-                        site("front_c", self.h.base(2)), site("alone", self.h.base(3))],
+                        site("offfront", self.h.base(2)), site("alone", self.h.base(3))],
                        requests=1)
 
     def asked(self):
-        return [path.split("/")[1] for _, path, _, _ in self.h.log]
+        return sorted({path.split("/")[1] for _, path, _, _ in self.h.log})
 
-    def test_later_sites_on_the_upstream_send_nothing(self):
+    def test_a_later_site_behind_the_front_sends_nothing(self):
         got, _ = self.drain(self.mod())
         errors = {label: e for label, _, e in got}
-        self.assertEqual(sorted(set(self.asked())), ["alone", "front_a"])
-        for label in ("front_b", "front_c"):
-            with self.subTest(site=label):
-                e = errors[label]
-                self.assertIsInstance(e, common.UpstreamChallenged)
-                self.assertIn(f"edge.test refused to {label}: front_a met a challenge", str(e))
-                self.assertIn("cf-mitigated: challenge", str(e))
+        self.assertEqual(self.asked(), ["alone", "front_a", "offfront"])
+        e = errors["front_b"]
+        self.assertIsInstance(e, common.UpstreamChallenged)
+        self.assertIn("front_a met a challenge from the edge front", str(e))
+        self.assertIn("cf-mitigated: challenge", str(e))
+        self.assertIsNone(errors["offfront"], "same upstream, another front: read")
         self.assertIsNone(errors["alone"])
 
     def test_they_fail_and_keep_their_files(self):
         self.drain(self.mod(challenged=()))
-        before = {p.name: p.read_bytes() for p in self.out.glob("venues-front_*.json")}
-        self.assertEqual(len(before), 3)
+        before = (self.out / "venues-front_b.json").read_bytes()
         code, text = self.main(self.mod())
         self.assertEqual(code, 1)
-        self.assertIn("[front_b] FAILED: edge.test refused to front_b", text)
-        self.assertIn("3 failures", text)
+        self.assertIn("[front_b] FAILED: ", text)
+        self.assertIn("2 failures", text)
         self.assertNotIn("no screenings", text)
-        self.assertEqual({p.name: p.read_bytes()
-                          for p in self.out.glob("venues-front_*.json")}, before)
+        self.assertEqual((self.out / "venues-front_b.json").read_bytes(), before)
 
     def test_without_a_challenge_every_site_is_read(self):
         got, _ = self.drain(self.mod(challenged=()))
         self.assertEqual([e for _, _, e in got], [None] * 4)
-        self.assertEqual(sorted(set(self.asked())),
-                         ["alone", "front_a", "front_b", "front_c"])
+        self.assertEqual(self.asked(), ["alone", "front_a", "front_b", "offfront"])
 
-    def test_a_host_not_in_the_map_is_not_stopped(self):
-        """Scoped to `SHARED_UPSTREAMS`: two sites on one unrecorded host are each asked."""
+    def test_a_host_not_in_the_maps_is_not_stopped(self):
+        """Two sites on one host named in neither map are each asked."""
         run.SHARED_UPSTREAMS.clear()
+        run.CHALLENGE_FRONTS.clear()
         self.h.servers[0].RequestHandlerClass = Challenging
         mod = PoolMod([site("front_a", self.h.base(0)), site("front_b", self.h.base(0))],
                       requests=1)
         got, _ = self.drain(mod)
-        self.assertEqual(sorted(set(self.asked())), ["front_a", "front_b"])
+        self.assertEqual(self.asked(), ["front_a", "front_b"])
         self.assertNotIsInstance(dict((l, e) for l, _, e in got)["front_b"],
                                  common.UpstreamChallenged)
 

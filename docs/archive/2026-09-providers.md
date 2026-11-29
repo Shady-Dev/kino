@@ -4694,7 +4694,9 @@ In the first browser run, eleven sites on eTiketti's edge each spent one request
 challenge the site before them had met. Decided by the coordinating session the same day:
 when a site on an upstream in `run.SHARED_UPSTREAMS` is answered with a challenge (a
 `cf-mitigated` header, a 403 in the browser, or a challenge title), every later site on that
-upstream in the same run fails before sending anything, with a `refused to` line naming the
-upstream and the site that met it. It is a failure and the files stay. The cloud pool is not
-touched. Pacing was left unchanged: no measurement supports a slower figure. Evidence:
+upstream in the same run fails before sending anything, naming the upstream and the site
+that met it. It is a failure and the files stay. The cloud pool is not touched. Narrowed the
+same day after review: the stop applies only behind the front that challenged
+(`run.CHALLENGE_FRONTS`), because Haapamäki shares the upstream behind nginx and read
+normally while the other hosts were challenged. Pacing was left unchanged: no measurement supports a slower figure. Evidence:
 [docs/research/browser-transport.md](../research/browser-transport.md).

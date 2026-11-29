@@ -77,7 +77,8 @@ local eTiketti sites are read by a headless browser (2026-11-29)". The open item
 
 `common.browser_session` is the route; the 13 Cloudflare-fronted local sites declare
 `"transport": "browser"` in `etiketti.SITES`, and Haapamäki stays on urllib. Since the same
-day a challenge on an upstream in `run.SHARED_UPSTREAMS` stops that upstream's later sites in
-the run before they send anything (`run.stop_at_challenge`). Next step: read
+day a challenge stops the later sites behind the same front (`run.CHALLENGE_FRONTS`) on a
+shared upstream before they send anything (`run.stop_at_challenge`); Haapamäki, on that
+upstream behind nginx, is read regardless. Next step: read
 the next local run's `logs/run-etiketti-local.log` once the local wrapper's interpreter has
 Playwright and its Chromium.
