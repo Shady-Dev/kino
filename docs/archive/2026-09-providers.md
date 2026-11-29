@@ -4674,3 +4674,17 @@ other cinemas publish. `KINDS` publishes each wording as its row prints it, sinc
 Finnish dub and the Swedish dub are separate rows. The Lapsille filter is unchanged: both
 rows are rated `S`, which it already admits. Parsed from the live page: 15 rows, two
 tagged, none unread. Two mutations red. Research: [bio-pallas.md](../research/bio-pallas.md).
+
+### The Cloudflare-fronted local eTiketti sites are read by a headless browser (2026-11-29)
+From 12:16Z eTiketti's Cloudflare front answered `common.fetch` with a 403 on 13 of the 14
+local sites while serving the same pages, same user agent, to a headless Chromium. The
+maintainer decided, in their words: "if they allow headless browser, then its ok, we are not
+circumventing anything". Its scope: a headless browser carrying the Leffavuoro user agent is
+acceptable where the site serves it the page, and never a tool to get through a challenge.
+`common.browser_session` is the one route: Chromium, scripts off, one document per page,
+every other request failed before it is sent, no stealth, no launch argument, no init
+script, and a challenge fails the site on its first response. A site opts in with
+`"transport": "browser"`, declared rather than tried after urllib, which would cost three
+refused requests a page first. Haapamäki, not fronted, stays on urllib. The first run read
+Kotkan Leffat in full and then met a 429 challenge on every other host.
+Evidence: [docs/research/browser-transport.md](../research/browser-transport.md).

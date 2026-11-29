@@ -382,6 +382,9 @@ Describe it as a normal cadence, never as a bound, and do not write a fixed numb
 
 Reading a site as an ordinary visitor is fine. Residential proxies, fingerprint spoofing,
 solving a captcha, and using credentials that were never issued to a visitor are not.
+A headless browser carrying the Leffavuoro user agent is acceptable where the site serves it
+the page (the maintainer, 2026-11-29). It is never a tool to get through a challenge, and
+nothing may hide that it is automated.
 Booking, payment and administrative endpoints are never called and are not inventoried.
 Publishing a ticket link the cinema's own public listing carries is not calling it: the
 adapter copies and resolves that exact href and never constructs one. As a rule it never

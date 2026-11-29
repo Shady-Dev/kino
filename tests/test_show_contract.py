@@ -169,13 +169,14 @@ def sample_cinemahouse():
 
 def sample_etiketti():
     e = E.load()
-    real = e.get
+    real, session = e.get, e.browser_session
     e.get = E.stub_get({"/elokuvat/ohjelmistossa": E.listing("/elokuvat/3268/insidious"),
                         "/elokuvat/3268/insidious": E.KOTKA_FILM})
+    e.browser_session = contextlib.nullcontext     # Kotka reads through `get` in a browser
     try:
         out = e.fetch_site(E.site("kotkanleffat"), sleep=0)
     finally:
-        e.get = real
+        e.get, e.browser_session = real, session
     return out, "kotkanleffat", [v["id"] for v in E.site("kotkanleffat")["venues"]]
 
 

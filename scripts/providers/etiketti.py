@@ -48,11 +48,12 @@ list leaves the venue out of the result, and run.py keeps the previous file. Cin
 programme ended on 2026-09-13 and the provider read "not updated" for its past shows.
 """
 import re
-import datetime, html as html_mod, json, re, time
+import datetime, html as html_mod, json, re, threading, time
 from urllib.parse import urlsplit
 from zoneinfo import ZoneInfo
 
-from common import EmptyProgramme, budget_or_raise, fetch, syn_language, unread
+from common import (EmptyProgramme, browser_session, budget_or_raise, fetch,
+                    syn_language, unread)
 from synmerge import is_note
 
 FI = ZoneInfo("Europe/Helsinki")
@@ -72,7 +73,8 @@ EMPTY_VENUES_CONFIRMED = True
 VENUE_LINK_RE = re.compile(r'<a[^<>]*href="/teatterit/[^"]+"[^<>]*>([^<]*)</a>', re.I)
 
 SITES = [
-    {"provider": "kotkanleffat", "base": "https://kotkanleffat.fi", "label": "Kotkan Leffat",
+    {"provider": "kotkanleffat", "base": "https://kotkanleffat.fi", "transport": "browser",
+     "label": "Kotkan Leffat",
      "venues": [
          {"id": "kl-kinopalatsi", "match": "kinopalatsi", "name": "Kinopalatsi Kotka",
           "short": "Kinopalatsi", "city": "Kotka"},
@@ -96,7 +98,8 @@ SITES = [
     # Rooms arrive as `VENUE | VENUE n`, the venue repeated inside its own room name.
     # The flag turns on normalise_aud here and on Cine below; the other eighteen
     # keep the room verbatim, and Leffabuumi's pipe means something else entirely.
-    {"provider": "savonkinot", "base": "https://www.savonkinot.fi", "label": "Savon Kinot",
+    {"provider": "savonkinot", "base": "https://www.savonkinot.fi", "transport": "browser",
+     "label": "Savon Kinot",
      "aud_repeats_venue": True,
      "venues": [
          {"id": "sk-tapio", "match": "tapio", "name": "Tapio Joensuu",
@@ -117,7 +120,8 @@ SITES = [
     # one cinema on one host, so `match` is the place name the screening block prints.
     # Both apexes answer the listing with a redirect to www or a 404 (2026-11-28 UTC), so the
     # www host the listing is served from is the one read, for Kinotar 123 below as well.
-    {"provider": "kinopirtti", "base": "https://www.kinopirtti.fi", "label": "Kinopirtti",
+    {"provider": "kinopirtti", "base": "https://www.kinopirtti.fi", "transport": "browser",
+     "label": "Kinopirtti",
      "venues": [
          {"id": "kp-kemi", "match": "kinopirtti", "name": "Kinopirtti",
           "short": "Kinopirtti", "city": "Kemi"},
@@ -126,7 +130,8 @@ SITES = [
     # *town* as the place and the cinema as the room ("MIKKELI | KINOLINNA | SALI 2").
     # `match` runs against place and room joined, so the cinema name still selects.
     # The apex has redirected to www since 2026-11-14, so www is the host read.
-    {"provider": "leffabuumi", "base": "https://www.leffabuumi.fi", "label": "Leffabuumi",
+    {"provider": "leffabuumi", "base": "https://www.leffabuumi.fi", "transport": "browser",
+     "label": "Leffabuumi",
      "venues": [
          {"id": "lb-kinolinna", "match": "kinolinna", "name": "Kinolinna",
           "short": "Kinolinna", "city": "Mikkeli"},
@@ -141,29 +146,32 @@ SITES = [
     # the client and build_pages drop the chain prefix only when the venue's short name
     # already starts with it, so a short that is a *prefix* of the chain renders as
     # "Studio 123 Järvenpää Studio 123" in the picker and slugs the same way.
-    {"provider": "studio123jarvenpaa", "base": "https://studiot123.com",
+    {"provider": "studio123jarvenpaa", "base": "https://studiot123.com", "transport": "browser",
      "label": "Studio 123 Järvenpää",
      "venues": [
          {"id": "s3-jarvenpaa", "match": "studio 123", "name": "Studio 123 Järvenpää",
           "short": "Studio 123 Järvenpää", "city": "Järvenpää"},
      ]},
-    {"provider": "studio123kouvola", "base": "https://studio123.fi",
+    {"provider": "studio123kouvola", "base": "https://studio123.fi", "transport": "browser",
      "label": "Studio 123 Kouvola",
      "venues": [
          {"id": "s3-kouvola", "match": "studio 123", "name": "Studio 123 Kouvola",
           "short": "Studio 123 Kouvola", "city": "Kouvola"},
      ]},
-    {"provider": "ihmekompleksi", "base": "https://ihmekompleksi.fi", "label": "Ihme Kompleksi",
+    {"provider": "ihmekompleksi", "base": "https://ihmekompleksi.fi", "transport": "browser",
+     "label": "Ihme Kompleksi",
      "venues": [
          {"id": "ik-kankaanpaa", "match": "ihme kompleksi", "name": "Ihme Kompleksi",
           "short": "Ihme Kompleksi", "city": "Kankaanpää"},
      ]},
-    {"provider": "kino123", "base": "https://kino123.fi", "label": "Kino 123",
+    {"provider": "kino123", "base": "https://kino123.fi", "transport": "browser",
+     "label": "Kino 123",
      "venues": [
          {"id": "k3-kouvola", "match": "kino 123", "name": "Kino 123",
           "short": "Kino 123", "city": "Kouvola"},
      ]},
-    {"provider": "kinotar", "base": "https://www.jamsankinotar.fi", "label": "Kinotar 123",
+    {"provider": "kinotar", "base": "https://www.jamsankinotar.fi", "transport": "browser",
+     "label": "Kinotar 123",
      "venues": [
          {"id": "kt-jamsa", "match": "kinotar", "name": "Kinotar 123",
           "short": "Kinotar 123", "city": "Jämsä"},
@@ -183,7 +191,8 @@ SITES = [
      ]},
     # The site says Tikkurila throughout and never Vantaa; Vantaa is the postal town on
     # the address the industry directory lists, and is what a visitor searches for.
-    {"provider": "biogrand", "base": "https://biogrand.fi", "label": "Bio Grand",
+    {"provider": "biogrand", "base": "https://biogrand.fi", "transport": "browser",
+     "label": "Bio Grand",
      "venues": [
          {"id": "bg-vantaa", "match": "bio grand", "name": "Bio Grand",
           "short": "Bio Grand", "city": "Vantaa"},
@@ -201,7 +210,8 @@ SITES = [
     # Fetched from the local half: kino.joutsa.fi answers a runner with a Cloudflare 403
     # and an ordinary connection fine. `where="local"` on its registry entry is what
     # routes it; run.py filters SITES by half, so the other sixteen stay cloud-side.
-    {"provider": "joutsankino", "base": "https://kino.joutsa.fi", "label": "Joutsan Kino",
+    {"provider": "joutsankino", "base": "https://kino.joutsa.fi", "transport": "browser",
+     "label": "Joutsan Kino",
      "venues": [
          {"id": "jk-joutsa", "match": "joutsan kino", "name": "Joutsan Kino",
           "short": "Joutsan Kino", "city": "Joutsa"},
@@ -220,7 +230,8 @@ SITES = [
     # MyCloudCinema deployment and the touring page lists no stops, so neither is here.
     # The second field of each place line repeats the cinema name, so `aud` goes through
     # normalise_aud and comes out empty.
-    {"provider": "cine", "base": "https://kiertue.cine.fi", "label": "Cine",
+    {"provider": "cine", "base": "https://kiertue.cine.fi", "transport": "browser",
+     "label": "Cine",
      "aud_repeats_venue": True,
      "venues": [
          {"id": "cine-keuda", "match": "cine keuda-talo", "name": "Cine Keuda-Talo",
@@ -243,7 +254,7 @@ SITES = [
     # elokuvateatteristar.fi, which the footer credits; the programme and every
     # /salikartta link are on lippu., which is what `base` reads and run.py paces on.
     # Five rooms, SALI 1 to SALI 5, so no `aud_repeats_venue`.
-    {"provider": "star", "base": "https://lippu.elokuvateatteristar.fi",
+    {"provider": "star", "base": "https://lippu.elokuvateatteristar.fi", "transport": "browser",
      "label": "Elokuvateatteri Star",
      "venues": [
          {"id": "star-oulu", "match": "star", "name": "Elokuvateatteri Star",
@@ -378,9 +389,17 @@ def _txt(x):
     return re.sub(r"\s+", " ", TAGS_RE.sub(" ", text)).strip()
 
 
+# The browser session of the site this thread is reading, when its entry declares one.
+_via = threading.local()
+
+
 def get(url, tries=3):
     """Server-rendered HTML. common.fetch supplies the retry: same tries=3 and the
-    same 5 s * n backoff and 30 s timeout this loop had, so behaviour is unchanged."""
+    same 5 s * n backoff and 30 s timeout this loop had, so behaviour is unchanged.
+    Inside a browser site's `fetch_site`, the site's browser session reads it instead."""
+    pages = getattr(_via, "pages", None)
+    if pages is not None:
+        return pages(url, tries=tries).decode("utf-8", "replace")
     return fetch(url, headers={
         "user-agent": UA, "accept-language": "fi-FI,fi;q=0.9",
         "accept": "text/html,application/xhtml+xml"}, tries=tries,
@@ -818,6 +837,20 @@ def screened_links(pages, site):
 
 
 def fetch_site(site, sleep=1.2):
+    """A site declared `"transport": "browser"` is read by a headless Chromium (see
+    `common.browser_session`), every other one by urllib. Declared per site, never tried in
+    turn: a fallback would send every page to urllib first and be refused there."""
+    if site.get("transport") != "browser":
+        return read_site(site, sleep)
+    with browser_session() as pages:
+        _via.pages = pages
+        try:
+            return read_site(site, sleep)
+        finally:
+            _via.pages = None
+
+
+def read_site(site, sleep):
     listing = get(site["base"] + "/elokuvat/ohjelmistossa")
     seen, movies = set(), []
     pages = [listing]

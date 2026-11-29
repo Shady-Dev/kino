@@ -148,6 +148,10 @@ class Stubbed(unittest.TestCase):
         real = e.get
         e.get = stub_get(mapping)
         self.addCleanup(lambda: setattr(e, "get", real))
+        # A site declared for the browser reads through `get` as well; no browser here.
+        session = e.browser_session
+        e.browser_session = lambda: contextlib.nullcontext()
+        self.addCleanup(lambda: setattr(e, "browser_session", session))
         return e
 
 

@@ -48,6 +48,11 @@ local eTiketti sites are read by a headless browser (2026-11-29)". The open item
    apex bases: kotkanleffat.fi, biogrand.fi, ihmekompleksi.fi, kino123.fi and studio123.fi.
    Whether each page costs a redirect hop, or Chromium caches a permanent redirect after the
    first, was not measured.
+8. **A GitHub runner is refused both ways, about 12:35Z.** Measured by the coordinating
+   session: the 13 Cloudflare-fronted hosts answered 403 with `cf-mitigated: challenge`,
+   titled "Just a moment...", to `common.fetch` and to a scripts-off Chromium carrying the
+   Leffavuoro user agent alike. The route is of use from an ordinary connection only, so
+   the declared sites stay on the local half.
 
 ## Inferences
 
@@ -61,7 +66,7 @@ local eTiketti sites are read by a headless browser (2026-11-29)". The open item
 ## Open questions
 
 - Whether a later local run at the normal cadence is served throughout.
-- Whether a GitHub runner is served the same pages; measured separately.
+- None on the runner: finding 8 settles it for now.
 - Whether to stop a shared upstream's remaining sites at the first challenge. Today each
   later site spends one request to learn the same answer.
 

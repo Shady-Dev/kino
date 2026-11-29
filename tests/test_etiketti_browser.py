@@ -1,0 +1,111 @@
+"""Which eTiketti sites read through the browser route, and how a declared site behaves.
+
+The route itself is held by tests/test_browser_transport.py.
+"""
+import contextlib
+import unittest
+
+import _ctx                                                # noqa: F401
+import etiketti
+import registry
+from test_browser_transport import no_playwright
+
+
+class MissingPlaywrightTest(unittest.TestCase):
+
+    def test_a_browser_site_fails_and_never_falls_back(self):
+        site = next(s for s in etiketti.SITES if s["provider"] == "kotkanleffat")
+        sent = []
+        real = etiketti.fetch
+        etiketti.fetch = lambda url, **kw: sent.append(url) or b""
+        try:
+            with no_playwright():
+                with self.assertRaises(RuntimeError) as cm:
+                    etiketti.fetch_site(site, sleep=0)
+        finally:
+            etiketti.fetch = real
+        self.assertEqual(type(cm.exception).__name__, "BrowserMissing")
+        self.assertEqual(sent, [], "urllib is never tried")
+
+
+    def test_a_browser_site_sends_no_request_at_all(self):
+        """Against a real server standing where the site's host would be."""
+        import http.server
+        import threading
+
+        hits = []
+
+        class H(http.server.BaseHTTPRequestHandler):
+            def do_GET(self):
+                hits.append(self.path)
+                self.send_response(200)
+                self.end_headers()
+
+            def log_message(self, *a):
+                pass
+        srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), H)
+        threading.Thread(target=srv.serve_forever, args=(0.01,), daemon=True).start()
+        self.addCleanup(srv.server_close)
+        self.addCleanup(srv.shutdown)
+        site = {**next(s for s in etiketti.SITES if s["provider"] == "kotkanleffat"),
+                "base": f"http://127.0.0.1:{srv.server_port}"}
+        with no_playwright():
+            with self.assertRaises(RuntimeError) as cm:
+                etiketti.fetch_site(site, sleep=0)
+        self.assertEqual(type(cm.exception).__name__, "BrowserMissing")
+        self.assertIn("Playwright is not installed", str(cm.exception))
+        self.assertIn("keeps its previous files", str(cm.exception))
+        self.assertEqual(hits, [])
+
+
+class RoutingTest(unittest.TestCase):
+
+    def run_site(self, pid):
+        site = next(s for s in etiketti.SITES if s["provider"] == pid)
+        via_browser, via_urllib, opened = [], [], []
+
+        @contextlib.contextmanager
+        def session():
+            opened.append(pid)
+            yield lambda url, tries=3: via_browser.append(url) or b"<main></main>"
+        real_fetch, real_session = etiketti.fetch, etiketti.browser_session
+        etiketti.fetch = lambda url, **kw: via_urllib.append(url) or b"<main></main>"
+        etiketti.browser_session = session
+        try:
+            with contextlib.suppress(Exception):
+                etiketti.fetch_site(site, sleep=0)
+        finally:
+            etiketti.fetch, etiketti.browser_session = real_fetch, real_session
+        return via_browser, via_urllib, opened
+
+    def test_a_declared_site_reads_through_its_browser_session(self):
+        b, u, opened = self.run_site("kotkanleffat")
+        self.assertEqual(opened, ["kotkanleffat"])
+        self.assertEqual(b, ["https://kotkanleffat.fi/elokuvat/ohjelmistossa"])
+        self.assertEqual(u, [])
+        self.assertIsNone(getattr(etiketti._via, "pages", None))
+
+    def test_an_undeclared_site_reads_through_urllib(self):
+        b, u, opened = self.run_site("haapamaki")
+        self.assertEqual((b, opened), ([], []))
+        self.assertEqual(u, ["https://haapamaenelokuvat.fi/elokuvat/ohjelmistossa"])
+
+
+class DeclarationTest(unittest.TestCase):
+
+    def test_only_local_half_sites_declare_the_browser(self):
+        # The cloud workflow installs no Playwright, so a cloud site declaring the route would
+        # fail every run. Moving one there is a workflow change first.
+        for s in etiketti.SITES:
+            if "transport" in s:
+                with self.subTest(site=s["provider"]):
+                    self.assertEqual(s["transport"], "browser")
+                    self.assertEqual(registry.by_id(s["provider"])["where"], "local")
+
+    def test_haapamaki_keeps_urllib(self):
+        site = next(s for s in etiketti.SITES if s["provider"] == "haapamaki")
+        self.assertNotIn("transport", site)
+
+
+if __name__ == "__main__":
+    unittest.main()
