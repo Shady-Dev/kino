@@ -138,13 +138,9 @@ films would tie that way against shorts, each settled by its runtime
 
 ### The cloud cron fires about half its slots
 
-In the 30 days to 2026-11-28, 60 scheduled runs arrived against 120 slots, about two a day,
-created between 09:59 and 11:31 and between 17:41 and 23:34 UTC in the last week (Actions
-API, read 2026-11-28). Which slot a run belongs to is not recorded, so a late event cannot
-be told from a dropped one. Respacing the slots was considered on 2026-11-29 and dropped:
-with no slot mapping no spacing can be shown to bound the gaps, and the slots already avoid
-the top of the hour. External, cause unknown. Evidence:
-[docs/research/runner-challenges.md](docs/research/runner-challenges.md).
+60 of 120 scheduled slots ran in the 30 days to 2026-11-28. No run records its slot, so a
+late event cannot be told from a dropped one, and respacing was dropped on 2026-11-29.
+External, cause unknown. Evidence: [docs/research/runner-challenges.md](docs/research/runner-challenges.md).
 **Unblocks when:** GitHub runs them.
 
 ### Julia 1&2 Hyvinkää prints two prices on one screening
