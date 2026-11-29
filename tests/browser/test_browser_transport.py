@@ -42,6 +42,11 @@ class Handler(http.server.BaseHTTPRequestHandler):
         p = self.path
         if p in ("/list", "/film/1", "/target"):
             return self._send(200, PAGE % p.encode(), {"Cache-Control": "no-store"})
+        if p in ("/refresh0", "/refresh1"):
+            delay = p[-1].encode()
+            return self._send(200, b'<html><head><title>r</title><meta http-equiv="refresh" '
+                                   b'content="' + delay + b';url=/after' + delay + b'">'
+                                   b'</head><body>kept</body></html>')
         if p == "/scripted":
             # What a page with scripts on would do at once: navigate to /ran.
             return self._send(200, b'<html><title>s</title><script>location.replace("/ran")'
@@ -153,6 +158,20 @@ else:
             truth = {"Darwin": '"macOS"', "Linux": '"Linux"',
                      "Windows": '"Windows"'}[platform.system()]
             self.assertIn(platform_hint, (None, truth))
+
+        def test_a_meta_refresh_never_leaves(self):
+            for path, after in (("/refresh0", "/after0"), ("/refresh1", "/after1")):
+                with self.subTest(path=path):
+                    Handler.log.clear()
+                    body = self.get(self.base + path)
+                    self.assertIn(b"<body>kept</body>", body)
+                    # Long enough for either refresh to fire while events are processed.
+                    self.get.page.wait_for_timeout(1500)
+                    self.assertEqual(self.paths(), [path], f"{after} reached the server")
+            # And nothing left over reaches it when the next read starts.
+            Handler.log.clear()
+            self.get(self.base + "/list")
+            self.assertEqual(self.paths(), ["/list"])
 
         def test_scripts_do_not_run(self):
             self.get(self.base + "/scripted")

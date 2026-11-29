@@ -163,10 +163,12 @@ class RequestDecisionTest(unittest.TestCase):
             with common.browser_session() as pages:
                 pass
         pages.cdp.sent.clear()
+        pages._navigating = True        # as during a read
         return pages
 
     def decided(self, pages, ev):
         pages.cdp.sent.clear()
+        pages._started = False          # each event judged as a read's first request
         pages._paused(ev)
         return [m for m, _ in pages.cdp.sent]
 
@@ -190,6 +192,21 @@ class RequestDecisionTest(unittest.TestCase):
         self.assertEqual(sent["user-agent"], common.UA)
         self.assertEqual(sent["accept"], "text/html")
         self.assertEqual([h["name"].lower() for h in params["headers"]].count("user-agent"), 1)
+
+    def test_only_the_asked_navigation_and_its_hops_go_out(self):
+        p = self.pages()
+        p._navigating = False
+        self.assertEqual(self.decided(p, event("https://a.fi/x")), ["Fetch.failRequest"],
+                         "no read in progress")
+        p._navigating = True
+        steps = [(event("https://a.fi/x"), "Fetch.continueRequest"),
+                 (event("https://a.fi/y", redirectedRequestId="r0"), "Fetch.continueRequest"),
+                 (event("https://a.fi/after"), "Fetch.failRequest")]
+        for ev, want in steps:      # one read: the asked URL, its hop, then a refresh
+            p.cdp.sent.clear()
+            p._paused(ev)
+            self.assertEqual([m for m, _ in p.cdp.sent], [want], ev["request"]["url"])
+        self.assertIsNone(p._refused, "refused quietly; the read keeps its page")
 
     def test_a_redirect_off_https_is_failed_before_it_is_sent(self):
         p = self.pages()

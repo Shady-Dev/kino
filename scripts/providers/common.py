@@ -1309,6 +1309,12 @@ class _BrowserPages:
         self._limit = MAX_BODY
         self._got = 0               # body bytes Chromium has reported for this navigation
         self._closing = False       # set when the session ends; late events are expected
+        # The one navigation a read asked for. A document request is let out only while a
+        # read is in progress, once for the URL asked and then as that request's redirect
+        # hops; a meta refresh, zero-delay or later, is refused (re-review, 2026-11-29).
+        self._navigating = False
+        self._started = False
+        self._used = False          # a read has used the current page
         self.page = None
         self._open()
 
@@ -1374,6 +1380,13 @@ class _BrowserPages:
                 return self._fail(ev, BodyTooLarge(
                     f"{url}: Content-Length {cl} is past the {self._limit}-byte cap"))
             return self.cdp.send("Fetch.continueRequest", {"requestId": ev["requestId"]})
+        if ev.get("redirectedRequestId"):
+            asked = self._navigating and self._from is not None
+        else:
+            asked = self._navigating and not self._started
+        if not asked:
+            return self._fail(ev)
+        self._started = True
         if not _hop_allowed(self._from, url):
             return self._fail(ev, DowngradeRefused(
                 f"{self._from}: refused a redirect to {url}; the programme is read over "
@@ -1397,13 +1410,19 @@ class _BrowserPages:
         return out + [{"name": k, "value": v} for k, v in self.headers.items()]
 
     def _once(self, url, timeout):
+        # Each read gets a fresh page, so nothing the last document scheduled outlives it.
+        if self._used:
+            self._open()
+        self._used = True
         self._from, self._refused, self._got = None, None, 0
+        self._navigating, self._started = True, False
         # DOMContentLoaded needs the whole document parsed, so the timeout bounds the body
         # as well as the headers: a server that sends half a page and stalls ends here.
         # `fetch` bounds every read the same way.
         try:
             resp = self.page.goto(url, wait_until="domcontentloaded", timeout=timeout * 1000)
         except Exception as e:
+            self._navigating = False
             self._open()
             if self._refused is not None:
                 raise self._refused from None
@@ -1411,6 +1430,7 @@ class _BrowserPages:
                 raise BrowserTimeout(f"{url}: the page did not arrive within {timeout:.0f}s, "
                                      f"body included; nothing more is read from it") from None
             raise
+        self._navigating = False
         if self._refused is not None:
             raise self._refused
         if resp is None:
