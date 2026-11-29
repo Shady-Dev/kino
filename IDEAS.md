@@ -127,24 +127,14 @@ films would tie that way against shorts, each settled by its runtime
 
 ### The cloud cron fires about half its slots
 
-Since 09-20 a scheduled run arrives after the 06:30 and the 14:30 UTC slot each day and none
-after 02:30 or 10:30; the median lag rose from 61 to 134 min (Actions API, read 2026-10-14
-for 09-15 to 10-13). Which slot a run belongs to is not recorded, so a late event cannot be
-told from a dropped one. Jobs start seconds after a run is created. External, cause unknown.
-**Unblocks when:** GitHub runs them.
-
-### Shared hosts serve the runner a bot-check page
-
-Eight of 211 cloud runs from 2026-09-18 to 2026-10-19 failed because up to sixteen sites (20
-venues, five hosting operators) served the runner a bot-check page or a 403. A later run
-read them each time. Their venues kept the previous run's data for one more interval, and
-three times that took it past `STALE_H` for 0.5 to 4.1 h. From 2026-10-19 the adapters'
-failure lines name the page. Evidence:
+In the 30 days to 2026-11-28, 60 scheduled runs arrived against 120 slots, about two a day,
+created between 09:59 and 11:31 and between 17:41 and 23:34 UTC in the last week (Actions
+API, read 2026-11-28). Which slot a run belongs to is not recorded, so a late event cannot
+be told from a dropped one. Respacing the slots was considered on 2026-11-29 and dropped:
+with no slot mapping no spacing can be shown to bound the gaps, and the slots already avoid
+the top of the hour. External, cause unknown. Evidence:
 [docs/research/runner-challenges.md](docs/research/runner-challenges.md).
-**Unblocks when:** the maintainer picks. The default is to leave the routing as it is.
-Routing the sixteen sites local cuts them from 6.7 refreshes a day to 4.1 and needs nine
-module blocks in the wrapper outside this repo. Treating a recognised bot-check page as no
-failure would change when a run is red.
+**Unblocks when:** GitHub runs them.
 
 ### Julia 1&2 Hyvinkää prints two prices on one screening
 

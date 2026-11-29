@@ -302,8 +302,41 @@ verifies it.
 **Status and next step.** The decision of 2026-09-19 stands. From 2026-10-19 the eight
 adapters call `common.bot_check` where their guard has already failed, and their failure
 lines name the bot-check page with its size, title and `Server` header. The run still
-fails. Routing waits on the maintainer, in [IDEAS.md](../../IDEAS.md) under "Shared hosts
-serve the runner a bot-check page".
+fails. Routing was decided on 2026-11-29: the sites stay on the cloud half (see the section
+measured to 2026-11-28 below).
+
+## The bot-check page and the schedule, measured to 2026-11-28
+
+**Findings.** Read from the committed logs on `origin/main` and the Actions API on
+2026-11-28 UTC.
+- **9 of 232 cloud data commits** from 2026-10-19 05:22Z to 2026-11-28 21:51Z carry the
+  bot-check page in a log: `3f85ab3f96`, `667b43736f`, `81c543da91`, `3bf9d751f6`,
+  `632f4e0eea`, `c34502888a`, `0f97b08587`, `63f599619d` and `5611cafa50`, 3.9%. The first
+  three name 4, 6 and 7 modules. The last six each name the same nine: biomarlon,
+  cinemahouse, kinotour, kirkkonummi, lieksa, matintupa, navetta, tmb and vpk. In the other
+  223 none of them logs the page. Nexxo's three hosts answered 403 on the same days.
+- **Gaps of more than 8 h between good reads** of lieksa, tmb and kirkkonummi together:
+  14. Five had a refused run between the two reads, at 8.3, 8.5, 8.6, 10.0 and 11.9 h.
+  Nine had no cloud run between them at all, at 8.6 to 15.3 h. Six of those nine fall in
+  2026-11-23 to 11-27, when the local half committed nothing from 11-23 08:14Z to 11-24
+  15:28Z and from 11-26 00:17Z to 11-28 02:16Z, and so dispatched no cloud run.
+- **The cron.** `biorex.yml` runs at `30 2,6,10,14 * * *`. Over 2026-10-30 to 11-28 the
+  Actions API lists 60 scheduled runs against 120 slots and 104 dispatched ones. In
+  2026-11-21 to 11-28 the scheduled ones were created between 09:59 and 11:31 and between
+  17:41 and 23:34 UTC. The API does not say which slot a run came from.
+- **Nexxo from an ordinary connection.** The coordinating session read one location on
+  each of kinoset.fi, kinohirvi.fi and kino-olympia.fi through `nexxo.fetch_payload` at
+  2026-11-28T23:45Z, and all three answered. A local `run.py nexxo` about 20 minutes later
+  read 12 venues with 0 failures.
+
+**Inferences, not verified.** The refusal is a per-run judgement of the runner's address by
+one shared list, as inferred above. The long gaps come more from missing runs than from
+refused ones: a refused run cost one interval, while a missing local half cost a day.
+
+**Status.** Decided 2026-11-29 by the coordinating session on the maintainer's delegation:
+routing stays cloud, because the local half can be away for days, and a refused run costs
+one interval. Respacing the cron was considered and dropped, because no slot mapping exists
+to show a new spacing would bound the gaps. Record: [docs/archive/2026-09-ops.md](../archive/2026-09-ops.md).
 
 ## Seven eTiketti hosts: Cloudflare answers the runner 403 (2026-10-22 to 2026-10-24)
 
