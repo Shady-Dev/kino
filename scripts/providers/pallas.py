@@ -146,7 +146,11 @@ LANGS = {"suomeksi": "FI-A", "på svenska": "SV-A", "pa svenska": "SV-A"}
 SUBS = {"tekstitys vain englanniksi": "EN-S",
         "textning på engelska subtitles only in english": "EN-S"}
 # Read 2026-10-29 on Järki ja tunteet, 5.11 at 17.00. Either spelling, the Finnish label.
-KINDS = {"neulontanäytös": "Neulontanäytös", "stikningvisning": "Neulontanäytös"}
+KINDS = {"neulontanäytös": "Neulontanäytös", "stikningvisning": "Neulontanäytös",
+         # Read 2026-11-29 on the two S-rated rows of 28.11. The Finnish dub prints one
+         # wording and the Swedish dub the other, so each row keeps its own.
+         "sopii perheen pienimmille": "Sopii perheen pienimmille",
+         "passar till familjens yngsta": "Passar till familjens yngsta"}
 # Row lines reviewed and left unpublished, compared like `KINDS`.
 NOT_READ = {
     # Subtitle notes with no audio language, from the captures the language rule used.

@@ -277,6 +277,20 @@ class RowsTest(unittest.TestCase):
                          ("132", "K-7", ""))
         self.assertNotIn("Puolivalot", json.dumps(shows, ensure_ascii=False))
 
+    def test_the_family_note_publishes_in_the_wording_its_row_prints(self):
+        """The 28.11 rows, read 2026-11-29: one dub per row, each with its own wording."""
+        shows, report = self.rows(page(
+            heading(SAT),
+            row(SAT, "12.30", "Joulupukin salainen paja", marker="Suomeksi",
+                meta="1h 12min -S-", notes=("Sopii perheen pienimmille",)),
+            row(SAT, "14.00", "Jakten på Jultomtens verkstad", marker="På Svenska",
+                meta="1h 12min -S-", notes=("Passar till familjens yngsta",)),
+            row(SAT, "16.00", "Toy Story 5", meta="1h 40min -S-")))
+        self.assertEqual([s["method"] for s in shows],
+                         ["Sopii perheen pienimmille", "Passar till familjens yngsta", ""])
+        self.assertEqual([s["lang"] for s in shows], ["FI-A", "SV-A", ""])
+        self.assertEqual(report["unread"], [])
+
     def test_every_line_a_row_does_not_read_is_named(self):
         """The meta line, a language, a listed type and `NOT_READ` are read. Any other
         line is named with its row."""

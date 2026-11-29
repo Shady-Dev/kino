@@ -14,6 +14,12 @@
 - In 18 Wayback captures from 2024-03 to 2026-07 the block also carried subtitle notes,
   `OSCAR EHDOKAS`, a registration note, `FRUKOSTBIO/ AAMUPALAELOKUVA` once and
   `F-Keks leffakerhonäytös` once. No type line repeats in the same wording.
+- **Read 2026-11-29 at `https://www.biopallas.com/`, once, as a visitor.** The rows of
+  2026-11-28 were still printed. `Joulupukin salainen paja` at 12.30 carries `Suomeksi`,
+  `Sopii perheen pienimmille` and `1h 12min -S-` in its title block, and `Jakten på
+  Jultomtens verkstad` at 14.00 carries `På Svenska`, `Passar till familjens yngsta` and
+  the same meta line. The page is one bilingual page with no `hreflang` and no English
+  wording of the note. The run log named both lines unread for 10 runs from 2026-11-27.
 
 ## Inferences
 
@@ -31,3 +37,6 @@
 
 Done 2026-10-29: `KINDS` maps both spellings to `Neulontanäytös` in `method`. Affects
 `pallas-karjaa`, one row (2026-11-05 17.00).
+
+Done 2026-11-29: `KINDS` publishes each family wording as its row prints it. Parsing the
+live page gave 15 rows, those two with the tag, and no unread line.

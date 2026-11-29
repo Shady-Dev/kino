@@ -4666,3 +4666,11 @@ local half reads them one after the other while other modules' hosts still run b
 them. The run takes about seven minutes instead of two and a half, and the number of
 requests a cinema sees is unchanged. Headers, client and retries are untouched. The cloud
 pool keeps its own empty map. Evidence: [docs/research/ticketing-platforms.md](../research/ticketing-platforms.md), eTiketti.
+
+### Bio Pallas publishes its family note in `method` (2026-11-29)
+Two rows of 2026-11-28 carried `Sopii perheen pienimmille` and `Passar till familjens
+yngsta` and were named unread for 10 runs. The maintainer asked for a tag like the ones
+other cinemas publish. `KINDS` publishes each wording as its row prints it, since the
+Finnish dub and the Swedish dub are separate rows. The Lapsille filter is unchanged: both
+rows are rated `S`, which it already admits. Parsed from the live page: 15 rows, two
+tagged, none unread. Two mutations red. Research: [bio-pallas.md](../research/bio-pallas.md).
