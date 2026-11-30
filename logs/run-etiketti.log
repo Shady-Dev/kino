@@ -1,23 +1,24 @@
-[biorexkokkola] Bio Rex Kokkola: 45 showtimes, 14 dates
+[biorexkokkola] Bio Rex Kokkola: 42 showtimes, 13 dates
 [biorexkokkola] synopses merged: 0
-[kinojuha] Kino Juha: 7 showtimes, 6 dates
-[kinojuha] VIP-Sali: 7 showtimes, 6 dates
+[kinojuha] Kino Juha: 13 showtimes, 10 dates
+[kinojuha] VIP-Sali: 12 showtimes, 10 dates
 [kinojuha] synopses merged: 0
-[biovuoksi] Bio Vuoksi: 16 showtimes, 6 dates
+[biovuoksi] Bio Vuoksi: 32 showtimes, 11 dates
 [biovuoksi] synopses merged: 0
-[kinoiiris] Kino Iiris: 26 showtimes, 16 dates
-[kinoiiris] synopses merged: 0
+[kinoiiris] strand prefix split off 1 showtimes
+[kinoiiris] Kino Iiris: 46 showtimes, 21 dates
+[kinoiiris] synopses merged: 1
 [kkino] K-Kino: 6 showtimes, 3 dates
 [kkino] synopses merged: 0
-[biograni] Bio Grani: 3 showtimes, 3 dates
+[biograni] Bio Grani: 4 showtimes, 3 dates
 [biograni] synopses merged: 0
-[niagara] Cinema Niagara: 26 showtimes, 16 dates
+[niagara] Cinema Niagara: 25 showtimes, 15 dates
 [niagara] synopses merged: 0
 [niagara] screening-note sentences left out of synopses: 1
 [kinokaustinen] Kino Kaustinen: 4 showtimes, 3 dates
 [kinokaustinen] synopses merged: 0
-[run] http: 0 revalidated (304), 99 full, 99 not stored (origin said no-store), 0 cache entries written
+[run] http: 0 revalidated (304), 112 full, 112 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 8 attempted -- biograni.fi, biovuoksi.fi, cinemaniagara.fi, k-kino.fi, kinoiiris.com, kinojuha.fi, kinokaustinen.fi, www.biorex.org
-[run] etiketti: 9 venues, 140 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 8 site(s), 169.7s of fetching added up across workers that overlap, longest site 40.1s, longest queue wait 27.4s, 60.3s wall from this module's first fetch starting to its last ending
+[run] etiketti: 9 venues, 184 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
+[run] timing: 8 site(s), 216.5s of fetching added up across workers that overlap, longest site 44.5s, longest queue wait 19.8s, 55.0s wall from this module's first fetch starting to its last ending
 exit=0

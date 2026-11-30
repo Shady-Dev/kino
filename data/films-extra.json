@@ -657,7 +657,7 @@
    "img": "data/posters/4634d78853ec8f0d.jpg",
    "kr": "K-7",
    "krs": [
-    "bioforum",
+    "biogrand",
     "biokaari",
     "biomarilyn",
     "biomarlon",
@@ -678,6 +678,7 @@
     "kinoakseli",
     "kinoelo",
     "kinohannikainen",
+    "kinojuha",
     "kinokuva",
     "kinolumo",
     "kinomania",
@@ -732,7 +733,7 @@
    "img": "data/posters/4634d78853ec8f0d.jpg",
    "kr": "K-7",
    "krs": [
-    "bioforum",
+    "biogrand",
     "biokaari",
     "biomarilyn",
     "biomarlon",
@@ -753,6 +754,7 @@
     "kinoakseli",
     "kinoelo",
     "kinohannikainen",
+    "kinojuha",
     "kinokuva",
     "kinolumo",
     "kinomania",
@@ -1680,6 +1682,7 @@
    "img": "data/posters/445a6b495360d819.jpg",
    "kr": "K-12",
    "krs": [
+    "biogrand",
     "biomarilyn",
     "biomarlon",
     "biorex",
@@ -1734,6 +1737,7 @@
    "img": "data/posters/445a6b495360d819.jpg",
    "kr": "K-12",
    "krs": [
+    "biogrand",
     "biomarilyn",
     "biomarlon",
     "biorex",
@@ -2060,6 +2064,19 @@
    },
    "tr": ""
   },
+  "filmihullu esittää seitsemäs sinetti": {
+   "id": 490,
+   "img": "data/posters/afd5a410a5a70c48.jpg",
+   "r": 8.1,
+   "s": {
+    "en": "",
+    "fi": "Ritari palaa ristiretkeltä Ruotsiin ja kohtaa kurjuutta, fanaattista uskonnollisuutta sekä Kuoleman.Ingmar Bergmanin mestariteos valmistui vuonna 1957.Kuoleman kanssa shakkia pelaavana ritarina nähdään Max von Sydow. Kuolemaa näyttelee Bengt Ekerot."
+   },
+   "tr": "https://www.youtube.com/watch?v=vZucwtdSvJ8",
+   "ts": [
+    "fi"
+   ]
+  },
   "filminor": {
    "r": 0,
    "s": {
@@ -2286,13 +2303,12 @@
   },
   "gremlins riiviöt": {
    "id": 927,
-   "img": "data/posters/24c8fa65c2d6fcdc.jpg",
-   "r": 7.1,
+   "r": 0,
    "s": {
     "en": "",
     "fi": "Gremlins edustaa eräänlaista synteesiä Joe Danten ja Steven Spielbergin erilaisista maailmankatsomuksista. Molempien elokuvissa kaaos väijyy keskellä nyky-Amerikkaa: Spielberg kuitenkin uskoo näennäiseen järjestykseen, joka ajoittain repeilee todellisen (Tappajahai, Duel) tai kuvitellun (1941, Kolmannen asteen yhteys) uhan edessä, kun taas Danten maailma on jatkuvan mullistuksen tilassa hirviöiden nakertaessa elämänmuodon perustuksia (Piranha, The Howling). Elokuvan spielbergiläistä puolta edustaa tietysti puhtaimmin Gizmo, miltei sietämättömän söpö lemmikki, silmämuniaan pyörittelevä karvaturri, joka erikoistehosteiden liikuttavana luomuksena voittaa jopa E.T.:n, eikä katsoja väitä eräänlaista pahanilkistä helpotusta kun pahuuden voimat pääsevät valloilleen. Elokuvan esiinmanaamat riiviöt ovat tarpeeksi hirvittäviä tullakseen otetuiksi vakavasti, samalla kun tyylilaji säilyttää tietyn kepeytensä, annokset sekä piruilua että huumoria. Tässä lienee elokuvan varsinainen ihme: kangertelematta se onnistuu viemään läpi oudon yhdistelmänsä Disneyn piirrosmaailmaa, E.T.:n taikaa, Poltergeistin tai Alienin hirvityksiä, Capran tunteikasta lapsenmieltä, Siegelin Varastettujen ihmisten samalla kertaa tuonpuoleista että yhteisön ytimestä nousevaa kauhua."
    },
-   "tr": "https://www.youtube.com/watch?v=PXXZx6skXrw"
+   "tr": ""
   },
   "gremlins riiviöt 1984 night visions": {
    "id": 927,
@@ -3197,6 +3213,7 @@
    "img": "data/posters/ce3885e6401a6f73.jpg",
    "kr": "S",
    "krs": [
+    "biogrand",
     "biomarilyn",
     "biorex",
     "biorexkokkola",
@@ -3209,6 +3226,7 @@
     "isohannu",
     "joutsankino",
     "kino123",
+    "kinoakseli",
     "kinokaustinen",
     "kinokonepaja",
     "kinolumo",
@@ -3241,6 +3259,7 @@
    "img": "data/posters/ce3885e6401a6f73.jpg",
    "kr": "S",
    "krs": [
+    "biogrand",
     "biomarilyn",
     "biorex",
     "biorexkokkola",
@@ -3253,6 +3272,7 @@
     "isohannu",
     "joutsankino",
     "kino123",
+    "kinoakseli",
     "kinokaustinen",
     "kinokonepaja",
     "kinolumo",
@@ -3298,6 +3318,7 @@
    "img": "data/posters/ce3885e6401a6f73.jpg",
    "kr": "S",
    "krs": [
+    "biogrand",
     "biomarilyn",
     "biorex",
     "biorexkokkola",
@@ -3310,6 +3331,7 @@
     "isohannu",
     "joutsankino",
     "kino123",
+    "kinoakseli",
     "kinokaustinen",
     "kinokonepaja",
     "kinolumo",
@@ -3432,6 +3454,7 @@
     "biorex",
     "biovuoksi",
     "cinemantsala",
+    "kinojuha",
     "kinometso",
     "kinomyyri",
     "kuvakukko",
@@ -3518,6 +3541,10 @@
   "kana": {
    "id": 1200666,
    "img": "data/posters/bce5d37074f8cd6c.jpg",
+   "kr": "K-12",
+   "krs": [
+    "kinoiiris"
+   ],
    "r": 0,
    "s": {
     "en": "Director: Cesar S.B. Abella\r Writers: Humilde ‘Meek’ Roxas, Cesar S.B. Abella\r Stars: Janine Barredo, John Regala, Toby Alejar, Jorge Estregan, Bing Davao, Edwin Reyes, Ernie David, Banjo Romero, Miles Francisco, Mariel Salvador, Kristine Zablan, Tess Orias, Gary Israel, Vic Varrion, Joe Andrade, Remy Gutierrez, Jing Caparas, Eddie Gicoso",
@@ -3682,6 +3709,7 @@
    "img": "data/posters/0a4381fbfe4b427a.jpg",
    "kr": "K-7",
    "krs": [
+    "biogrand",
     "biokaari",
     "biomarilyn",
     "biorexkokkola",
@@ -3695,11 +3723,14 @@
     "kinoelo",
     "kinohamina",
     "kinohannikainen",
+    "kinojuha",
     "kinokaustinen",
     "kinokulma",
     "kinokuva",
+    "kinolumo",
     "kinomania",
     "kinopiispanristi",
+    "kinopirtti",
     "kinosampo",
     "kinoset",
     "kinotoijala",
@@ -3711,6 +3742,9 @@
     "leffabuumi",
     "lieksankino",
     "matintupa",
+    "star",
+    "studio123jarvenpaa",
+    "vaakuna",
     "vihdinkino"
    ],
    "r": 7.3,
@@ -3916,10 +3950,9 @@
    "img": "data/posters/133d5c0758982817.jpg",
    "kr": "K-12",
    "krs": [
-    "biogrand",
+    "biograni",
     "biorex",
     "biovuoksi",
-    "elokuviin",
     "gilda",
     "haapamaki",
     "isohannu",
@@ -3930,7 +3963,6 @@
     "kinomarilyn",
     "kinomyyri",
     "kinopiispanristi",
-    "kuvakukko",
     "kuvatahti",
     "leffabuumi",
     "niagara",
@@ -3979,10 +4011,9 @@
    "img": "data/posters/133d5c0758982817.jpg",
    "kr": "K-12",
    "krs": [
-    "biogrand",
+    "biograni",
     "biorex",
     "biovuoksi",
-    "elokuviin",
     "gilda",
     "haapamaki",
     "isohannu",
@@ -3993,7 +4024,6 @@
     "kinomarilyn",
     "kinomyyri",
     "kinopiispanristi",
-    "kuvakukko",
     "kuvatahti",
     "leffabuumi",
     "niagara",
@@ -4861,6 +4891,7 @@
     "biorex",
     "engel",
     "kinoaurora",
+    "kinoiiris",
     "kinomyyri",
     "kinopirtti",
     "kinotar",
@@ -5101,12 +5132,16 @@
   },
   "kätyrit monsterit dub": {
    "id": 1315772,
-   "r": 0,
+   "img": "data/posters/67059865db3405c0.jpg",
+   "r": 7.5,
    "s": {
-    "en": "",
+    "en": "This is the rambunctious, ridiculous and totally true story of how the Minions conquered Hollywood, became movie stars, lost everything, unleashed monsters onto the world and then banded together to try and save the planet from the mayhem they had just created.",
     "fi": "Illumination johdattaa meidät jälleen hulvattomaan animaatiomaailmaansa uudella elokuvallaan Kätyrit & Monsterit, joka tuo maailman suosituimpaan animaatio-franchiseen kokonaan uusia hahmoja. Hillitön, riehakas ja täysin tositapahtumiin perustuva elokuva kertoo, miten Kätyrit valloittavat Hollywoodin ja nousevat elokuvatähdiksi, menettävät kaiken, tulevat päästäneeksi hirviöitä maailmaan ja lopulta yhdistävät voimansa pelastaakseen planeetan itse aiheuttamaltaan kaaokselta. Alkuperäisissä äänirooleissa kuullaan muun muassa Oscar®-voittaja Allison Janney, kaksinkertainen Oscar®-voittaja Christoph Waltz, Oscar®-voittaja Jeff Bridges, kaksinkertainen Oscar®-ehdokas Jesse Eisenberg, Zoey Deutch (Nouvelle Vague) sekä Oscar®-ehdokas Trey Parker, joka tunnetaan myös yhtenä South Parkin luojista. Näyttelijäkaartia täydentävät myös entinen Saturday Night Live -tähti Bobby Moynihan ja Phil LaMarr (Futurama, Kukkulan kuningas). Kätyrit & Monsterit -elokuvan on ohjannut Oscar-ehdokkuuden saanut Pierre Coffin, jonka ohjaustöihin lukeutuvat myös kolme ensimmäistä Itse ilkimys -elokuvaa ja ensimmäinen Kätyrit-elokuva. Coffin on myös ääninäytellyt itse Kätyreitä niiden elokuvadebyytistä 2010 alkaen. Elokuvan käsikirjoittajat ovat Brian Lynch (Kätyrit, Lemmikkien salainen elämä -elokuvat) ja Pierre Coffin. Elokuvan ovat tuottaneet myös Oscar-ehdokkuuden saanut Illuminationin perustaja ja pääjohtaja Chris Meledandri sekä Bill Ryan (The Super Mario Bros. Movie -elokuvan vastaava tuottaja ). Kätyrit & Monsterit -elokuvan vastaava tuottaja on Brian Lynch. Yli 15 vuotta on kulunut Kätyreiden luomisesta, ja niistä on tullut sukupolvensa ikonisimpia animaatiohahmoja. Kaikenikäisten fanien rakastamat Kätyrit ovat siivittäneet Illuminationin Itse ilkimys- ja Kätyrit-elokuvatuotannot yli 5,6 miljardia dollaria tuottaneiksi maailmanlaajuisiksi jymymenestyksiksi."
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=V-O-uBaHk3c",
+   "ts": [
+    "en"
+   ]
   },
   "kätyrit monsterit dub 5": {
    "id": 1315772,
@@ -5180,6 +5215,7 @@
     "kinokonepaja",
     "kinomarilyn",
     "kinomyyri",
+    "kulttuurimylly",
     "kuvakukko",
     "niagara",
     "orion",
@@ -5325,6 +5361,16 @@
    "s": {
     "en": "",
     "fi": "Näytökset ovat suosittuja, ethän jätä yksittäisiä tyhjiä paikkoja varausten väliin. Tarvittaessa siirrämme varauksia. Muistathan myös ilmoittaa mahdollisista peruuntumisista."
+   },
+   "tr": ""
+  },
+  "lapin sota väliajalla": {
+   "id": 1450460,
+   "img": "data/posters/c15d678a31ae397e.jpg",
+   "r": 0,
+   "s": {
+    "en": "",
+    "fi": "Juhlanäytös väliajalla itsenäisyyspäivän kunniaksi! Elokuvan tapahtumat sijoittuvat Lappiin syksyllä 1944, Suomen ja Saksan väliseen konfliktiin toisen maailmansodan loppuvaiheessa. Nuori sotamies Heikki taistelee Karjalan kannaksella ystävänsä Paulin kanssa. Komppaniaan liittyy vankilasta vapautunut Arvo, jonka maailmankuva haastaa muiden käsitykset sodasta ja velvollisuudesta. Aselepo herättää toivon kotiinpaluusta, mutta pian selviää, että Suomen on käännyttävä entisiä saksalaisia liittolaisiaan vastaan Lapissa. Samaan aikaan Rovaniemellä saksalaisten tulkkina työskentelevä Saara joutuu valitsemaan tulevaisuutensa: jäädä Suomeen vai paeta Saksaan rakastettunsa, majuri Duisbergin, kanssa. Lapin sota on vahvasti hahmojensa inhimillisiin kokemuksiin nojaava kertomus ihmisistä, jotka ajautuvat historiallisten mullistusten keskelle. Sodan kauheuksien keskeltä he etsivät merkitystä, inhimillisyyttä ja anteeksiantoa – ja kysyvät, miten armottomassa ympäristössä voidaan löytää armollisuutta."
    },
    "tr": ""
   },
@@ -6108,8 +6154,10 @@
     "biorex",
     "gilda",
     "kinoaurora",
+    "kinoiiris",
     "kinokilta",
     "kinokonepaja",
+    "kinopirtti",
     "kulttuurimylly",
     "tapiola"
    ],
@@ -6669,6 +6717,7 @@
     "kinoelo",
     "kinohamina",
     "kinohirvi",
+    "kinojuha",
     "kinolaika",
     "kinolumo",
     "kinomania",
@@ -7094,20 +7143,6 @@
    },
    "tr": ""
   },
-  "pahantorjuja kerhonäytös onnen asiamies": {
-   "id": 1164862,
-   "img": "data/posters/6e6b1231ff934741.jpg",
-   "r": 0,
-   "s": {
-    "en": "The documentary team follows two happiness agents in their forties who spend a month and a half on the road twice a year, going door-to-door with their questionnaires in isolated villages in the Himalayas. The filmmakers undertake to provide an intimate insight into the daily lives and desires of Bhutanese people, and also seek the answer to the universal question of whether happiness can really be measured. Gross National Happiness promises a heart-warming journey into a mysterious, fairytale-like world, which is the exact opposite of the social order dominated by consumption and desires.",
-    "fi": "Buddhistimunkki Amberin tehtävänä on kiertää Himalajan vuoristokyliä Bhutanissa ja raportoida kansalaisten onnellisuudesta. Tapauskohtaisiin laskelmiin vaikuttavat niin kylän vuohien lukumäärä, kuin tuntemukset puolison poismenosta. Amberin omia sydämen asioita ei voi niitäkään unohtaa. ONNEN ASIAMIES on syvälle luotaava kuvaus inhimillisyydestä huikaisevissa vuoristomaisemissa. Elokuva vie katsojan universaalin äärelle erikoislaatuisessa maassa, jonka kuningas on historiallisesti pitänyt kansansa erillään muusta maailmasta. Tarinasta muodostuu sarja lämpimiä kohtaamisia toinen toistaan syrjäisemmissä kylissä."
-   },
-   "tr": "https://www.youtube.com/watch?v=JFyJaql9R_Y",
-   "ts": [
-    "en",
-    "fi"
-   ]
-  },
   "pahantorjuja kerhonäytös the secret reading club of kabul": {
    "id": 1635591,
    "r": 0,
@@ -7167,7 +7202,8 @@
     "ihmekompleksi",
     "julia",
     "kinojuha",
-    "kinokonepaja"
+    "kinokonepaja",
+    "tapiola"
    ],
    "r": 7.4,
    "s": {
@@ -7459,11 +7495,12 @@
     "elokuviin",
     "isohannu",
     "kino123",
+    "kinolumo",
     "kinometso",
     "kinopiispanristi",
     "kinopirtti",
     "korjaamo",
-    "kuvakukko",
+    "star",
     "studio123jarvenpaa"
    ],
    "r": 0,
@@ -7483,11 +7520,12 @@
     "elokuviin",
     "isohannu",
     "kino123",
+    "kinolumo",
     "kinometso",
     "kinopiispanristi",
     "kinopirtti",
     "korjaamo",
-    "kuvakukko",
+    "star",
     "studio123jarvenpaa"
    ],
    "r": 0,
@@ -8103,16 +8141,12 @@
   },
   "på svenska hexe den magiska världen": {
    "id": 1538497,
-   "img": "data/posters/4634d78853ec8f0d.jpg",
-   "r": 6.5,
+   "r": 0,
    "s": {
-    "en": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
+    "en": "",
     "fi": "BILLIE MAAILMOJEN VÄLISSÄ esittelee meille impulsiivisen ja omintakeisen teinitytön nimeltä Billie ja tämän ylisuojelevan äidin Alicen. Kun Billie saa yllättäen käyttöönsä salaisia taikavoimia, hän tempautuu saman tien kotoaan maagiseen Hexen valtakuntaan, missä häntä ovat vastaanottamassa Ms. Quill ja Elias Quire. Huikean matkansa edetessä Billie saa selville perhesalaisuuksia, jotka voivat mullistaa noitien taikamaailman ikiajoiksi."
    },
-   "tr": "https://www.youtube.com/watch?v=9ke5KSOUl-U",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "på svenska lilla spöket laban busar vidare": {
    "id": 1781923,
@@ -10905,6 +10939,14 @@
    },
    "tr": ""
   },
+  "verikreivitär": {
+   "r": 0,
+   "s": {
+    "en": "",
+    "fi": "Verikreivitär Erzsébet Báthory (Isabelle Huppert) ilmestyy vuosikymmenten takaa nykypäivän Wieniin. Uskollisen palvelijansa Herminen kanssa hän lähtee etsimään vaarallista kirjaa, jolla on voima tuhota kaikki pahuus – mukaan lukien heidän kaltaisensa vampyyrit. Kaksikon metsästysretki suuntautuu kaupungin upeisiin historiallisiin kohteisiin, ja mukaansa he ottavat kreivittären melankolisen veljenpojan, kasvissyöjävampyyri Rudi Bubin, ja tämän psykoterapeutin. Samaan aikaan kaksi vampyyritutkijaa ja poliisitarkastaja ovat heidän kannoillaan… Legendaarinen elokuvantekijä ja kuvataiteilija Ulrike Ottinger uusintaa vampyyrimyytin ylelliseksi seikkailuksi täynnä vinoa mustaa huumoria. Dialogia on ollut mukana laatimassa Nobel-palkittu kirjailija Elfriede Jelinek."
+   },
+   "tr": ""
+  },
   "verity": {
    "id": 1283515,
    "r": 0,
@@ -11012,22 +11054,29 @@
    "kr": "K-16",
    "krs": [
     "bioforum",
+    "biogrand",
     "biokaari",
     "biomarilyn",
     "biorexkokkola",
     "biosalo",
+    "biovuoksi",
     "elavienkuvien",
     "elokuviin",
     "ihmekompleksi",
     "isohannu",
     "kino123",
     "kinohamina",
+    "kinojuha",
     "kinokulma",
+    "kinolumo",
     "kinopiispanristi",
+    "kinopirtti",
     "kinoset",
     "kotkanleffat",
     "kurikankino",
-    "leffabuumi"
+    "leffabuumi",
+    "star",
+    "studio123jarvenpaa"
    ],
    "r": 0,
    "s": {
@@ -11209,7 +11258,6 @@
     "kinopiispanristi",
     "kinopirtti",
     "kirkkonummi",
-    "kuvakukko",
     "niagara",
     "studio123jarvenpaa",
     "tapiola"
