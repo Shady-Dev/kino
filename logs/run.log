@@ -6,13 +6,10 @@
 [schedule] 2026-12-03: 385 showtimes
 [schedule] 2026-12-04: 67 showtimes
 [schedule] 2026-12-05: 14 showtimes
-[poster] 2833adc2-3731-415b-94fd-f4c675a7389f: no Pillow here, kept the CDN's bytes unresized
 [schedule] 2026-12-06: 20 showtimes
 [tmdb] no TMDB match (16): Baletti: Pähkinänsärkijä | Dyyni: Osat 1 ja 2 | Joulupukin salainen paja | Klara ja aurinko | Kuin lammas laatikossa | Muistojeni kahvila | Mysteerinäytös I - 30.11. | Mysteerinäytös II - 1.12. | Mysteerinäytös III - 2.12. | Mysteerinäytös IV - 3.12. | Mysteerinäytös V - 4.12. | Mysteerinäytös VI - 5.12. | Mysteerinäytös VII - 6.12. | Nälkäpeli- elokuvamaraton | Ooppera: Samson et Dalila | Twilight-elokuvamaraton
-[tmdb] weak match, no exact title (5): Godzilla Minus Zero -> ゴジラ-0.0 | Hadoota -> حدوتة | Me olemme Pariisin orkesteri -> Nous, l'Orchestre | Nox -> Nox | Ramayana: Rise of a Legend -> रामायणम्
-[tmdb] rating held back, under 25 votes (3): Hadoota (8.2 / 4 votes) | Matka Piemonteen (6.2 / 4 votes) | Me olemme Pariisin orkesteri (6.8 / 14 votes)
-[tmdb] rating refresh: 6 scheduled, 6 re-read, 0 failed and still due, 0 deferred (budget 12)
-[tmdb] 6 new lookups, 29 re-checks, cache 230, 137 mergeable by id
+[tmdb] weak candidate kept, not searched until 2026-12-01 (5): Godzilla Minus Zero -> ゴジラ-0.0 | Hadoota -> حدوتة | Me olemme Pariisin orkesteri -> Nous, l'Orchestre | Nox -> Nox | Ramayana: Rise of a Legend -> रामायणम्
+[tmdb] 0 new lookups, 0 re-checks, cache 230, 137 mergeable by id
 [films] 67 film entries
 [attrs] dropped, neither format nor language (8): Klassikko | Maxim | OCAP | Pkseutu | SEVERAL | TKU & R | Tampere | Varaus20
 [schedule] 17 venue files written, 0 kept as-is
