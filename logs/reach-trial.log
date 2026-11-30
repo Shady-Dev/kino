@@ -1,9 +1,9 @@
 # reach trial since 2026-11-29: one request per candidate per cloud run. Tally: python3 scripts/providers/reach_trial.py --tally
-2026-11-30T00:38:19+00:00 elavienkuvien ok
-2026-11-30T00:38:19+00:00 engel refused status=202 server=nginx cf-mitigated=- sg-captcha=challenge
-2026-11-30T00:38:20+00:00 haapamaki ok
-2026-11-30T00:38:20+00:00 heureka ok
-2026-11-30T00:38:50+00:00 huvimylly error URLError(TimeoutError)
-2026-11-30T00:38:20+00:00 kinoakseli refused status=202 server=nginx cf-mitigated=- sg-captcha=challenge
-2026-11-30T00:38:21+00:00 kinohuovi ok
-2026-11-30T00:38:21+00:00 regina refused status=202 server=nginx cf-mitigated=- sg-captcha=challenge
+2026-11-30T06:37:54+00:00 elavienkuvien ok
+2026-11-30T06:37:54+00:00 engel ok
+2026-11-30T06:37:55+00:00 haapamaki ok
+2026-11-30T06:37:55+00:00 heureka ok
+2026-11-30T06:38:25+00:00 huvimylly error URLError(TimeoutError)
+2026-11-30T06:37:56+00:00 kinoakseli ok
+2026-11-30T06:37:56+00:00 kinohuovi ok
+2026-11-30T06:37:58+00:00 regina ok
