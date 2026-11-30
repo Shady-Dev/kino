@@ -1501,6 +1501,7 @@
     "kinopirtti",
     "kinosampo",
     "kinotar",
+    "kinotervakoski",
     "kinotoijala",
     "kotkanleffat",
     "leffabuumi",
@@ -1538,6 +1539,7 @@
     "kinopirtti",
     "kinosampo",
     "kinotar",
+    "kinotervakoski",
     "kinotoijala",
     "kotkanleffat",
     "leffabuumi",
@@ -1597,6 +1599,7 @@
     "kinopirtti",
     "kinosampo",
     "kinotar",
+    "kinotervakoski",
     "kinotoijala",
     "kotkanleffat",
     "leffabuumi",
@@ -1677,6 +1680,7 @@
    "img": "data/posters/445a6b495360d819.jpg",
    "kr": "K-12",
    "krs": [
+    "biomarilyn",
     "biomarlon",
     "biorex",
     "biorexkokkola",
@@ -1730,6 +1734,7 @@
    "img": "data/posters/445a6b495360d819.jpg",
    "kr": "K-12",
    "krs": [
+    "biomarilyn",
     "biomarlon",
     "biorex",
     "biorexkokkola",
@@ -3162,44 +3167,175 @@
    "tr": ""
   },
   "joulupukin salainen paja": {
+   "id": 1578318,
+   "img": "data/posters/ce3885e6401a6f73.jpg",
    "r": 0,
    "s": {
-    "en": "",
+    "en": "Nine-year-old Mari is really looking forward to Christmas. Her journalist dad, Svein, on the other hand, loves his job so much, he barely notices the festive season. One night, Mari’s Christmas list vanishes – and in its place lies a mysterious mitten. The mitten sends Mari, Svein and her adventurous grandma on an exciting quest to find Santa Claus. Meanwhile, Stubby the Wishlist Elf is in a panic — he’s lost his mitten, which might just lead this curious family straight to the secret location of Santa’s workshop! He must stop them before it’s too late!",
     "fi": "Yhdeksänvuotias Mari herää keskellä yötä ja huomaa jonkun käyneen huoneessaan. Ainoa johtolanka öisestä vierailijasta on huoneeseen unohtunut tontun lapanen. Mari, isoäiti ja hyvin epäileväinen isä päätyvät yhdessä seikkailuntäyteiselle matkalle etsimään joulupukkia, mutta lapasen omistaja tekee kaikkensa pysäyttääkseen heidät. Joulupukin salainen paja ei saa paljastua – se olisi katastrofi! Puhuttu suomeksi!"
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=Th2oNpWPSxI",
+   "ts": [
+    "en"
+   ]
   },
   "joulupukin salainen paja dub": {
+   "id": 1578318,
+   "img": "data/posters/ce3885e6401a6f73.jpg",
    "r": 0,
    "s": {
-    "en": "",
+    "en": "Nine-year-old Mari is really looking forward to Christmas. Her journalist dad, Svein, on the other hand, loves his job so much, he barely notices the festive season. One night, Mari’s Christmas list vanishes – and in its place lies a mysterious mitten. The mitten sends Mari, Svein and her adventurous grandma on an exciting quest to find Santa Claus. Meanwhile, Stubby the Wishlist Elf is in a panic — he’s lost his mitten, which might just lead this curious family straight to the secret location of Santa’s workshop! He must stop them before it’s too late!",
     "fi": "Yhdeksänvuotias Mari herää keskellä yötä ja huomaa jonkun käyneen huoneessaan. Ainoa johtolanka öisestä vierailijasta on huoneeseen unohtunut tontun lapanen. Mari, isoäiti ja hyvin epäileväinen isä päätyvät yhdessä seikkailuntäyteiselle matkalle etsimään joulupukkia, mutta lapasen omistaja tekee kaikkensa pysäyttääkseen heidät. Joulupukin salainen paja ei saa paljastua – se olisi katastrofi! JOULUPUKIN SALAINEN PAJA elokuvateattereissa 13.11. kautta maan!"
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=Th2oNpWPSxI",
+   "ts": [
+    "en"
+   ]
+  },
+  "joulupukin salainen paja elokuvanäytös": {
+   "id": 1578318,
+   "img": "data/posters/ce3885e6401a6f73.jpg",
+   "kr": "S",
+   "krs": [
+    "biomarilyn",
+    "biorex",
+    "biorexkokkola",
+    "biosalo",
+    "biostara",
+    "engel",
+    "helios",
+    "huvimylly",
+    "ihmekompleksi",
+    "isohannu",
+    "joutsankino",
+    "kino123",
+    "kinokaustinen",
+    "kinokonepaja",
+    "kinolumo",
+    "kinopiispanristi",
+    "kinopirtti",
+    "kinoset",
+    "kinotervakoski",
+    "kkino",
+    "kotkanleffat",
+    "kulttuurimylly",
+    "kuvakukko",
+    "kuvatahti",
+    "leffabuumi",
+    "savonkinot",
+    "star",
+    "studio123jarvenpaa"
+   ],
+   "r": 0,
+   "s": {
+    "en": "Nine-year-old Mari is really looking forward to Christmas. Her journalist dad, Svein, on the other hand, loves his job so much, he barely notices the festive season. One night, Mari’s Christmas list vanishes – and in its place lies a mysterious mitten. The mitten sends Mari, Svein and her adventurous grandma on an exciting quest to find Santa Claus. Meanwhile, Stubby the Wishlist Elf is in a panic — he’s lost his mitten, which might just lead this curious family straight to the secret location of Santa’s workshop! He must stop them before it’s too late!",
+    "fi": ""
+   },
+   "tr": "https://www.youtube.com/watch?v=Th2oNpWPSxI",
+   "ts": [
+    "en"
+   ]
   },
   "joulupukin salainen paja puhumme suomea": {
+   "id": 1578318,
+   "img": "data/posters/ce3885e6401a6f73.jpg",
+   "kr": "S",
+   "krs": [
+    "biomarilyn",
+    "biorex",
+    "biorexkokkola",
+    "biosalo",
+    "biostara",
+    "engel",
+    "helios",
+    "huvimylly",
+    "ihmekompleksi",
+    "isohannu",
+    "joutsankino",
+    "kino123",
+    "kinokaustinen",
+    "kinokonepaja",
+    "kinolumo",
+    "kinopiispanristi",
+    "kinopirtti",
+    "kinoset",
+    "kinotervakoski",
+    "kkino",
+    "kotkanleffat",
+    "kulttuurimylly",
+    "kuvakukko",
+    "kuvatahti",
+    "leffabuumi",
+    "savonkinot",
+    "star",
+    "studio123jarvenpaa"
+   ],
    "r": 0,
    "s": {
-    "en": "",
+    "en": "Nine-year-old Mari is really looking forward to Christmas. Her journalist dad, Svein, on the other hand, loves his job so much, he barely notices the festive season. One night, Mari’s Christmas list vanishes – and in its place lies a mysterious mitten. The mitten sends Mari, Svein and her adventurous grandma on an exciting quest to find Santa Claus. Meanwhile, Stubby the Wishlist Elf is in a panic — he’s lost his mitten, which might just lead this curious family straight to the secret location of Santa’s workshop! He must stop them before it’s too late!",
     "fi": "Yhdeksänvuotias Mari herää keskellä yötä ja huomaa jonkun käyneen huoneessaan. Ainoa johtolanka öisestä vierailijasta on huoneeseen unohtunut tontun lapanen. Mari, isoäiti ja hyvin epäileväinen isä päätyvät yhdessä seikkailuntäyteiselle matkalle etsimään joulupukkia, mutta lapasen omistaja tekee kaikkensa pysäyttääkseen heidät. Joulupukin salainen paja ei saa paljastua – se olisi katastrofi! JOULUPUKIN SALAINEN PAJA elokuvateattereissa 13.11. kautta maan!"
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=Th2oNpWPSxI",
+   "ts": [
+    "en"
+   ]
   },
   "joulupukin salainen paja suomeksi": {
+   "id": 1578318,
+   "img": "data/posters/ce3885e6401a6f73.jpg",
    "r": 0,
    "s": {
-    "en": "",
+    "en": "Nine-year-old Mari is really looking forward to Christmas. Her journalist dad, Svein, on the other hand, loves his job so much, he barely notices the festive season. One night, Mari’s Christmas list vanishes – and in its place lies a mysterious mitten. The mitten sends Mari, Svein and her adventurous grandma on an exciting quest to find Santa Claus. Meanwhile, Stubby the Wishlist Elf is in a panic — he’s lost his mitten, which might just lead this curious family straight to the secret location of Santa’s workshop! He must stop them before it’s too late!",
     "fi": "Yhdeksänvuotias Mari herää keskellä yötä ja huomaa jonkun käyneen huoneessaan. Ainoa johtolanka öisestä vierailijasta on huoneeseen unohtunut tontun lapanen. Mari, isoäiti ja hyvin epäileväinen isä päätyvät yhdessä seikkailuntäyteiselle matkalle etsimään joulupukkia, mutta lapasen omistaja tekee kaikkensa pysäyttääkseen heidät. Joulupukin salainen paja ei saa paljastua – se olisi katastrofi! JOULUPUKIN SALAINEN PAJA elokuvateattereissa 13.11. kautta maan!"
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=Th2oNpWPSxI",
+   "ts": [
+    "en"
+   ]
   },
   "joulupukin salainen paja suomeksi puhuttu": {
+   "id": 1578318,
+   "img": "data/posters/ce3885e6401a6f73.jpg",
+   "kr": "S",
+   "krs": [
+    "biomarilyn",
+    "biorex",
+    "biorexkokkola",
+    "biosalo",
+    "biostara",
+    "engel",
+    "helios",
+    "huvimylly",
+    "ihmekompleksi",
+    "isohannu",
+    "joutsankino",
+    "kino123",
+    "kinokaustinen",
+    "kinokonepaja",
+    "kinolumo",
+    "kinopiispanristi",
+    "kinopirtti",
+    "kinoset",
+    "kinotervakoski",
+    "kkino",
+    "kotkanleffat",
+    "kulttuurimylly",
+    "kuvakukko",
+    "kuvatahti",
+    "leffabuumi",
+    "savonkinot",
+    "star",
+    "studio123jarvenpaa"
+   ],
    "r": 0,
    "s": {
-    "en": "",
+    "en": "Nine-year-old Mari is really looking forward to Christmas. Her journalist dad, Svein, on the other hand, loves his job so much, he barely notices the festive season. One night, Mari’s Christmas list vanishes – and in its place lies a mysterious mitten. The mitten sends Mari, Svein and her adventurous grandma on an exciting quest to find Santa Claus. Meanwhile, Stubby the Wishlist Elf is in a panic — he’s lost his mitten, which might just lead this curious family straight to the secret location of Santa’s workshop! He must stop them before it’s too late!",
     "fi": "Yhdeksänvuotias Mari herää keskellä yötä ja huomaa jonkun käyneen huoneessaan. Ainoa johtolanka öisestä vierailijasta on huoneeseen unohtunut tontun lapanen."
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=Th2oNpWPSxI",
+   "ts": [
+    "en"
+   ]
   },
   "joulupukin salainen paja vi talar svenska": {
    "r": 0,
@@ -3547,6 +3683,7 @@
    "kr": "K-7",
    "krs": [
     "biokaari",
+    "biomarilyn",
     "biorexkokkola",
     "biosalo",
     "biostara",
@@ -3554,6 +3691,7 @@
     "ihmekompleksi",
     "isohannu",
     "jarvelankino",
+    "kino123",
     "kinoelo",
     "kinohamina",
     "kinohannikainen",
@@ -3566,6 +3704,7 @@
     "kinoset",
     "kinotoijala",
     "korjaamo",
+    "kotkanleffat",
     "kulttuurimylly",
     "kurikankino",
     "kuvatahti",
@@ -4715,12 +4854,29 @@
    "tr": ""
   },
   "kuin lammas laatikossa": {
-   "r": 0,
+   "id": 1553969,
+   "img": "data/posters/a01abe5627d7534d.jpg",
+   "kr": "K-7",
+   "krs": [
+    "biorex",
+    "engel",
+    "kinoaurora",
+    "kinomyyri",
+    "kinopirtti",
+    "kinotar",
+    "kuvakukko",
+    "niagara",
+    "tapiola"
+   ],
+   "r": 6.4,
    "s": {
-    "en": "",
+    "en": "In the near future, architect Otone Komoto is married to Kensuke, who runs a construction company. The married couple decide to welcome a humanoid robot into their home as their son.",
     "fi": "Lähitulevaisuuden japanilaisessa pikkukaupungissa pariskunta elää surun varjossa menetettyään poikansa onnettomuudessa. Äiti Otone (Haruka Ayase) suunnittelee eteerisen esteettisiä asuntoja. Poikaa yhtä lailla kaipaava puuseppäisä Kensuke (Daigo Yamamoto) on luonteeltaan maanläheisempi. Eräänä päivänä drooni tuo mainoksen REBirth-yhtiöltä, joka tuottaa tekoälyn avulla humanoidireplikoita. Pariskunta päätyy hakemaan kotiinsa humanoidipojan, joka on aivan ilmetty kopio 7-vuotiaasta Kakerusta. Koreeda Hirokazun lempeän humanistiset elokuvat liikkuvat todellisuuksien ja moraalien rajamailla. Rauhallisen pinnan alla väreilee uhkaavia vaihtoehtoja, ja surun ajamana on helppo päätyä kaltevalle pinnalle. Voiko ihmislapsen kopio kokea kuuluvansa perheeseen?"
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=j5mlc8TAPNw",
+   "ts": [
+    "en"
+   ]
   },
   "kulkurin valssi": {
    "id": 209212,
@@ -5950,6 +6106,7 @@
     "bioforum",
     "biopallas",
     "biorex",
+    "gilda",
     "kinoaurora",
     "kinokilta",
     "kinokonepaja",
@@ -6007,12 +6164,17 @@
    "tr": ""
   },
   "muistojeni kahvila": {
+   "id": 819126,
+   "img": "data/posters/acc90c6198fe154a.jpg",
    "r": 0,
    "s": {
-    "en": "",
+    "en": "A musical film about human relationships and how today's working life and the pressures of our surroundings can lead a person to the point of exhaustion.",
     "fi": "Muistojeni kahvila kertoo äitinsä kahvilassa työskentelevän Emilien ja Suomeen muuttaneen ranskalaismies Philippen koskettavan rakkaustarinan. Elokuva on inhimillinen ja kaunis tarina ihmissuhteista ja toisaalta siitä, kuinka tämän päivän työelämän kiireys ja yhteiskunnan paineet voivat ajaa ihmisen uupumukseen. Samalla elokuva on tarina toivosta."
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=02PwcaS9nVU",
+   "ts": [
+    "en"
+   ]
   },
   "musiikin rakastajia": {
    "id": 72899,
@@ -7001,18 +7163,19 @@
    "kr": "K-16",
    "krs": [
     "biorex",
+    "gilda",
     "ihmekompleksi",
     "julia",
     "kinojuha",
     "kinokonepaja"
    ],
-   "r": 0,
+   "r": 7.4,
    "s": {
     "en": "Premiering in competition at the Cannes Film Festival, Paper Tiger is an intense and moving crime drama about two brothers chasing the American Dream, only to become entangled in a dangerous scheme. As they struggle to survive in the treacherous world of the Russian mafia, their family bonds begin to unravel, with devastating consequences. The events threaten their family and put the brothers’ trust in each other to the ultimate test. Starring Adam Driver, Miles Teller and Scarlett Johansson, the film is directed by James Gray, known for Ad Astra, Little Odessa and The Immigrant.",
     "fi": "1980-luvulle sijoittuva rikosdraama kertoo veljeksistä, joiden tuottoisat liiketoimet kietoutuvat järjestäytyneen rikollisuuden maailmaan. Koetukselle joutuvat niin veljesten perheidylli kuin näiden keskinäiset suhteensakin.",
     "sv": "Paper Tiger är en dramathriller med Adam Driver och Scarlett Johansson I 1980-talets New York försöker ingenjören Irwin och hans fru Linda klara vardagen med tonårssönerna Scott och Ben trots skral ekonomi. När Irwins bror, den före detta polisen Gary, en kväll kommer på besök presenterar han en plan för att få fram snabba pengar. Gary behöver Irwins expertis för att starta ett företag som ska hantera logistiken kring en välbehövlig kanalrensning i stan. Att man måste hantera en grupp ryska affärsmän känns inte som något problem, tills bröderna plötsligt är involverade med den ryska maffian och svävar i livsfara."
    },
-   "tr": "https://www.youtube.com/watch?v=MLwTyQOhBkw"
+   "tr": "https://www.youtube.com/watch?v=dUxQ3ltEEwU"
   },
   "passion": {
    "id": 348869,
@@ -7785,6 +7948,7 @@
     "kinopiispanristi",
     "kinopirtti",
     "kinoset",
+    "kinotervakoski",
     "korjaamo",
     "kotkanleffat",
     "kuvakukko",
@@ -10849,16 +11013,19 @@
    "krs": [
     "bioforum",
     "biokaari",
+    "biomarilyn",
     "biorexkokkola",
     "biosalo",
     "elavienkuvien",
     "elokuviin",
     "ihmekompleksi",
     "isohannu",
+    "kino123",
     "kinohamina",
     "kinokulma",
     "kinopiispanristi",
     "kinoset",
+    "kotkanleffat",
     "kurikankino",
     "leffabuumi"
    ],
