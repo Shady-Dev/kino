@@ -1,25 +1,25 @@
-[kinoset] Kino 1-2 (Huittinen): 22 showtimes
-[kinoset] Kinema (Loimaa): 17 showtimes
-[kinoset] Bio (Sastamala): 17 showtimes
-[kinoset] Kino 1-2: 22 showtimes, 8 dates
-[kinoset] Kinema: 17 showtimes, 9 dates
-[kinoset] Bio: 17 showtimes, 9 dates
+[kinoset] Kino 1-2 (Huittinen): 19 showtimes
+[kinoset] Kinema (Loimaa): 15 showtimes
+[kinoset] Bio (Sastamala): 15 showtimes
+[kinoset] Kino 1-2: 19 showtimes, 7 dates
+[kinoset] Kinema: 15 showtimes, 8 dates
+[kinoset] Bio: 15 showtimes, 8 dates
 [kinoset] synopses merged: 0
 [kinoaurora] Kino Aurora (Jyväskylä): 12 showtimes
 [kinoaurora] Kino Aurora: 12 showtimes, 6 dates
 [kinoaurora] synopses merged: 0
-[kinohirvi] Kino Hirvi (Äänekoski): 11 showtimes
-[kinohirvi] Kino Hirvi: 11 showtimes, 3 dates
+[kinohirvi] Kino Hirvi (Äänekoski): 5 showtimes
+[kinohirvi] Kino Hirvi: 5 showtimes, 2 dates
 [kinohirvi] synopses merged: 0
-[biosade] Bio Säde (Mänttä): 8 showtimes
-[biosade] Bio Säde: 8 showtimes, 3 dates
+[biosade] Bio Säde (Mänttä): 4 showtimes
+[biosade] Bio Säde: 4 showtimes, 2 dates
 [biosade] synopses merged: 0
 [kinoolympia] Kino Olympia (Hanko): 0 showtimes
 [kinoolympia] Kino Olympia: no programme at the moment (adapter confirmed the venue empty); publishing an empty file
 [kinoolympia] synopses merged: 0
 [kinoolympia] no programme published: https://kino-olympia.fi answered for 1 locationid(s) and listed no shows
-[jarvelankino] Järvelän Kino (Järvelä): 12 showtimes
-[jarvelankino] Järvelän Kino: 12 showtimes, 11 dates
+[jarvelankino] Järvelän Kino (Järvelä): 10 showtimes
+[jarvelankino] Järvelän Kino: 10 showtimes, 10 dates
 [jarvelankino] synopses merged: 0
 [kinometso] Muurame (Muurame): 13 showtimes
 [kinometso] Petäjävesi (Petäjävesi): 2 showtimes
@@ -38,15 +38,15 @@
 [kinometso] Toivakka: no programme at the moment (adapter confirmed the venue empty); publishing an empty file
 [kinometso] Hankasalmi: no programme at the moment (adapter confirmed the venue empty); publishing an empty file
 [kinometso] synopses merged: 0
-[biosalo] Bio-Salo (Salo): 29 showtimes
-[biosalo] Bio-Salo: 29 showtimes, 5 dates
+[biosalo] Bio-Salo (Salo): 18 showtimes
+[biosalo] Bio-Salo: 18 showtimes, 4 dates
 [biosalo] synopses merged: 0
-[biostara] Bio Stara (Paimio): 13 showtimes
-[biostara] Bio Stara: 13 showtimes, 4 dates
+[biostara] Bio Stara (Paimio): 8 showtimes
+[biostara] Bio Stara: 8 showtimes, 3 dates
 [biostara] synopses merged: 0
 [run] http: 0 revalidated (304), 11 full, 11 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 6 attempted -- biosalo.fi, jarvelankino.fi, kino-olympia.fi, kinoaurora.fi, kinohirvi.fi, kinoset.fi
 [run] pending: kinometso has 5 venue(s) with no programme yet: km-tikkakoski, km-vaajakoski, km-laukaa, km-toivakka, km-hankasalmi
-[run] nexxo: 12 venues, 158 showtimes, 0 stale, 0 unverified, 5 pending, 1 with no programme, 0 failures
-[run] timing: 9 site(s), 42.7s of fetching added up across workers that overlap, longest site 11.4s, longest queue wait 0.0s, 11.4s wall from this module's first fetch starting to its last ending
+[run] nexxo: 12 venues, 123 showtimes, 0 stale, 0 unverified, 5 pending, 1 with no programme, 0 failures
+[run] timing: 9 site(s), 38.1s of fetching added up across workers that overlap, longest site 10.5s, longest queue wait 0.0s, 10.5s wall from this module's first fetch starting to its last ending
 exit=0

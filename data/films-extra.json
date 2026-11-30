@@ -450,7 +450,7 @@
     "en": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
     "fi": "Marvel Studiosin Avengers: Doomsday -elokuvan ohjaavat Anthony ja Joe Russo. Tuottajina toimivat Kevin Feige, Louis D’Esposito ja Jonathan Schwartz. Elokuvan näyttelijäkaartiin kuuluvat Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie, Florence Pugh, Vanessa Kirby, Ebon Moss-Bachrach, Wyatt Russell, Channing Tatum, Simu Liu, Ian McKellen, Hayley Atwell, Tom Hiddleston, James Marsden, Patrick Stewart, Joseph Quinn, Sebastian Stan, David Harbour, Letitia Wright, Lewis Pullman, Kelsey Grammer, Kathryn Newton, Danny Ramirez, Winston Duke, Alan Cumming, Hannah John-Kamen, Rebecca Romijn, Mabel Cadena ja Tenoch Huerta Mejia. Elokuvassa Avengers: Doomsday kolmen eri universumin rakastetut sankarit ajautuvat kohtalokkaalle törmäyskurssille ja kohtaavat koko olemassaoloaan uhkaavan vaaran, jollaista he eivät ole koskaan ennen kohdanneet. Avengers: Doomsday saa ensi-iltansa vain elokuvateattereissa 16. joulukuuta 2026."
    },
-   "tr": "https://www.youtube.com/watch?v=X1aFkAkFASk",
+   "tr": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
    "ts": [
     "en"
    ]
@@ -663,9 +663,7 @@
     "biomarlon",
     "biorex",
     "biorexkokkola",
-    "biosade",
     "biosalo",
-    "biosavoy",
     "biostara",
     "biovuoksi",
     "cinemantsala",
@@ -673,13 +671,11 @@
     "helios",
     "ihmekompleksi",
     "isohannu",
-    "jarvelankino",
     "julia",
     "kino123",
     "kinoakseli",
     "kinoelo",
     "kinohannikainen",
-    "kinohirvi",
     "kinokuva",
     "kinolumo",
     "kinomania",
@@ -718,7 +714,7 @@
   "billie maailmojen välissä dub": {
    "id": 1538497,
    "img": "data/posters/4634d78853ec8f0d.jpg",
-   "r": 0,
+   "r": 6.5,
    "s": {
     "en": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
     "fi": "BILLIE MAAILMOJEN VÄLISSÄ esittelee meille impulsiivisen ja omintakeisen teinitytön nimeltä Billie (äänenä Hailee Steinfeld) ja tämän ylisuojelevan äidin Alicen (äänenä Rashida Jones). Kun Billie saa yllättäen käyttöönsä salaisia taikavoimia, hän tempautuu saman tien kotoaan maagiseen Hexen valtakuntaan, missä häntä ovat vastaanottamassa Ms. Quill (äänenä Tracey Ullman) ja Elias Quire (äänenä Stephen Fry). Huikean matkansa edetessä Billie saa selville perhesalaisuuksia, jotka voivat mullistaa noitien taikamaailman ikiajoiksi."
@@ -739,9 +735,7 @@
     "biomarlon",
     "biorex",
     "biorexkokkola",
-    "biosade",
     "biosalo",
-    "biosavoy",
     "biostara",
     "biovuoksi",
     "cinemantsala",
@@ -749,13 +743,11 @@
     "helios",
     "ihmekompleksi",
     "isohannu",
-    "jarvelankino",
     "julia",
     "kino123",
     "kinoakseli",
     "kinoelo",
     "kinohannikainen",
-    "kinohirvi",
     "kinokuva",
     "kinolumo",
     "kinomania",
@@ -794,7 +786,7 @@
   "billie maailmojen välissä englanniksi": {
    "id": 1538497,
    "img": "data/posters/4634d78853ec8f0d.jpg",
-   "r": 0,
+   "r": 6.5,
    "s": {
     "en": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
     "fi": "BILLIE MAAILMOJEN VÄLISSÄ esittelee meille impulsiivisen ja omintakeisen teinitytön nimeltä Billie (äänenä Hailee Steinfeld) ja tämän ylisuojelevan äidin Alicen (äänenä Rashida Jones). Kun Billie saa yllättäen käyttöönsä salaisia taikavoimia, hän tempautuu saman tien kotoaan maagiseen Hexen valtakuntaan, missä häntä ovat vastaanottamassa Ms. Quill (äänenä Tracey … Ullman) ja Elias Quire (äänenä Stephen Fry). Huikean matkansa edetessä Billie saa selville perhesalaisuuksia, jotka voivat mullistaa noitien taikamaailman ikiajoiksi. Elokuvan edessä nähdään Malcon Piercen ja Fawn Veerasunthornin ohjaama lyhytelokuva \"Lilo & Scratch\", kesto: 00:06:10. Elokuvan \"Billie maailmojen välissä\" kesto on 01:43:17."
@@ -954,12 +946,17 @@
    "tr": ""
   },
   "buddy": {
-   "r": 0,
+   "id": 1514026,
+   "img": "data/posters/84fecf32b0ded9ac.jpg",
+   "r": 6.7,
    "s": {
-    "en": "",
+    "en": "Inside the colorful world of \"It's Buddy!\", a group of children spend their days singing, dancing, and helping Buddy - bright orange unicorn - spread happiness. But when one child refuses to play along, Buddy is not pleased and cracks begin to appear in this seemingly perfect world.",
     "fi": "Buddy on komediakauhuelokuva, joka kertoo surrealistiseen lastenohjelmaan loukkuun jääneistä lapsista. Heidän on löydettävä keino paeta ilkeää, yksisarvisen hahmossa esiintyvää juontajaa."
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=pHPx4LzCna0",
+   "ts": [
+    "en"
+   ]
   },
   "bushido elokuvakerho pennittömät": {
    "r": 0,
@@ -1698,12 +1695,10 @@
     "elokuviin",
     "ihmekompleksi",
     "isohannu",
-    "jarvelankino",
     "kino123",
     "kinoakseli",
     "kinoelo",
     "kinohannikainen",
-    "kinohirvi",
     "kinojuha",
     "kinokulma",
     "kinokuva",
@@ -1753,12 +1748,10 @@
     "elokuviin",
     "ihmekompleksi",
     "isohannu",
-    "jarvelankino",
     "kino123",
     "kinoakseli",
     "kinoelo",
     "kinohannikainen",
-    "kinohirvi",
     "kinojuha",
     "kinokulma",
     "kinokuva",
@@ -2043,16 +2036,12 @@
   },
   "faust": {
    "id": 10728,
-   "img": "data/posters/9d059796bcf946bd.jpg",
-   "r": 7.9,
+   "r": 0,
    "s": {
-    "en": "Murnau’s epic adaptation of Goethe’s tragedy stands with Fritz Lang’s Metropolis among the supreme achievements of German silent cinema. Gösta Ekman plays the alchemist who, his faith shaken in a time of plague, is offered the gift of healing and eternal youth… in exchange for his soul.",
+    "en": "",
     "fi": "Murnaun loistelias, saksalaista ekspressionismia parhaimmillaan edustava Faust-tulkinta sielunsa myynnistä paholaiselle nojaa ennemmin kansantaruun kuin sen tunnetuksi tehneen Goethen versioon. Valon enkeli Gabriel ja pimeyden lähettiläs Mefisto käyvät taistelua Faustin sielusta. Aikalaiskritiikit olivat murskaavia kuten myös samoihin aikoihin valmistuneen Metropoliksen tapauksessa. Faustin äärimmäinen visuaalisuus oli aikaansa edellä."
    },
-   "tr": "https://www.youtube.com/watch?v=Luuw4yTTtRU",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "fellinin casanova": {
    "id": 42236,
@@ -2182,17 +2171,13 @@
   },
   "fåret shaun och monstret på bondgården": {
    "id": 1477104,
-   "img": "data/posters/93eda5fa30b7d70c.jpg",
-   "r": 7.3,
+   "r": 0,
    "s": {
-    "en": "On Halloween Eve at Mossy Bottom Farm, excitement turns to dismay when the clumsy Farmer ruins the pumpkin patch. Shaun tries fixing it with science experiments, but things go awry when a wild beast appears in the woods.",
+    "en": "",
     "fi": "",
     "sv": "I den tredje biofilmen om fåret Shaun ser invånarna på Mossy Bottom Farm fram emot Halloween, tills den klumpiga bonden förstör fårflockens älskade pumpaland. När Shaun förvandlas till galet vetenskapsfår för att åtgärda problemet går saker och ting snabbt överstyr, speciellt efter att bonden försvinner och ett vilddjur dyker upp i Mossinghams skogar. OBS! Ingen dialog. Shaun och flocken talar sitt eget språk."
    },
-   "tr": "https://www.youtube.com/watch?v=daZMq0AyOMc",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "fåret shaun och monstret på bondgården late lammas hämärapuuhissa": {
    "id": 1477104,
@@ -2605,17 +2590,13 @@
   },
   "hexe den magiska världen": {
    "id": 1538497,
-   "img": "data/posters/4634d78853ec8f0d.jpg",
    "r": 0,
    "s": {
-    "en": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
+    "en": "",
     "fi": "",
     "sv": "En lite udda tonåring och hennes ordningsamma mamma inser att hennes egenheter kanske egentligen är magiska krafter - något som förändrar deras liv och avslöjar en dold magisk värld. Före huvudfilmen visas den 6 minuter långa Disneykortfilmen Lilo & Scratch."
    },
-   "tr": "https://www.youtube.com/watch?v=9ke5KSOUl-U",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "hijacked twice": {
    "r": 0,
@@ -3550,7 +3531,8 @@
     "korjaamo",
     "kurikankino",
     "leffabuumi",
-    "lieksankino"
+    "lieksankino",
+    "matintupa"
    ],
    "r": 7.3,
    "s": {
@@ -3757,7 +3739,6 @@
    "krs": [
     "biogrand",
     "biorex",
-    "biosalo",
     "biovuoksi",
     "elokuviin",
     "gilda",
@@ -3772,6 +3753,7 @@
     "kinopiispanristi",
     "kuvakukko",
     "kuvatahti",
+    "leffabuumi",
     "niagara",
     "orion",
     "regina",
@@ -3820,7 +3802,6 @@
    "krs": [
     "biogrand",
     "biorex",
-    "biosalo",
     "biovuoksi",
     "elokuviin",
     "gilda",
@@ -3835,6 +3816,7 @@
     "kinopiispanristi",
     "kuvakukko",
     "kuvatahti",
+    "leffabuumi",
     "niagara",
     "orion",
     "regina",
@@ -4785,16 +4767,12 @@
   },
   "kuolemaantuomittu": {
    "id": 687,
-   "img": "data/posters/02a1a395deeafd74.jpg",
-   "r": 7.3,
+   "r": 0,
    "s": {
-    "en": "A death row inmate turns for spiritual guidance to a local nun in the days leading up to his scheduled execution for the murders of a young couple.",
+    "en": "",
     "fi": "Susan Sarandon palkittiin ansaitusti Oscarilla monisyisestä roolistaan sisar Heleninä, joka tapaa Sean Pennin esittämän, kuolemantuomiota sellissään odottavan murhaajan. Tuloksena on moniulotteinen, syvästi inhimillinen filosofiseettinen tutkielma syyllisyydestä, sovituksesta, rikoksesta, anteeksiannosta sekä kuolemantuomion moraalisesta kyseenalaisuudesta."
    },
-   "tr": "https://www.youtube.com/watch?v=CB89rktO_Ws",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "kuopus": {
    "id": 961077,
@@ -5127,17 +5105,13 @@
   },
   "lapin sota lapplandskriget": {
    "id": 1450460,
-   "img": "data/posters/c15d678a31ae397e.jpg",
    "r": 0,
    "s": {
     "en": "",
-    "fi": "Nuori sotamies Heikki taistelee Karjalan kannaksella ystävänsä Paulin kanssa. Komppaniaan liittyy vankilasta vapautunut Arvo, jonka maailmankuva haastaa muiden käsitykset sodasta ja velvollisuudesta. Aselepo herättää toivon kotiinpaluusta, mutta pian selviää, että Suomen on käännyttävä entisiä saksalaisia liittolaisiaan vastaan Lapissa. Samaan aikaan Rovaniemellä saksalaisten tulkkina työskentelevä Saara joutuu valitsemaan tulevaisuutensa: jäädä Suomeen vai paeta Saksaan rakastettunsa, majuri Duisbergin, kanssa.",
+    "fi": "",
     "sv": "LAPIN SOTA utspelar sig i Lappland under hösten 1944. Berättelsen följer finländska soldater som, efter att ha slutit fred med Sovjetunionen, tvingas vända sina vapen mot sina tidigare vapenbröder, de tyska trupperna, för att driva ut dem ur landet."
    },
-   "tr": "",
-   "ts": [
-    "fi"
-   ]
+   "tr": ""
   },
   "lapin sota loviisan lions clubin erikoisnäytös": {
    "id": 1450460,
@@ -6571,13 +6545,12 @@
   },
   "obsession": {
    "id": 1339713,
-   "img": "data/posters/b087e78e6e9510ef.jpg",
-   "r": 8.2,
+   "r": 0,
    "s": {
     "en": "",
     "fi": "Kun toivoton romantikko katkaisee salaperäisen “toivepajun” saadakseen ihastuksena rakastumaan itseensä, hän tajuaa saaneensa juuri sen, mitä toivoikin. Mutta pian hänelle valkenee, että joistakin toiveista joutuu maksamaan synkän hinnan."
    },
-   "tr": "https://www.youtube.com/watch?v=gMC8kkwbIQQ"
+   "tr": ""
   },
   "oddities": {
    "id": 1486256,
@@ -6886,17 +6859,13 @@
   },
   "other mommy": {
    "id": 1400837,
-   "img": "data/posters/952438d819839253.jpg",
-   "r": 6.5,
+   "r": 0,
    "s": {
-    "en": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
+    "en": "",
     "fi": "Modernin kauhun vaikutusvaltaisimpiin tekijöihin lukeutuva tuottaja James Wan sekä Blumhouse Atomic Monster (Backrooms, Obsession) vievät katsojat pelottavalle matkalle nousevan genreohjaajan Rob Savagen johdolla. Tarina sukeltaa nuoren tytön, Belan, synkkenevään maailmaan hänen muodostaessaan suhteen kodissaan asuvaan pahansuopaan olentoon, joka näyttää hämmentävän paljon hänen omalta äidiltään.",
     "sv": "Den unga flickan Bela bygger en relation med ett skrämmande väsen som finns i hennes rum. Ett väsen som är kusligt likt hennes egen mamma. Från producenten James Wan och studion bakom \"Backrooms\" och \"Obsession\"."
    },
-   "tr": "https://www.youtube.com/watch?v=-mnTITqqiT0",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "outsider freud": {
    "id": 1398383,
@@ -6976,13 +6945,11 @@
    "kr": "K-16",
    "krs": [
     "biorex",
-    "gilda",
     "ihmekompleksi",
     "julia",
     "kinojuha",
     "kinokonepaja",
-    "niagara",
-    "orion"
+    "niagara"
    ],
    "r": 0,
    "s": {
@@ -7757,7 +7724,6 @@
     "kinokuva",
     "kinolaika",
     "kinolumo",
-    "kinomarilyn",
     "kinopiispanristi",
     "kinopirtti",
     "kinoset",
@@ -8720,7 +8686,6 @@
   },
   "rölli ja metsänhenki": {
    "id": 64029,
-   "img": "data/posters/ca2d6bcd7b9eeb00.jpg",
    "r": 0,
    "s": {
     "en": "",
@@ -11009,7 +10974,6 @@
     "kuvakukko",
     "lieksankino",
     "niagara",
-    "orion",
     "savonkinot",
     "star",
     "studio123kouvola",
@@ -11227,5 +11191,5 @@
    "tr": ""
   }
  },
- "generated": "2026-11-29"
+ "generated": "2026-11-30"
 }
