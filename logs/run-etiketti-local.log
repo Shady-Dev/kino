@@ -10,8 +10,8 @@
 [savonkinot] synopses merged: 0
 [kinopirtti] Kinopirtti: 46 showtimes, 13 dates
 [kinopirtti] synopses merged: 0
-[leffabuumi] Kinolinna: 63 showtimes, 14 dates
-[leffabuumi] Kino Ritz: 18 showtimes, 15 dates
+[leffabuumi] Kinolinna: 87 showtimes, 14 dates
+[leffabuumi] Kino Ritz: 29 showtimes, 22 dates
 [leffabuumi] Kino Saimaa: 4 showtimes, 4 dates
 [leffabuumi] synopses merged: 1
 [studio123jarvenpaa] Studio 123 Järvenpää: 32 showtimes, 10 dates
@@ -36,9 +36,11 @@
 [star] synopses merged: 0
 [haapamaki] Haapamäen Elokuvat: 7 showtimes, 6 dates
 [haapamaki] synopses merged: 0
+[kinomarilyn] Kino Marilyn: 35 showtimes, 14 dates
+[kinomarilyn] synopses merged: 0
 [run] venuelists-local.json rewritten
-[run] http: 0 revalidated (304), 242 full, 242 not stored (origin said no-store), 0 cache entries written
-[run] hosts: 20 attempted -- biogrand.fi, haapamaenelokuvat.fi, ihmekompleksi.fi, kiertue.cine.fi, kino.joutsa.fi, kino123.fi, kotkanleffat.fi, lippu.elokuvateatteristar.fi, studio123.fi, studiot123.com, www.biogrand.fi, www.ihmekompleksi.fi, www.jamsankinotar.fi, www.kino123.fi, www.kinopirtti.fi, www.kotkanleffat.fi, www.leffabuumi.fi, www.savonkinot.fi, www.studio123.fi, www.studiot123.com
+[run] http: 0 revalidated (304), 266 full, 266 not stored (origin said no-store), 0 cache entries written
+[run] hosts: 21 attempted -- biogrand.fi, haapamaenelokuvat.fi, ihmekompleksi.fi, kiertue.cine.fi, kino.joutsa.fi, kino123.fi, kotkanleffat.fi, lippu.elokuvateatteristar.fi, studio123.fi, studiot123.com, www.biogrand.fi, www.ihmekompleksi.fi, www.jamsankinotar.fi, www.kino123.fi, www.kinomarilyn.fi, www.kinopirtti.fi, www.kotkanleffat.fi, www.leffabuumi.fi, www.savonkinot.fi, www.studio123.fi, www.studiot123.com
 [run] pending: cine has 1 venue(s) with no programme yet: cine-keuda
-[run] etiketti: 22 venues, 532 showtimes, 0 stale, 0 unverified, 1 pending, 0 with no programme, 0 failures
+[run] etiketti: 23 venues, 602 showtimes, 0 stale, 0 unverified, 1 pending, 0 with no programme, 0 failures
 exit=0
