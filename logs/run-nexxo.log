@@ -5,9 +5,8 @@
 [kinoset] Kinema: 15 showtimes, 8 dates
 [kinoset] Bio: 15 showtimes, 8 dates
 [kinoset] synopses merged: 0
-[kinoaurora] Kino Aurora (Jyväskylä): 12 showtimes
-[kinoaurora] Kino Aurora: 12 showtimes, 6 dates
-[kinoaurora] synopses merged: 0
+[kinoaurora] locationid 1 FAILED: <urlopen error timed out>
+[kinoaurora] FAILED: https://kinoaurora.fi: no venue answered -- locationid 1: <urlopen error timed out>
 [kinohirvi] Kino Hirvi (Äänekoski): 5 showtimes
 [kinohirvi] Kino Hirvi: 5 showtimes, 2 dates
 [kinohirvi] synopses merged: 0
@@ -21,32 +20,16 @@
 [jarvelankino] Järvelän Kino (Järvelä): 11 showtimes
 [jarvelankino] Järvelän Kino: 11 showtimes, 10 dates
 [jarvelankino] synopses merged: 0
-[kinometso] Muurame (Muurame): 13 showtimes
-[kinometso] Petäjävesi (Petäjävesi): 2 showtimes
-[kinometso] Tikkakoski (Jyväskylä): 0 showtimes
-[kinometso] Vaajakoski (Jyväskylä): 0 showtimes
-[kinometso] Laukaa (Laukaa): 0 showtimes
-[kinometso] Viitasaari (Viitasaari): 2 showtimes
-[kinometso] Toivakka (Toivakka): 0 showtimes
-[kinometso] Hankasalmi (Hankasalmi): 0 showtimes
-[kinometso] Muurame: 13 showtimes, 9 dates
-[kinometso] Petäjävesi: 2 showtimes, 2 dates
-[kinometso] Tikkakoski: no programme at the moment (adapter confirmed the venue empty); publishing an empty file
-[kinometso] Vaajakoski: no programme at the moment (adapter confirmed the venue empty); publishing an empty file
-[kinometso] Laukaa: no programme at the moment (adapter confirmed the venue empty); publishing an empty file
-[kinometso] Viitasaari: 2 showtimes, 1 dates
-[kinometso] Toivakka: no programme at the moment (adapter confirmed the venue empty); publishing an empty file
-[kinometso] Hankasalmi: no programme at the moment (adapter confirmed the venue empty); publishing an empty file
-[kinometso] synopses merged: 0
-[biosalo] Bio-Salo (Salo): 18 showtimes
-[biosalo] Bio-Salo: 18 showtimes, 4 dates
-[biosalo] synopses merged: 0
-[biostara] Bio Stara (Paimio): 8 showtimes
-[biostara] Bio Stara: 8 showtimes, 3 dates
+[kinometso] locationid 2 FAILED: <urlopen error timed out>
+[kinometso] FAILED: https://kinoaurora.fi: no venue answered -- locationid 2: <urlopen error timed out>
+[biosalo] Bio-Salo (Salo): 61 showtimes
+[biosalo] Bio-Salo: 61 showtimes, 11 dates
+[biosalo] synopses merged: 3
+[biostara] Bio Stara (Paimio): 22 showtimes
+[biostara] Bio Stara: 22 showtimes, 7 dates
 [biostara] synopses merged: 0
-[run] http: 0 revalidated (304), 11 full, 11 not stored (origin said no-store), 0 cache entries written
+[run] http: 0 revalidated (304), 9 full, 9 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 6 attempted -- biosalo.fi, jarvelankino.fi, kino-olympia.fi, kinoaurora.fi, kinohirvi.fi, kinoset.fi
-[run] pending: kinometso has 5 venue(s) with no programme yet: km-tikkakoski, km-vaajakoski, km-laukaa, km-toivakka, km-hankasalmi
-[run] nexxo: 12 venues, 124 showtimes, 0 stale, 0 unverified, 5 pending, 1 with no programme, 0 failures
-[run] timing: 9 site(s), 42.9s of fetching added up across workers that overlap, longest site 11.3s, longest queue wait 0.0s, 11.3s wall from this module's first fetch starting to its last ending
-exit=0
+[run] nexxo: 8 venues, 152 showtimes, 0 stale, 0 unverified, 0 pending, 1 with no programme, 2 failures
+[run] timing: 9 site(s), 252.0s of fetching added up across workers that overlap, longest site 110.7s, longest queue wait 0.0s, 221.2s wall from this module's first fetch starting to its last ending
+exit=1

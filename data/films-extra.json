@@ -701,7 +701,8 @@
     "star",
     "studio123jarvenpaa",
     "tapiola",
-    "vaakuna"
+    "vaakuna",
+    "vihdinkino"
    ],
    "r": 0,
    "s": {
@@ -775,7 +776,8 @@
     "star",
     "studio123jarvenpaa",
     "tapiola",
-    "vaakuna"
+    "vaakuna",
+    "vihdinkino"
    ],
    "r": 0,
    "s": {
@@ -1236,26 +1238,12 @@
   },
   "crawlers": {
    "id": 1202188,
-   "img": "data/posters/0d21ddeb33a3ada4.jpg",
    "r": 0,
    "s": {
     "en": "” Maailman jokaista ihmistä kohden on olemassa kolme miljoonaa hämähäkkiä ”, toteaa Crawlers rehvakkaasti jo alkuteksteissään. Kahdeksanjalkaisten muistutetaan myös olevan meistä jokaisen kotieläimiä, tahdoimme sitä tai emme. Sitten katsoja sysätään vatsanpohjaa tiuhaan kutkuttavalle vuoristorata-ajelulle, jonka vauhti kiihtyy suorastaan pelottavan sulavasti. The Substance -ohjaaja Coralie Fargeatin esikoisen Revengen (2017) pääosassa kyntensä näyttänyt Matilda Lutz on muusikon urasta haaveileva Serena, jonka elämä polkee paikallaan. Kalifornialaisen lääväkerrostalon kiinteistönhoitajaksi jumahtaneen naisen rutiinit nyrjähtävät, kun akateemikkonaapuri tuo tropiikista tappavan tuliaisen. Tartuntatautiviranomaiset määräävät talon asukkaineen paketoitavaksi. Karanteeniin vangituille valkenee pian, ettei tutkijaa suinkaan surmannut virus. Eivätkä kuolleen miehen ihon alle kätkeytyneistä munista kuoriutuneet hämähäkit aio tyytyä vain yhteen ihmisuhriin – vaan lisääntyvät tähtitieteellisellä nopeudella täyttääkseen maan. Stereotyypeillä oivaltavasti leikittelevästä henkilögalleriasta nousee esiin etenkin Serenan paras ystävä, suorapuheinen ammattidomina Lady Lash ( Melina Matthews ). Hänen vermeilleen on myös uudenlaista käyttöä, kun tilanne uhkaa räjähtää käsiin lopullisesti. Crawlers ei yritä keksiä pyörää uudelleen, mutta rullaa eteenpäin pirullisen taitavasti rasvattuna. Tekemisen energiassa on samaa aseistariisuvaa positiivisuutta kuin vaikkapa ensimmäisessä Ready or Notissa. Myös kaikki [Rec]-elokuvat kuvannut Pablo Rosso lataa kuvastoon taitavasti aitoa kauhun tuntua. ”On a purely visceral level, Crawlers is freaking terrifying. It’s ooky, nasty, skin-crawling stuff.” – Chad Collins / Dread Central ”Carefully builds the tension” – Anton Bitel / Projected Figures ”The work of an efficient storyteller — Hugely entertaining” – Rob Simpson / The Geek Show ”4/5 — A punchy script and imaginative visuals” – Bradley Hadcroft / The People’s Movies ”A fiendishly fun flick — Crawlers takes place in a California apartment complex, where a UCLA professor returns from an international trip and dies horrifically in his own kitchen. The cause of death is a large, ulcerating pustule on his shoulder that bursts open, unleashing a slimy torrent of deadly spiders. The arachnids creep into the air ducts, grow to the size of rats and breed like crazy, until the building is infested and has to be quarantined with all the residents still inside.” – William Bibbiani / The Wrap",
     "fi": ""
    },
    "tr": ""
-  },
-  "cruising": {
-   "id": 27958,
-   "img": "data/posters/09d27e7873cdd74c.jpg",
-   "r": 6.6,
-   "s": {
-    "en": "When New York is caught in the grip of a sadistic serial killer who preys on patrons of the city's underground bars, rookie cop Steve Burns infiltrates the gay S&M subculture to try and lure him out of the shadows.",
-    "fi": ""
-   },
-   "tr": "https://www.youtube.com/watch?v=NAiaQ__zlFU",
-   "ts": [
-    "en"
-   ]
   },
   "dances with wolves": {
    "id": 581,
@@ -1497,6 +1485,7 @@
    "kr": "K-12",
    "krs": [
     "bioforum",
+    "biopallas",
     "biorex",
     "biorexkokkola",
     "cinemantsala",
@@ -1533,6 +1522,7 @@
    "kr": "K-12",
    "krs": [
     "bioforum",
+    "biopallas",
     "biorex",
     "biorexkokkola",
     "cinemantsala",
@@ -1591,6 +1581,7 @@
    "kr": "K-12",
    "krs": [
     "bioforum",
+    "biopallas",
     "biorex",
     "biorexkokkola",
     "cinemantsala",
@@ -2889,6 +2880,16 @@
    },
    "tr": ""
   },
+  "i swear minun ääneni laatusarja": {
+   "id": 1317149,
+   "img": "data/posters/9481c7c73a87c143.jpg",
+   "r": 8.3,
+   "s": {
+    "en": "",
+    "fi": "Tositarinaan perustuva, sympaattinen ja koskettava I Swear - Minun ääneni kertoo nuoresta Johnista, joka yrittää elää “normaalia” elämää maailmassa, joka näkee hänet erilaisena. Elokuva vie katsojan 1980-luvun Skotlantiin. 15-vuotiaalla Johnilla todetaan Touretten syndrooma aikana, jolloin sairaudesta tiedetään vielä hyvin vähän. John kohtaa ennakkoluuloja ja epäilyjä. Yllättävien ja avuliaiden ihmisten avulla hän alkaa löytää keinoja selviytyä yhteiskunnassa, ja avaa samalla tietä erilaisuuden hyväksymiselle. I Swear - Minun ääneni on lämminhenkinen tarina rohkeudesta, oman äänen löytämisestä ja monimuotoisuuden arvostamisesta. Suomen elokuvasäätiön Maahantuontituki 2026."
+   },
+   "tr": "https://www.youtube.com/watch?v=10ynpduiRpM"
+  },
   "i was a stranger": {
    "id": 1193128,
    "r": 0,
@@ -3475,7 +3476,33 @@
     "en"
    ]
   },
+  "katti hatussa dub": {
+   "id": 1117898,
+   "img": "data/posters/661a16f929041273.jpg",
+   "r": 7.4,
+   "s": {
+    "en": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
+    "fi": "Tapaa vertaansa vailla oleva Hattukatti! Dr. Seussin vinkeään tyyliin temmeltävä Hattukatti saapuu valkokankaalle ensi kertaa animaatioversiona uudessa huikeassa seikkailussa, jossa Hattukatin koiruudet, taikuus ja vauhti pääsevät valloilleen. Katti on mestari tuomaan iloa lapsille hilpeällä, omintakeisella ja anarkistisella meiningillään, kiidättäen heidät ja yleisön ennen kokemattomalle mielikuvitukselliselle matkalle. Mielikuvituksen ja innoituksen instituutin instituutti heittää sankarimme eteen toistaiseksi hankalimman haasteen: hän saa tehtäväkseen piristää sisaruksia nimeltään Gabby ja Sebastian, jotka eivät tahdo sopeutua uuteen kotikaupunkiinsa. Katti, tuo ylilyönneistään tunnettu kaaoksen kätyri, saa kenties viimeisen tilaisuuden näyttää kyntensä... tai hän on vaarassa menettää taikahattunsa! Alessandro Carlonin ja Erica Rivinojan ohjaaman ja käsikirjoittaman elokuvan tarina on Caroline Williamsin käsialaa ja sen on tuottanut Daniela Mazzucato. Warner Bros. Pictures Animationin ensimmäinen pitkä animaatioelokuva Katti hatussa saa ensi-iltansa 4. joulukuuta. Elokuvan levittää maailmanlaajuisesti Warner Bros. Pictures."
+   },
+   "tr": "https://www.youtube.com/watch?v=tkZpcypT8Z4",
+   "ts": [
+    "en"
+   ]
+  },
   "katti hatussa englanniksi": {
+   "id": 1117898,
+   "img": "data/posters/661a16f929041273.jpg",
+   "r": 7.4,
+   "s": {
+    "en": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
+    "fi": "Tapaa vertaansa vailla oleva Hattukatti! Dr. Seussin vinkeään tyyliin temmeltävä Hattukatti saapuu valkokankaalle ensi kertaa animaatioversiona uudessa huikeassa seikkailussa, jossa Hattukatin koiruudet, taikuus ja vauhti pääsevät valloilleen. Katti on mestari tuomaan iloa lapsille hilpeällä, omintakeisella ja anarkistisella meiningillään, kiidättäen heidät ja yleisön ennen kokemattomalle mielikuvitukselliselle matkalle. Mielikuvituksen ja innoituksen instituutin instituutti heittää sankarimme eteen toistaiseksi hankalimman haasteen: hän saa tehtäväkseen piristää sisaruksia nimeltään Gabby ja Sebastian, jotka eivät tahdo sopeutua uuteen kotikaupunkiinsa. Katti, tuo ylilyönneistään tunnettu kaaoksen kätyri, saa kenties viimeisen tilaisuuden näyttää kyntensä... tai hän on vaarassa menettää taikahattunsa! Alessandro Carlonin ja Erica Rivinojan ohjaaman ja käsikirjoittaman elokuvan tarina on Caroline Williamsin käsialaa ja sen on tuottanut Daniela Mazzucato. Warner Bros. Pictures Animationin ensimmäinen pitkä animaatioelokuva Katti hatussa saa ensi-iltansa 4. joulukuuta. Elokuvan levittää maailmanlaajuisesti Warner Bros. Pictures."
+   },
+   "tr": "https://www.youtube.com/watch?v=tkZpcypT8Z4",
+   "ts": [
+    "en"
+   ]
+  },
+  "katti hatussa orig": {
    "id": 1117898,
    "img": "data/posters/661a16f929041273.jpg",
    "r": 7.4,
@@ -3520,6 +3547,9 @@
    "kr": "K-7",
    "krs": [
     "biokaari",
+    "biorexkokkola",
+    "biosalo",
+    "biostara",
     "elokuviin",
     "ihmekompleksi",
     "isohannu",
@@ -3527,17 +3557,22 @@
     "kinoelo",
     "kinohamina",
     "kinohannikainen",
+    "kinokaustinen",
     "kinokulma",
     "kinokuva",
     "kinomania",
+    "kinopiispanristi",
     "kinosampo",
     "kinoset",
     "kinotoijala",
     "korjaamo",
+    "kulttuurimylly",
     "kurikankino",
+    "kuvatahti",
     "leffabuumi",
     "lieksankino",
-    "matintupa"
+    "matintupa",
+    "vihdinkino"
    ],
    "r": 7.3,
    "s": {
@@ -4646,19 +4681,6 @@
    },
    "tr": ""
   },
-  "kotiinpaluu": {
-   "id": 952701,
-   "img": "data/posters/0bfa6ae3f491e466.jpg",
-   "r": 6.2,
-   "s": {
-    "en": "",
-    "fi": "Freddie palaa ensimmäisen kerran Etelä-Koreaan, jossa hän syntyi ennen adoptiota ja varttumistaan Ranskassa. Itsepäinen nuori nainen alkaa etsiä biologisia vanhempiaan maasta, josta hän tietää todella vähän. Matka vie hänet ja hänen elämänsä odottamattomaan suuntaan."
-   },
-   "tr": "https://www.youtube.com/watch?v=wBZWqbITplI",
-   "ts": [
-    "fi"
-   ]
-  },
   "kpe everything must go": {
    "r": 0,
    "s": {
@@ -4901,12 +4923,16 @@
   },
   "kätyrit ja monsterit suomeksi": {
    "id": 1315772,
-   "r": 0,
+   "img": "data/posters/67059865db3405c0.jpg",
+   "r": 7.5,
    "s": {
-    "en": "",
+    "en": "This is the rambunctious, ridiculous and totally true story of how the Minions conquered Hollywood, became movie stars, lost everything, unleashed monsters onto the world and then banded together to try and save the planet from the mayhem they had just created.",
     "fi": "Suosithan paikkavarausta! Illumination johdattaa meidät jälleen hulvattomaan animaatiomaailmaansa uudella elokuvallaan Kätyrit & Monsterit, joka tuo maailman suosituimpaan animaatio-franchiseen kokonaan uusia hahmoja. Hillitön, riehakas ja täysin tositapahtumiin perustuva elokuva kertoo, miten Kätyrit valloittavat Hollywoodin ja nousevat elokuvatähdiksi, menettävät kaiken, tulevat päästäneeksi hirviöitä maailmaan ja lopulta yhdistävät … voimansa pelastaakseen planeetan itse aiheuttamaltaan kaaokselta. Alkuperäisissä äänirooleissa kuullaan muun muassa Oscar®-voittaja Allison Janney, kaksinkertainen Oscar®-voittaja Christoph Waltz, Oscar®-voittaja Jeff Bridges, kaksinkertainen Oscar®-ehdokas Jesse Eisenberg, Zoey Deutch (Nouvelle Vague) sekä Oscar®-ehdokas Trey Parker, joka tunnetaan myös yhtenä South Parkin luojista. Näyttelijäkaartia täydentävät myös entinen Saturday Night Live -tähti Bobby Moynihan ja Phil LaMarr (Futurama, Kukkulan kuningas). Kätyrit & Monsterit -elokuvan on ohjannut Oscar-ehdokkuuden saanut Pierre Coffin, jonka ohjaustöihin lukeutuvat myös kolme ensimmäistä Itse ilkimys -elokuvaa ja ensimmäinen Kätyrit-elokuva. Coffin on myös ääninäytellyt itse Kätyreitä niiden elokuvadebyytistä 2010 alkaen. Elokuvan käsikirjoittajat ovat Brian Lynch (Kätyrit, Lemmikkien salainen elämä -elokuvat) ja Pierre Coffin. Elokuvan ovat tuottaneet myös Oscar-ehdokkuuden saanut Illuminationin perustaja ja pääjohtaja Chris Meledandri sekä Bill Ryan (The Super Mario Bros. Movie -elokuvan vastaava tuottaja ). Kätyrit & Monsterit -elokuvan vastaava tuottaja on Brian Lynch. Yli 15 vuotta on kulunut Kätyreiden luomisesta, ja niistä on tullut sukupolvensa ikonisimpia animaatiohahmoja. Kaikenikäisten fanien rakastamat Kätyrit ovat siivittäneet Illuminationin Itse ilkimys- ja Kätyrit-elokuvatuotannot yli 5,6 miljardia dollaria tuottaneiksi maailmanlaajuisiksi jymymenestyksiksi."
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=V-O-uBaHk3c",
+   "ts": [
+    "en"
+   ]
   },
   "kätyrit monsterit": {
    "id": 1315772,
@@ -4984,6 +5010,7 @@
    "img": "data/posters/a916af8ace1a0515.jpg",
    "kr": "K-16",
    "krs": [
+    "bioforum",
     "biogrand",
     "biopallas",
     "biorex",
@@ -5659,6 +5686,17 @@
   "matka piemonteen": {
    "id": 1545391,
    "img": "data/posters/e753668f77270e2f.jpg",
+   "kr": "K-7",
+   "krs": [
+    "bioforum",
+    "biosalo",
+    "biosavoy",
+    "cine",
+    "gilda",
+    "kinometso",
+    "kinomyyri",
+    "kirkkonummi"
+   ],
    "r": 0,
    "s": {
     "en": "The film follows four newly retired people who travel to Italy to help Eva sell an olive farm she inherited. But during their sunny stay, new thoughts arise about life, freedom and the dreams they have yet to realize. The trip becomes a chance to reevaluate what really matters when you reach the second half of life.",
@@ -5681,6 +5719,17 @@
   "matka piemonteen kahvi ja kino": {
    "id": 1545391,
    "img": "data/posters/e753668f77270e2f.jpg",
+   "kr": "K-7",
+   "krs": [
+    "bioforum",
+    "biosalo",
+    "biosavoy",
+    "cine",
+    "gilda",
+    "kinometso",
+    "kinomyyri",
+    "kirkkonummi"
+   ],
    "r": 0,
    "s": {
     "en": "The film follows four newly retired people who travel to Italy to help Eva sell an olive farm she inherited. But during their sunny stay, new thoughts arise about life, freedom and the dreams they have yet to realize. The trip becomes a chance to reevaluate what really matters when you reach the second half of life.",
@@ -5899,10 +5948,12 @@
    "kr": "K-12",
    "krs": [
     "bioforum",
+    "biopallas",
     "biorex",
     "kinoaurora",
     "kinokilta",
     "kinokonepaja",
+    "kulttuurimylly",
     "tapiola"
    ],
    "r": 7.4,
@@ -6438,7 +6489,6 @@
     "bioforum",
     "biokaari",
     "biomarlon",
-    "biopallas",
     "biorex",
     "biorexkokkola",
     "biosade",
@@ -6470,6 +6520,7 @@
     "kotkanleffat",
     "kuvakukko",
     "kuvatahti",
+    "laitilankino",
     "leffabuumi",
     "levisummit",
     "matintupa",
@@ -6478,7 +6529,8 @@
     "star",
     "studio123jarvenpaa",
     "studio123kouvola",
-    "vaakuna"
+    "vaakuna",
+    "vihdinkino"
    ],
    "r": 7.7,
    "s": {
@@ -6559,7 +6611,6 @@
   },
   "oddities": {
    "id": 1486256,
-   "img": "data/posters/1ba30c507c51ade8.jpg",
    "r": 0,
    "s": {
     "en": "Oddities sai alkunsa lyhytelokuvana, jossa iäkäs antiikkikauppias ( Adrienne Barbeau ) näyttää närhen munat kahdelle liikkeeseensä erehtyvälle varkaalle. Täyspitkä versio rakentaa Barbeaun hahmon ympärille monisyisen mytologian. Lankakerä lähtee keriytymään, kun kaman viemät kaverukset Rose ( Lilimar ) ja Makenna ( Lovie Simone ) tappavat vahingossa diilerinsä ja pakenevat Kentuckyn yöhön vailla suunnitelmia. Varastetun pakoauton kontista löytyvä huumelasti mutkistaa tilannetta. Se on vasta alkua. Kun Rose ja Makenna hakevat suojaa syrjäisestä antiikkiliikkeestä, avautuu kaninkolo, jonka sisältö saisi H.P. Lovecraftin näyttämään peukaloa. Oddities käynnistyy rähjäisenä rikoselokuvana, mutta huumesäädön alta kuoriutuu pian täysiveristä kauhua. Ohjaaja-käsikirjoittaja Tyler Savage palmikoi lankoja sulavasti ja kuljettaa hahmoja juonteesta toiseen. Rosen ja Makennan addiktiot ylittävä ystävyys tuo suunnanmuutosten ja sekopäisen hahmogallerian keskelle uskottavan kiintopisteen. Tarinan todellinen kuningatar on kuitenkin 81-vuotias Barbeau, jonka vaarallisen mairean hymyn takana kytee vihainen liekki. Antiikkikaupan retroaarteet tarjoavat näyttävän miljöön itseään taitavasti kieputtavalle elokuvalle. Cody Carpenterin musiikin siivittämä omintakeinen genresekoitus ei kysy whodunnit vaan what the fuck is this all about? ”A playful, and on occasion nasty, genre contraption” – Kat Hughes / The Hollywood News ”[Adrienne] Barbeau oozes menace so effortlessly that it reminds you why she’s one of the all-time greats” – Chad Collins / Dread Central ”Well-lensed, thoughtfully considered and even better acted” – Rob Simpson / The Geek Show ”Adrienne Barbeau gets the wicked, substantial horror role she deserves” – Andrew Mack / Screen Anarchy ”On the run from their murky past, two gal pals take refuge in a remote antiques store. When their self-destructive streak gets the better of Mack (Lovie Simone), the pair are thrown from the frying pan into the fire. Said fire is lit by the shop’s owner, played by Adrienne Barbeau, in what proves to be a gratifyingly meaty role for the genre legend. It’s up to the (relatively) level-headed but rebellious Rose (Lilimar) to navigate their way out of a situation which is darker and, yes, more odd than either of them could have imagined.” – Joel Harley / Starburst Magazine",
@@ -6953,8 +7004,7 @@
     "ihmekompleksi",
     "julia",
     "kinojuha",
-    "kinokonepaja",
-    "niagara"
+    "kinokonepaja"
    ],
    "r": 0,
    "s": {
@@ -7598,6 +7648,7 @@
    "img": "data/posters/ca46dd98e9982631.jpg",
    "kr": "K-16",
    "krs": [
+    "biopallas",
     "biorex",
     "cinemantsala",
     "gilda",
@@ -7889,7 +7940,7 @@
   "på svenska hexe den magiska världen": {
    "id": 1538497,
    "img": "data/posters/4634d78853ec8f0d.jpg",
-   "r": 0,
+   "r": 6.5,
    "s": {
     "en": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
     "fi": "BILLIE MAAILMOJEN VÄLISSÄ esittelee meille impulsiivisen ja omintakeisen teinitytön nimeltä Billie ja tämän ylisuojelevan äidin Alicen. Kun Billie saa yllättäen käyttöönsä salaisia taikavoimia, hän tempautuu saman tien kotoaan maagiseen Hexen valtakuntaan, missä häntä ovat vastaanottamassa Ms. Quill ja Elias Quire. Huikean matkansa edetessä Billie saa selville perhesalaisuuksia, jotka voivat mullistaa noitien taikamaailman ikiajoiksi."
@@ -9579,7 +9630,7 @@
   "the filth and the fury": {
    "id": 27745,
    "img": "data/posters/82325697c202061d.jpg",
-   "r": 6.8,
+   "r": 6.9,
    "s": {
     "en": "Julien Temple's second documentary profiling punk rock pioneers the Sex Pistols is an enlightening, entertaining trip back to a time when the punk movement was just discovering itself. Featuring archival footage, never-before-seen performances, rehearsals, and recording sessions as well as interviews with group members who lived to tell the tale--including the one and only John Lydon (aka Johnny Rotten).",
     "fi": ""
@@ -9587,19 +9638,6 @@
    "tr": "https://www.youtube.com/watch?v=rKdPOIcIBxs",
    "ts": [
     "en"
-   ]
-  },
-  "the hills have eyes": {
-   "id": 12262,
-   "img": "data/posters/2deec647b648238a.jpg",
-   "r": 6.2,
-   "s": {
-    "en": "",
-    "fi": "Perhe joutuu erämaaretkellä primitiivisten raakalaisten terrorin kohteeksi."
-   },
-   "tr": "https://www.youtube.com/watch?v=zFVpBiVymTU",
-   "ts": [
-    "fi"
    ]
   },
   "the holiday 2006": {
@@ -9613,19 +9651,6 @@
    "tr": "https://www.youtube.com/watch?v=NLVLsyE4uUA",
    "ts": [
     "fi"
-   ]
-  },
-  "the hunger": {
-   "id": 11654,
-   "img": "data/posters/9346d882bab3837a.jpg",
-   "r": 6.7,
-   "s": {
-    "en": "Five-thousand-year-old vampire Miriam promises her lovers the gift of eternal life. When John, her cellist companion for centuries, discovers that he has suddenly begun growing old, he attempts to seek out the help of Dr. Sarah Roberts, a researcher on the mechanisms of aging.",
-    "fi": ""
-   },
-   "tr": "https://www.youtube.com/watch?v=g7DzTgy6_Vk",
-   "ts": [
-    "en"
    ]
   },
   "the hunger games sunrise on the reaping": {
@@ -10125,16 +10150,12 @@
   },
   "the warriors": {
    "id": 11474,
-   "img": "data/posters/1ec177ea3950d403.jpg",
-   "r": 7.7,
+   "r": 0,
    "s": {
     "en": "Got nowhere to run to baby, nowhere to hide... Mieletön taistelu on käynnissä neonvalojen loisteessa New Yorkin alamaailmassa. Yön armeijaan kuuluu 100.000 nuorta. Heitä on viisi kertaa enemmän kuin mitä suurkaupungin poliisivoimiin kuuluu. Ja juuri tänä yönä alamaailman koko armeija jäljittää The Warriors-jengiä, jota syytetään aiheettomasti kilpailevan jengijohtajan kuolemasta. The Warriors-jengin jäsenet taistelevat elämästään yrittäessään selviytyä hengissä läpi öisen New Yorkin, jossa vallitsevat viidakon lait aina Bronxista Coney Islandille saakka. New York City oli 1970-luvulla konkurssin partaalla ja lukuisista sosiaalisista ongelmista kärsivä raunioituva suurkaupunki, jossa jylläsivät rikollisuus ja huumeongelma. Tämä miljöö on ikuistettu lukuisiin elokuviin, mutta Walter Hillin visio tästä todellisuudesta on aivan omaa luokkaansa. Lähes kokonaan kaduilla kuvattu elokuva hylkää sosiaalisen realismin ja Hillin New York näyttäytyy miltei post-apokalyptisenä miehisen väkivaltabaletin näyttämönä katujengien välisessä sodassa. The Warriors on tarkkaan sommiteltu kokonaisuus, joka vahvasta tyylittelystä ja karrikoinnista huolimatta tarjoaa rosoisen ja karun vastineen West Side Storyn silotellulle romantiikalle. \"I enjoyed it immensely\" - Ronald Reagan \"The Warriors is like visual rock … The physical action is so stylized that it has a wild cartoon kick to it, like ‘Yojimbo’ and the best Kung-Fu movies. The fighting is so exhilaratingly visceral, and so contrapuntal in the Oriental-martial-art-dancing manner that you have no thought of pain or gore.” - Pauline Kael / The New Yorker",
-    "fi": "Mieletön taistelu on käynnissä neonvalojen loisteessa New Yorkin alamaailmassa. Yön armeijaan kuuluu 100 000 nuorta. Heitä on viisi kertaa enemmän kuin mitä suurkaupungin poliisivoimiin kuuluu. Ja juuri tänä yönä alamaailman koko armeija jäljittää The Warriors-jengiä. Sitä syytetään aiheettomasti kilpailevan jengijohtajan kuolemasta."
+    "fi": ""
    },
-   "tr": "https://www.youtube.com/watch?v=IAn_PrquNIY",
-   "ts": [
-    "fi"
-   ]
+   "tr": ""
   },
   "thelma louise": {
    "id": 1541,
@@ -10333,19 +10354,6 @@
     "fi": "Löydettyään vanhan haudatun kiväärin, nuori poika liittyy Neuvostoliiton vastarintaliikkeeseen taistellakseen Saksan armottomia joukkoja vastaan, joutuen kohtaamaan toisen maailmansodan hirveydet."
    },
    "tr": ""
-  },
-  "tumma kristalli the dark crystal": {
-   "id": 11639,
-   "img": "data/posters/6d3eb419126dda0b.jpg",
-   "r": 7.2,
-   "s": {
-    "en": "",
-    "fi": "Skekseiksi kutsuttujen liskomaisten olentojen rotu on tuhat vuotta aiemmin kaapannut vallan salaperäisen Tumman kristallin avulla. Skeksit ovat ajaneet rauhaa rakastavien mystisten klaanin maanpakoon, sekä tappaneet ihmismäiset gelflingit sukupuuton partaalle. Viimeisiin gelflingeihin lukeutuva Jen on kasvanut perheensä kuoleman jälkeen mystisten parissa. Taivaan kolme aurinkoa ovat kuitenkin jälleen yhdistymässä, joten Jenin on lähdettävä kylästään etsimään Kristallista kauan sitten irronnutta sirpaletta. Tämä on asetettava ajoissa skeksien linnassa olevaan Kristalliin. Jos Jen epäonnistuu, laskeutuu maailman ylle ikuinen pimeys."
-   },
-   "tr": "https://www.youtube.com/watch?v=P5Dj3jhy7xM",
-   "ts": [
-    "fi"
-   ]
   },
   "tuntematon mestari": {
    "id": 478502,
@@ -10584,7 +10592,6 @@
   },
   "upiro": {
    "id": 1486020,
-   "img": "data/posters/ec5bcd1674bc8f55.jpg",
    "r": 0,
    "s": {
     "en": "Upiron kulma ikiaikaiseen vampyyriteemaan on ilahduttavan tuore. Elena Muñozin käsikirjoitus ottaa myytin haltuun fokusoiden sinne, mistä se on lähtöisin: pimeään historiaan, uskonnolliseen hysteriaan ja kuolemanpelkoon. Tarina ammentaa Espanjan ensimmäisestä dokumentoidusta vampyyritapauksesta 1700-luvulta. Epookkimysteeri sekoittuu goottilaiseen kauhuun ja vanhan koulukunnan eurooppalaisen genre-elokuvan sävyihin. Ohjaaja Óscar Martín on maininnut vaikutteikseen muun muassa giallo-murhamysteerit ja italialaisohjaaja Pupi Avatin avainteokset. Vuoden 1755 valistuksen ajan Espanjassa vaikutusvaltaisen suvun nuori Ana (Pauline Brisy) pakotetaan syrjäiseen luostariin, jotta perhe väistää uhkaavan skandaalin. Perillä naiselle paljastuu, että useita noviiseja riivaa outo, levottomuutta herättävä verisairaus. Epätavallisia, päivänvaloa heikosti kestäviä menetelmiä suosiva fransiskaanipappi ryhtyy tutkimaan tapahtumia ja löytää itsensä vanhan vampyyrilegendan ääreltä. Visuaalinen ilme on vaikuttava, vaikka kuvasto on alkukantaisuudessaan kaukana puleeratuista 2000-luvun vampyyrifantasioista. Luostarin kiviseinistä, uskonnollisista rituaaleista, sairauden runtelemista kehoista ja pimeydestä hiipivästä verenhimosta rakentuu maailma, joka pyörii mielessä vielä pitkään lopputekstien päätyttyä. ”Rewrites the rules of vampirism” – Steve Prokopy / Third Coast Review ”A fresh and unique tale that truly feels like one of the more creative takes on the genre in years” – Bruce Payne / The Cinema Nook ”Has more in common with Ken Russell’s The Devils than with Bram Stoker’s Dracula” – Matthew Orozco / Macabre Daily ”Elena Muñoz’s script twists and turns in such a way that one minute you will be congratulating yourself for being so far ahead of the narrative, and the next you will not believe how lost you are” – Anton Bitel / Projected Figures ”A well-crafted piece of Gothic Horror reportedly based on an actual case recognized by the Catholic Church as vampirism. Writer Elena Muñoz and director Oscar Martin use this story to unpack a film that’s also about gender roles in religion and the Age of Enlightenment. This moody film cleverly plays with issues of sexuality within the vampire myth — Reaches an unexpected final act with one terrifying reveal that stands among the best in the vampire genre in years.” – Brian Tallerico / RogerEbert.com",
@@ -10644,7 +10651,7 @@
   "uusin painajainen perheessä focker in law": {
    "id": 1400336,
    "img": "data/posters/9e18995cae5bcfd3.jpg",
-   "r": 0,
+   "r": 7.1,
    "s": {
     "en": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
     "fi": "Komediaikoni ja Emmy-voittaja Ben Stiller sekä kaksinkertainen Oscar-voittaja Robert De Niro nähdään jälleen yhdessä elokuvassa Uusin painajainen perheessä. Tähtikaartiin liittyy myös Grammy-voittaja ja Oscar-ehdokas Ariana Grande. Elokuva on uusin luku Painajainen perheessä -elokuvien sarjassa. Elokuvan on ohjannut ja käsikirjoittanut John Hamburg, joka oli mukana käsikirjoittamassa myös kolmea aiempaa elokuvaa, ja sen ovat tuottaneet Oscar-ehdokas Jane Rosenthal ja Robert De Niro Tribeca Productionsille sekä Ben Stiller ja Oscar-palkittu John Lesher Red Hour Filmsille."
@@ -10838,6 +10845,23 @@
   "violent night 2": {
    "id": 1078446,
    "img": "data/posters/4add0a7e08c657bd.jpg",
+   "kr": "K-16",
+   "krs": [
+    "bioforum",
+    "biokaari",
+    "biorexkokkola",
+    "biosalo",
+    "elavienkuvien",
+    "elokuviin",
+    "ihmekompleksi",
+    "isohannu",
+    "kinohamina",
+    "kinokulma",
+    "kinopiispanristi",
+    "kinoset",
+    "kurikankino",
+    "leffabuumi"
+   ],
    "r": 0,
    "s": {
     "en": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
