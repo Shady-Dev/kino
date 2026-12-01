@@ -1,19 +1,21 @@
 [token] using FINNKINO_TOKEN from the environment
 [sites] 17 cinemas
-[schedule] 2026-12-01: 383 showtimes
+[schedule] 2026-12-01: 296 showtimes
 [schedule] 2026-12-02: 380 showtimes
 [schedule] 2026-12-03: 385 showtimes
-[schedule] 2026-12-04: 80 showtimes
-[schedule] 2026-12-05: 31 showtimes
-[schedule] 2026-12-06: 36 showtimes
-[schedule] 2026-12-07: 25 showtimes
-[tmdb] no TMDB match (15): Asterix: Nubian valtakunta | Baletti: Pähkinänsärkijä | Dyyni: Osat 1 ja 2 | Mysteerinäytös II - 1.12. | Mysteerinäytös III - 2.12. | Mysteerinäytös IV - 3.12. | Mysteerinäytös V - 4.12. | Mysteerinäytös VI - 5.12. | Mysteerinäytös VII - 6.12. | NHL Monday Night Hockey Live in IMAX: Co | Nelli Rapp: Portti varjomaailmaan | Nälkäpeli- elokuvamaraton | Ooppera: Samson et Dalila | Twilight-elokuvamaraton | Verikreivitär
+[poster] 2d5d16c8-da68-470c-8c88-2f3410434df3: no Pillow here, kept the CDN's bytes unresized
+[schedule] 2026-12-04: 366 showtimes
+[schedule] 2026-12-05: 363 showtimes
+[schedule] 2026-12-06: 377 showtimes
+[schedule] 2026-12-07: 272 showtimes
+[tmdb] no TMDB match (16): Asterix: Nubian valtakunta | Baletti: Pähkinänsärkijä | Dyyni: Osat 1 ja 2 | Miehenpuolet | Mysteerinäytös II - 1.12. | Mysteerinäytös III - 2.12. | Mysteerinäytös IV - 3.12. | Mysteerinäytös V - 4.12. | Mysteerinäytös VI - 5.12. | Mysteerinäytös VII - 6.12. | NHL Monday Night Hockey Live in IMAX: Co | Nelli Rapp: Portti varjomaailmaan | Nälkäpeli- elokuvamaraton | Ooppera: Samson et Dalila | Twilight-elokuvamaraton | Verikreivitär
+[tmdb] weak match, no exact title (1): Two Seasons, Two Strangers -> 旅と日々
 [tmdb] weak candidate kept, not searched until 2026-12-02 (6): Buddy -> Buddy | Godzilla Minus Zero -> ゴジラ-0.0 | Hadoota -> حدوتة | Me olemme Pariisin orkesteri -> Nous, l'Orchestre | Nox -> Nox | Ramayana: Rise of a Legend -> रामायणम्
-[tmdb] rating held back, under 25 votes (1): George Michael: The Faith Tour (8.5 / 6 votes)
-[tmdb] rating refresh: 2 scheduled, 2 re-read, 0 failed and still due, 0 deferred (budget 12)
-[tmdb] 0 new lookups, 2 re-checks, cache 239, 145 mergeable by id
-[films] 74 film entries
-[attrs] dropped, neither format nor language (8): Klassikko | Maxim | OCAP | Pkseutu | SEVERAL | TKU & R | Tampere | Varaus20
+[tmdb] rating held back, under 25 votes (1): Two Seasons, Two Strangers (7.2 / 17 votes)
+[tmdb] rating refresh: 1 scheduled, 1 re-read, 0 failed and still due, 0 deferred (budget 12)
+[tmdb] 2 new lookups, 1 re-checks, cache 240, 145 mergeable by id
+[films] 82 film entries
+[attrs] dropped, neither format nor language (10): Ennakko | Klassikko | Maxim | OCAP | Pkseutu | SEVERAL | TKU & R | Tampere | Varaus20 | myFinnkino
 [schedule] 17 venue files written, 0 kept as-is
 done
 exit=0
