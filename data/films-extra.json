@@ -236,12 +236,16 @@
   },
   "anssi kasitonnin maailma": {
    "id": 1558479,
+   "img": "data/posters/77404703685f2779.jpg",
    "r": 0,
    "s": {
-    "en": "",
+    "en": "8000: An Art Odyssey (Anssi Kasitonnin maailma) is a documentary about the Finnish Ars Fennica awarded artist Anssi 8000. Anssi does everything his own way, and preferably with his own hands. The films follows Anssi as he prepares for the biggest exhibition of his life at Kunsthalle Helsinki, films a French short film with dreams of an Oscar award and develops a skate toy with a company based in Hong Kong. It is a warm and humorous story about passion, creativity – and how sometimes, doing things the wrong way is the right way.",
     "fi": "\"Joskus kannattaa tehdä vähän väärinkin.\" Anssi Kasitonnin maailma kertoo Anssi Heinosesta – Ars Fennica -palkitusta taiteilijasta, joka tekee kaiken omalla tavallaan ja mieluiten omin käsin. Dokumentti seuraa kuinka Anssi rakentaa elämänsä suurinta näyttelyä Helsingin Taidehalliin, kuvaa ranskankielistä lyhytelokuvaa Oscar-voitto mielessään ja kehittelee skeittilelua hongkongilaisen lelufirman kanssa. Anssi Kasitonnin maailma on lämminhenkinen ja humoristinen tarina intohimosta, luovuudesta – ja siitä, kuinka joskus kannattaa tehdä vähän väärinkin. (Pitkä synopsis) Anssi Kasitonnin maailma kertoo Anssi Heinosesta – Ars Fennica -palkitusta taiteilijasta, joka tekee kaiken omalla tavallaan ja mieluiten omin käsin. Dokumentti seuraa Anssin lyhytelokuvan Le Saboteur valmistumista ja kamppailua lyhytelokuvien Oscar-palkintoa kohti sekä Anssin tähän asti suurimman taidenäyttelyn valmistumista Helsingin Taidehalliin. Anssi on myös kehitellyt skeittilelun, johon hänellä on patentti. Sen prototyyppiä valmistetaan Hong Kongissa ja Anssi käy neuvotteluja sen maailmanlaajuisesta myynnistä hänen amerikkalaisen managerinsa kanssa. Anssi vie tee-se-itse tyyliin äärimmilleen sillä hän tekee kaikki elokuviensa lavasteet ja erikoistehosteet itse, valmistaa valtavat veistokset kotitilallaan Sahalahdessa ja käyttää näyttelijöinä ja avustajina lähinnä sukulaisia ja ystäviä. “Koska ne ovat ilmaisia”, toteaa Anssi. Dokumentti seuraa Anssia usean vuoden ajan ja syventyy yhtälailla hänen elämänsä ihmissuhteisiin kuin työskentelyyn. Anssi Kasitonnin maailma on lämminhenkinen ja humoristinen tarina intohimosta, luovuudesta – ja siitä, kuinka joskus kannattaa tehdä vähän väärinkin."
    },
-   "tr": ""
+   "tr": "",
+   "ts": [
+    "en"
+   ]
   },
   "anttilanmäen kyläjuhla 2019 dokumenttielokuva": {
    "r": 0,
@@ -665,11 +669,13 @@
     "kinoakseli",
     "kinoelo",
     "kinohannikainen",
+    "kinohirvi",
     "kinojuha",
     "kinokuva",
     "kinolumo",
     "kinomania",
     "kinomarilyn",
+    "kinomyyri",
     "kinopiispanristi",
     "kinopirtti",
     "kinosampo",
@@ -741,11 +747,13 @@
     "kinoakseli",
     "kinoelo",
     "kinohannikainen",
+    "kinohirvi",
     "kinojuha",
     "kinokuva",
     "kinolumo",
     "kinomania",
     "kinomarilyn",
+    "kinomyyri",
     "kinopiispanristi",
     "kinopirtti",
     "kinosampo",
@@ -1489,6 +1497,7 @@
     "kinojuha",
     "kinokonepaja",
     "kinokulma",
+    "kinolaika",
     "kinolumo",
     "kinomania",
     "kinopirtti",
@@ -1528,6 +1537,7 @@
     "kinojuha",
     "kinokonepaja",
     "kinokulma",
+    "kinolaika",
     "kinolumo",
     "kinomania",
     "kinopirtti",
@@ -1565,12 +1575,13 @@
   },
   "dyyni osa kaksi": {
    "id": 693134,
-   "r": 0,
+   "img": "data/posters/55b40e4d7c08866a.jpg",
+   "r": 8.1,
    "s": {
     "en": "",
     "fi": "Saaga jatkuu palkitun elokuvantekijä Denis Villeneuven aloittaessa seuraavan luvun Frank Herbertin maineikkaasta romaanista Dyyni, tähtiluokan kansainvälisen näyttelijäkaartin kanssa. Warner Bros. Picturesin ja Legendary Picturesin ”Dyyni: Osa kaksi” on kovasti odotettu jatko-osa vuoden 2021 kuusi Oscaria voittaneelle ”Dyynille”."
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=U2Qp5pL3ovA"
   },
   "dyyni osa kolme": {
    "id": 1170608,
@@ -1589,6 +1600,7 @@
     "kinojuha",
     "kinokonepaja",
     "kinokulma",
+    "kinolaika",
     "kinolumo",
     "kinomania",
     "kinopirtti",
@@ -1642,12 +1654,13 @@
   },
   "dyyni osa yksi": {
    "id": 438631,
-   "r": 0,
+   "img": "data/posters/b09a2fd858bcd46f.jpg",
+   "r": 7.8,
    "s": {
     "en": "",
     "fi": "Oscar-ehdokas Denis Villeneuve (Arrival, Blade Runner 2049) ohjaa Warner Bros. Picturesin ja Legendary Picturesin elokuvan Dyyni, joka perustuu Frank Herbertin samannimiseen menetysromaaniin. Myyttisenä ja tunteellisesti ladattuna sankarimatkana Dyyni kertoo Paul Atreidesin tarinan. Älykäs ja lahjakas nuorimies on syntynyt täyttämään suuren kohtalon, joka ylittää hänen ymmärryksensä. Hän joutuu matkustamaan universumin vaarallisimmalle planeetalle varmistaakseen perheensä ja kansansa tulevaisuuden. Kun pahansuovat voimat ryhtyvät taisteluun planeetalta löytyvästä ainutlaatuisesta ja arvokkaimmasta tunnetusta raaka-aineesta – hyödykkeestä, joka voi toteuttaa ihmiskunnan suurimmat mahdollisuudet – vain pelkonsa voittavat selviävät."
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=w0HgHet0sxg"
   },
   "earth song maan laulu": {
    "r": 0,
@@ -1694,9 +1707,11 @@
     "kinoakseli",
     "kinoelo",
     "kinohannikainen",
+    "kinohirvi",
     "kinojuha",
     "kinokulma",
     "kinokuva",
+    "kinolaika",
     "kinolumo",
     "kinomania",
     "kinomarilyn",
@@ -1748,9 +1763,11 @@
     "kinoakseli",
     "kinoelo",
     "kinohannikainen",
+    "kinohirvi",
     "kinojuha",
     "kinokulma",
     "kinokuva",
+    "kinolaika",
     "kinolumo",
     "kinomania",
     "kinomarilyn",
@@ -2681,14 +2698,12 @@
    "tr": ""
   },
   "hope": {
-   "id": 1058424,
-   "img": "data/posters/75ae1d1520b8f1a1.jpg",
-   "r": 6.9,
+   "r": 0,
    "s": {
-    "en": "",
+    "en": "A mysterious discovery is made on the outskirts of the remote harbor town. The residents find themselves in a desperate fight for survival against something they have never encountered before.",
     "fi": "Syrjäisen satamakaupungin laitamilta tehdään salaperäinen löytö. Asukkaat joutuvat epätoivoiseen taisteluun selviytymisestään jotakin sellaista vastaan, mitä he eivät ole koskaan aiemmin kohdanneet."
    },
-   "tr": "https://www.youtube.com/watch?v=OFaJzL83y0Q"
+   "tr": ""
   },
   "hopeatähti hetki ennen valoa": {
    "r": 0,
@@ -2918,6 +2933,16 @@
    "s": {
     "en": "",
     "fi": "Ching Siu-Tungin tuottama ja koreografioima Heroic Trio on mainio postmoderni keitos, jossa on lähes campisti yhdistetty moderni sarjakuvakerronta kiinalaiseen mytologiaan. Elokuvan kaupunkimaisema tuo mukavasti mieleen modernin sarjakuvan, joissa naamioituneet supersankarit pukeutuvat rohkeasti sukkahousuihin ja käyvät taistoon rikollisuutta vastaan. Heroic Trio on kuitenkin ihan aito aasialainen vastike aiheelle: sen pahikset eivät ole saaneet voimiaan ultramodernissa säteilyonnettomuudessa vaan kiinalaisen mytologian yliluonnollisuutta huokuvasta menneisyydestä. Tarinan sankareina seikkailevat Näkymätön nainen, Ihmenainen ja Varkaanpyytäjä. Rooleissa nähdään kauniita kiinattaria – Michelle Yeoh (ent. Khan), Anita Mui ja Maggie Cheung – jotka ovat ansioituneet näyttelijöinä ja tähtinä tietenkin jo ennen Heroic Trioa, missä naisten tähtikuvaa onkin hyödynnetty reippaasti. Sankarillisen trion seikkailujen jälkeen mm. Michelle Yeoh on nähty myös Hiipivän tiikerin, kätketyn lohikäärmeen (2000) ja Bond-leffan Tomorrow Never Dies (1997) pääosissa, Maggie Cheung puolestaan mm. Irma Vepinä (1996), Peter Chanin sympaattisessa elokuvassa Comrades: Almost a Love Story (1996) sekä Wong Kar-Wain voitokkaassa elokuvassa In the Mood for Love (2000). Ohjaaja Olivier Assayasin Irma Vep -valintaan vaikutti aikoinaan mm. juuri Heroic Trio, jossa Maggie Cheung taivuttelee norjasti jäseniään Siu-Tungin tarkassa koreografiassa – sääli, että myöhemmin paljastui, että näissä kohtauksissa esiintyikin taistelulajit taitava stuntti, eikä Cheung itse. Voimakkaat naishahmot eivät ole harvinaisia Hongkong-elokuvassa, vaan näitä toiminnallisia taistelijoita esiintyy varsinkin uudemmassa elokuvassa. Heroic Trion tekee kuitenkin erityisen kiin-nostavaksi elokuvan kulttuuritausta ja naisen yhteiskunnallinen asema , mikä on Kiinassa ollut vuosisatoja tavalla tai toisella sorrettu. 1990-luvun alussa sankaritrion ylivoimaiset toimijat ovat kuitenkin naisia, kun miehet puolestaan ovat heikkoja statisteja. Kiinalaisessa kerrontaperinteessä kyky muodonmuutokseen ilmentää äärimmäisen pahuuden yliluonnollista voimaa. Mielenkiintoista on, että tämä muodonmuutoksen kyky kohdistuu muutamassakin Hongkong elokuvassa kykyyn vaihtaa sukupuolta, häilyä sukupuolisen identiteetin epämääräisessä välitilassa. Tämä käy varsin hyvin ilmi niin Ching Siu Tungin Aavesoturissa (1987) ja Heroic Triossa kuin Ronny Yun Ritari Jiang-hu:n valkohiuksisessa morsiamessakin (1993): näissä äärimmäinen paha konkreettisesti häilyy sukupuolten välisessä rajamaastossa. Sekä Aavesoturin puudemoni että Heroic Trion maailmanvalloituksesta haaveileva demoni ovat kumpainenkin androgyynejä hahmoja, joissa on sekä naisen ja miehen piirteitä. Ritari Jiang-hun äärimmäinen paha puolestaan esiintyy siamilaisten kaksosten hahmossa: Francis Ng 'n ja Elaine Luin esittämä, pelkoa herättävä sekasikiö on yhtä aikaa mies ja nainen."
+   },
+   "tr": ""
+  },
+  "ihmisiä sunnuntaina": {
+   "id": 1584341,
+   "img": "data/posters/a776a27c78411862.jpg",
+   "r": 0,
+   "s": {
+    "en": "",
+    "fi": "Lyhyt kuvailu Ihmisiä sunnuntaina on kuvattu mykkäelokuvista ja Lumièren varhaisista filmeistä tutulla käsin veivattavalla kameralla. Vanhan tekniikan tuottaman kuvan huojunta ja valon häilyväisyys leimaavat myös Viidan elokuvaa. Ihmisiä sunnuntaina viittaa nimellään saksalaisklassikko Menchen am Sonntag -elokuvaan (1930), joka on tunnettu esimerkki historian tapahtumien vaikutuksesta elokuvan myöhempään tulkintaan. Ajan vääjäämätön kulku ja elämän kaunis hauraus ovat molempien elokuvien keskeistä sisältöä. Pidempi synopsis Milja Viidan elokuva Ihmisiä sunnuntaina on ohjaajansa toinen, kokonaan analogisesti toteutettu pitkä elokuva. Viidan elokuvat poikkeavat totutusta niin kerrontansa kuin sisältönsä osalta. Ihmisiä sunnuntaina hylkää kokonaan juonellisen kerronnan ja keskittyy tutkimaan elokuvallista aikaa ja klassisen muotokuvan tuottaman intiimin läsnäolon kokemusta. Viidan elokuva asettaa kuvaamiensa henkilöiden hetkellisen läsnäolon rinnalle luontoa kuvaavia dramaattisia jaksoja, joiden voi nähdä kuvaavan laajempia ajallisia ulottuvuuksia, jopa planetaarista aikaa. Luonnon prosessit voivat olla hyvin hitaita, ihmisen lyhyelle elämälle lähes näkymättömiä. Elokuvaa on kuvattu Lumièren veljesten 1800-luvulla kehittämällä käsin veivattavan elokuvakameran tekniikalla. Haastavan kuvaustekniikan tuottama kuvan huojunta ja valon runollinen häilyväisyys leimaavat elokuvan visuaalista ilmaisua. Ihmisiä sunnuntaina viittaa nimellään saksalaisklassikko Menchen am Sonntag -elokuvaan (1930), joka on tunnettu esimerkki historian tapahtumien vaikutuksesta elokuvan myöhempään tulkintaan. Menchen am Sonntag kuvasi nuorten aikuisten huoletonta vapaa-ajanviettoa, mutta se nähdään nykyisin ennen kaikkea natsismin nousua ja toisen maailmansodan tuhoja edeltävänä ”viimeisenä kesänä”. Ajan vääjäämätön kulku ja elämän kaunis hauraus ovat molempien elokuvien keskeistä sisältöä. Milja Viidan dialogiton, kuvavetoinen elokuva esittelee kymmenen intiimiä, ehkä liikuttavaakin henkilökuva"
    },
    "tr": ""
   },
@@ -3177,6 +3202,41 @@
   "joulupukin salainen paja": {
    "id": 1578318,
    "img": "data/posters/ce3885e6401a6f73.jpg",
+   "kr": "S",
+   "krs": [
+    "biogrand",
+    "biomarilyn",
+    "biorex",
+    "biorexkokkola",
+    "biosalo",
+    "biostara",
+    "engel",
+    "helios",
+    "huvimylly",
+    "ihmekompleksi",
+    "isohannu",
+    "joutsankino",
+    "kino123",
+    "kinoakseli",
+    "kinohirvi",
+    "kinokaustinen",
+    "kinokonepaja",
+    "kinolumo",
+    "kinopiispanristi",
+    "kinopirtti",
+    "kinoset",
+    "kinotervakoski",
+    "kkino",
+    "kotkanleffat",
+    "kulttuurimylly",
+    "kuvakukko",
+    "kuvatahti",
+    "leffabuumi",
+    "savonkinot",
+    "star",
+    "studio123jarvenpaa",
+    "vaakuna"
+   ],
    "r": 0,
    "s": {
     "en": "Nine-year-old Mari is really looking forward to Christmas. Her journalist dad, Svein, on the other hand, loves his job so much, he barely notices the festive season. One night, Mari’s Christmas list vanishes – and in its place lies a mysterious mitten. The mitten sends Mari, Svein and her adventurous grandma on an exciting quest to find Santa Claus. Meanwhile, Stubby the Wishlist Elf is in a panic — he’s lost his mitten, which might just lead this curious family straight to the secret location of Santa’s workshop! He must stop them before it’s too late!",
@@ -3219,6 +3279,7 @@
     "joutsankino",
     "kino123",
     "kinoakseli",
+    "kinohirvi",
     "kinokaustinen",
     "kinokonepaja",
     "kinolumo",
@@ -3266,6 +3327,7 @@
     "joutsankino",
     "kino123",
     "kinoakseli",
+    "kinohirvi",
     "kinokaustinen",
     "kinokonepaja",
     "kinolumo",
@@ -3326,6 +3388,7 @@
     "joutsankino",
     "kino123",
     "kinoakseli",
+    "kinohirvi",
     "kinokaustinen",
     "kinokonepaja",
     "kinolumo",
@@ -3450,6 +3513,7 @@
     "biovuoksi",
     "cinemantsala",
     "kinojuha",
+    "kinolaika",
     "kinometso",
     "kinomyyri",
     "savonkinot",
@@ -3706,6 +3770,7 @@
     "biogrand",
     "biokaari",
     "biomarilyn",
+    "biorex",
     "biorexkokkola",
     "biosalo",
     "biostara",
@@ -3717,16 +3782,20 @@
     "kinoelo",
     "kinohamina",
     "kinohannikainen",
+    "kinohirvi",
     "kinojuha",
     "kinokaustinen",
     "kinokulma",
     "kinokuva",
+    "kinolaika",
     "kinolumo",
     "kinomania",
     "kinopiispanristi",
     "kinopirtti",
     "kinosampo",
     "kinoset",
+    "kinotar",
+    "kinotervakoski",
     "kinotoijala",
     "korjaamo",
     "kotkanleffat",
@@ -3736,6 +3805,7 @@
     "leffabuumi",
     "lieksankino",
     "matintupa",
+    "savonkinot",
     "star",
     "studio123jarvenpaa",
     "vaakuna",
@@ -3946,9 +4016,7 @@
    "krs": [
     "biograni",
     "biorex",
-    "biovuoksi",
     "gilda",
-    "haapamaki",
     "isohannu",
     "kinohirvi",
     "kinojuha",
@@ -3964,8 +4032,7 @@
     "orion",
     "regina",
     "savonkinot",
-    "star",
-    "vaakuna"
+    "star"
    ],
    "r": 0,
    "s": {
@@ -4008,9 +4075,7 @@
    "krs": [
     "biograni",
     "biorex",
-    "biovuoksi",
     "gilda",
-    "haapamaki",
     "isohannu",
     "kinohirvi",
     "kinojuha",
@@ -4026,8 +4091,7 @@
     "orion",
     "regina",
     "savonkinot",
-    "star",
-    "vaakuna"
+    "star"
    ],
    "r": 0,
    "s": {
@@ -4892,7 +4956,6 @@
     "kinopirtti",
     "kinotar",
     "kuvakukko",
-    "niagara",
     "tapiola"
    ],
    "r": 6.4,
@@ -5119,12 +5182,16 @@
   },
   "kätyrit monsterit": {
    "id": 1315772,
-   "r": 0,
+   "img": "data/posters/67059865db3405c0.jpg",
+   "r": 7.5,
    "s": {
-    "en": "",
+    "en": "This is the rambunctious, ridiculous and totally true story of how the Minions conquered Hollywood, became movie stars, lost everything, unleashed monsters onto the world and then banded together to try and save the planet from the mayhem they had just created.",
     "fi": "llumination johdattaa meidät jälleen hulvattomaan animaatiomaailmaansa uudella elokuvallaan Kätyrit & Monsterit, joka tuo maailman suosituimpaan animaatio-franchiseen kokonaan uusia hahmoja. Hillitön, riehakas ja täysin tositapahtumiin perustuva elokuva kertoo, miten Kätyrit valloittavat Hollywoodin ja nousevat elokuvatähdiksi, menettävät kaiken, tulevat päästäneeksi hirviöitä maailmaan ja lopulta yhdistävät voimansa pelastaakseen planeetan itse aiheuttamaltaan kaaokselta."
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=V-O-uBaHk3c",
+   "ts": [
+    "en"
+   ]
   },
   "kätyrit monsterit dub": {
    "id": 1315772,
@@ -5306,6 +5373,7 @@
   },
   "lapin sota englanninkielinen tekstitys": {
    "id": 1450460,
+   "img": "data/posters/c15d678a31ae397e.jpg",
    "r": 0,
    "s": {
     "en": "",
@@ -5881,6 +5949,14 @@
    },
    "tr": ""
   },
+  "maröfi 2026 unkarilaisia lyhytelokuvia": {
+   "r": 0,
+   "s": {
+    "en": "We warmly invite everyone to a special screening showcasing the latest Hungarian short films at Cinema Orion! The free admission screening will feature seven short films chosen for the MaRöFi 2026 selection. All films will be screened with English subtitles. The event will be introduced by Tamás Gábeli, founder of MaRöFi, who previously served as director of the BuSho Budapest International Short Film Festival for 20 years. The Budapest Short Film Festival concluded its 20-year run in fall 2025, but to preserve the international network of relationships built up over those two decades, MaRöFi was established. Its mission is to represent the interests of shortfilm makers, facilitate dialogue among creators, supporters, festivals, and audiences, and strengthen these relationships. We focus exclusively on Hungarian short films on the international stage. Admission is free, and no advance reservation is required. EXIT (2nd Unit Class, Hungary, 2025, 11 min) Peter is running late for his son’s birthday party. With balloons and a cake in his hands, he steps into a parking garage, and what seems like an insignificant moment slowly turns into a nightmare. The outside world turns increasingly hostile, and everyday acts of courtesy gradually give way to anger and aggression. Exit is a contemporary parable about aggression, masculinity, and the invisible pressures of modern life – told with black humor and irony. ON DUSTY ROADS (Sébastien Varga, Hungary, 2025, 12 min) A talented and obsessive mechanic prepares his aging Lada for a historic rally qualifying race that could earn him a place in the professional circuit. Desperate for one last chance, he convinces his former teammate—who has long abandoned racing—to return as his navigator. As they push the fragile machine beyond its limits on dusty rally roads, unresolved tensions resurface between the two men. What begins as a race against time gradually turns into a dangerous struggle for control, where ambition, trust, and mechanical devotion collide at full speed. On Dusty Roads is a visceral short film about friendship, obsession, and the fine line between determination and self-destruction, blending the raw intensity of classic racing cinema with the emotional depth of modern character drama. BONEFUZZ (Márk László, Hungary, 2026, 10 min) Vajk, a deaf teenager, controls his connection to the world through his hearing aid. His older brother drags him out of his comfort zone and takes him to a concert by a mysterious band. In the crowd, he loses control and gives himself over to the rhythm as he discovers his inner voice. MOBIL KISÁLLAT HAMVASZTÁS (Tibor Albert Kapás, Hungary, 2025, 21 min) After his father’s death, Tamás has no choice but to take over the family business: a mobile pet-incineration service. His apparent indifference toward both the animals and their grieving owners makes it hard for him to comfort them, even as he must confront his own loss and the complicated memory of his late father. HYBRIS (Péter Dóczé, Hungary, 2025, 20 min) At a war memorial in Sarajevo, Zoé’s careless behavior sets off an unexpected chain of events. In the cable car cabin heading down from the mountain, she finds herself alongside two local men. One of them, Goran, is a war survivor – and the past, thought to be buried, suddenly takes shape to teach her a cruel lesson about the inhumanity of war. NIGHT SKY ELEVATOR (Csanád Baksa-Soós, Hungary, 2025, 9 min) An analogue animated film based on a self-observation experiment, made with a conscious abandonment of premeditation in favor of an intuitive method of development. We travel through free-flowing thoughts and emotional states, paralleling the world that is happening inside and around us. HALHATATLANOK (Edit Nagyistók, Hungary, 2026, 20 min) Following the death of his sister, Zoli has to take on dangerous illegal online challenges to be able to provide for his niece and ill nephew, Laci. When Laci’s condition suddenly becomes worse, Zoli has to accept a challenge that might cost his life.",
+    "fi": "Tervetuloa erityislaatuiseen näytökseen, jossa uuden unkarilaisen lyhytelokuvan parhaimmisto saapuu Cinema Orionin valkokankaalle! Elokuvissa on englanninkieliset tekstitykset. Näytöksessä on vieraana MaRöFin perustaja Tamás Gábeli, joka luotsasi kansainvälistä BuSho Budapest Short Film Festivalia 20 vuoden ajan. BuSho – Budapestin lyhytelokuvafestivaali päätti 20 vuotta kestäneen toimintansa viime syksynä. Festivaalin vuosikymmenten aikana rakentuneen kansainvälisen yhteistyöverkoston säilyttämiseksi perustettiin kuitenkin MaRöFi-yhtiö. Sen tehtävänä on edustaa lyhytelokuvantekijöiden etuja, edistää vuoropuhelua tekijöiden, tukijoiden, festivaalien ja yleisöjen välillä sekä vahvistaa näiden välisiä suhteita. MaRöFi keskittyy yksinomaan unkarilaisten lyhytelokuvien edistämiseen kansainvälisellä kentällä. Vapaalippua ei tarvitse varata etukäteen. EXIT (2nd Unit -ohjaajaluokka, Unkari, 2025, 11 min) Péter on myöhässä poikansa syntymäpäiväjuhlista. Kädessään hänellä on ilmapalloja ja syntymäpäiväkakku. Astuessaan ulos parkkihalliin hän joutuu keskelle näennäisen merkityksetöntä tilannetta, joka alkaa vähitellen muuttua painajaiseksi. Ympäröivä maailma käy yhä kovemmaksi, ja tavallisen kohteliaisuuden tilalle hiipii vähitellen aggressio. Exit kertoo arjen turhautumisen kasaantumisesta ja siitä hetkestä, jolloin jopa rauhallisin ihminen menettää malttinsa. Parkkihallissa, joka toimii yhteiskunnan pienoismallina ja jossa ihmiset törmäävät toisiinsa, Péterin matka kulkee sivilisaation äärirajoille – ja lopulta niiden tuolle puolen, paikkaan, jossa jäljellä ovat enää vaistot. Mustan huumorin ja ironian sävyttämä nykyajan vertauskuvallinen tarina aggressiosta, miehen identiteetistä ja modernin elämän näkymättömistä paineista. ON DUSTY ROADS (Sébastien Varga, Unkari, 2025, 12 min) Lahjakas ja intohimoinen mekaanikko valmistautuu historiarallin karsintakilpailuun kunnostamalla vanhaa Ladaansa. Kilpailu voisi avata hänelle tien ammattilaisradoille. Viimeistä mahdollisuuttaan epätoivoisesti tavoitellen hän suostuttelee jo kauan sitten kilpa-ajot taakseen jättäneen entisen tallikaverinsa palaamaan takaisin rallin pariin kartanlukijakseen. Kun kaksikko koettelee hauraan autonsa rajoja pölyävillä ralliteillä, miesten väliset selvittämättömät jännitteet nousevat jälleen pintaan. Ajan kanssa käytävästä kilpajuoksusta kehkeytyy vähitellen vaarallinen kamppailu, jossa kunnianhimo, luottamus ja tinkimätön omistautuminen autoille kohtaavat täydellä vauhdilla. On Dusty Roads on intensiivinen lyhytelokuva ystävyydestä, pakkomielteestä ja siitä häilyvästä rajasta, joka erottaa päättäväisyyden itsetuhoisuudesta. Elokuva yhdistää klassisen kilpa-ajoelokuvan rosoisen energian modernin henkilödraaman emotionaaliseen syvyyteen. BONEFUZZ (Márk László, Unkari, 2026, 10 min) Vajk on kuulovammainen teini-ikäinen, joka säätelee kuulolaitteensa avulla yhteyttään ympäröivään maailmaan. Hänen isoveljensä tempaisee hänet ulos yksinäisyydestä ja vie salaperäisen yhtyeen konserttiin. Yleisön keskellä Vajk menettää itsehillintänsä ja antautuu täysin musiikin sykkeen vietäväksi. Samalla hän löytää oman sisäisen äänensä. PAWS IN PARADISE (Tibor Albert Kapás, Unkari, 2025, 21 min) Isänsä kuoleman jälkeen Tamásilla ei ole muuta vaihtoehtoa kuin ottaa vastuulleen perheen yritys: liikkuva lemmikkieläinten tuhkauspalvelu. Hänen ilmeinen välinpitämättömyytensä sekä eläimiä että surevia omistajia kohtaan tekee lohduttamisesta vaikeaa. Samalla hänen on kuitenkin kohdattava oma surunsa ja selvittävä ristiriitaisista muistoistaan edesmenneestä isästään. HYBRIS (Péter Dóczé, Unkari, 2025, 20 min) Zoé nousee Sarajevon köysiradan vaunuun kahden paikallisen miehen kanssa. Matka kestää 11 minuuttia. Matkan aikana he alkavat keskustella keskenään. NIGHT SKY ELEVATOR (Csanád Baksa-Soós, Unkari, 2025, 9 min) Itsetarkkailuun perustuva analoginen animaatioelokuva, joka on toteutettu luopumalla tietoisesti ennakkosuunnittelusta ja pyrkimällä intuitiiviseen luomisprosessiin. Vapaasti virtaavien ajatusten ja tunnetilojen kautta kulkeva matka vie katsojan rinnakkain sekä ihmisen sisäisessä maailmassa että ympärillämme tapahtuvien ilmiöiden äärelle. IMMORTALS (Edit Nagyistók, Unkari, 2026, 20 min) Sisarensa kuoleman jälkeen Zoli on joutunut elättämään sisarensa tytärtä ja sairasta poikaa, Lacia, hankkimalla rahaa laittomista sosiaalisessa mediassa leviävistä haasteista. Kun Lacin terveydentila heikkenee äkillisesti, Zolin on nostettava panoksia ja tartuttava entistä vaarallisempaan haasteeseen – sellaiseen, joka saattaa maksaa jopa hänen henkensä."
+   },
+   "tr": ""
+  },
   "matka piemonteen": {
    "id": 1545391,
    "img": "data/posters/e753668f77270e2f.jpg",
@@ -5891,8 +5967,8 @@
     "biosavoy",
     "cine",
     "gilda",
+    "kinolaika",
     "kinometso",
-    "kinomyyri",
     "kirkkonummi"
    ],
    "r": 0,
@@ -5924,8 +6000,8 @@
     "biosavoy",
     "cine",
     "gilda",
+    "kinolaika",
     "kinometso",
-    "kinomyyri",
     "kirkkonummi"
    ],
    "r": 0,
@@ -6141,31 +6217,12 @@
    "tr": ""
   },
   "minotaur": {
-   "id": 848700,
-   "img": "data/posters/b01a276bcbd05b0d.jpg",
-   "kr": "K-12",
-   "krs": [
-    "bioforum",
-    "biopallas",
-    "biorex",
-    "gilda",
-    "kinoaurora",
-    "kinoiiris",
-    "kinokilta",
-    "kinokonepaja",
-    "kinopirtti",
-    "kulttuurimylly",
-    "tapiola"
-   ],
-   "r": 7.4,
+   "r": 0,
    "s": {
-    "en": "When Gleb, a successful company director, finds himself under siege from mounting corporate pressures, an increasingly unstable world, and the discovery of his wife's affair, the collapse of his carefully ordered life accelerates toward violence.",
+    "en": "",
     "fi": "Minotaur on venäläisohjaaja Andrei Zvjagintsevin odotettu uusi elokuva – sen valmistumista odotettiin yhdeksän vuotta! Se kertoo menestyneestä venäläisestä liikemiehestä Glebistä. Ammatillisten paineiden kasautuessa ja avioliiton rakoillessa Glebin huolellisessa järjestyksessä oleva elämä alkaa romahtaa väkivaltaisesti kiihtyen. Elokuvan tapahtumat sijoittuvat sijoittuvat syksyyn 2022. Rikosdraaman pääosissa nähdään Dmitri Mazuro v ja Iris Lebedeva. Elokuvatutkija Mia Öhman alustaa ennakkonäytöksen TI 24.11. KLO 19:30."
    },
-   "tr": "https://www.youtube.com/watch?v=wdFIMrC4oW8",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "minotaur alustus": {
    "id": 848700,
@@ -6809,12 +6866,13 @@
   },
   "obsession": {
    "id": 1339713,
-   "r": 0,
+   "img": "data/posters/b087e78e6e9510ef.jpg",
+   "r": 8.2,
    "s": {
     "en": "",
     "fi": "Kun toivoton romantikko katkaisee salaperäisen “toivepajun” saadakseen ihastuksena rakastumaan itseensä, hän tajuaa saaneensa juuri sen, mitä toivoikin. Mutta pian hänelle valkenee, että joistakin toiveista joutuu maksamaan synkän hinnan."
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=gMC8kkwbIQQ"
   },
   "oddities": {
    "id": 1486256,
@@ -7122,13 +7180,17 @@
   },
   "other mommy": {
    "id": 1400837,
-   "r": 0,
+   "img": "data/posters/952438d819839253.jpg",
+   "r": 6.5,
    "s": {
-    "en": "",
+    "en": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
     "fi": "Modernin kauhun vaikutusvaltaisimpiin tekijöihin lukeutuva tuottaja James Wan sekä Blumhouse Atomic Monster (Backrooms, Obsession) vievät katsojat pelottavalle matkalle nousevan genreohjaajan Rob Savagen johdolla. Tarina sukeltaa nuoren tytön, Belan, synkkenevään maailmaan hänen muodostaessaan suhteen kodissaan asuvaan pahansuopaan olentoon, joka näyttää hämmentävän paljon hänen omalta äidiltään.",
     "sv": "Den unga flickan Bela bygger en relation med ett skrämmande väsen som finns i hennes rum. Ett väsen som är kusligt likt hennes egen mamma. Från producenten James Wan och studion bakom \"Backrooms\" och \"Obsession\"."
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=-mnTITqqiT0",
+   "ts": [
+    "en"
+   ]
   },
   "outsider freud": {
    "id": 1398383,
@@ -7199,6 +7261,8 @@
     "julia",
     "kinojuha",
     "kinokonepaja",
+    "kinomyyri",
+    "savonkinot",
     "tapiola"
    ],
    "r": 7.4,
@@ -7496,6 +7560,7 @@
     "kinopiispanristi",
     "kinopirtti",
     "korjaamo",
+    "savonkinot",
     "star",
     "studio123jarvenpaa"
    ],
@@ -7521,6 +7586,7 @@
     "kinopiispanristi",
     "kinopirtti",
     "korjaamo",
+    "savonkinot",
     "star",
     "studio123jarvenpaa"
    ],
@@ -7861,6 +7927,7 @@
     "kotkanleffat",
     "leffabuumi",
     "niagara",
+    "orion",
     "savonkinot",
     "sheryl",
     "star",
@@ -7967,6 +8034,7 @@
     "biomarilyn",
     "biorex",
     "biorexkokkola",
+    "biosade",
     "biosalo",
     "biostara",
     "biovuoksi",
@@ -7975,10 +8043,12 @@
     "isohannu",
     "kino123",
     "kinohamina",
+    "kinohirvi",
     "kinokilta",
     "kinokuva",
     "kinolaika",
     "kinolumo",
+    "kinomyyri",
     "kinopiispanristi",
     "kinopirtti",
     "kinoset",
@@ -9216,12 +9286,13 @@
   },
   "sopeutumaton": {
    "id": 1444061,
+   "img": "data/posters/26b3955801497bbc.jpg",
    "r": 0,
    "s": {
     "en": "Winner of the Audience Award at the Tampere Film Festival, Sopeutumaton is a documentary about Nadja (24), a highly sensitive young woman from Helsinki’s Kallio district who has become caught in an endless cycle of underground parties and substance use. As everyday life begins to overwhelm her and her mental well-being deteriorates, she retreats to an old hermit’s cabin on a remote island in Lake Päijänne to find some peace. Cut off from the world and from the hypersocial life she is accustomed to, Nadja is forced to confront her deepest fears. At the same time, she forms a mysterious connection with the long-deceased owner of the cabin, the legendary hermit Toivo. This marks the beginning of a journey toward breaking intergenerational patterns, understanding the unusual abilities that run in her family, and finding her way into adulthood. Through Nadja’s story, the film explores the mental well-being of young adults in contemporary society and the role of nature and self-help in healing and restoring the mind. The documentary was filmed over a period of six years.",
     "fi": "Tampereen elokuvafestivaalien yleisöpalkinnon voittanut Sopeutumaton -dokumenttielokuva kertoo UG-bileiden ja päihteiden loputtomaan virtaan vajonneesta erityisherkästä Kalliolaisnuoresta Nadjasta (24), joka etsii ulospääsyä tukalasta tilanteestaan. Arjen kaatuessa päälle ja mielen hyvinvoinnin rakoillessa ajautuu hän Päijänteen kaukaisimpaan saareen vanhaan erakon mökkiin rauhoittumaan. Luonnon hiljaisuudessa ja saarella eristyksissä hypersosiaalinen Nadja joutuu kohtaamaan pahimmat pelkonsa ja saa samalla yhteyden aikaa sitten menehtyneeseen mökin isäntään myyttiseen erakko Toivoon. Tästä käynnistyy matka ylisukupolvisten käyttäytymismallien nujertamiseksi, suvussa kulkevien outojen kykyjen ymmärtämiseksi ja kohti aikuisuutta. Nadjan tarinan kautta elokuva käsittelee nuorten aikuisten mielen hyvinvointia nyky-yhteiskunnassa sekä luonnon ja self-helpin vaikutusta oman mielen eheytymiseen. Elokuvan seurantaosuus on kuvattu 6 vuoden aikana."
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=4u6mZQulux0"
   },
   "sorry baby": {
    "id": 1205515,
@@ -9266,12 +9337,13 @@
   },
   "spider man brand new day": {
    "id": 969681,
-   "r": 0,
+   "img": "data/posters/45f3e2165fbd29bb.jpg",
+   "r": 8.5,
    "s": {
     "en": "",
     "fi": "Maailmanlaajuisen menestyksen saavuttaneen ja ennätyksiä rikkoneen Spider-Man: No Way Home -elokuvan jälkeen Spider-Man: Brand New Day aloittaa täysin uuden luvun Peter Parkerin ja Spider-Manin tarinassa. On kulunut neljä vuotta No Way Home -elokuvan tapahtumista, ja Peter on nyt aikuinen, joka elää täysin yksin poistettuaan itsensä vapaaehtoisesti rakastamiensa ihmisten elämästä ja muistoista. Taistellessaan rikollisuutta vastaan New Yorkissa, joka ei enää tunne hänen nimeään, hän on omistautunut täysin kaupungin suojelemiselle — täysipäiväisenä Spider-Manina. Mutta kun vaatimukset häntä kohtaan kasvavat, paine käynnistää yllättävän fyysisen muutoksen, joka uhkaa hänen olemassaoloaan. Samalla uusi outo rikosaalto synnyttää yhden voimakkaimmista uhista, jonka hän on koskaan kohdannut."
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=P3uI5sLosKU"
   },
   "spider man brand new day 2d": {
    "id": 969681,
@@ -9864,7 +9936,7 @@
   "the hunger games sunrise on the reaping nälkäpeli elonkorjuun sarastus": {
    "id": 1300968,
    "img": "data/posters/cad95ad93c0d2c85.jpg",
-   "r": 7.8,
+   "r": 7.6,
    "s": {
     "en": "",
     "fi": "Nälkäpeli: Elonkorjuun sarastus sijoittuu tapahtumiin 24 vuotta ennen kuin Katniss Everdeen ilmoittautui vapaaehtoiseksi tribuutiksi, jolloin hänen tuleva ohjaajansa Haymitch Abernathy joutuu osallistumaan Nälkäpeliin. Juhlavuoden kunniaksi peliin valitaan kaksinkertainen määrä tribuutteja ja 50. Nälkäpeli voi alkaa."
@@ -10936,12 +11008,23 @@
    "tr": ""
   },
   "verikreivitär": {
+   "id": 1251608,
+   "img": "data/posters/e00e5e85ec523076.jpg",
+   "kr": "K-12",
+   "krs": [
+    "kinoiiris",
+    "niagara",
+    "orion"
+   ],
    "r": 0,
    "s": {
-    "en": "",
+    "en": "The Blood Countess and her maid embark on a quest for the red elixir of life and a book that threatens the vampire realm. Hot on their heels are a police inspector, two vampirologists, a vegetarian nephew and his therapist.",
     "fi": "Verikreivitär Erzsébet Báthory (Isabelle Huppert) ilmestyy vuosikymmenten takaa nykypäivän Wieniin. Uskollisen palvelijansa Herminen kanssa hän lähtee etsimään vaarallista kirjaa, jolla on voima tuhota kaikki pahuus – mukaan lukien heidän kaltaisensa vampyyrit. Kaksikon metsästysretki suuntautuu kaupungin upeisiin historiallisiin kohteisiin, ja mukaansa he ottavat kreivittären melankolisen veljenpojan, kasvissyöjävampyyri Rudi Bubin, ja tämän psykoterapeutin. Samaan aikaan kaksi vampyyritutkijaa ja poliisitarkastaja ovat heidän kannoillaan… Legendaarinen elokuvantekijä ja kuvataiteilija Ulrike Ottinger uusintaa vampyyrimyytin ylelliseksi seikkailuksi täynnä vinoa mustaa huumoria. Dialogia on ollut mukana laatimassa Nobel-palkittu kirjailija Elfriede Jelinek."
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=jNG343pAJxI",
+   "ts": [
+    "en"
+   ]
   },
   "verity": {
    "id": 1283515,
@@ -11053,6 +11136,7 @@
     "biogrand",
     "biokaari",
     "biomarilyn",
+    "biorex",
     "biorexkokkola",
     "biosalo",
     "biovuoksi",
@@ -11068,9 +11152,11 @@
     "kinopiispanristi",
     "kinopirtti",
     "kinoset",
+    "kinotar",
     "kotkanleffat",
     "kurikankino",
     "leffabuumi",
+    "savonkinot",
     "star",
     "studio123jarvenpaa"
    ],
@@ -11190,7 +11276,7 @@
   "wicker": {
    "id": 1195803,
    "img": "data/posters/aca6e1cdaad07a60.jpg",
-   "r": 7.4,
+   "r": 7.6,
    "s": {
     "en": "Wicker is a comedy starring Oscar-winner Olivia Colman and Alexander Skarsgård, exploring marriage and the absurdity of societal norms. An unmarried fisherwoman (Olivia Colman) has had enough of the villagers’ narrow-mindedness and decides to commission a husband for herself, made of wicker, from the local basket weaver (Peter Dinklage). The wicker-man (Alexander Skarsgård) turns out to be far more husband-material than the woman imagined. Her surprising spouse awakens new emotions in her and sets off a wave of infatuation, jealousy, and upheaval that threatens to shake the entire village community to its core. This sharp-tongued, humorous and boldly unconventional comedy takes on a completely new perspective on love and marriage. The film had its world premiere at the Sundance Film Festival in 2026.",
     "fi": "Omaperäinen ja sykähdyttävä elokuva Wicker – intohimosta punottu on Oscar-voittaja Olivia Colmanin ja Alexander Skarsgårdin tähdittämä komedia avioliitosta ja yhteiskunnan normien absurdiudesta. Naimaton kalastajanainen (Olivia Colman) saa tarpeekseen kyläläisten ahdasmielisyydestä ja päättää tilata paikalliselta korinpunojalta (Peter Dinklage) itselleen aviomiehen – pajusta. Pajusta punotussa miehessä (Alexander Skarsgård) on aviomiesainesta enemmän kuin nainen olisi osannut odottaa. Yllättävä puoliso herättää naisessa uudenlaisia tunteita ja käynnistää ihastuksen, kateuden, ja mullistusten aallon, joka uhkaa järkyttää koko kyläyhteisöä.",
@@ -11256,6 +11342,8 @@
     "kirkkonummi",
     "kuvakukko",
     "niagara",
+    "orion",
+    "savonkinot",
     "studio123jarvenpaa",
     "tapiola"
    ],
@@ -11346,7 +11434,7 @@
   "you can see everything": {
    "id": 1765072,
    "img": "data/posters/650c789b1581e9b9.jpg",
-   "r": 8.7,
+   "r": 8.4,
    "s": {
     "en": "Thirty-four days before she’s sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss. From boundary-pushing directors Nathan Fielder and Lance Oppenheim comes You Can See Everything.",
     "fi": "Kolmekymmentäneljä päivää ennen vankilaan joutumistaan pahamaineinen Piilaakson yritysperustaja Elizabeth Holmes kutsuu skeptisen kuvausryhmän dokumentoimaan jokaista liikettään. Arvoituksellisen rikollisen intiimistä muotokuvasta alkaa vähitellen muotoutua tajunnanräjäyttävä, kolme vuotta kestävä matka syvyyksiin. Rajoja rikkovien ohjaajien Nathan Fielderin ja Lance Oppenheimin käsialaa oleva YOU CAN SEE EVERYTHING vie katsojan matkalle, jolla mikään ei ole sitä, miltä näyttää.",
@@ -11357,7 +11445,7 @@
   "you can see ewerything": {
    "id": 1765072,
    "img": "data/posters/640b690d082aa355.jpg",
-   "r": 8.7,
+   "r": 8.4,
    "s": {
     "en": "",
     "fi": "Kolmekymmentäneljä päivää ennen vankilaan joutumistaan pahamaineinen Piilaakson yritysperustaja Elizabeth Holmes kutsuu skeptisen kuvausryhmän dokumentoimaan jokaista liikettään. Arvoituksellisen rikollisen intiimistä muotokuvasta alkaa vähitellen muotoutua tajunnanräjäyttävä, kolme vuotta kestävä matka syvyyksiin. Rajoja rikkovien ohjaajien Nathan Fielderin ja Lance Oppenheimin käsialaa oleva YOU CAN SEE EVERYTHING vie katsojan matkalle, jolla mikään ei ole sitä, miltä näyttää."
@@ -11389,6 +11477,12 @@
   "yön lapsi": {
    "id": 964849,
    "img": "data/posters/d0630be5ff40e993.jpg",
+   "kr": "K-16",
+   "krs": [
+    "biorexkokkola",
+    "jarvelankino",
+    "tapiola"
+   ],
    "r": 5.9,
    "s": {
     "en": "In Finnish forest, Saga (Seidi Haarla) and her husband Jon (Rupert Grint) embark on a new chapter as parents. But Saga’s joy is overshadowed by a chilling suspicion about their newborn, unbeknownst to Jon, causing a rift as she alone grapples with the disturbing truth.",
