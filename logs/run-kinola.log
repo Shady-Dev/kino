@@ -1,10 +1,10 @@
-[kinokilta] 35 screening(s) listed, 28 film page(s) read
+[kinokilta] 34 screening(s) listed, 28 film page(s) read
 [kinokilta] omitted 0 confirmed non-film(s) by evidence-backed exclusion over 0 screening(s), and 0 unresolved over 0
 [kinokilta] override retkikino-2026: active
 [kinokilta] 4 synopsis/synopses withheld, no language settled: Primetime, Red Rue Express, RetkiKino 2026, S Nicholas and the Lost Letter
 [kinokilta] 9 film(s) with a language name not read, that part left blank: Alligator (Ei teksitystä); Joysticks (Ei teksitystä); Kuzma (ukraina); Prom Night (Ei teksitystä); Red Rue Express (ukraina); S Nicholas and the Lost Letter (ukraina); Savage Dawn (Ei teksitystä); Staubwelt (malayalam)
-[kinokilta] Kino Kilta: 35 showtimes, 16 dates
-[kinokilta] Kino Kilta: 35 showtimes, 16 dates
+[kinokilta] Kino Kilta: 34 showtimes, 15 dates
+[kinokilta] Kino Kilta: 34 showtimes, 15 dates
 [kinokilta] synopses merged: 0
 [kinolaika] 74 screening(s) listed, 38 film page(s) read
 [kinolaika] omitted 0 confirmed non-film(s) by evidence-backed exclusion over 0 screening(s), and 22 unresolved over 26
@@ -17,26 +17,26 @@
 [kinolaika] Kino Laika: 48 showtimes, 16 dates
 [kinolaika] Kino Laika: 48 showtimes, 16 dates
 [kinolaika] synopses merged: 0
-[kinomyyri] 26 screening(s) listed, 16 film page(s) read
+[kinomyyri] 24 screening(s) listed, 16 film page(s) read
 [kinomyyri] omitted 0 confirmed non-film(s) by evidence-backed exclusion over 0 screening(s), and 1 unresolved over 1
 [kinomyyri] unresolved: Calle Málaga - muistojeni katu
 [kinomyyri] override kojootti-vs-acme-dub: evidence-unavailable
 [kinomyyri] override must-pori-nakku: evidence-unavailable
 [kinomyyri] 4 film(s) with a language name not read, that part left blank: Eka Gei Sokari (sinhala); Kuin lammas laatikossa (japanilainen); Lapin sota (saami); Nina Roza (ranskan, bulgarialainen)
-[kinomyyri] Kino Myyri: 25 showtimes, 11 dates
-[kinomyyri] Kino Myyri: 25 showtimes, 11 dates
+[kinomyyri] Kino Myyri: 23 showtimes, 10 dates
+[kinomyyri] Kino Myyri: 23 showtimes, 10 dates
 [kinomyyri] synopses merged: 0
-[kinokonepaja] 47 screening(s) listed, 13 film page(s) read
-[kinokonepaja] omitted 0 confirmed non-film(s) by evidence-backed exclusion over 0 screening(s), and 5 unresolved over 5
-[kinokonepaja] unresolved: Billie maailmojen välissä, Everest: The Other Side, High Ground, Reel Rock Film Tour 20, The BritRock Film Tour 2026
+[kinokonepaja] 46 screening(s) listed, 13 film page(s) read
+[kinokonepaja] omitted 0 confirmed non-film(s) by evidence-backed exclusion over 0 screening(s), and 4 unresolved over 4
+[kinokonepaja] unresolved: Billie maailmojen välissä, Everest: The Other Side, High Ground, Reel Rock Film Tour 20
 [kinokonepaja] override edward-scissorhands: evidence-unavailable
 [kinokonepaja] override gremlins: evidence-unavailable
 [kinokonepaja] override nightmare-on-elm-street: evidence-unavailable
 [kinokonepaja] Kino Konepaja: 42 showtimes, 22 dates
 [kinokonepaja] Kino Konepaja: 42 showtimes, 22 dates
 [kinokonepaja] synopses merged: 0
-[run] http: 29 revalidated (304), 70 full, 18 not stored (origin said no-store), 0 cache entries written
+[run] http: 28 revalidated (304), 71 full, 18 not stored (origin said no-store), 1 cache entries written
 [run] hosts: 4 attempted -- kinokonepaja.fi, kinomyyri.fi, www.kinokilta.fi, www.kinolaika.fi
-[run] kinola: 4 venues, 150 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 4 site(s), 197.2s of fetching added up across workers that overlap, longest site 82.5s, longest queue wait 97.4s, 82.5s wall from this module's first fetch starting to its last ending
+[run] kinola: 4 venues, 147 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
+[run] timing: 4 site(s), 204.2s of fetching added up across workers that overlap, longest site 87.0s, longest queue wait 92.7s, 87.8s wall from this module's first fetch starting to its last ending
 exit=0

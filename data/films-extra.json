@@ -559,8 +559,7 @@
    "img": "data/posters/22e038deabae14e8.jpg",
    "kr": "S",
    "krs": [
-    "kinoiiris",
-    "kinomarilyn"
+    "kinoiiris"
    ],
    "r": 0,
    "s": {
@@ -643,6 +642,19 @@
     "en"
    ]
   },
+  "big lebowski brunssi näytös": {
+   "id": 115,
+   "img": "data/posters/d3fd4b5aa6215f59.jpg",
+   "r": 7.9,
+   "s": {
+    "en": "",
+    "fi": "Kaikki alkaa siitä, kun Jeff Lebowski sekoitetaan toiseen Lebowskiin, ökyrikkaaseen miljonääriin. Sekaannuksen takia Lebowskin matto saa kyytiä ja hän päättää hakea korvausta kaimansa luota. Vierailun seurauksena Big Lebowski eli \"The Dude\" ja hänen kaverinsa Walter vedetään mukaan kiristyksen, kavalluksen, seksin ja huumeiden maailmaan vaika he mieluiten olisivat keilaamassa!"
+   },
+   "tr": "https://www.youtube.com/watch?v=GiwMMziJdqg",
+   "ts": [
+    "fi"
+   ]
+  },
   "billie maailmojen välissä": {
    "id": 1538497,
    "img": "data/posters/4634d78853ec8f0d.jpg",
@@ -655,6 +667,7 @@
     "biorex",
     "biorexkokkola",
     "biosalo",
+    "biosavoy",
     "biostara",
     "biovuoksi",
     "cinemantsala",
@@ -687,7 +700,6 @@
     "kkino",
     "kotkanleffat",
     "kurikankino",
-    "kuvatahti",
     "leffabuumi",
     "levisummit",
     "matintupa",
@@ -733,6 +745,7 @@
     "biorex",
     "biorexkokkola",
     "biosalo",
+    "biosavoy",
     "biostara",
     "biovuoksi",
     "cinemantsala",
@@ -765,7 +778,6 @@
     "kkino",
     "kotkanleffat",
     "kurikankino",
-    "kuvatahti",
     "leffabuumi",
     "levisummit",
     "matintupa",
@@ -1491,6 +1503,7 @@
     "biorexkokkola",
     "cinemantsala",
     "gilda",
+    "haapamaki",
     "ihmekompleksi",
     "kino123",
     "kinoelo",
@@ -1505,6 +1518,7 @@
     "kinotar",
     "kinotervakoski",
     "kinotoijala",
+    "korjaamo",
     "kotkanleffat",
     "leffabuumi",
     "levisummit",
@@ -1531,6 +1545,7 @@
     "biorexkokkola",
     "cinemantsala",
     "gilda",
+    "haapamaki",
     "ihmekompleksi",
     "kino123",
     "kinoelo",
@@ -1545,6 +1560,7 @@
     "kinotar",
     "kinotervakoski",
     "kinotoijala",
+    "korjaamo",
     "kotkanleffat",
     "leffabuumi",
     "levisummit",
@@ -1594,6 +1610,7 @@
     "biorexkokkola",
     "cinemantsala",
     "gilda",
+    "haapamaki",
     "ihmekompleksi",
     "kino123",
     "kinoelo",
@@ -1608,6 +1625,7 @@
     "kinotar",
     "kinotervakoski",
     "kinotoijala",
+    "korjaamo",
     "kotkanleffat",
     "leffabuumi",
     "levisummit",
@@ -2615,13 +2633,17 @@
   },
   "hexe den magiska världen": {
    "id": 1538497,
-   "r": 0,
+   "img": "data/posters/4634d78853ec8f0d.jpg",
+   "r": 6.5,
    "s": {
-    "en": "",
+    "en": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
     "fi": "",
     "sv": "En lite udda tonåring och hennes ordningsamma mamma inser att hennes egenheter kanske egentligen är magiska krafter - något som förändrar deras liv och avslöjar en dold magisk värld. Före huvudfilmen visas den 6 minuter långa Disneykortfilmen Lilo & Scratch."
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=9ke5KSOUl-U",
+   "ts": [
+    "en"
+   ]
   },
   "hijacked twice": {
    "r": 0,
@@ -3205,12 +3227,12 @@
    "kr": "S",
    "krs": [
     "biogrand",
-    "biomarilyn",
     "biorex",
     "biorexkokkola",
     "biosalo",
     "biostara",
     "engel",
+    "haapamaki",
     "helios",
     "huvimylly",
     "ihmekompleksi",
@@ -3266,12 +3288,12 @@
    "kr": "S",
    "krs": [
     "biogrand",
-    "biomarilyn",
     "biorex",
     "biorexkokkola",
     "biosalo",
     "biostara",
     "engel",
+    "haapamaki",
     "helios",
     "huvimylly",
     "ihmekompleksi",
@@ -3314,12 +3336,12 @@
    "kr": "S",
    "krs": [
     "biogrand",
-    "biomarilyn",
     "biorex",
     "biorexkokkola",
     "biosalo",
     "biostara",
     "engel",
+    "haapamaki",
     "helios",
     "huvimylly",
     "ihmekompleksi",
@@ -3375,12 +3397,12 @@
    "kr": "S",
    "krs": [
     "biogrand",
-    "biomarilyn",
     "biorex",
     "biorexkokkola",
     "biosalo",
     "biostara",
     "engel",
+    "haapamaki",
     "helios",
     "huvimylly",
     "ihmekompleksi",
@@ -3516,7 +3538,6 @@
     "kinolaika",
     "kinometso",
     "kinomyyri",
-    "savonkinot",
     "star"
    ],
    "r": 7.2,
@@ -3551,6 +3572,20 @@
     "fi": "\"Miten yhdestä Suomen kirkasvetisimmistä järvistä tuli muutamassa vuosikymmenessä yksi saastuneimmista? Mitä vesistön pelastaminen on vaatinut ja miltä näyttää sen tulevaisuus?\" Järven ääni -dokumenttielokuva kertoo kiehtovan tarinan Päijät-Hämeen Vesijärvestä ja sen rannoilla asuvista ihmisistä. Se on herättelevä kuvaus ihmisen luontosuhteesta: tarina kertoo menneestä tietämättömyydestä, mutta ennen kaikkea yhteisön ja yhteistyön voimasta. Lahtelaisen Antti Erolan ohjaama dokumentti on valmistunut toukokuussa 2026 osana SamiEdun Dokumenttikertojan koulutusta. Elokuva on toteutettu yhteistyössä Vesijärvisäätiön ja Lahden Pingviinit ry:n kanssa."
    },
    "tr": ""
+  },
+  "jävla karlar": {
+   "id": 1481789,
+   "img": "data/posters/3387dca3b41ca836.jpg",
+   "r": 0,
+   "s": {
+    "en": "In 1980s Sweden, we follow a boy’s love for a mother who tries her best, all the bloody men who come and go, and about not becoming one yourself.",
+    "fi": "",
+    "sv": "Dert är Jul 1983... Efter ännu ett våldsamt gräl avslöjar sjuårige Andrevs mamma en hemlighet för honom: hans pappa är faktiskt inte hans pappa. I stället för att bli förkrossad blir Andrev exalterad över de möjligheter avslöjandet innebär. Med ett barns motståndskraft navigerar han genom livet och sin mammas mer eller mindre destruktiva förhållanden med olika män. Andrevs mamma drar till sig män med en oemotståndlig kraft, men inte ens hon kan kontrollera hur de beter sig. Männen är som magiker eller konstnärer, mördare eller tjuvar, och precis som växtvärk dyker de upp oombedda och försvinner utan förvarning."
+   },
+   "tr": "https://www.youtube.com/watch?v=tJLobkre14Y",
+   "ts": [
+    "en"
+   ]
   },
   "jävla karlar miehenpuolet": {
    "id": 1481789,
@@ -4017,6 +4052,7 @@
     "biograni",
     "biorex",
     "gilda",
+    "haapamaki",
     "isohannu",
     "kinohirvi",
     "kinojuha",
@@ -4076,6 +4112,7 @@
     "biograni",
     "biorex",
     "gilda",
+    "haapamaki",
     "isohannu",
     "kinohirvi",
     "kinojuha",
@@ -5371,6 +5408,16 @@
    },
    "tr": ""
   },
+  "lapin sota 10": {
+   "id": 1450460,
+   "img": "data/posters/c15d678a31ae397e.jpg",
+   "r": 0,
+   "s": {
+    "en": "",
+    "fi": "Elokuvan tapahtumat sijoittuvat Lappiin syksyllä 1944, Suomen ja Saksan väliseen konfliktiin toisen maailmansodan loppuvaiheessa. Nuori sotamies Heikki taistelee Karjalan kannaksella ystävänsä Paulin kanssa. Komppaniaan liittyy vankilasta vapautunut Arvo, jonka maailmankuva haastaa muiden käsitykset sodasta ja velvollisuudesta. Aselepo herättää toivon kotiinpaluusta, mutta pian selviää, että Suomen on käännyttävä entisiä saksalaisia liittolaisiaan vastaan Lapissa. Samaan aikaan Rovaniemellä saksalaisten tulkkina työskentelevä Saara joutuu valitsemaan tulevaisuutensa: jäädä Suomeen vai paeta Saksaan rakastettunsa, majuri Duisbergin, kanssa. Lapin sota on vahvasti hahmojensa inhimillisiin kokemuksiin nojaava kertomus ihmisistä, jotka ajautuvat historiallisten mullistusten keskelle. Sodan kauheuksien keskeltä he etsivät merkitystä, inhimillisyyttä ja anteeksiantoa – ja kysyvät, miten armottomassa ympäristössä voidaan löytää armollisuutta."
+   },
+   "tr": ""
+  },
   "lapin sota englanninkielinen tekstitys": {
    "id": 1450460,
    "img": "data/posters/c15d678a31ae397e.jpg",
@@ -6492,6 +6539,20 @@
    },
    "tr": ""
   },
+  "nelly rapp porten till underjorden": {
+   "id": 1749531,
+   "img": "data/posters/de9fb7507a1aa79e.jpg",
+   "r": 0,
+   "s": {
+    "en": "When Nelly reunites with her mother, she learns that an ancient vampire intends to open the gateway to the underworld—where a slumbering evil waits to be unleashed. Together with Valle and London, they must stop the vampire before disaster strikes.",
+    "fi": "",
+    "sv": "Svergies svar på Harry Potter är tillbaka i en ny film! När Nelly återförenas med sin mamma får hon veta att en uråldrig vampyr tänker öppna porten till underjorden - där en slumrande ondska väntar på att släppas fri. Tillsammans med Valle och London måste de stoppa vampyren innan katastrofen är ett faktum."
+   },
+   "tr": "",
+   "ts": [
+    "en"
+   ]
+  },
   "nelly rapp porten till underjorden nelli rapp portti varjomaailmaan": {
    "id": 1749531,
    "img": "data/posters/de9fb7507a1aa79e.jpg",
@@ -6770,7 +6831,6 @@
     "cinemantsala",
     "elokuviin",
     "gilda",
-    "haapamaki",
     "ihmekompleksi",
     "isohannu",
     "jarvelankino",
@@ -6788,7 +6848,6 @@
     "kinoset",
     "kinotar",
     "kinotoijala",
-    "kinovirta",
     "kotkanleffat",
     "kuvakukko",
     "kuvatahti",
@@ -7561,6 +7620,7 @@
     "biorex",
     "biosalo",
     "elokuviin",
+    "haapamaki",
     "isohannu",
     "kino123",
     "kinolumo",
@@ -7569,8 +7629,7 @@
     "kinopirtti",
     "korjaamo",
     "savonkinot",
-    "star",
-    "studio123jarvenpaa"
+    "star"
    ],
    "r": 0,
    "s": {
@@ -7587,6 +7646,7 @@
     "biorex",
     "biosalo",
     "elokuviin",
+    "haapamaki",
     "isohannu",
     "kino123",
     "kinolumo",
@@ -7595,8 +7655,7 @@
     "kinopirtti",
     "korjaamo",
     "savonkinot",
-    "star",
-    "studio123jarvenpaa"
+    "star"
    ],
    "r": 0,
    "s": {
@@ -7931,7 +7990,6 @@
     "kinokulma",
     "kinopiispanristi",
     "kinopirtti",
-    "kinotar",
     "kotkanleffat",
     "leffabuumi",
     "niagara",
@@ -8039,7 +8097,6 @@
    "kr": "K-16",
    "krs": [
     "biogrand",
-    "biomarilyn",
     "biorex",
     "biorexkokkola",
     "biosade",
@@ -8047,6 +8104,7 @@
     "biostara",
     "biovuoksi",
     "cinemantsala",
+    "haapamaki",
     "helios",
     "isohannu",
     "kino123",
@@ -11018,12 +11076,6 @@
   "verikreivitär": {
    "id": 1251608,
    "img": "data/posters/e00e5e85ec523076.jpg",
-   "kr": "K-12",
-   "krs": [
-    "kinoiiris",
-    "niagara",
-    "orion"
-   ],
    "r": 0,
    "s": {
     "en": "The Blood Countess and her maid embark on a quest for the red elixir of life and a book that threatens the vampire realm. Hot on their heels are a police inspector, two vampirologists, a vegetarian nephew and his therapist.",
@@ -11337,6 +11389,7 @@
    "img": "data/posters/ce1a7e45f2509c41.jpg",
    "kr": "K-16",
    "krs": [
+    "biograni",
     "biorex",
     "biosavoy",
     "cinemantsala",
@@ -11345,8 +11398,6 @@
     "kinokilta",
     "kinokonepaja",
     "kinomyyri",
-    "kinopiispanristi",
-    "kinopirtti",
     "kirkkonummi",
     "kuvakukko",
     "niagara",
@@ -11487,7 +11538,6 @@
    "img": "data/posters/d0630be5ff40e993.jpg",
    "kr": "K-16",
    "krs": [
-    "biorexkokkola",
     "jarvelankino",
     "tapiola"
    ],
