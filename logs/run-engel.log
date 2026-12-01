@@ -1,10 +1,10 @@
 [engel] 2 date(s) listed with no time anywhere, skipped: 12-04, 12-18 -- Minotaur | Arne lähtee avaruuteen | Fatherland
-[engel] film pages: 10 parsed, 0 with nothing usable, 22/22 showtimes rated
+[engel] film pages: 9 parsed, 0 with nothing usable, 17/17 showtimes rated
 [engel] strand prefix split off 2 showtimes
-[engel] Kino Engel: 22 showtimes, 6 dates
+[engel] Kino Engel: 17 showtimes, 5 dates
 [engel] synopses merged: 0
 [run] venuelists-local.json rewritten
-[run] http: 0 revalidated (304), 11 full, 0 not stored (origin said no-store), 0 cache entries written
+[run] http: 0 revalidated (304), 10 full, 0 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 1 attempted -- kinoengel.fi
-[run] engel: 1 venues, 22 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
+[run] engel: 1 venues, 17 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
 exit=0
