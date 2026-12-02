@@ -1,24 +1,24 @@
-[biorexkokkola] Bio Rex Kokkola: 39 showtimes, 12 dates
+[biorexkokkola] Bio Rex Kokkola: 36 showtimes, 11 dates
 [biorexkokkola] synopses merged: 0
-[kinojuha] Kino Juha: 12 showtimes, 9 dates
-[kinojuha] VIP-Sali: 10 showtimes, 9 dates
+[kinojuha] Kino Juha: 11 showtimes, 8 dates
+[kinojuha] VIP-Sali: 9 showtimes, 8 dates
 [kinojuha] synopses merged: 0
-[biovuoksi] Bio Vuoksi: 31 showtimes, 10 dates
+[biovuoksi] Bio Vuoksi: 28 showtimes, 9 dates
 [biovuoksi] synopses merged: 0
 [kinoiiris] strand prefix split off 1 showtimes
-[kinoiiris] Kino Iiris: 40 showtimes, 20 dates
+[kinoiiris] Kino Iiris: 39 showtimes, 19 dates
 [kinoiiris] synopses merged: 0
 [kkino] K-Kino: 5 showtimes, 2 dates
 [kkino] synopses merged: 0
-[biograni] Bio Grani: 5 showtimes, 4 dates
+[biograni] Bio Grani: 4 showtimes, 3 dates
 [biograni] synopses merged: 0
-[niagara] Cinema Niagara: 40 showtimes, 16 dates
+[niagara] Cinema Niagara: 39 showtimes, 15 dates
 [niagara] synopses merged: 0
 [niagara] screening-note sentences left out of synopses: 1
 [kinokaustinen] Kino Kaustinen: 4 showtimes, 3 dates
 [kinokaustinen] synopses merged: 0
-[run] http: 0 revalidated (304), 115 full, 115 not stored (origin said no-store), 0 cache entries written
+[run] http: 0 revalidated (304), 111 full, 111 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 8 attempted -- biograni.fi, biovuoksi.fi, cinemaniagara.fi, k-kino.fi, kinoiiris.com, kinojuha.fi, kinokaustinen.fi, www.biorex.org
-[run] etiketti: 9 venues, 186 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 8 site(s), 201.0s of fetching added up across workers that overlap, longest site 47.5s, longest queue wait 29.5s, 70.5s wall from this module's first fetch starting to its last ending
+[run] etiketti: 9 venues, 175 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
+[run] timing: 8 site(s), 214.7s of fetching added up across workers that overlap, longest site 52.1s, longest queue wait 20.6s, 65.7s wall from this module's first fetch starting to its last ending
 exit=0

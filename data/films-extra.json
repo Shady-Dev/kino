@@ -255,6 +255,14 @@
    },
    "tr": ""
   },
+  "apteekkari melchior kummitus": {
+   "r": 0,
+   "s": {
+    "en": "",
+    "fi": "Apteekkari Melchior 2: Kummitus (vir. Apteeker Melchior 2. Viirastus ) on elokuussa 2022 ensi-iltansa saanut virolainen elokuva, joka perustuu Indrek Harglan teokseen Apteekkari Melchior ja Rataskaivonkadun kummitus . Elokuva on samannimisen näytelmäelokuvasarjan toinen osa. Keskiaikaisessa rikosjännärissä yövartijaa säikäyttää kauhistuttava aave – rikkaan kauppiaan traagisesti hukkunut tytär. Aamuun mennessä vartija on pudonnut korkeasta tornista kuoliaaksi, ja epäilyttävissä onnettomuuksissa menettää henkensä vielä monta muutakin ihmistä. Tapahtumia tutkivan Melchiorin tiet risteävät niin ilotytön kuin papinkin, sekä ulkomaalaisen taiteilijan että mielipuolen kerettiläisen kanssa. Johtolangat vievät hänet Piritan luostariin, jonka synkät holvit kätkevät unohduksiin haudatun vaarallisen salaisuuden. Samaan aikaan Melchioria vaivaa arvoitus, miksi hänen rakastettunsa Keterlyn yhtäkkiä purkaa heidän kihlauksensa… Elokuvan on ohjannut Elmo Nüganen . Teos valmistui Viron, Saksan, Latvian ja Liettuan yhteistuotantona. Tuottajina toimivat Taska Film, Nafta Films, Apollo Film Productions ja Hansafilm, ja osatuottajina saksalainen Maze Productions, latvialainen Film Angels Productions sekä liettualainen InScript."
+   },
+   "tr": ""
+  },
   "archipiélago free screening cinemaissí 2026": {
    "r": 0,
    "s": {
@@ -662,7 +670,6 @@
    "krs": [
     "biogrand",
     "biokaari",
-    "biomarilyn",
     "biomarlon",
     "biorex",
     "biorexkokkola",
@@ -682,7 +689,6 @@
     "kino123",
     "kinoakseli",
     "kinoelo",
-    "kinohannikainen",
     "kinohirvi",
     "kinojuha",
     "kinokuva",
@@ -741,7 +747,6 @@
    "krs": [
     "biogrand",
     "biokaari",
-    "biomarilyn",
     "biomarlon",
     "biorex",
     "biorexkokkola",
@@ -761,7 +766,6 @@
     "kino123",
     "kinoakseli",
     "kinoelo",
-    "kinohannikainen",
     "kinohirvi",
     "kinojuha",
     "kinokuva",
@@ -1033,16 +1037,12 @@
   },
   "calle málaga muistojeni katu matinea": {
    "id": 1399462,
-   "img": "data/posters/9019d907c9f510df.jpg",
-   "r": 7.5,
+   "r": 0,
    "s": {
-    "en": "An aging Spanish woman in Tangier resists her daughter's plan to sell her home. She fights to keep her home, reclaims belongings and rediscovers love and desire.",
+    "en": "",
     "fi": "María Ángeles on aina asunut Tangerin kaupungissa Pohjois-Marokossa. Eläkkeellä olevan naisen aviomies on kuollut jo vuosia sitten ja tytär asuu Madridissa lastensa kanssa. Hän nauttii päivittäisistä rutiineistaan rakkaan kotikaupunkinsa monikulttuurisessa ympäristössä. Kun hänen tyttärensä yllättäen ilmoittaa aikovansa myydä hänen Málaga-kadulla sijaitsevan asuntonsa, María Ángelesin koko elämä uhkaa muuttua. Edessä on muutto joko Madridiin tai vanhainkotiin. Yrittäessään pitää kiinni kodistaan ja muistoistaan hän joutuu kohtaamaan vaikeuksia, mutta tilanne tuo mukanaan myös iloa ja uuden rakkauden. Elokuva vie katsojan elämänmyönteiselle matkalle pitkin Marokon katuja. Calle Málaga - muistojeni katu on palkitun marokkolaisohjaaja Maryam Touzanin ensimmäinen espanjankielinen elokuva. Touzanin edellinen elokuva Kaftaanin sini oli Marokon Oscar-ehdokkaana 2022. Calle Málagan pääosassa nähdään espanjalaisen elokuvan legenda ja Pedro Almodóvarin luottonäyttelijänä tunnettu Carmen Maura. Luova Eurooppa -ohjelman - MEDIA -tuella."
    },
-   "tr": "https://www.youtube.com/watch?v=FwtLBQpAnk0",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "carrie": {
    "id": 7340,
@@ -1737,14 +1737,12 @@
     "kinolaika",
     "kinolumo",
     "kinomania",
-    "kinomarilyn",
     "kinopiispanristi",
     "kinopirtti",
     "kinosampo",
     "kinotar",
     "kinotoijala",
     "kotkanleffat",
-    "kuvatahti",
     "leffabuumi",
     "marita",
     "savonkinot",
@@ -1794,14 +1792,12 @@
     "kinolaika",
     "kinolumo",
     "kinomania",
-    "kinomarilyn",
     "kinopiispanristi",
     "kinopirtti",
     "kinosampo",
     "kinotar",
     "kinotoijala",
     "kotkanleffat",
-    "kuvatahti",
     "leffabuumi",
     "marita",
     "savonkinot",
@@ -3666,6 +3662,14 @@
    },
    "tr": ""
   },
+  "kappale kauneinta suomea": {
+   "r": 0,
+   "s": {
+    "en": "",
+    "fi": "Koskettava tarina perheestä, rakkaudesta ja irtipäästämisen vaikeudesta.\n\nMuutoksen tuulet puhaltavat Teron elämässä. Vanhemmat ikääntyvät ja paras ystävä Henri, oma poika, löytää rinnalleen tyttöystävän, ja pienessä mökissä ei ole enää tilaa neljälle. Isän ja koiran on muutettava omaan tupaan, josta manaajan on ensin karkoitettava pahat henget. Yksinäisyys ja etäisyys poikaansa saa Teron elämän horjumaan ja Henrin huolestumaan isänsä hyvinvoinnista."
+   },
+   "tr": ""
+  },
   "kappale kauneinta suomea the beauty of errors": {
    "r": 0,
    "s": {
@@ -3817,6 +3821,7 @@
     "isohannu",
     "jarvelankino",
     "kino123",
+    "kinoakseli",
     "kinoelo",
     "kinohamina",
     "kinohannikainen",
@@ -3848,7 +3853,8 @@
     "star",
     "studio123jarvenpaa",
     "vaakuna",
-    "vihdinkino"
+    "vihdinkino",
+    "virtainpirtti"
    ],
    "r": 7.3,
    "s": {
@@ -5177,7 +5183,6 @@
   },
   "kyllä isä osaa espanjassa tekijävierailulla": {
    "id": 1767503,
-   "img": "data/posters/f757537641360cd7.jpg",
    "r": 0,
    "s": {
     "en": "",
@@ -5230,16 +5235,12 @@
   },
   "kätyrit monsterit dub": {
    "id": 1315772,
-   "img": "data/posters/67059865db3405c0.jpg",
-   "r": 7.5,
+   "r": 0,
    "s": {
-    "en": "This is the rambunctious, ridiculous and totally true story of how the Minions conquered Hollywood, became movie stars, lost everything, unleashed monsters onto the world and then banded together to try and save the planet from the mayhem they had just created.",
+    "en": "",
     "fi": "Illumination johdattaa meidät jälleen hulvattomaan animaatiomaailmaansa uudella elokuvallaan Kätyrit & Monsterit, joka tuo maailman suosituimpaan animaatio-franchiseen kokonaan uusia hahmoja. Hillitön, riehakas ja täysin tositapahtumiin perustuva elokuva kertoo, miten Kätyrit valloittavat Hollywoodin ja nousevat elokuvatähdiksi, menettävät kaiken, tulevat päästäneeksi hirviöitä maailmaan ja lopulta yhdistävät voimansa pelastaakseen planeetan itse aiheuttamaltaan kaaokselta. Alkuperäisissä äänirooleissa kuullaan muun muassa Oscar®-voittaja Allison Janney, kaksinkertainen Oscar®-voittaja Christoph Waltz, Oscar®-voittaja Jeff Bridges, kaksinkertainen Oscar®-ehdokas Jesse Eisenberg, Zoey Deutch (Nouvelle Vague) sekä Oscar®-ehdokas Trey Parker, joka tunnetaan myös yhtenä South Parkin luojista. Näyttelijäkaartia täydentävät myös entinen Saturday Night Live -tähti Bobby Moynihan ja Phil LaMarr (Futurama, Kukkulan kuningas). Kätyrit & Monsterit -elokuvan on ohjannut Oscar-ehdokkuuden saanut Pierre Coffin, jonka ohjaustöihin lukeutuvat myös kolme ensimmäistä Itse ilkimys -elokuvaa ja ensimmäinen Kätyrit-elokuva. Coffin on myös ääninäytellyt itse Kätyreitä niiden elokuvadebyytistä 2010 alkaen. Elokuvan käsikirjoittajat ovat Brian Lynch (Kätyrit, Lemmikkien salainen elämä -elokuvat) ja Pierre Coffin. Elokuvan ovat tuottaneet myös Oscar-ehdokkuuden saanut Illuminationin perustaja ja pääjohtaja Chris Meledandri sekä Bill Ryan (The Super Mario Bros. Movie -elokuvan vastaava tuottaja ). Kätyrit & Monsterit -elokuvan vastaava tuottaja on Brian Lynch. Yli 15 vuotta on kulunut Kätyreiden luomisesta, ja niistä on tullut sukupolvensa ikonisimpia animaatiohahmoja. Kaikenikäisten fanien rakastamat Kätyrit ovat siivittäneet Illuminationin Itse ilkimys- ja Kätyrit-elokuvatuotannot yli 5,6 miljardia dollaria tuottaneiksi maailmanlaajuisiksi jymymenestyksiksi."
    },
-   "tr": "https://www.youtube.com/watch?v=V-O-uBaHk3c",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "kätyrit monsterit dub 5": {
    "id": 1315772,
@@ -5301,7 +5302,6 @@
    "krs": [
     "bioforum",
     "biogrand",
-    "biopallas",
     "biorex",
     "cine",
     "cinemantsala",
@@ -5309,9 +5309,9 @@
     "gilda",
     "joutsankino",
     "kinoiiris",
-    "kinokilta",
     "kinokonepaja",
     "kinomyyri",
+    "korjaamo",
     "kulttuurimylly",
     "kuvakukko",
     "niagara",
@@ -6020,8 +6020,7 @@
     "cine",
     "gilda",
     "kinolaika",
-    "kinometso",
-    "kirkkonummi"
+    "kinometso"
    ],
    "r": 0,
    "s": {
@@ -6053,8 +6052,7 @@
     "cine",
     "gilda",
     "kinolaika",
-    "kinometso",
-    "kirkkonummi"
+    "kinometso"
    ],
    "r": 0,
    "s": {
@@ -6064,20 +6062,6 @@
    "tr": "https://www.youtube.com/watch?v=9U5Kwlm4KcQ",
    "ts": [
     "en"
-   ]
-  },
-  "matka piemonteen resan till piemonte": {
-   "id": 1545391,
-   "img": "data/posters/e753668f77270e2f.jpg",
-   "r": 0,
-   "s": {
-    "en": "The film follows four newly retired people who travel to Italy to help Eva sell an olive farm she inherited. But during their sunny stay, new thoughts arise about life, freedom and the dreams they have yet to realize. The trip becomes a chance to reevaluate what really matters when you reach the second half of life.",
-    "fi": "Matka Piemonteen (alkuperäiseltä nimeltään Resan till Piemonte) on lokakuussa 2026 Suomen elokuvateattereihin saapunut ruotsalainen draamakomedia. Elokuvan on ohjannut ja käsikirjoittanut Alexandra-Therese Keining. Tarina seuraa neljää vastikään eläkkeelle jäänyttä ruotsalaisystävää, jotka matkustavat Italiaan auttamaan Eva-nimistä ystäväänsä tämän perimän oliivitilan myynnissä. Piemonten auringon alla, hyvän ruuan ja tryffeleiden äärellä ystävykset alkavat kuitenkin kyseenalaistaa elämäänsä kotimaassa ja pohtia, olisiko nyt oikea hetki tarttua unelmiin ja aloittaa alusta."
-   },
-   "tr": "https://www.youtube.com/watch?v=9U5Kwlm4KcQ",
-   "ts": [
-    "en",
-    "fi"
    ]
   },
   "matkalla piemonteen": {
@@ -7320,7 +7304,6 @@
    "krs": [
     "biorex",
     "gilda",
-    "ihmekompleksi",
     "julia",
     "kinojuha",
     "kinokonepaja",
@@ -8096,7 +8079,6 @@
    "krs": [
     "biogrand",
     "biorex",
-    "biorexkokkola",
     "biosade",
     "biosalo",
     "biostara",
@@ -8108,7 +8090,6 @@
     "kino123",
     "kinohamina",
     "kinohirvi",
-    "kinokilta",
     "kinokuva",
     "kinolaika",
     "kinolumo",
@@ -8124,8 +8105,7 @@
     "marita",
     "pajakkakino",
     "savonkinot",
-    "star",
-    "studio123jarvenpaa"
+    "star"
    ],
    "r": 0,
    "s": {
@@ -10079,6 +10059,19 @@
     "en"
    ]
   },
+  "the man who fell to earth 1976": {
+   "id": 991,
+   "img": "data/posters/1a1e11c94ee7c5f2.jpg",
+   "r": 6.5,
+   "s": {
+    "en": "",
+    "fi": "Maahan jostakin ulkoavaruudesta saapuva muukalainen saapuu New Yorkiin. Hauraan oloinen mies kutsuu itseään  Newton:iksi. Hän myy kotiplaneetalle jääneen vaimonsa sormuksen ja sen rahan turvin, mutta ennen kaikkea ylivoimaisella tietämyksellään tekee itsestään upporikkaan miehen. Mitä lähemmin hän tutustuu maapallon elämään, sitä kaukaisemmalta ajatus kotiinpaluusta hänestä tuntuu. Hyvin vähän puhuvan, vedestä suunnattomasti nauttivan ja televisioon täysin hurahtavan Newtonin seuraan liittyy matkan varrella niin naisia kuin liikekumppaneita  ja alaisia, jotka eivät saa selvää siitä, mikä Newton on miehiään - vai onko hän ylipäätään edes ihminen. Newtonin rahanhimoonkin tuntuu olevan jokin muu syy kuin rikkaaksi tuleminen."
+   },
+   "tr": "https://www.youtube.com/watch?v=y72dBnyXUho",
+   "ts": [
+    "fi"
+   ]
+  },
   "the mornings of a sensible youth": {
    "id": 452880,
    "img": "data/posters/e2de64509381484c.jpg",
@@ -11335,14 +11328,13 @@
    "kr": "K-12",
    "krs": [
     "bioforum",
-    "biopallas",
     "biorex",
     "biosavoy",
+    "cinemantsala",
     "gilda",
     "helios",
     "kinojuha",
     "kinopiispanristi",
-    "kinopirtti",
     "korjaamo",
     "kotkanleffat",
     "kuvakukko",
@@ -11374,7 +11366,7 @@
    "img": "data/posters/ce1a7e45f2509c41.jpg",
    "kr": "K-16",
    "krs": [
-    "biograni",
+    "bioforum",
     "biorex",
     "cinemantsala",
     "gilda",
@@ -11521,8 +11513,7 @@
    "img": "data/posters/d0630be5ff40e993.jpg",
    "kr": "K-16",
    "krs": [
-    "jarvelankino",
-    "tapiola"
+    "jarvelankino"
    ],
    "r": 5.9,
    "s": {
@@ -11551,13 +11542,12 @@
   },
   "yön lapsi tekijävierailu": {
    "id": 964849,
-   "img": "data/posters/d0630be5ff40e993.jpg",
-   "r": 5.9,
+   "r": 0,
    "s": {
     "en": "",
     "fi": "Lapsista haaveilevat suomalainen Saga (Seidi Haarla) ja britti Jon (Rupert Grint) muuttavat suomalaisen metsän keskelle taloon, jossa Saga on viettänyt lapsuuden kesät. Pian he saavat terveen pojan, mutta pikkuhiljaa Sagan valtaa pelottava tunne, että vaativassa vauvassa on jotain outoa. Tuoreiden vanhempien kokemukset saavat modernin kansantarun mittasuhteet."
    },
-   "tr": "https://www.youtube.com/watch?v=dWePsu_Kd9c"
+   "tr": ""
   },
   "äideistä parhain": {
    "id": 32990,
