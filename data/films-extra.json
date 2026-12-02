@@ -666,6 +666,7 @@
     "biomarlon",
     "biorex",
     "biorexkokkola",
+    "biosade",
     "biosalo",
     "biosavoy",
     "biostara",
@@ -744,6 +745,7 @@
     "biomarlon",
     "biorex",
     "biorexkokkola",
+    "biosade",
     "biosalo",
     "biosavoy",
     "biostara",
@@ -1513,6 +1515,7 @@
     "kinolaika",
     "kinolumo",
     "kinomania",
+    "kinomarilyn",
     "kinopirtti",
     "kinosampo",
     "kinotar",
@@ -1555,6 +1558,7 @@
     "kinolaika",
     "kinolumo",
     "kinomania",
+    "kinomarilyn",
     "kinopirtti",
     "kinosampo",
     "kinotar",
@@ -1620,6 +1624,7 @@
     "kinolaika",
     "kinolumo",
     "kinomania",
+    "kinomarilyn",
     "kinopirtti",
     "kinosampo",
     "kinotar",
@@ -1718,6 +1723,7 @@
     "biostara",
     "biovuoksi",
     "cine",
+    "cinemantsala",
     "elokuviin",
     "ihmekompleksi",
     "isohannu",
@@ -1728,7 +1734,6 @@
     "kinohirvi",
     "kinojuha",
     "kinokulma",
-    "kinokuva",
     "kinolaika",
     "kinolumo",
     "kinomania",
@@ -1741,6 +1746,7 @@
     "kotkanleffat",
     "kuvatahti",
     "leffabuumi",
+    "marita",
     "savonkinot",
     "star",
     "studio123jarvenpaa",
@@ -1774,6 +1780,7 @@
     "biostara",
     "biovuoksi",
     "cine",
+    "cinemantsala",
     "elokuviin",
     "ihmekompleksi",
     "isohannu",
@@ -1784,7 +1791,6 @@
     "kinohirvi",
     "kinojuha",
     "kinokulma",
-    "kinokuva",
     "kinolaika",
     "kinolumo",
     "kinomania",
@@ -1797,6 +1803,7 @@
     "kotkanleffat",
     "kuvatahti",
     "leffabuumi",
+    "marita",
     "savonkinot",
     "star",
     "studio123jarvenpaa",
@@ -3229,8 +3236,10 @@
     "biogrand",
     "biorex",
     "biorexkokkola",
+    "biosade",
     "biosalo",
     "biostara",
+    "cinemantsala",
     "engel",
     "haapamaki",
     "helios",
@@ -3290,8 +3299,10 @@
     "biogrand",
     "biorex",
     "biorexkokkola",
+    "biosade",
     "biosalo",
     "biostara",
+    "cinemantsala",
     "engel",
     "haapamaki",
     "helios",
@@ -3338,8 +3349,10 @@
     "biogrand",
     "biorex",
     "biorexkokkola",
+    "biosade",
     "biosalo",
     "biostara",
+    "cinemantsala",
     "engel",
     "haapamaki",
     "helios",
@@ -3399,8 +3412,10 @@
     "biogrand",
     "biorex",
     "biorexkokkola",
+    "biosade",
     "biosalo",
     "biostara",
+    "cinemantsala",
     "engel",
     "haapamaki",
     "helios",
@@ -3536,7 +3551,6 @@
     "cinemantsala",
     "kinojuha",
     "kinolaika",
-    "kinometso",
     "kinomyyri",
     "star"
    ],
@@ -3807,8 +3821,10 @@
     "biomarilyn",
     "biorex",
     "biorexkokkola",
+    "biosade",
     "biosalo",
     "biostara",
+    "cinemantsala",
     "elokuviin",
     "ihmekompleksi",
     "isohannu",
@@ -3839,6 +3855,7 @@
     "kuvatahti",
     "leffabuumi",
     "lieksankino",
+    "marita",
     "matintupa",
     "savonkinot",
     "star",
@@ -4051,6 +4068,7 @@
    "krs": [
     "biograni",
     "biorex",
+    "cinemantsala",
     "gilda",
     "haapamaki",
     "isohannu",
@@ -4111,6 +4129,7 @@
    "krs": [
     "biograni",
     "biorex",
+    "cinemantsala",
     "gilda",
     "haapamaki",
     "isohannu",
@@ -4987,7 +5006,6 @@
    "krs": [
     "biorex",
     "engel",
-    "kinoaurora",
     "kinoiiris",
     "kinomyyri",
     "kinopirtti",
@@ -6738,13 +6756,12 @@
   },
   "nouvelle vague": {
    "id": 1254808,
-   "img": "data/posters/c37917e7272ac214.jpg",
-   "r": 7.2,
+   "r": 0,
    "s": {
     "en": "",
     "fi": "Richard Linklaterin oodi elokuvan ilolle sukeltaa Jean-Luc Godardin legendaarisen Viimeiseen hengenvetoon -elokuvan tuotannon hilpeisiin käänteisiin.\n\nCahiers du Cinema -lehden toimituksessa oli vauhtia. Toimittajista Claude Chabrol oli jo ohjannut kaksi leffaa. Francois Truffaut oli lähdössä Cannesin elokuvajuhlille esittelemään esikoistaan 400 kepposta. Godard kähvelsi lehden kassasta matkarahat ja painui mukaan. Kaikki tiesivät, että nyt tapahtuu jotain uutta.\n\nGodardin oli päästävä ohjaamaan. Se on helppoa: huijataan tuottaja mukaan, puhutaan Jean Seberg (Zoey Deutch) hehkumaan naispääosaan, ja Jean-Paul Belmondo (aubry Dullin) on kuin luotu konnan rooliin. Aamuisin keksitään pätkä käsikirjoitusta kahvilassa, kuvataan tunti tai koko päivä. Kyllä tästä leffa tulee. Sivuosissa vilahtelee Robert Bressonin, Jean-Pierre Melvillen ja Roberto Rossellinin kaltaisia hahmoja.\n\nKaikki tämä on historiallisesti akkuraattia ja samanaikaisesti keksittyä. Uransa huipulla oleva Richard Linklater (Rakkautta ennen -trilogia, Boyhood) tavoittaa sen välittömyyden, joka kuvauksissa vallitsi yhtä lailla kameran edessä ja takana. Sekä etenkin kuvaustauoilla, joita oli paljon."
    },
-   "tr": "https://www.youtube.com/watch?v=sRqWbsdACzg"
+   "tr": ""
   },
   "nox": {
    "id": 1599242,
@@ -8123,6 +8140,7 @@
     "kotkanleffat",
     "kuvakukko",
     "leffabuumi",
+    "marita",
     "pajakkakino",
     "savonkinot",
     "star",
@@ -10809,8 +10827,6 @@
    "tr": ""
   },
   "unesta tehty mies tekijävierailu": {
-   "id": 1743488,
-   "img": "data/posters/a8ac06319ada64c2.jpg",
    "r": 0,
    "s": {
     "en": "",
@@ -11200,6 +11216,7 @@
     "biorexkokkola",
     "biosalo",
     "biovuoksi",
+    "cinemantsala",
     "elavienkuvien",
     "elokuviin",
     "ihmekompleksi",
@@ -11368,7 +11385,7 @@
     "studio123kouvola",
     "tapiola"
    ],
-   "r": 7.6,
+   "r": 7.5,
    "s": {
     "en": "The captivating film Wicker – A Love Woven from Passion is a comedy about marriage and the absurdity of social conventions, starring Academy Award winner Olivia Colman and Alexander Skarsgård. Fed up with the narrow-mindedness of her fellow villagers, an unmarried fisherwoman (Olivia Colman)decides to commission a husband made of willow from the local basket weaver (Peter Dinklage). The willow-woven man (Alexander Skarsgård) turns out to have far more to offer as a husband than she could ever haveimagined. Her unexpected spouse awakens new feelings in her and sets off a wave of infatuation, jealousy and upheaval that threatens to turn the entire village upside down. Sharp-witted, humorous and daringly subversive, this comedy challenges audiences to look at love and marriage from an entirely new perspective.",
     "fi": "Omaperäinen ja sykähdyttävä elokuva Wicker – intohimosta punottu on Oscar-voittaja Olivia Colmanin ja Alexander Skarsgårdin tähdittämä komedia avioliitosta ja yhteiskunnan normien absurdiudesta. Naimaton kalastajanainen (Olivia Colman) saa tarpeekseen kyläläisten ahdasmielisyydestä ja päättää tilata paikalliselta korinpunojalta (Peter Dinklage) itselleen aviomiehen – pajusta. Pajusta punotussa miehessä (Alexander Skarsgård) on aviomiesainesta enemmän kuin nainen olisi osannut odottaa. Yllättävä puoliso herättää naisessa uudenlaisia tunteita ja käynnistää ihastuksen, kateuden, ja mullistusten aallon, joka uhkaa järkyttää koko kyläyhteisöä. Teräväkielinen, humoristinen ja normeja uskaliaasti rikkova komedia haastaa pohtimaan rakkautta ja avioliittoa täysin uudesta näkökulmasta. Elokuvan maailmanensi-ilta oli Sundance-elokuvajuhlilla vuonna 2026."
@@ -11391,7 +11408,6 @@
    "krs": [
     "biograni",
     "biorex",
-    "biosavoy",
     "cinemantsala",
     "gilda",
     "kinoaurora",
@@ -11586,5 +11602,5 @@
    "tr": ""
   }
  },
- "generated": "2026-12-01"
+ "generated": "2026-12-02"
 }
