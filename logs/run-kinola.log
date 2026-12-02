@@ -1,12 +1,12 @@
-[kinokilta] 34 screening(s) listed, 28 film page(s) read
+[kinokilta] 32 screening(s) listed, 25 film page(s) read
 [kinokilta] omitted 0 confirmed non-film(s) by evidence-backed exclusion over 0 screening(s), and 0 unresolved over 0
-[kinokilta] override retkikino-2026: active
-[kinokilta] 4 synopsis/synopses withheld, no language settled: Primetime, Red Rue Express, RetkiKino 2026, S Nicholas and the Lost Letter
-[kinokilta] 9 film(s) with a language name not read, that part left blank: Alligator (Ei teksitystä); Joysticks (Ei teksitystä); Kuzma (ukraina); Prom Night (Ei teksitystä); Red Rue Express (ukraina); S Nicholas and the Lost Letter (ukraina); Savage Dawn (Ei teksitystä); Staubwelt (malayalam)
-[kinokilta] Kino Kilta: 34 showtimes, 15 dates
-[kinokilta] Kino Kilta: 34 showtimes, 15 dates
+[kinokilta] override retkikino-2026: evidence-unavailable
+[kinokilta] 3 synopsis/synopses withheld, no language settled: Primetime, Red Rue Express, S Nicholas and the Lost Letter
+[kinokilta] 8 film(s) with a language name not read, that part left blank: Alligator (Ei teksitystä); Joysticks (Ei teksitystä); Prom Night (Ei teksitystä); Red Rue Express (ukraina); S Nicholas and the Lost Letter (ukraina); Savage Dawn (Ei teksitystä); Staubwelt (malayalam); The Devils (Ei teksitystä)
+[kinokilta] Kino Kilta: 32 showtimes, 14 dates
+[kinokilta] Kino Kilta: 32 showtimes, 14 dates
 [kinokilta] synopses merged: 0
-[kinolaika] 74 screening(s) listed, 38 film page(s) read
+[kinolaika] 73 screening(s) listed, 38 film page(s) read
 [kinolaika] omitted 0 confirmed non-film(s) by evidence-backed exclusion over 0 screening(s), and 22 unresolved over 26
 [kinolaika] unresolved: Antti Autio, Avengers: Doomsday, Eternal Erection, Hopeasiivet, Kino Iglu: Bellevillen kolmoset, Livemusavisa, Lyhytelokuvapäivä: Coffee n' Movies, Lyhytelokuvapäivä: Kerttu Matinpuro -elokuvat, Lyhytelokuvapäivä: Ovis Aries, Lyhytelokuvapäivä: PÄIVÄLIPPU, Lyhytelokuvapäivä: Satumaa, Lyhytelokuvapäivä: Stadin AO-sarja
 [kinolaika] override a-fox-under-a-pink-moon: evidence-unavailable
@@ -14,8 +14,8 @@
 [kinolaika] override naza: evidence-unavailable
 [kinolaika] override pikku-kummitus-lapanen-keppostelee: evidence-unavailable
 [kinolaika] override two-seasons-two-strangers: evidence-unavailable
-[kinolaika] Kino Laika: 48 showtimes, 16 dates
-[kinolaika] Kino Laika: 48 showtimes, 16 dates
+[kinolaika] Kino Laika: 47 showtimes, 16 dates
+[kinolaika] Kino Laika: 47 showtimes, 16 dates
 [kinolaika] synopses merged: 0
 [kinomyyri] 24 screening(s) listed, 16 film page(s) read
 [kinomyyri] omitted 0 confirmed non-film(s) by evidence-backed exclusion over 0 screening(s), and 1 unresolved over 1
@@ -35,8 +35,8 @@
 [kinokonepaja] Kino Konepaja: 42 showtimes, 22 dates
 [kinokonepaja] Kino Konepaja: 42 showtimes, 22 dates
 [kinokonepaja] synopses merged: 0
-[run] http: 29 revalidated (304), 70 full, 18 not stored (origin said no-store), 1 cache entries written
+[run] http: 0 revalidated (304), 96 full, 18 not stored (origin said no-store), 26 cache entries written
 [run] hosts: 4 attempted -- kinokonepaja.fi, kinomyyri.fi, www.kinokilta.fi, www.kinolaika.fi
-[run] kinola: 4 venues, 147 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 4 site(s), 190.1s of fetching added up across workers that overlap, longest site 78.5s, longest queue wait 84.5s, 79.7s wall from this module's first fetch starting to its last ending
+[run] kinola: 4 venues, 144 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
+[run] timing: 4 site(s), 183.8s of fetching added up across workers that overlap, longest site 74.3s, longest queue wait 90.8s, 75.0s wall from this module's first fetch starting to its last ending
 exit=0

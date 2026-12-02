@@ -1,12 +1,12 @@
 [kuvakukko] film pages: 16 read for 16 films, 16 stating facts for their title
-[kuvakukko] kk-kuopio: 27 showtimes, 9 dates, 25 priced (tariff 11.5€)
+[kuvakukko] kk-kuopio: 23 showtimes, 8 dates, 22 priced (tariff 11.5€)
 [kuvakukko] kk-nilsia: 8 showtimes, 3 dates, 8 priced (tariff 11€)
 [kuvakukko] strand prefix split off 1 showtimes
-[kuvakukko] Kino Kuvakukko: 27 showtimes, 9 dates
+[kuvakukko] Kino Kuvakukko: 23 showtimes, 8 dates
 [kuvakukko] Kino Manttu: 8 showtimes, 3 dates
 [kuvakukko] synopses merged: 0
 [run] http: 0 revalidated (304), 18 full, 0 not stored (origin said no-store), 18 cache entries written
 [run] hosts: 1 attempted -- www.kuvakukko.fi
-[run] kuvakukko: 2 venues, 35 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 1 site(s), 46.1s of fetching added up across workers that overlap, longest site 46.1s, longest queue wait 72.1s, 46.1s wall from this module's first fetch starting to its last ending
+[run] kuvakukko: 2 venues, 31 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
+[run] timing: 1 site(s), 48.2s of fetching added up across workers that overlap, longest site 48.2s, longest queue wait 76.9s, 48.2s wall from this module's first fetch starting to its last ending
 exit=0

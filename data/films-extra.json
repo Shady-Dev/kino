@@ -4060,7 +4060,6 @@
     "haapamaki",
     "isohannu",
     "kinohirvi",
-    "kinojuha",
     "kinolaika",
     "kinolumo",
     "kinomarilyn",
@@ -4069,7 +4068,6 @@
     "kuvakukko",
     "kuvatahti",
     "leffabuumi",
-    "niagara",
     "orion",
     "regina",
     "savonkinot",
@@ -4121,7 +4119,6 @@
     "haapamaki",
     "isohannu",
     "kinohirvi",
-    "kinojuha",
     "kinolaika",
     "kinolumo",
     "kinomarilyn",
@@ -4130,7 +4127,6 @@
     "kuvakukko",
     "kuvatahti",
     "leffabuumi",
-    "niagara",
     "orion",
     "regina",
     "savonkinot",
@@ -4991,11 +4987,9 @@
    "img": "data/posters/a01abe5627d7534d.jpg",
    "kr": "K-7",
    "krs": [
-    "biorex",
     "engel",
     "kinoiiris",
     "kinomyyri",
-    "kinopirtti",
     "kinotar",
     "kuvakukko",
     "tapiola"
@@ -5139,7 +5133,6 @@
   },
   "kuzma": {
    "id": 1686683,
-   "img": "data/posters/e5a57635e6410557.jpg",
    "r": 0,
    "s": {
     "en": "SPECIAL UKRAINIAN FILM NIGHT AT KINO TÖÖLÖ! For the First Time on the Big Screen in Finland: Documentary About Kuzma Skryabin. \n\nThe biographical documentary \"Kuzma: Fearlessly Cheerful\", dedicated to the legendary Ukrainian musician Andriy Kuzmenko (Kuzma Skryabin), will screen in a special Ukrainian film night at Kino Töölö on Ocotober 29, 2026. \n\nCreated by the team behind the acclaimed documentary Yaremchuk: The Incomparable World of Beauty, the film is built entirely around unique archival footage, most of which has never been made public before.\n\nThis is the story of Andriy Kuzmenko, the frontman of the iconic Ukrainian band Skryabin—a man loved by millions, yet truly known by only a few. Through exclusive, previously unseen archival materials, the film reveals his personal evolution, sharp sense of humor, self-irony, and a life lived at full speed—one whose energy continues to inspire audiences today.\n\nDirected by Artem Hryhorian, the documentary follows Kuzma's journey from a young boy in Novoyavorivsk to one of the defining figures of Ukrainian popular culture. It is a story about freedom, pain, and compassion—values reflected in everything he said and created. At the same time, the film explores Kuzma as a lasting cultural icon whose influence remains strong years after his passing.\n\n“This is definitely not a conventional documentary where everyone simply talks about the main character. Of course, there are interviews, but our goal was to let the audience spend time with Kuzma himself—to see him as he truly was. We all knew him as a national hero, yet very few knew the story of how he became one. Kuzma can no longer speak to us directly, but through these archives, he still can. The audience doesn't just hear about the past—they experience the journey of his life as it unfolds on screen,” says the film's producer, Maksym Serdiuk.",
@@ -5318,7 +5311,6 @@
     "kinoiiris",
     "kinokilta",
     "kinokonepaja",
-    "kinomarilyn",
     "kinomyyri",
     "kulttuurimylly",
     "kuvakukko",
@@ -7623,6 +7615,7 @@
    "krs": [
     "biorex",
     "biosalo",
+    "cinemantsala",
     "elokuviin",
     "haapamaki",
     "isohannu",
@@ -7649,6 +7642,7 @@
    "krs": [
     "biorex",
     "biosalo",
+    "cinemantsala",
     "elokuviin",
     "haapamaki",
     "isohannu",
@@ -8226,19 +8220,6 @@
     "fi": "Paikalla keskustelemassa elokuvan jälkeen ohjaaja Karin Pennanen ja tuottaja Sonja Lindén! Ohjaaja löytää erakoituneen taiteilijasetänsä kätketyn maailman ja ryhtyy tekemään siitä elokuvaa – omaksi yllätyksekseen setänsä kanssa. Syntyy erityislaatuinen vuoropuhelu, joka avaa näkymän intohimoiseen taiteen tekemiseen ja originelliin elämään. Päivien lumo kertoo luomisesta elämäntapana, monimutkaisista perhesuhteista, rakkaudesta ja kuoleman kosketuksesta. Samalla se on elokuva matkasta kohti itseä ja omien valintojensa hyväksymisestä. Nämä voi ehkä saavuttaa vasta kun onnistuu hyväksymään maailman ja itsen keskeneräisyyden. Ohjaaja Karin kertoo elokuvastaan näin:"
    },
    "tr": ""
-  },
-  "päiväkaffileffa näytös lapin sota": {
-   "id": 1450460,
-   "img": "data/posters/c15d678a31ae397e.jpg",
-   "r": 0,
-   "s": {
-    "en": "",
-    "fi": "Nuori sotamies Heikki taistelee Karjalan kannaksella ystävänsä Paulin kanssa. Komppaniaan liittyy vankilasta vapautunut Arvo, jonka maailmankuva haastaa muiden käsitykset sodasta ja velvollisuudesta. Aselepo herättää toivon kotiinpaluusta, mutta pian selviää, että Suomen on käännyttävä entisiä saksalaisia liittolaisiaan vastaan Lapissa. Samaan aikaan Rovaniemellä saksalaisten tulkkina työskentelevä Saara joutuu valitsemaan tulevaisuutensa: jäädä Suomeen vai paeta Saksaan rakastettunsa, majuri Duisbergin, kanssa."
-   },
-   "tr": "",
-   "ts": [
-    "fi"
-   ]
   },
   "päämies": {
    "id": 10731,
@@ -11398,7 +11379,6 @@
     "cinemantsala",
     "gilda",
     "kinoaurora",
-    "kinokilta",
     "kinokonepaja",
     "kinomyyri",
     "kirkkonummi",
