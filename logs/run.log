@@ -1,17 +1,4 @@
-[token] using FINNKINO_TOKEN from the environment
-[sites] 17 cinemas
-[schedule] 2026-12-01: 76 showtimes
-[schedule] 2026-12-02: 380 showtimes
-[schedule] 2026-12-03: 385 showtimes
-[schedule] 2026-12-04: 429 showtimes
-[schedule] 2026-12-05: 441 showtimes
-[schedule] 2026-12-06: 455 showtimes
-[schedule] 2026-12-07: 331 showtimes
-[tmdb] no TMDB match (15): Asterix: Nubian valtakunta | Baletti: Pähkinänsärkijä | Dyyni: Osat 1 ja 2 | Miehenpuolet | Mysteerinäytös III - 2.12. | Mysteerinäytös IV - 3.12. | Mysteerinäytös V - 4.12. | Mysteerinäytös VI - 5.12. | Mysteerinäytös VII - 6.12. | NHL Monday Night Hockey Live in IMAX: Co | Nelli Rapp: Portti varjomaailmaan | Nälkäpeli- elokuvamaraton | Ooppera: Samson et Dalila | Twilight-elokuvamaraton | Verikreivitär
-[tmdb] weak candidate kept, not searched until 2026-12-02 (7): Buddy -> Buddy | Godzilla Minus Zero -> ゴジラ-0.0 | Hadoota -> حدوتة | Me olemme Pariisin orkesteri -> Nous, l'Orchestre | Nox -> Nox | Ramayana: Rise of a Legend -> रामायणम् | Two Seasons, Two Strangers -> 旅と日々
-[tmdb] 0 new lookups, 0 re-checks, cache 240, 145 mergeable by id
-[films] 81 film entries
-[attrs] dropped, neither format nor language (10): Ennakko | Klassikko | Maxim | OCAP | Pkseutu | SEVERAL | TKU & R | Tampere | Varaus20 | myFinnkino
-[schedule] 17 venue files written, 0 kept as-is
-done
-exit=0
+[token] no usable JWT from the browser session after 3 attempts
+[finnkino] skipped: no token, so this run published no Finnkino data
+[finnkino] every provider that does not need this token still ran
+exit=1
