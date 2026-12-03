@@ -1,23 +1,29 @@
-[biopallas] Bio Pallas, Karjaa: 32 showtimes, 13 dates, 19 film(s)
-[biopallas] 2 day(s) the page heads but does not fill, read as closed: MÅNDAG/MAANANTAI 7.12, MÄNDAG/MAANANTAI 21.12
-[biopallas] 1 row(s) the site names as no screening, left out: Yksityistilaisuus
-[biopallas] 5 row(s) whose price block settles no one amount: Itsenäisyyspäivän juhlavastaanotto valkokankaalta, Ohjelmisto julkaistaan myöhemmin
+[biopallas] Bio Pallas, Karjaa: 53 showtimes, 19 dates, 23 film(s)
+[biopallas] 1 day(s) the page heads but does not fill, read as closed: MÅNDAG/MAANANTAI 7.12
+[biopallas] 2 row(s) the site names as no screening, left out: Yksityistilaisuus
+[biopallas] 1 row(s) whose price block settles no one amount: Itsenäisyyspäivän juhlavastaanotto valkokankaalta
 [biopallas] unread line 06e3e44d1b7e: Itsenäisyyspäivän juhlavastaanotto valkokankaalta, Su/Sö 6.12 Klo 18.15: Fest på Slottet
 [biopallas] unread line 8ab4a52ee538: Hexed, Pe/Fre 11.12 Klo 18.00: Original language with subtitles FI/SV
 [biopallas] unread line 5f4f165a4101: Avengers: Doomsday, Ke/Ons 16.12 Klo 16.00: 2h 31min -K?-
 [biopallas] unread line 64cb1090a2f5: Home alone, To 17.12 Klo 17.00: Original language with subtitles FI/SV
-[biopallas] unread line 7b147f23eedc: Ohjelmisto julkaistaan myöhemmin, Pe/Fre 18.12 Klo 17.00: ??
-[biopallas] unread line 5012f2c00a4c: Ohjelmisto julkaistaan myöhemmin, Pe/Fre 18.12 Klo 20.00: ??
-[biopallas] unread line 53cb5882bfb6: Jakten på Jultomtens verkstad, La/Lö 19.12 Klo 16.30: På Svesnska
-[biopallas] unread line 23c321c1072b: Ohjelmisto julkaistaan myöhemmin, La/Lö 19.12 Klo 20.00: ??
 [biopallas] unread line 383a976bd739: Home alone, La/Lö 19.12 Klo 18.00: Original language with subtitles FI/SV
-[biopallas] unread line 203747e0ab03: Ohjelmisto julkaistaan myöhemmin, Su/Sö 20.12 Klo 19.00: ??
+[biopallas] unread line 53cb5882bfb6: Jakten på Jultomtens verkstad, La/Lö 19.12 Klo 16.30: På Svesnska
+[biopallas] unread line b677ff3ab456: Avengers: Doomsday, La/Lö 19.12 Klo 20.00: 2h 31min -K?-
 [biopallas] unread line e7eb81ed994c: Home alone, Su/Sö 20.12 Klo 17.00: Original language with subtitles FI/SV
-[biopallas] Bio Pallas: 32 showtimes, 13 dates
+[biopallas] unread line a575a12fc8c8: Avengers: Doomsday, Ma/Må 21.12 Klo 19.00: 2h 31min -K?-
+[biopallas] unread line a69b1c7a54c4: Avengers: Doomsday, La/Lö 26.12 Klo 20.00: 2h 31min -K?-
+[biopallas] unread line 40777e191353: Jumanji: Open World, La/Lö 26.12 Klo 17.30: 2h 6min -K?-
+[biopallas] unread line 93fde197aacb: Jumanji: Open World, Ma/Må 28.12 Klo 15.30: 2h 6min -K?-
+[biopallas] unread line 434aaf7d7936: I Play Rocky, Ma/Må 28.12 Klo 20.00: Ennakkoensi-ilta Karjaalla
+[biopallas] unread line 7f54a5f7018b: Jumanji: Open World, Ti 29.12 Klo 17.00: 2h 6min -K?-
+[biopallas] unread line fbdaaef8c2e6: I Play Rocky, Ti 29.12 Klo 19.15: Ennakkoensi-ilta Karjaalla
+[biopallas] unread line 477f2b0e37ee: Hexed, Ke/Ons 30.12 Klo 15.00: Original language with subtitles FI/SV
+[biopallas] unread line 1b24273ea949: I Play Rocky, Ke/Ons 30.12 Klo 19.00: Ennakkoensi-ilta Karjaalla
+[biopallas] Bio Pallas: 53 showtimes, 19 dates
 [biopallas] synopses merged: 0
-[run] http: 1 revalidated (304), 0 full, 0 not stored (origin said no-store), 0 cache entries written
+[run] http: 0 revalidated (304), 1 full, 0 not stored (origin said no-store), 1 cache entries written
 [run] hosts: 1 attempted -- www.biopallas.com
-[run] unread: 11 item(s) at 1 site(s): biopallas 11
-[run] pallas: 1 venues, 32 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 1 site(s), 0.2s of fetching added up across workers that overlap, longest site 0.2s, longest queue wait 158.2s, 0.2s wall from this module's first fetch starting to its last ending
+[run] unread: 17 item(s) at 1 site(s): biopallas 17
+[run] pallas: 1 venues, 53 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
+[run] timing: 1 site(s), 1.5s of fetching added up across workers that overlap, longest site 1.5s, longest queue wait 149.5s, 1.5s wall from this module's first fetch starting to its last ending
 exit=0

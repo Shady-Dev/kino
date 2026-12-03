@@ -1,5 +1,4 @@
-[mirror] pruned 0 poster(s) unnamed for 30 days, 0 kB freed; 2995 unnamed and waiting
-[mirror] 439 remote poster urls: 437 already mirrored, 0 downloaded (+0 kB), 0 failed, 2 too large
-[mirror] too large static.wixstatic.com (2): https://static.wixstatic.com/media/61d9eb_5655ee7f2f414a09895c9ce608abd368~mv2.jpg: Content-Length 22014245 is past the 20000000-byte cap
-[mirror] 2247 references rewritten, 0 replaced by a TMDB poster and 4 dropped in 50 files; data/posters now 4026 files, 154673 kB
+[mirror] pruned 0 poster(s) unnamed for 30 days, 0 kB freed; 3003 unnamed and waiting
+[mirror] 424 remote poster urls: 417 already mirrored, 7 downloaded (+340 kB), 0 failed, 0 too large
+[mirror] 2227 references rewritten, 0 replaced by a TMDB poster and 0 dropped in 51 files; data/posters now 4035 files, 155046 kB
 exit=0

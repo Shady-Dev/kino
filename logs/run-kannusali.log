@@ -1,10 +1,10 @@
 [kannusali] languages read for 1 of 2 film(s)
-[kannusali] event pictures for 37 of 37 non-film event(s)
-[kannusali] Kannusali, Espoo: 41 showtimes, 4 of them films, 37 dates, from 41 hit(s) of a total of 41
-[kannusali] Kannusali: 41 showtimes, 37 dates
+[kannusali] event pictures for 38 of 38 non-film event(s)
+[kannusali] Kannusali, Espoo: 42 showtimes, 4 of them films, 38 dates, from 42 hit(s) of a total of 42
+[kannusali] Kannusali: 42 showtimes, 38 dates
 [kannusali] synopses merged: 0
 [run] http: 0 revalidated (304), 2 full, 2 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 2 attempted -- api.espoo.fi, www.espoo.fi
-[run] kannusali: 1 venues, 41 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 1 site(s), 15.0s of fetching added up across workers that overlap, longest site 15.0s, longest queue wait 165.7s, 15.0s wall from this module's first fetch starting to its last ending
+[run] kannusali: 1 venues, 42 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
+[run] timing: 1 site(s), 14.5s of fetching added up across workers that overlap, longest site 14.5s, longest queue wait 156.8s, 14.5s wall from this module's first fetch starting to its last ending
 exit=0

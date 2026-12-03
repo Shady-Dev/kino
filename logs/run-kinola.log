@@ -1,12 +1,12 @@
-[kinokilta] 29 screening(s) listed, 22 film page(s) read
+[kinokilta] 26 screening(s) listed, 20 film page(s) read
 [kinokilta] omitted 0 confirmed non-film(s) by evidence-backed exclusion over 0 screening(s), and 0 unresolved over 0
 [kinokilta] override retkikino-2026: evidence-unavailable
 [kinokilta] 3 synopsis/synopses withheld, no language settled: Primetime, Red Rue Express, S Nicholas and the Lost Letter
 [kinokilta] 8 film(s) with a language name not read, that part left blank: Alligator (Ei teksitystä); Joysticks (Ei teksitystä); Prom Night (Ei teksitystä); Red Rue Express (ukraina); S Nicholas and the Lost Letter (ukraina); Savage Dawn (Ei teksitystä); Staubwelt (malayalam); The Devils (Ei teksitystä)
-[kinokilta] Kino Kilta: 29 showtimes, 15 dates
-[kinokilta] Kino Kilta: 29 showtimes, 15 dates
+[kinokilta] Kino Kilta: 26 showtimes, 13 dates
+[kinokilta] Kino Kilta: 26 showtimes, 13 dates
 [kinokilta] synopses merged: 0
-[kinolaika] 71 screening(s) listed, 38 film page(s) read
+[kinolaika] 70 screening(s) listed, 37 film page(s) read
 [kinolaika] omitted 0 confirmed non-film(s) by evidence-backed exclusion over 0 screening(s), and 22 unresolved over 26
 [kinolaika] unresolved: Antti Autio, Avengers: Doomsday, Eternal Erection, Hopeasiivet, Kino Iglu: Bellevillen kolmoset, Livemusavisa, Lyhytelokuvapäivä: Coffee n' Movies, Lyhytelokuvapäivä: Kerttu Matinpuro -elokuvat, Lyhytelokuvapäivä: Ovis Aries, Lyhytelokuvapäivä: PÄIVÄLIPPU, Lyhytelokuvapäivä: Satumaa, Lyhytelokuvapäivä: Stadin AO-sarja
 [kinolaika] override a-fox-under-a-pink-moon: evidence-unavailable
@@ -14,8 +14,8 @@
 [kinolaika] override naza: evidence-unavailable
 [kinolaika] override pikku-kummitus-lapanen-keppostelee: evidence-unavailable
 [kinolaika] override two-seasons-two-strangers: evidence-unavailable
-[kinolaika] Kino Laika: 45 showtimes, 15 dates
-[kinolaika] Kino Laika: 45 showtimes, 15 dates
+[kinolaika] Kino Laika: 44 showtimes, 15 dates
+[kinolaika] Kino Laika: 44 showtimes, 15 dates
 [kinolaika] synopses merged: 0
 [kinomyyri] 21 screening(s) listed, 15 film page(s) read
 [kinomyyri] omitted 0 confirmed non-film(s) by evidence-backed exclusion over 0 screening(s), and 0 unresolved over 0
@@ -25,17 +25,17 @@
 [kinomyyri] Kino Myyri: 21 showtimes, 9 dates
 [kinomyyri] Kino Myyri: 21 showtimes, 9 dates
 [kinomyyri] synopses merged: 0
-[kinokonepaja] 47 screening(s) listed, 14 film page(s) read
+[kinokonepaja] 46 screening(s) listed, 14 film page(s) read
 [kinokonepaja] omitted 0 confirmed non-film(s) by evidence-backed exclusion over 0 screening(s), and 4 unresolved over 4
 [kinokonepaja] unresolved: Billie maailmojen välissä, Everest: The Other Side, High Ground, Reel Rock Film Tour 20
 [kinokonepaja] override edward-scissorhands: evidence-unavailable
 [kinokonepaja] override gremlins: evidence-unavailable
 [kinokonepaja] override nightmare-on-elm-street: evidence-unavailable
-[kinokonepaja] Kino Konepaja: 43 showtimes, 21 dates
-[kinokonepaja] Kino Konepaja: 43 showtimes, 21 dates
+[kinokonepaja] Kino Konepaja: 42 showtimes, 21 dates
+[kinokonepaja] Kino Konepaja: 42 showtimes, 21 dates
 [kinokonepaja] synopses merged: 0
-[run] http: 23 revalidated (304), 70 full, 17 not stored (origin said no-store), 0 cache entries written
+[run] http: 20 revalidated (304), 70 full, 17 not stored (origin said no-store), 1 cache entries written
 [run] hosts: 4 attempted -- kinokonepaja.fi, kinomyyri.fi, www.kinokilta.fi, www.kinolaika.fi
-[run] kinola: 4 venues, 138 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 4 site(s), 197.9s of fetching added up across workers that overlap, longest site 88.2s, longest queue wait 87.7s, 90.7s wall from this module's first fetch starting to its last ending
+[run] kinola: 4 venues, 133 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
+[run] timing: 4 site(s), 186.2s of fetching added up across workers that overlap, longest site 78.6s, longest queue wait 81.6s, 80.2s wall from this module's first fetch starting to its last ending
 exit=0

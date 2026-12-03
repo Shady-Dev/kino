@@ -280,6 +280,19 @@
    },
    "tr": ""
   },
+  "arne goes to spece arne lähtee avaruuteen": {
+   "id": 1472679,
+   "img": "data/posters/2169eb1a0d3f098e.jpg",
+   "r": 0,
+   "s": {
+    "en": "Two small-town brothers are visited by an alien. Having crash-landed in the forests of Norrbotten, the visitor is named Roland. The brothers, Arne and Stefan, teach him everything important about life on Earth, including moonshine, hunting, and the mystery of love.",
+    "fi": "Veljekset Arne ja Stefan elelevät pohjoisruotsalaisessa Brobyn kylässä halkojen hakkuun ja metsästysporukan nokittelun merkeissä. Kun eriskummallinen avaruusolento tekee puuliiterin taakse pakkolaskun, arki kääntyy päälaelleen – Stefan ei halua kattonsa alle yhtäkään siivellä elävää avaruusukkoa, kun taas Arne toivottaa metrinmittaisen otuksen tervetulleeksi ja nimeää tämän Rolandiksi."
+   },
+   "tr": "",
+   "ts": [
+    "en"
+   ]
+  },
   "arne lähtee avaruuteen": {
    "r": 0,
    "s": {
@@ -714,7 +727,6 @@
     "star",
     "studio123jarvenpaa",
     "tapiola",
-    "vaakuna",
     "vihdinkino"
    ],
    "r": 6.5,
@@ -791,7 +803,6 @@
     "star",
     "studio123jarvenpaa",
     "tapiola",
-    "vaakuna",
     "vihdinkino"
    ],
    "r": 6.5,
@@ -1712,6 +1723,7 @@
    "img": "data/posters/445a6b495360d819.jpg",
    "kr": "K-12",
    "krs": [
+    "bioforum",
     "biogrand",
     "biomarilyn",
     "biomarlon",
@@ -1769,6 +1781,7 @@
    "img": "data/posters/445a6b495360d819.jpg",
    "kr": "K-12",
    "krs": [
+    "bioforum",
     "biogrand",
     "biomarilyn",
     "biomarlon",
@@ -2580,13 +2593,12 @@
   },
   "herrat pitävät vaaleaveriköistä": {
    "id": 759,
-   "img": "data/posters/3d40cbf6534e7301.jpg",
-   "r": 7.3,
+   "r": 0,
    "s": {
     "en": "",
     "fi": "Suurempaa elokuvatähteä kuin traagisesti jo vuonna 1962 menehtynyt Marilyn (pelkkä etunimikin riittäisi kertomaan kenestä on kyse) Monroe ei ole, ole ollut tai tule olemaan. Silti ylisanat eivät tunnu riittävän. Vaikka Marilyn on suurin, on hän vielä mainettaan suurempi, parempi ja monipuolisempi. Vaikka elokuvia on melko vähän — päärooleja vain päälle tusina ja niistäkin osa tusinarooleja — ovat täysosumat sitäkin tarkempia. Eräs täysosumista on Herrat pitävät vaaleaveriköistä (1953), joka näyttää meille itseironisen, briljantisti säkenöivän komedienne-Marilynin uransa kovimmassa vedossa. Hänen aisaparinaan nähtävä toinen armoitettu komedienne Jane Russell ei paljoa kalpene rinnallaan heiluvalle supertähdelle. Kameran takana on yhtä lailla ylisanoja ansaitseva Howard Hawks, jonka sanotaan tehneen parhaan elokuvan jokaisessa vanhan Hollywoodin genressä. Tällä kertaa vuorossa on musikaali. Tarinassa parivaljakko matkustaa kohti Eurooppaa (samalla laivalla kuin Helsingin olympialaisiin suuntaava himbojen voimistelujoukkue!) suunnitelmissaan löytää rikkaat, rakkaat ja yksinäiset miehet itselleen. Technicolor-väreissä hehkuvan, ylpeän keinotekoisen ja yllättävän suorapuheisen poptaideteoksen uskontunnustuksena soi Marilynin esittämä hittikappale Diamonds are a Girl’s Best Friend. Jos et tykkää tästä elokuvasta, niin suosittelen jonkun toisen harrastuksen aloittamista. Vaikkapa sijoittaminen tai salametsästys voisi sopia sinulle paremmin."
    },
-   "tr": "https://www.youtube.com/watch?v=TOqfJEPB8rI"
+   "tr": ""
   },
   "hetki ennen valoa": {
    "id": 1015881,
@@ -2941,6 +2953,19 @@
     "fi": "Amanda ja Caio ovat transsukupuolinen pariskunta, joka on seurustellut lukioajoista lähtien. Kun molemmat kohtaavat elämässään uusia haasteita, myös heidän suhteensa alkaa muuttua. Elokuva on erityisen merkittävä siksi, että sen näyttelijäkaarti koostuu kokonaisuudessaan transsukupuolisista näyttelijöistä. Huomionarvoista on, että näyttelijät esittävät sekä trans- että cis-sukupuolisia hahmoja. Tämä kuvastaa elokuvan laajempaa sitoutumista aitoon ja monipuoliseen representaatioon samalla, kun se kertoo universaalin tarinan ihmissuhteista, kunnianhimosta ja muutoksesta. Tarina käsittelee myös yhdessä kasvamisen haasteita tilanteessa, jossa kumpikin kehittyy lisäksi omana yksilönään."
    },
    "tr": ""
+  },
+  "i play rocky": {
+   "id": 1286656,
+   "img": "data/posters/9c082aaf04a1a909.jpg",
+   "r": 8.3,
+   "s": {
+    "en": "The electrifying true story about an unknown actor with an unshakable belief that he wasn't just meant to write Rocky—he was meant to be Rocky Balboa. Told \"no\" at every turn, Sylvester Stallone bets everything on himself, holding the line on playing the lead against seemingly impossible odds.",
+    "fi": ""
+   },
+   "tr": "https://www.youtube.com/watch?v=jq5oCjhQtIc",
+   "ts": [
+    "en"
+   ]
   },
   "i rarely wake up dreaming": {
    "r": 0,
@@ -3968,7 +3993,6 @@
     "cinemantsala",
     "gilda",
     "haapamaki",
-    "kinolaika",
     "kinolumo",
     "kinomarilyn",
     "kinomyyri",
@@ -4025,7 +4049,6 @@
     "cinemantsala",
     "gilda",
     "haapamaki",
-    "kinolaika",
     "kinolumo",
     "kinomarilyn",
     "kinomyyri",
@@ -7498,7 +7521,6 @@
     "elokuviin",
     "haapamaki",
     "isohannu",
-    "kino123",
     "kinolumo",
     "kinometso",
     "kinopiispanristi",
@@ -7525,7 +7547,6 @@
     "elokuviin",
     "haapamaki",
     "isohannu",
-    "kino123",
     "kinolumo",
     "kinometso",
     "kinopiispanristi",
@@ -7868,7 +7889,6 @@
     "kinopiispanristi",
     "kinopirtti",
     "kotkanleffat",
-    "leffabuumi",
     "niagara",
     "orion",
     "savonkinot",
@@ -8268,13 +8288,12 @@
   },
   "ramayana rise of a legend": {
    "id": 656908,
-   "img": "data/posters/3f0ffbd92d279be2.jpg",
-   "r": 7.4,
+   "r": 0,
    "s": {
     "en": "Based on the celebrated ancient epic known to billions, Namit Malhotra's Ramayana: Rise of a Legend tells the story of Rama, a prince bound by sacrifice; Ravana, an immortal king driven by vengeance; and the prophecy that binds their fates together. It stars Ranbir Kapoor, Yash and Sai Pallavi. The film is produced by acclaimed filmmaker Namit Malhotra, whose Academy Award®-winning visual effects company DNEG has worked on films including The Odyssey, Dune, Interstellar, and Inception; directed by Nitesh Tiwari, whose film Dangal remains the highest-grossing Indian film worldwide; and scored by Academy Award® winners Hans Zimmer and A.R. Rahman. Namit Malhotra's Ramayana: Rise of a Legend will be released globally in theaters in time for Diwali in November.",
     "fi": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead."
    },
-   "tr": "https://www.youtube.com/watch?v=AYkPRN874m8"
+   "tr": ""
   },
   "rammstein live in mexico city": {
    "id": 1753205,
