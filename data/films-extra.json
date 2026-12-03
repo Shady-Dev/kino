@@ -671,6 +671,7 @@
     "biogrand",
     "biokaari",
     "biomarlon",
+    "biopallas",
     "biorex",
     "biorexkokkola",
     "biosade",
@@ -691,7 +692,6 @@
     "kinoelo",
     "kinohirvi",
     "kinojuha",
-    "kinokuva",
     "kinolumo",
     "kinomania",
     "kinomarilyn",
@@ -748,6 +748,7 @@
     "biogrand",
     "biokaari",
     "biomarlon",
+    "biopallas",
     "biorex",
     "biorexkokkola",
     "biosade",
@@ -768,7 +769,6 @@
     "kinoelo",
     "kinohirvi",
     "kinojuha",
-    "kinokuva",
     "kinolumo",
     "kinomania",
     "kinomarilyn",
@@ -1715,6 +1715,7 @@
     "biogrand",
     "biomarilyn",
     "biomarlon",
+    "biopallas",
     "biorex",
     "biorexkokkola",
     "biosade",
@@ -1737,6 +1738,7 @@
     "kinolaika",
     "kinolumo",
     "kinomania",
+    "kinomarilyn",
     "kinopiispanristi",
     "kinopirtti",
     "kinosampo",
@@ -1770,6 +1772,7 @@
     "biogrand",
     "biomarilyn",
     "biomarlon",
+    "biopallas",
     "biorex",
     "biorexkokkola",
     "biosade",
@@ -1792,6 +1795,7 @@
     "kinolaika",
     "kinolumo",
     "kinomania",
+    "kinomarilyn",
     "kinopiispanristi",
     "kinopirtti",
     "kinosampo",
@@ -2238,10 +2242,6 @@
   "george michael the faith tour": {
    "id": 1649403,
    "img": "data/posters/ab35e373af42f3c1.jpg",
-   "kr": "S",
-   "krs": [
-    "ihmekompleksi"
-   ],
    "r": 0,
    "s": {
     "en": "George Michael was one of the most influential stars of his generation; his voice and songwriting defined an era. Assembled from rediscovered, previously unseen and unheard 35mm footage of his 1988 performance at the Palais Omnisports de Paris-Bercy, this new concert film captures George at the height of his creative power during the record-breaking Faith Tour. Expertly restored and remastered, the film transforms a defining cultural moment into a spectacular cinema experience. An original short film by Mary McCartney opens the feature, using newly discovered audio and imagery from 1986–1988 – the Faith era – creating a rare and intimate ‘time capsule’, offering a vivid insight into George’s mindset at this pivotal moment in his life.",
@@ -2635,6 +2635,19 @@
     "en"
    ]
   },
+  "hexed": {
+   "id": 1538497,
+   "img": "data/posters/4634d78853ec8f0d.jpg",
+   "r": 6.5,
+   "s": {
+    "en": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
+    "fi": ""
+   },
+   "tr": "https://www.youtube.com/watch?v=9ke5KSOUl-U",
+   "ts": [
+    "en"
+   ]
+  },
   "hijacked twice": {
    "r": 0,
    "s": {
@@ -2697,6 +2710,19 @@
     "fi": "Ohm Baumania vetäytyy syrjäiseen majataloon sirottelemaan vanhempiensa tuhkat. Siellä hän uppoutuu tarinaan hääsviitissä kummittelevasta noidasta ja alkaa nähdä karmeita näkyjä, jotka pakottavat hänet kohtaamaan painajaismaisen menneisyytensä synkimmät kolkat."
    },
    "tr": "https://www.youtube.com/watch?v=qU_i5e48KzQ",
+   "ts": [
+    "fi"
+   ]
+  },
+  "home alone": {
+   "id": 771,
+   "img": "data/posters/1f86fd4308077084.jpg",
+   "r": 7.5,
+   "s": {
+    "en": "",
+    "fi": "Kahdeksanvuotias Kevin jää vahingossa kotiin, kun hänen muu perheensä lähtee kiireessä joulunviettoon. Kevinin uusi, makea elämä on kuitenkin uhattuna, sillä kaksi konnaa alkavat katsella pikkupojan asumaa taloa sillä silmällä… Pystyykö Kevin puolustamaan kotiaan murtovarkaita vastaan? Ainakin tiedossa on hulvattoman hauskoja hetkiä Kevinin villin ansa-arsenaalin parissa!"
+   },
+   "tr": "https://www.youtube.com/watch?v=dzdpqRGA1qc",
    "ts": [
     "fi"
    ]
@@ -3214,43 +3240,6 @@
   "joulupukin salainen paja": {
    "id": 1578318,
    "img": "data/posters/ce3885e6401a6f73.jpg",
-   "kr": "S",
-   "krs": [
-    "biogrand",
-    "biorex",
-    "biorexkokkola",
-    "biosade",
-    "biosalo",
-    "biostara",
-    "cinemantsala",
-    "engel",
-    "haapamaki",
-    "helios",
-    "huvimylly",
-    "ihmekompleksi",
-    "isohannu",
-    "joutsankino",
-    "kino123",
-    "kinoakseli",
-    "kinohirvi",
-    "kinokaustinen",
-    "kinokonepaja",
-    "kinolumo",
-    "kinopiispanristi",
-    "kinopirtti",
-    "kinoset",
-    "kinotervakoski",
-    "kkino",
-    "kotkanleffat",
-    "kulttuurimylly",
-    "kuvakukko",
-    "kuvatahti",
-    "leffabuumi",
-    "savonkinot",
-    "star",
-    "studio123jarvenpaa",
-    "vaakuna"
-   ],
    "r": 0,
    "s": {
     "en": "Nine-year-old Mari is really looking forward to Christmas. Her journalist dad, Svein, on the other hand, loves his job so much, he barely notices the festive season. One night, Mari’s Christmas list vanishes – and in its place lies a mysterious mitten. The mitten sends Mari, Svein and her adventurous grandma on an exciting quest to find Santa Claus. Meanwhile, Stubby the Wishlist Elf is in a panic — he’s lost his mitten, which might just lead this curious family straight to the secret location of Santa’s workshop! He must stop them before it’s too late!",
@@ -3277,43 +3266,6 @@
   "joulupukin salainen paja elokuvanäytös": {
    "id": 1578318,
    "img": "data/posters/ce3885e6401a6f73.jpg",
-   "kr": "S",
-   "krs": [
-    "biogrand",
-    "biorex",
-    "biorexkokkola",
-    "biosade",
-    "biosalo",
-    "biostara",
-    "cinemantsala",
-    "engel",
-    "haapamaki",
-    "helios",
-    "huvimylly",
-    "ihmekompleksi",
-    "isohannu",
-    "joutsankino",
-    "kino123",
-    "kinoakseli",
-    "kinohirvi",
-    "kinokaustinen",
-    "kinokonepaja",
-    "kinolumo",
-    "kinopiispanristi",
-    "kinopirtti",
-    "kinoset",
-    "kinotervakoski",
-    "kkino",
-    "kotkanleffat",
-    "kulttuurimylly",
-    "kuvakukko",
-    "kuvatahti",
-    "leffabuumi",
-    "savonkinot",
-    "star",
-    "studio123jarvenpaa",
-    "vaakuna"
-   ],
    "r": 0,
    "s": {
     "en": "Nine-year-old Mari is really looking forward to Christmas. Her journalist dad, Svein, on the other hand, loves his job so much, he barely notices the festive season. One night, Mari’s Christmas list vanishes – and in its place lies a mysterious mitten. The mitten sends Mari, Svein and her adventurous grandma on an exciting quest to find Santa Claus. Meanwhile, Stubby the Wishlist Elf is in a panic — he’s lost his mitten, which might just lead this curious family straight to the secret location of Santa’s workshop! He must stop them before it’s too late!",
@@ -3327,43 +3279,6 @@
   "joulupukin salainen paja puhumme suomea": {
    "id": 1578318,
    "img": "data/posters/ce3885e6401a6f73.jpg",
-   "kr": "S",
-   "krs": [
-    "biogrand",
-    "biorex",
-    "biorexkokkola",
-    "biosade",
-    "biosalo",
-    "biostara",
-    "cinemantsala",
-    "engel",
-    "haapamaki",
-    "helios",
-    "huvimylly",
-    "ihmekompleksi",
-    "isohannu",
-    "joutsankino",
-    "kino123",
-    "kinoakseli",
-    "kinohirvi",
-    "kinokaustinen",
-    "kinokonepaja",
-    "kinolumo",
-    "kinopiispanristi",
-    "kinopirtti",
-    "kinoset",
-    "kinotervakoski",
-    "kkino",
-    "kotkanleffat",
-    "kulttuurimylly",
-    "kuvakukko",
-    "kuvatahti",
-    "leffabuumi",
-    "savonkinot",
-    "star",
-    "studio123jarvenpaa",
-    "vaakuna"
-   ],
    "r": 0,
    "s": {
     "en": "Nine-year-old Mari is really looking forward to Christmas. Her journalist dad, Svein, on the other hand, loves his job so much, he barely notices the festive season. One night, Mari’s Christmas list vanishes – and in its place lies a mysterious mitten. The mitten sends Mari, Svein and her adventurous grandma on an exciting quest to find Santa Claus. Meanwhile, Stubby the Wishlist Elf is in a panic — he’s lost his mitten, which might just lead this curious family straight to the secret location of Santa’s workshop! He must stop them before it’s too late!",
@@ -3390,43 +3305,6 @@
   "joulupukin salainen paja suomeksi puhuttu": {
    "id": 1578318,
    "img": "data/posters/ce3885e6401a6f73.jpg",
-   "kr": "S",
-   "krs": [
-    "biogrand",
-    "biorex",
-    "biorexkokkola",
-    "biosade",
-    "biosalo",
-    "biostara",
-    "cinemantsala",
-    "engel",
-    "haapamaki",
-    "helios",
-    "huvimylly",
-    "ihmekompleksi",
-    "isohannu",
-    "joutsankino",
-    "kino123",
-    "kinoakseli",
-    "kinohirvi",
-    "kinokaustinen",
-    "kinokonepaja",
-    "kinolumo",
-    "kinopiispanristi",
-    "kinopirtti",
-    "kinoset",
-    "kinotervakoski",
-    "kkino",
-    "kotkanleffat",
-    "kulttuurimylly",
-    "kuvakukko",
-    "kuvatahti",
-    "leffabuumi",
-    "savonkinot",
-    "star",
-    "studio123jarvenpaa",
-    "vaakuna"
-   ],
    "r": 0,
    "s": {
     "en": "Nine-year-old Mari is really looking forward to Christmas. Her journalist dad, Svein, on the other hand, loves his job so much, he barely notices the festive season. One night, Mari’s Christmas list vanishes – and in its place lies a mysterious mitten. The mitten sends Mari, Svein and her adventurous grandma on an exciting quest to find Santa Claus. Meanwhile, Stubby the Wishlist Elf is in a panic — he’s lost his mitten, which might just lead this curious family straight to the secret location of Santa’s workshop! He must stop them before it’s too late!",
@@ -3531,7 +3409,6 @@
    "krs": [
     "biorex",
     "biovuoksi",
-    "cinemantsala",
     "kinojuha",
     "kinolaika",
     "kinomyyri",
@@ -3790,12 +3667,17 @@
    ]
   },
   "katti hatussa på svenska": {
-   "r": 0,
+   "id": 1117898,
+   "img": "data/posters/661a16f929041273.jpg",
+   "r": 7.4,
    "s": {
-    "en": "",
+    "en": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
     "fi": "Tapaa vertaansa vailla oleva Hattukatti! Dr. Seussin vinkeään tyyliin temmeltävä Hattukatti saapuu valkokankaalle ensi kertaa animaatioversiona uudessa huikeassa seikkailussa, jossa Hattukatin koiruudet, taikuus ja vauhti pääsevät valloilleen. Katti on mestari tuomaan iloa lapsille hilpeällä, omintakeisella ja anarkistisella meiningillään, kiidättäen heidät ja yleisön ennen kokemattomalle mielikuvitukselliselle matkalle. Mielikuvituksen ja innoituksen instituutin instituutti heittää sankarimme eteen toistaiseksi hankalimman haasteen: hän saa tehtäväkseen piristää sisaruksia nimeltään Gabby ja Sebastian, jotka eivät tahdo sopeutua uuteen kotikaupunkiinsa. Katti, tuo ylilyönneistään tunnettu kaaoksen kätyri, saa kenties viimeisen tilaisuuden näyttää kyntensä... tai hän on vaarassa menettää taikahattunsa! Alessandro Carlonin ja Erica Rivinojan ohjaaman ja käsikirjoittaman elokuvan tarina on Caroline Williamsin käsialaa ja sen on tuottanut Daniela Mazzucato. Warner Bros. Pictures Animationin ensimmäinen pitkä animaatioelokuva Katti hatussa saa ensi-iltansa 4. joulukuuta. Elokuvan levittää maailmanlaajuisesti Warner Bros. Pictures."
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=tkZpcypT8Z4",
+   "ts": [
+    "en"
+   ]
   },
   "katti hatussa suomeksi": {
    "id": 1117898,
@@ -3841,6 +3723,7 @@
     "kinolaika",
     "kinolumo",
     "kinomania",
+    "kinomarilyn",
     "kinopiispanristi",
     "kinopirtti",
     "kinosampo",
@@ -3864,7 +3747,7 @@
     "vihdinkino",
     "virtainpirtti"
    ],
-   "r": 7.3,
+   "r": 7.4,
    "s": {
     "en": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
     "fi": ""
@@ -4072,8 +3955,6 @@
     "cinemantsala",
     "gilda",
     "haapamaki",
-    "isohannu",
-    "kinohirvi",
     "kinolaika",
     "kinolumo",
     "kinomarilyn",
@@ -4131,8 +4012,6 @@
     "cinemantsala",
     "gilda",
     "haapamaki",
-    "isohannu",
-    "kinohirvi",
     "kinolaika",
     "kinolumo",
     "kinomarilyn",
@@ -5312,12 +5191,12 @@
     "biogrand",
     "biorex",
     "cine",
-    "cinemantsala",
     "engel",
     "gilda",
     "joutsankino",
     "kinoiiris",
     "kinokonepaja",
+    "kinomarilyn",
     "kinomyyri",
     "korjaamo",
     "kulttuurimylly",
@@ -5688,16 +5567,12 @@
   },
   "linna": {
    "id": 204119,
-   "img": "data/posters/e370d416e8264992.jpg",
    "r": 0,
    "s": {
-    "en": "Based on Franz Kafka's famous novel, director Jaakko Pakkasvirta created this interpretation of the woebegone Josef K., who is trapped in an ever-increasing labyrinth of double talk and bureaucratic nonsense in his efforts to reach the castle. As Josef seeks to make an appointment to see the ruler Herr Klamm inside his inaccessible abode, he becomes enmeshed in abuse from lowly villagers and bureaucrats alike. His endless false starts toward the castle's enigmatic interior are partly offset by a few sexual encounters but nothing alleviates his role as a victim of forces beyond his control.",
+    "en": "",
     "fi": "Suomalaisen elokuvan persoonallisimman vuosikymmenen kunnianhimoisimpia hankkeita: Suomenlinnassa kuvattu scope-filmatisointi Kafkan viimeisestä romaanista, joka jäi myös mestariohjaaja Pakkasvirran viimeiseksi teatterielokuvaksi. Yhteistyössä elokuvan kuvaajan Esa Vuorisen kanssa valmisteltu digitaalinen restauraatio saa Kino Regina -näytöksen myötä maailmanensi-iltansa. Näytöksen saapuu alustamaan Taide- ja kulttuuriviraston arkistopäällikkö Tommi Partanen."
    },
-   "tr": "",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "lisztomania": {
    "id": 67298,
@@ -6023,12 +5898,12 @@
    "kr": "K-7",
    "krs": [
     "bioforum",
+    "biopallas",
     "biosalo",
     "biosavoy",
     "cine",
     "gilda",
-    "kinolaika",
-    "kinometso"
+    "kinolaika"
    ],
    "r": 0,
    "s": {
@@ -6055,12 +5930,12 @@
    "kr": "K-7",
    "krs": [
     "bioforum",
+    "biopallas",
     "biosalo",
     "biosavoy",
     "cine",
     "gilda",
-    "kinolaika",
-    "kinometso"
+    "kinolaika"
    ],
    "r": 0,
    "s": {
@@ -6809,6 +6684,7 @@
     "bioforum",
     "biokaari",
     "biomarlon",
+    "biopallas",
     "biorex",
     "biorexkokkola",
     "biosade",
@@ -6821,7 +6697,6 @@
     "gilda",
     "ihmekompleksi",
     "isohannu",
-    "jarvelankino",
     "kino123",
     "kinoelo",
     "kinohamina",
@@ -6830,6 +6705,7 @@
     "kinolaika",
     "kinolumo",
     "kinomania",
+    "kinomarilyn",
     "kinopiispanristi",
     "kinopirtti",
     "kinosampo",
@@ -7312,7 +7188,6 @@
    "krs": [
     "biorex",
     "gilda",
-    "julia",
     "kinojuha",
     "kinokonepaja",
     "kinomyyri",
@@ -7989,7 +7864,7 @@
     "studio123jarvenpaa",
     "studio123kouvola"
    ],
-   "r": 6.8,
+   "r": 6.7,
    "s": {
     "en": "In 2006, To Catch a Predator host Chris Hansen sets out to make television history, turning an undercover investigation into one of the most controversial cultural phenomena of the decade.",
     "fi": "Vuonna 2006 juontaja Chris Hansen päättää tehdä televisiohistoriaa ryhtymällä yhteistyöhön kansalaisjärjestö Perverted Justicen kanssa toteuttaakseen televisioituja ansaoperaatioita sarjassa To Catch a Predator. Korkeiden katsojalukujen tavoittelu tekee Hansenista kulttuurisen ilmiön, mutta Texasissa toteutettu riskialtis operaatio päättyy kohtalokkaasti. PRIMETIME on A24:n tuottama elokuva, jonka on ohjannut Lance Oppenheim ja jonka pääosassa on Robert Pattinson."
@@ -8089,7 +7964,6 @@
     "biorex",
     "biosade",
     "biosalo",
-    "biostara",
     "biovuoksi",
     "cinemantsala",
     "haapamaki",
@@ -11195,6 +11069,7 @@
     "kinojuha",
     "kinokulma",
     "kinolumo",
+    "kinomarilyn",
     "kinopiispanristi",
     "kinopirtti",
     "kinoset",
@@ -11341,6 +11216,7 @@
     "cinemantsala",
     "gilda",
     "helios",
+    "kinohirvi",
     "kinojuha",
     "kinopiispanristi",
     "korjaamo",
@@ -11375,6 +11251,7 @@
    "kr": "K-16",
    "krs": [
     "bioforum",
+    "biopallas",
     "biorex",
     "cinemantsala",
     "gilda",
@@ -11567,5 +11444,5 @@
    "tr": ""
   }
  },
- "generated": "2026-12-02"
+ "generated": "2026-12-03"
 }

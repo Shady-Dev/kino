@@ -1,13 +1,23 @@
-[biopallas] Bio Pallas, Karjaa: 14 showtimes, 7 dates, 8 film(s)
-[biopallas] 1 day(s) the page heads but does not fill, read as closed: MÅNDAG/MAANANTAI 7.12
-[biopallas] 1 row(s) whose price block settles no one amount: Itsenäisyyspäivän juhlavastaanotto valkokankaalta
+[biopallas] Bio Pallas, Karjaa: 32 showtimes, 13 dates, 19 film(s)
+[biopallas] 2 day(s) the page heads but does not fill, read as closed: MÅNDAG/MAANANTAI 7.12, MÄNDAG/MAANANTAI 21.12
+[biopallas] 1 row(s) the site names as no screening, left out: Yksityistilaisuus
+[biopallas] 5 row(s) whose price block settles no one amount: Itsenäisyyspäivän juhlavastaanotto valkokankaalta, Ohjelmisto julkaistaan myöhemmin
 [biopallas] unread line 06e3e44d1b7e: Itsenäisyyspäivän juhlavastaanotto valkokankaalta, Su/Sö 6.12 Klo 18.15: Fest på Slottet
+[biopallas] unread line 8ab4a52ee538: Hexed, Pe/Fre 11.12 Klo 18.00: Original language with subtitles FI/SV
 [biopallas] unread line 5f4f165a4101: Avengers: Doomsday, Ke/Ons 16.12 Klo 16.00: 2h 31min -K?-
-[biopallas] Bio Pallas: 14 showtimes, 7 dates
+[biopallas] unread line 64cb1090a2f5: Home alone, To 17.12 Klo 17.00: Original language with subtitles FI/SV
+[biopallas] unread line 7b147f23eedc: Ohjelmisto julkaistaan myöhemmin, Pe/Fre 18.12 Klo 17.00: ??
+[biopallas] unread line 5012f2c00a4c: Ohjelmisto julkaistaan myöhemmin, Pe/Fre 18.12 Klo 20.00: ??
+[biopallas] unread line 53cb5882bfb6: Jakten på Jultomtens verkstad, La/Lö 19.12 Klo 16.30: På Svesnska
+[biopallas] unread line 23c321c1072b: Ohjelmisto julkaistaan myöhemmin, La/Lö 19.12 Klo 20.00: ??
+[biopallas] unread line 383a976bd739: Home alone, La/Lö 19.12 Klo 18.00: Original language with subtitles FI/SV
+[biopallas] unread line 203747e0ab03: Ohjelmisto julkaistaan myöhemmin, Su/Sö 20.12 Klo 19.00: ??
+[biopallas] unread line e7eb81ed994c: Home alone, Su/Sö 20.12 Klo 17.00: Original language with subtitles FI/SV
+[biopallas] Bio Pallas: 32 showtimes, 13 dates
 [biopallas] synopses merged: 0
 [run] http: 0 revalidated (304), 1 full, 0 not stored (origin said no-store), 1 cache entries written
 [run] hosts: 1 attempted -- www.biopallas.com
-[run] unread: 2 item(s) at 1 site(s): biopallas 2
-[run] pallas: 1 venues, 14 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 1 site(s), 1.3s of fetching added up across workers that overlap, longest site 1.3s, longest queue wait 152.1s, 1.3s wall from this module's first fetch starting to its last ending
+[run] unread: 11 item(s) at 1 site(s): biopallas 11
+[run] pallas: 1 venues, 32 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
+[run] timing: 1 site(s), 1.8s of fetching added up across workers that overlap, longest site 1.8s, longest queue wait 135.1s, 1.8s wall from this module's first fetch starting to its last ending
 exit=0
