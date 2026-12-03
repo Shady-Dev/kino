@@ -20,5 +20,5 @@
 [run] http: 0 revalidated (304), 111 full, 111 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 8 attempted -- biograni.fi, biovuoksi.fi, cinemaniagara.fi, k-kino.fi, kinoiiris.com, kinojuha.fi, kinokaustinen.fi, www.biorex.org
 [run] etiketti: 9 venues, 175 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 8 site(s), 193.2s of fetching added up across workers that overlap, longest site 47.2s, longest queue wait 19.0s, 60.4s wall from this module's first fetch starting to its last ending
+[run] timing: 8 site(s), 207.9s of fetching added up across workers that overlap, longest site 51.0s, longest queue wait 31.0s, 74.3s wall from this module's first fetch starting to its last ending
 exit=0
