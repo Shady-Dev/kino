@@ -1,23 +1,23 @@
-[biorexkokkola] Bio Rex Kokkola: 36 showtimes, 11 dates
+[biorexkokkola] Bio Rex Kokkola: 32 showtimes, 10 dates
 [biorexkokkola] synopses merged: 0
-[kinojuha] Kino Juha: 10 showtimes, 8 dates
-[kinojuha] VIP-Sali: 9 showtimes, 8 dates
+[kinojuha] Kino Juha: 9 showtimes, 7 dates
+[kinojuha] VIP-Sali: 8 showtimes, 7 dates
 [kinojuha] synopses merged: 0
-[biovuoksi] Bio Vuoksi: 28 showtimes, 9 dates
+[biovuoksi] Bio Vuoksi: 25 showtimes, 8 dates
 [biovuoksi] synopses merged: 0
-[http] 403 from kinoiiris.com, gave up after 3 attempt(s) -- Server: cloudflare; CF-Ray: a6429f0dff96ca84-PDX
+[http] 403 from kinoiiris.com, gave up after 3 attempt(s) -- Server: cloudflare; CF-Ray: a644ac9d3ddb5707-IAD
 [kinoiiris] FAILED: HTTP Error 403: Forbidden
 [kkino] K-Kino: 5 showtimes, 2 dates
 [kkino] synopses merged: 0
 [biograni] Bio Grani: 4 showtimes, 3 dates
 [biograni] synopses merged: 0
-[niagara] Cinema Niagara: 37 showtimes, 15 dates
+[niagara] Cinema Niagara: 35 showtimes, 14 dates
 [niagara] synopses merged: 0
 [niagara] screening-note sentences left out of synopses: 1
 [kinokaustinen] Kino Kaustinen: 4 showtimes, 3 dates
 [kinokaustinen] synopses merged: 0
-[run] http: 0 revalidated (304), 89 full, 89 not stored (origin said no-store), 0 cache entries written
+[run] http: 0 revalidated (304), 86 full, 86 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 8 attempted -- biograni.fi, biovuoksi.fi, cinemaniagara.fi, k-kino.fi, kinoiiris.com, kinojuha.fi, kinokaustinen.fi, www.biorex.org
-[run] etiketti: 8 venues, 133 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 1 failures
-[run] timing: 8 site(s), 184.1s of fetching added up across workers that overlap, longest site 50.8s, longest queue wait 20.1s, 64.4s wall from this module's first fetch starting to its last ending
+[run] etiketti: 8 venues, 122 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 1 failures
+[run] timing: 8 site(s), 166.3s of fetching added up across workers that overlap, longest site 45.3s, longest queue wait 28.7s, 66.7s wall from this module's first fetch starting to its last ending
 exit=1

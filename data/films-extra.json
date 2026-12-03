@@ -693,7 +693,6 @@
     "biostara",
     "biovuoksi",
     "cinemantsala",
-    "elavienkuvien",
     "elokuviin",
     "helios",
     "ihmekompleksi",
@@ -719,7 +718,6 @@
     "kinovirta",
     "kkino",
     "kotkanleffat",
-    "kurikankino",
     "leffabuumi",
     "levisummit",
     "matintupa",
@@ -769,7 +767,6 @@
     "biostara",
     "biovuoksi",
     "cinemantsala",
-    "elavienkuvien",
     "elokuviin",
     "helios",
     "ihmekompleksi",
@@ -795,7 +792,6 @@
     "kinovirta",
     "kkino",
     "kotkanleffat",
-    "kurikankino",
     "leffabuumi",
     "levisummit",
     "matintupa",
@@ -856,16 +852,12 @@
   },
   "billie maailmojen välissä på svenska": {
    "id": 1538497,
-   "img": "data/posters/4634d78853ec8f0d.jpg",
-   "r": 6.5,
+   "r": 0,
    "s": {
-    "en": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
+    "en": "",
     "fi": "BILLIE MAAILMOJEN VÄLISSÄ esittelee meille impulsiivisen ja omintakeisen teinitytön nimeltä Billie (äänenä Hailee Steinfeld) ja tämän ylisuojelevan äidin Alicen (äänenä Rashida Jones). Kun Billie saa yllättäen käyttöönsä salaisia taikavoimia, hän tempautuu saman tien kotoaan maagiseen Hexen valtakuntaan, missä häntä ovat vastaanottamassa Ms. Quill (äänenä Tracey Ullman) ja Elias Quire (äänenä Stephen Fry). Huikean matkansa edetessä Billie saa selville perhesalaisuuksia, jotka voivat mullistaa noitien taikamaailman ikiajoiksi. Elokuvan edessä nähdään Malcon Piercen ja Fawn Veerasunthornin ohjaama lyhytelokuva \"Lilo & Scratch\", kesto: 00:06:10. Elokuvan \"Billie maailmojen välissä\" kesto on 01:43:17."
    },
-   "tr": "https://www.youtube.com/watch?v=9ke5KSOUl-U",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "billie maailmojen välissä suomeksi": {
    "id": 1538497,
@@ -1118,6 +1110,19 @@
     "fi": "Ei tekstitystä Tässä psykologisen kauhun klassikossa kaunis nuori muotisuunnittelija alkaa uskoa – läheisten ihmisten kuollessa karmealla tavalla – olevansa ”kissaihmisten” kirouksen alainen. Serbialaisen Irena Dubrovnan kansan keskuudessa uskotaan ikivanhaan kiroukseen: aina kun intohimo herää, he muuttuvat pantteriksi – kohtalokkain seurauksin. Muuttaessaan New Yorkiin Irena rakastuu Oliver Reediin ja suostuu tämän kosintaan. Kun Oliverin kiinnostus alkaa kuitenkin suuntautua muualle, Irena uskoutuu psykiatrilleen ja kertoo pelkäävänsä olevansa se pelottava kissaeläin, joka vaanii varjoissa aviomiehen rakastajatarta. Psykiatri vakuuttaa Irenalle pelkojen olevan vain tämän oman mielen tuotetta, mutta pian hänet löydetään kuolleena Irenan asunnosta – villieläimen raatelemana. Ajettuna ja lähes järkensä menettäneenä Irena pakenee. Mysteeri kuitenkin säilyy: muuttuuko hän intohimon hetkellä... vai eikö hän muutu?"
    },
    "tr": ""
+  },
+  "chao": {
+   "id": 1419053,
+   "img": "data/posters/86d0590b3fb329f6.jpg",
+   "r": 0,
+   "s": {
+    "en": "In a futuristic world where humans and mermaids coexist, the life of mild-mannered office worker Stephan is upended when he is suddenly proposed to by Chao — a princess from the mermaid kingdom. With no time to make sense of what's happening, Stephan soon finds himself living with the unpredictable, wholehearted Chao, and her sincere love begins to break down his emotional barriers.",
+    "fi": ""
+   },
+   "tr": "https://www.youtube.com/watch?v=Cc6VyTu_SH0",
+   "ts": [
+    "en"
+   ]
   },
   "chronicle of a disappearance": {
    "id": 49104,
@@ -2443,16 +2448,12 @@
   },
   "happy as lazzaro": {
    "id": 481432,
-   "img": "data/posters/867e5d79a3347ddf.jpg",
-   "r": 7.4,
+   "r": 0,
    "s": {
-    "en": "Purehearted teen Lazzaro is content living as a sharecropper in rural Italy, but an unlikely friendship with the marquise’s son will change his world.",
+    "en": "",
     "fi": "European Cinema Night 2026 Keeping Stories in Motion – Celebrating 35 Years of Creative Europe MEDIA Cinema Niagara, Tampere To 3.12.2026 klo 18.00 Näytös on maksuton, mutta ennakkoilmoittautuminen vaaditaan! Katso ohjeet ja lisätiedot: https://cinemaniagara.fi/europeancinemanight Cannesin elokuvajuhlien pääkilpasarjassa parhaasta käsikirjoituksesta palkitussa Happy as Lazzarossa (Lazzaro felice, 2018) on sadun tai kansantarinan henkeä. Perinteikkyydessään elokuva voisi olla vuosikymmenten takaa, mutta samaan aikaan se on tuore, täydellisen nykyaikainen ja juurtunut, vaikkakin epäsuorasti, tämän päivän todellisuuteen. Lopputuloksena on jotain, mitä ei juuri ole nähty italialaisessa elokuvassa sitten Federico Fellinin tai Pier Paolo Pasolinin kultakauden saavutusten: ainutlaatuinen hybridi maagista neorealismia. Tarina sijoittuu jonnekin päin Italiaa, kukkuloiden ja syvien rotkojen hallitsemaan maisemaan. Syrjäisen kylän nimi on Inviolata (”Turmeltumaton”), ja siellä asuu joukko perheitä, maatyöläisten tiivis yhteisö. Pikkuhiljaa käy ilmi, että kyläläiset ovat palkatonta työvoimaa, osuusviljelijöitä kukkulalla asuvan markiisittaren tupakkaviljelmillä, tulvien myötä eristyksissä muusta maailmasta. Päähenkilö Lazzaro on yhteisönsä pyhä hölmö, jota kyläläiset riistävät siinä missä markiisitar heitä. Kun markiisittaren hemmoteltu poika houkuttelee hyväuskoisen Lazzaron mukaansa, tapahtuu tarinassa ja koko elokuvan luonteessa yllättävä käänne. Rohrwacherin tosielämän innoittamana – maatyöläisten riisto ei ole pelkkää historiaa – kirjoittama Happy as Lazzaro on sekä arvoituksellinen, moderni kansantarina että suoraa kritiikkiä Italiaa kohtaan; maata, joka on hylännyt maaseututaloutensa ylläpitäjät ja myynyt tilalle pelkkää mediamuhennossotkua. Taianomaisuus on läsnä monissa Happy as Lazzaron hetkissä. Pieniä viittauksia yliluonnolliseen vai sittenkin silkkaa kansankomediaa? – Jonathan Romneyn (Film Comment, 29.11.2018) mukaan Suvi Heino 18.1.2023 (lyhennetty)"
    },
-   "tr": "https://www.youtube.com/watch?v=e3gS7BDmZlw",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "happy hour": {
    "id": 346914,
@@ -3445,11 +3446,9 @@
    "img": "data/posters/056008305739a764.jpg",
    "kr": "K-7",
    "krs": [
-    "biorex",
     "biovuoksi",
     "kinojuha",
     "kinolaika",
-    "kinomyyri",
     "star"
    ],
    "r": 7.2,
@@ -3998,7 +3997,6 @@
     "kinomyyri",
     "kinopiispanristi",
     "kuvakukko",
-    "kuvatahti",
     "leffabuumi",
     "orion",
     "regina",
@@ -4054,7 +4052,6 @@
     "kinomyyri",
     "kinopiispanristi",
     "kuvakukko",
-    "kuvatahti",
     "leffabuumi",
     "orion",
     "regina",
@@ -4919,7 +4916,6 @@
     "engel",
     "kinoiiris",
     "kinomyyri",
-    "kinotar",
     "kuvakukko",
     "tapiola"
    ],
@@ -5231,6 +5227,7 @@
     "gilda",
     "joutsankino",
     "kinoiiris",
+    "kinokilta",
     "kinokonepaja",
     "kinomarilyn",
     "kinomyyri",
@@ -5799,19 +5796,6 @@
    },
    "tr": ""
   },
-  "madama butterfly": {
-   "id": 433957,
-   "img": "data/posters/a82cd6157681f681.jpg",
-   "r": 0,
-   "s": {
-    "en": "Japanese-Italian adaptation of Puccini's opera.",
-    "fi": ""
-   },
-   "tr": "",
-   "ts": [
-    "en"
-   ]
-  },
   "madama butterfly bregenz festival puccini": {
    "r": 0,
    "s": {
@@ -5962,26 +5946,12 @@
   },
   "matka piemonteen kahvi ja kino": {
    "id": 1545391,
-   "img": "data/posters/e753668f77270e2f.jpg",
-   "kr": "K-7",
-   "krs": [
-    "bioforum",
-    "biopallas",
-    "biosalo",
-    "biosavoy",
-    "cine",
-    "gilda",
-    "kinolaika"
-   ],
    "r": 0,
    "s": {
-    "en": "The film follows four newly retired people who travel to Italy to help Eva sell an olive farm she inherited. But during their sunny stay, new thoughts arise about life, freedom and the dreams they have yet to realize. The trip becomes a chance to reevaluate what really matters when you reach the second half of life.",
+    "en": "",
     "fi": "Neljä ystävää matkustaa yhdessä Italiaan, missä Eva on perinyt oliivitilan. Tarkoituksena on myydä tila, mutta perillä herää kysymys: mitä heillä oikeastaan on Ruotsissa, minkä vuoksi palata takaisin? Italiassa sen sijaan on aurinkoa, hyvää ruokaa ja hurmaavia kyläläisiä. Eikö juuri nyt olisi aika tarttua hetkeen ja…"
    },
-   "tr": "https://www.youtube.com/watch?v=9U5Kwlm4KcQ",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "matkalla piemonteen": {
    "id": 1545391,
@@ -6717,7 +6687,6 @@
    "img": "data/posters/cad95ad93c0d2c85.jpg",
    "kr": "K-12",
    "krs": [
-    "bioforum",
     "biokaari",
     "biomarlon",
     "biopallas",
@@ -7224,8 +7193,6 @@
    "krs": [
     "biorex",
     "gilda",
-    "kinojuha",
-    "kinokonepaja",
     "kinomyyri",
     "savonkinot",
     "tapiola"
@@ -7885,10 +7852,7 @@
     "kinoiiris",
     "kinokilta",
     "kinokonepaja",
-    "kinokulma",
-    "kinopiispanristi",
     "kinopirtti",
-    "kotkanleffat",
     "niagara",
     "orion",
     "savonkinot",
@@ -9897,13 +9861,12 @@
   },
   "the hunger games sunrise on the reaping nälkäpeli elonkorjuun sarastus": {
    "id": 1300968,
-   "img": "data/posters/cad95ad93c0d2c85.jpg",
-   "r": 7.6,
+   "r": 0,
    "s": {
     "en": "",
     "fi": "Nälkäpeli: Elonkorjuun sarastus sijoittuu tapahtumiin 24 vuotta ennen kuin Katniss Everdeen ilmoittautui vapaaehtoiseksi tribuutiksi, jolloin hänen tuleva ohjaajansa Haymitch Abernathy joutuu osallistumaan Nälkäpeliin. Juhlavuoden kunniaksi peliin valitaan kaksinkertainen määrä tribuutteja ja 50. Nälkäpeli voi alkaa."
    },
-   "tr": "https://www.youtube.com/watch?v=Dr060OLTodE"
+   "tr": ""
   },
   "the ice tower": {
    "id": 1143440,
@@ -9978,16 +9941,12 @@
   },
   "the magic faraway tree": {
    "id": 1140521,
-   "img": "data/posters/0d9dd591d740cdd4.jpg",
-   "r": 6.9,
+   "r": 0,
    "s": {
-    "en": "A modern family relocates to the countryside where the children discover a magical tree with eccentric residents. They're transported to fantastical lands, rekindling their family bond through adventures.",
+    "en": "",
     "fi": "Rakastettuun lapsille suunnattuun The Faraway Tree -kirjasarjaan perustuva THE MAGIC FARAWAY TREE kertoo Pollysta ja Timistä sekä heidän lapsistaan Bethistä, Joesta ja Franista. Tämä nykyaikainen perhe joutuu muuttamaan syrjäiselle Englannin maaseudulle. Pian saapumisensa jälkeen lapset huomaavat, ettei uudessa kodissa ole wifi-yhteyttä eikä sähköä, jolla ladata … heidän rakkaita elektronisia laitteitaan. Niinpä heidän on löydettävä uusia kiinnostuksen kohteita luonnon keskeltä. Tutkiessaan uuden kotinsa ympäristöä lapset löytävät taianomaisen puun ja sen erikoiset, omalaatuiset asukkaat, joihin kuuluvat rakastetut hahmot Moonface, Silky, Dame Washalot ja Saucepan Man. Puunlatvasta he pääsevät matkustamaan toinen toistaan ihmeellisempiin fantasiamaailmoihin. Seikkailujensa ilojen ja haasteiden kautta perheenjäsenet oppivat löytämään uudelleen yhteyden toisiinsa ja arvostamaan toisiaan ensimmäistä kertaa vuosiin."
    },
-   "tr": "https://www.youtube.com/watch?v=PAUEwUhAjzg",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "the man who fell to earth 1976": {
    "id": 991,
@@ -11265,17 +11224,14 @@
     "gilda",
     "helios",
     "kinohirvi",
-    "kinojuha",
     "kinopiispanristi",
     "korjaamo",
-    "kotkanleffat",
     "kuvakukko",
     "lieksankino",
     "niagara",
     "savonkinot",
     "star",
-    "studio123kouvola",
-    "tapiola"
+    "studio123kouvola"
    ],
    "r": 7.5,
    "s": {
@@ -11311,7 +11267,6 @@
     "niagara",
     "orion",
     "savonkinot",
-    "studio123jarvenpaa",
     "tapiola"
    ],
    "r": 7.9,
