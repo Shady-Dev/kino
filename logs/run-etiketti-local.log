@@ -1,5 +1,5 @@
 [kotkanleffat] Kinopalatsi Kotka: 41 showtimes, 20 dates
-[kotkanleffat] Trio 123: 76 showtimes, 8 dates
+[kotkanleffat] Trio 123: 74 showtimes, 8 dates
 [kotkanleffat] synopses merged: 0
 [savonkinot] Tapio Joensuu: 75 showtimes, 12 dates
 [savonkinot] Killa Savonlinna: 7 showtimes, 6 dates
@@ -10,37 +10,37 @@
 [savonkinot] synopses merged: 0
 [kinopirtti] Kinopirtti: 75 showtimes, 15 dates
 [kinopirtti] synopses merged: 0
-[leffabuumi] Kinolinna: 70 showtimes, 11 dates
+[leffabuumi] Kinolinna: 68 showtimes, 11 dates
 [leffabuumi] Kino Ritz: 26 showtimes, 19 dates
 [leffabuumi] Kino Saimaa: 4 showtimes, 4 dates
 [leffabuumi] synopses merged: 0
 [studio123jarvenpaa] Studio 123 Järvenpää: 56 showtimes, 12 dates
 [studio123jarvenpaa] synopses merged: 0
-[studio123kouvola] Studio 123 Kouvola: 63 showtimes, 21 dates
+[studio123kouvola] Studio 123 Kouvola: 62 showtimes, 21 dates
 [studio123kouvola] synopses merged: 0
 [ihmekompleksi] Ihme Kompleksi: 25 showtimes, 12 dates
 [ihmekompleksi] synopses merged: 0
-[kino123] Kino 123: 78 showtimes, 10 dates
+[kino123] Kino 123: 77 showtimes, 10 dates
 [kino123] synopses merged: 0
 [kinotar] Kinotar 123: 38 showtimes, 19 dates
 [kinotar] synopses merged: 0
 [biogrand] Bio Grand: 23 showtimes, 9 dates
 [biogrand] synopses merged: 0
-[joutsankino] Joutsan Kino: 7 showtimes, 7 dates
-[joutsankino] synopses merged: 0
+[joutsankino] Joutsan Kino: 9 showtimes, 8 dates
+[joutsankino] synopses merged: 2
 [cine] Cine Keuda-Talo: no programme at the moment (adapter confirmed the venue empty); publishing an empty file
 [cine] Cine Nikkilä: 7 showtimes, 3 dates
 [cine] synopses merged: 0
 [star] strand prefix split off 3 showtimes
-[star] Elokuvateatteri Star: 118 showtimes, 14 dates
+[star] Elokuvateatteri Star: 114 showtimes, 14 dates
 [star] synopses merged: 0
 [haapamaki] Haapamäen Elokuvat: 20 showtimes, 14 dates
 [haapamaki] synopses merged: 0
-[kinomarilyn] Kino Marilyn: 47 showtimes, 15 dates
+[kinomarilyn] Kino Marilyn: 45 showtimes, 15 dates
 [kinomarilyn] synopses merged: 0
 [run] venuelists-local.json rewritten
-[run] http: 0 revalidated (304), 301 full, 301 not stored (origin said no-store), 0 cache entries written
+[run] http: 0 revalidated (304), 299 full, 299 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 21 attempted -- biogrand.fi, haapamaenelokuvat.fi, ihmekompleksi.fi, kiertue.cine.fi, kino.joutsa.fi, kino123.fi, kotkanleffat.fi, lippu.elokuvateatteristar.fi, studio123.fi, studiot123.com, www.biogrand.fi, www.ihmekompleksi.fi, www.jamsankinotar.fi, www.kino123.fi, www.kinomarilyn.fi, www.kinopirtti.fi, www.kotkanleffat.fi, www.leffabuumi.fi, www.savonkinot.fi, www.studio123.fi, www.studiot123.com
 [run] pending: cine has 1 venue(s) with no programme yet: cine-keuda
-[run] etiketti: 23 venues, 943 showtimes, 0 stale, 0 unverified, 1 pending, 0 with no programme, 0 failures
+[run] etiketti: 23 venues, 933 showtimes, 0 stale, 0 unverified, 1 pending, 0 with no programme, 0 failures
 exit=0
