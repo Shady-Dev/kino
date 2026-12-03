@@ -36,11 +36,11 @@
 [star] synopses merged: 0
 [haapamaki] Haapamäen Elokuvat: 20 showtimes, 14 dates
 [haapamaki] synopses merged: 0
-[kinomarilyn] Kino Marilyn: 24 showtimes, 11 dates
-[kinomarilyn] synopses merged: 0
+[kinomarilyn] Kino Marilyn: 47 showtimes, 15 dates
+[kinomarilyn] synopses merged: 1
 [run] venuelists-local.json rewritten
-[run] http: 0 revalidated (304), 291 full, 291 not stored (origin said no-store), 0 cache entries written
+[run] http: 0 revalidated (304), 300 full, 300 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 21 attempted -- biogrand.fi, haapamaenelokuvat.fi, ihmekompleksi.fi, kiertue.cine.fi, kino.joutsa.fi, kino123.fi, kotkanleffat.fi, lippu.elokuvateatteristar.fi, studio123.fi, studiot123.com, www.biogrand.fi, www.ihmekompleksi.fi, www.jamsankinotar.fi, www.kino123.fi, www.kinomarilyn.fi, www.kinopirtti.fi, www.kotkanleffat.fi, www.leffabuumi.fi, www.savonkinot.fi, www.studio123.fi, www.studiot123.com
 [run] pending: cine has 1 venue(s) with no programme yet: cine-keuda
-[run] etiketti: 23 venues, 918 showtimes, 0 stale, 0 unverified, 1 pending, 0 with no programme, 0 failures
+[run] etiketti: 23 venues, 941 showtimes, 0 stale, 0 unverified, 1 pending, 0 with no programme, 0 failures
 exit=0
