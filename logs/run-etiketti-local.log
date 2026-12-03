@@ -26,7 +26,7 @@
 [kinotar] synopses merged: 0
 [biogrand] Bio Grand: 23 showtimes, 9 dates
 [biogrand] synopses merged: 0
-[joutsankino] Joutsan Kino: 5 showtimes, 5 dates
+[joutsankino] Joutsan Kino: 7 showtimes, 7 dates
 [joutsankino] synopses merged: 0
 [cine] Cine Keuda-Talo: no programme at the moment (adapter confirmed the venue empty); publishing an empty file
 [cine] Cine Nikkilä: 7 showtimes, 3 dates
@@ -37,10 +37,10 @@
 [haapamaki] Haapamäen Elokuvat: 20 showtimes, 14 dates
 [haapamaki] synopses merged: 0
 [kinomarilyn] Kino Marilyn: 47 showtimes, 15 dates
-[kinomarilyn] synopses merged: 1
+[kinomarilyn] synopses merged: 0
 [run] venuelists-local.json rewritten
-[run] http: 0 revalidated (304), 300 full, 300 not stored (origin said no-store), 0 cache entries written
+[run] http: 0 revalidated (304), 301 full, 301 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 21 attempted -- biogrand.fi, haapamaenelokuvat.fi, ihmekompleksi.fi, kiertue.cine.fi, kino.joutsa.fi, kino123.fi, kotkanleffat.fi, lippu.elokuvateatteristar.fi, studio123.fi, studiot123.com, www.biogrand.fi, www.ihmekompleksi.fi, www.jamsankinotar.fi, www.kino123.fi, www.kinomarilyn.fi, www.kinopirtti.fi, www.kotkanleffat.fi, www.leffabuumi.fi, www.savonkinot.fi, www.studio123.fi, www.studiot123.com
 [run] pending: cine has 1 venue(s) with no programme yet: cine-keuda
-[run] etiketti: 23 venues, 941 showtimes, 0 stale, 0 unverified, 1 pending, 0 with no programme, 0 failures
+[run] etiketti: 23 venues, 943 showtimes, 0 stale, 0 unverified, 1 pending, 0 with no programme, 0 failures
 exit=0

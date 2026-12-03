@@ -1,10 +1,10 @@
 [regina] schedule: 4 window(s), the last from 2027-02-22
 [regina] film pages: 70 parsed, 0 with nothing usable, 94/117 showtimes rated
-[regina] prices: 117 screenings, 116 priced, 4 pages read, 113 reused, 1 without an ordinary ticket, 0 failed, 0 deferred
+[regina] prices: 117 screenings, 116 priced, 0 pages read, 117 reused, 1 without an ordinary ticket, 0 failed, 0 deferred
 [regina] Kino Regina: 117 showtimes, 43 dates
 [regina] synopses merged: 0
 [run] venuelists-local.json rewritten
 [run] http: 0 revalidated (304), 70 full, 0 not stored (origin said no-store), 0 cache entries written
-[run] hosts: 2 attempted -- kauppa.kavi.fi, kinoregina.fi
+[run] hosts: 1 attempted -- kinoregina.fi
 [run] regina: 1 venues, 117 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
 exit=0
