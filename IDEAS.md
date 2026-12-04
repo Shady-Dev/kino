@@ -38,13 +38,13 @@ Check for an existing platform first. Every candidate assessed, with its evidenc
 
 ### eTiketti's local sites read through a headless browser
 
-Since 2026-11-29 the 14 Cloudflare-fronted local eTiketti sites declare `"transport":
-"browser"`, by the maintainer's decision of that day; Kino Marilyn joined that evening. Two
+Since 2026-11-29 the 15 Cloudflare-fronted local eTiketti sites declare `"transport":
+"browser"`, by the maintainer's decision of that day; Kino Marilyn and Kino Iiris joined. Two
 runs were challenged after two sites, at 51 and 64 documents. A challenge stops the rest of
-its front, and requests to it go out 5 s apart, about 23 minutes a run. Record:
+its front, and requests to it go out 5 s apart, about 25 minutes a run. Record:
 [docs/archive/2026-09-providers.md](docs/archive/2026-09-providers.md); evidence:
 [docs/research/browser-transport.md](docs/research/browser-transport.md).
-**Next action:** read the next wrapper run's log: all 14 read, or the count at which a
+**Next action:** read the next wrapper run's log: all 15 read, or the count at which a
 challenge came.
 
 ### Heureka's own posters still wait for written permission

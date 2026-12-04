@@ -202,7 +202,9 @@ SITES = [
          {"id": "bv-imatra", "match": "bio vuoksi", "name": "Bio Vuoksi",
           "short": "Bio Vuoksi", "city": "Imatra"},
      ]},
-    {"provider": "kinoiiris", "base": "https://kinoiiris.com", "label": "Kino Iiris",
+    # Behind eTiketti's Cloudflare front since 2026-12-03, so read locally through the browser.
+    {"provider": "kinoiiris", "base": "https://kinoiiris.com", "transport": "browser",
+     "label": "Kino Iiris",
      "venues": [
          {"id": "ki-lahti", "match": "kino iiris", "name": "Kino Iiris",
           "short": "Kino Iiris", "city": "Lahti"},

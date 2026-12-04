@@ -140,9 +140,10 @@ PROVIDERS = [
          accentDark="#EF64FF", book="buy", module="etiketti", where="local"),
     dict(id="biovuoksi", label="Bio Vuoksi", host="biovuoksi.fi", accent="#3E6FA8",
          accentDark="#3E6FA8", book="buy", module="etiketti", where="cloud"),
-    # Lahti already has Finnkino Kuvapalatsi. Same constraint, same measurement.
+    # Lahti already has Finnkino Kuvapalatsi. Same constraint, same measurement. Local
+    # since 2026-12-04: its host refused the runner behind eTiketti's Cloudflare front.
     dict(id="kinoiiris", label="Kino Iiris", host="kinoiiris.com", accent="#2F6FD0",
-         accentDark="#2F6FD0", book="buy", module="etiketti", where="cloud"),
+         accentDark="#2F6FD0", book="buy", module="etiketti", where="local"),
     # The only eTiketti site on the local half: its host 403s a datacenter IP the way
     # Finnkino and Engel do. It shares the etiketti module with sixteen cloud sites,
     # which is what site-level routing in run.py exists for.

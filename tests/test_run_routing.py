@@ -211,17 +211,18 @@ class LiveRegistryTest(unittest.TestCase):
         2026-09-29, local as it was there until a committed run log shows a runner reads
         it. Kinopirtti and Kinotar 123 followed on 2026-11-29, for the same 403 at the
         edge, and Kino Marilyn that evening, when its host joined eTiketti's Cloudflare
-        front. The list is explicit so a site drifting between halves is a failing test and a
+        front. Kino Iiris joined the front on 2026-12-03 and followed. The list is explicit so a site drifting between halves is a failing test and a
         decision, never a side effect of a registry edit."""
         etiketti = importlib.import_module("etiketti")
         self.assertEqual(ids(run.sites_for(etiketti, "local")),
                          ["kotkanleffat", "savonkinot", "kinopirtti", "leffabuumi",
                           "studio123jarvenpaa", "studio123kouvola", "ihmekompleksi", "kino123",
-                          "kinotar", "biogrand", "joutsankino", "cine", "star", "haapamaki",
+                          "kinotar", "biogrand", "kinoiiris", "joutsankino", "cine", "star",
+                          "haapamaki",
                           "kinomarilyn"])
         for pid in ("savonkinot", "cine", "star", "kotkanleffat", "leffabuumi",
                     "studio123jarvenpaa", "studio123kouvola", "ihmekompleksi", "kino123",
-                    "biogrand", "kinopirtti", "kinotar", "kinomarilyn"):
+                    "biogrand", "kinopirtti", "kinotar", "kinomarilyn", "kinoiiris"):
             with self.subTest(provider=pid):
                 self.assertEqual(registry.by_id(pid)["where"], "local")
                 self.assertNotIn(pid, ids(run.sites_for(etiketti, "cloud")))

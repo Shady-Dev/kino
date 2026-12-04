@@ -109,6 +109,15 @@ class DeclarationTest(unittest.TestCase):
         self.assertLessEqual(set(run.CHALLENGE_FRONTS), set(run.SHARED_UPSTREAMS))
         self.assertNotIn("haapamaenelokuvat.fi", run.CHALLENGE_FRONTS)
 
+    def test_kino_iiris_is_read_locally_through_the_browser_behind_the_front(self):
+        """Since 2026-12-04: kinoiiris.com, the apex every committed log names, refused the
+        runner behind eTiketti's Cloudflare front from 2026-12-03."""
+        import run
+        site = next(s for s in etiketti.SITES if s["provider"] == "kinoiiris")
+        self.assertEqual(registry.by_id("kinoiiris")["where"], "local")
+        self.assertEqual((site["base"], site["transport"]), ("https://kinoiiris.com", "browser"))
+        self.assertEqual(run.fronts_of(site), ((run.ETIKETTI_UPSTREAM, run.ETIKETTI_CLOUDFLARE),))
+
     def test_haapamaki_keeps_urllib(self):
         site = next(s for s in etiketti.SITES if s["provider"] == "haapamaki")
         self.assertNotIn("transport", site)

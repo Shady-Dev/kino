@@ -4718,3 +4718,12 @@ CNAME to eTiketti's Cloudflare front, so the coordinating session moved it besid
 `run.CHALLENGE_FRONTS`, so it is paced and stopped with that front. The local step's estimate
 rises to about 23 minutes. Evidence: finding 13 in
 [docs/research/browser-transport.md](../research/browser-transport.md).
+
+### Kino Iiris moves to the local half on the browser route (2026-12-04)
+From 2026-12-03 `kinoiiris.com` answered the runner `403` with `Server: cloudflare`, five
+cloud runs in a row, and from the home connection urllib got a `cf-mitigated: challenge` while
+the browser route read 32 showtimes. Moved as Kino Marilyn was: `where="local"`,
+`"transport": "browser"`, and the apex `kinoiiris.com`, the host its base and every log name,
+in `run.SHARED_UPSTREAMS` and `run.CHALLENGE_FRONTS`. The local step's estimate rises to about
+25 minutes. Evidence: finding 14 in
+[docs/research/browser-transport.md](../research/browser-transport.md).
