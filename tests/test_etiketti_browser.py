@@ -118,6 +118,19 @@ class DeclarationTest(unittest.TestCase):
         self.assertEqual((site["base"], site["transport"]), ("https://kinoiiris.com", "browser"))
         self.assertEqual(run.fronts_of(site), ((run.ETIKETTI_UPSTREAM, run.ETIKETTI_CLOUDFLARE),))
 
+    def test_bio_rex_kokkola_is_read_locally_and_biorex_fi_stays_cloud(self):
+        """Since 2026-12-04: www.biorex.org refused the runner behind eTiketti's Cloudflare
+        front. The BioRex module's biorex.fi is another domain and stays cloud, off the maps."""
+        import biorex
+        import run
+        site = next(s for s in etiketti.SITES if s["provider"] == "biorexkokkola")
+        self.assertEqual(registry.by_id("biorexkokkola")["where"], "local")
+        self.assertEqual((site["base"], site["transport"]), ("https://www.biorex.org", "browser"))
+        self.assertEqual(run.fronts_of(site), ((run.ETIKETTI_UPSTREAM, run.ETIKETTI_CLOUDFLARE),))
+        self.assertEqual(registry.by_id("biorex")["where"], "cloud")
+        self.assertEqual(run.fronts_of(biorex.SITES[0]), ())
+        self.assertNotIn("biorex.fi", run.SHARED_UPSTREAMS)
+
     def test_haapamaki_keeps_urllib(self):
         site = next(s for s in etiketti.SITES if s["provider"] == "haapamaki")
         self.assertNotIn("transport", site)

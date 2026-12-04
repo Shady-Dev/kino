@@ -4727,3 +4727,13 @@ the browser route read 32 showtimes. Moved as Kino Marilyn was: `where="local"`,
 in `run.SHARED_UPSTREAMS` and `run.CHALLENGE_FRONTS`. The local step's estimate rises to about
 25 minutes. Evidence: finding 14 in
 [docs/research/browser-transport.md](../research/browser-transport.md).
+
+### Bio Rex Kokkola moves to the local half on the browser route (2026-12-04)
+The maintainer decided that day that a cloud eTiketti site moves to the local browser route
+when it starts failing, never ahead of time. `www.biorex.org` answered the runner `403` with
+`Server: cloudflare` in two cloud runs that evening, and the browser route read 28 showtimes
+from the home connection. Moved as Kino Iiris was: `where="local"`, `"transport": "browser"`,
+and `www.biorex.org` in `run.SHARED_UPSTREAMS` and `run.CHALLENGE_FRONTS`. The `biorex` module's
+`biorex.fi` is a different registrable domain on its own address, read clean in the same
+runs, and stays cloud and off both maps. Evidence: finding 15 in
+[docs/research/browser-transport.md](../research/browser-transport.md).

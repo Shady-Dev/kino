@@ -88,8 +88,10 @@ PROVIDERS = [
     # name, on biorex.org rather than biorex.fi. Same trap as Gilda's Bio Rex
     # Lasipalatsi, so the label spells the city out and the accent sits far from
     # BioRex blue instead of near it.
+    # Local since 2026-12-04: www.biorex.org refused the runner behind eTiketti's Cloudflare
+    # front. biorex.fi, the BioRex module's host, is another domain and address and stays cloud.
     dict(id="biorexkokkola", label="Bio Rex Kokkola", host="biorex.org", accent="#006655",
-         accentDark="#007863", book="buy", module="etiketti", where="cloud"),
+         accentDark="#007863", book="buy", module="etiketti", where="local"),
     dict(id="kinoakseli", label="Kino Akseli", host="kinoakseli.fi", accent="#B8801A",
          accentDark="#B8801A", book="door", module="kinoakseli", where="local"),
 

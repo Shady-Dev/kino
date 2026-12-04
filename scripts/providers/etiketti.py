@@ -84,7 +84,9 @@ SITES = [
     # One cinema, three rooms (DIGI 1, DIGI 2, SALI 3), all reported under the single
     # place name "BIO 1&2 REX". A room is not a venue, so this is one entry and the
     # room lands in `aud` verbatim, the way it is printed on the ticket.
-    {"provider": "biorexkokkola", "base": "https://www.biorex.org", "label": "Bio Rex Kokkola",
+    # Behind eTiketti's Cloudflare front since 2026-12-04, so read locally through the browser.
+    {"provider": "biorexkokkola", "base": "https://www.biorex.org", "transport": "browser",
+     "label": "Bio Rex Kokkola",
      "venues": [
          {"id": "bx-kokkola", "match": "rex", "name": "Bio Rex Kokkola",
           "short": "Bio Rex Kokkola", "city": "Kokkola"},
