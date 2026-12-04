@@ -863,6 +863,18 @@ class LanguageNamesTest(unittest.TestCase):
             with self.subTest(value=value):
                 self.assertEqual(K._lang({"kieli": value}), (want, []))
 
+    def test_the_names_the_december_log_named(self):
+        """Kilta and Myyri, logs/run-kinola.log at 0799d9b0fa. Sinhala and Bulgarian have no
+        name in the app, and "saami" names no one language, so those roles stay unread."""
+        for value, want in (("ukraina", "UK-A"), ("malayalam", "ML-A"),
+                            ("japanilainen", "JA-A"), ("japanilainen, korealainen", "JA-A, KO-A")):
+            with self.subTest(value=value):
+                self.assertEqual(K._lang({"kieli": value}), (want, []))
+        for value, unread in (("sinhala", ["sinhala"]), ("saami", ["saami"]),
+                              ("ranskan, bulgarialainen", ["ranskan", "bulgarialainen"])):
+            with self.subTest(value=value):
+                self.assertEqual(K._lang({"kieli": value}), ("", unread))
+
     def test_sheryl_s_english_labels(self):
         for language, subtitles, want in (
                 ("English", "Finnish, Swedish", "EN-A, FI-S, SV-S"),

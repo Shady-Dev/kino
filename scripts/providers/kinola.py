@@ -194,6 +194,8 @@ NAMES = {**LANG, **{
     "jiddi\u0161": "YI", "italialainen": "IT", "liettualainen": "LT",
     "nepalilainen": "NE", "romanialainen": "RO", "kiillottaa": "PL",
     "dubattu englanniksi": "EN",
+    # Kilta's and Myyri's, named in the run log of 2026-12-04.
+    "ukraina": "UK", "malayalam": "ML", "japanilainen": "JA", "korealainen": "KO",
     "english": "EN", "finnish": "FI", "swedish": "SV", "spanish": "ES", "german": "DE",
     "french": "FR", "italian": "IT", "russian": "RU", "polish": "PL", "japanese": "JA",
     "korean": "KO", "chinese": "ZH", "cantonese": "ZH", "mandarin": "ZH", "danish": "DA",

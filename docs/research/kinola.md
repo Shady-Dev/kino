@@ -366,6 +366,12 @@ Findings, from the film pages read once as a visitor through `fetch_site`:
   Myyri's machine-translated forms: "italialainen", "romanialainen", "kiillottaa" (Polish).
   Each was dropped alone, so "suomi, persia" published as Finnish only.
 - Kilta writes "Ei teksitystä" once; read as no subtitle line, since `XX-S` stays Engel's.
+- The run log at `0799d9b0fa` (2026-12-04) named Kilta's "ukraina", "malayalam" and "Ei
+  teksitystä" (five films now) and Myyri's "japanilainen", "korealainen", "sinhala", "saami"
+  and "ranskan, bulgarialainen". The first four names are now read. Sinhala (SI) and
+  Bulgarian (BG) have no name in the app's `LN`; "saami" names no one Sámi language; "Ei
+  teksitystä" as `XX-S` would be a new source of that tag, which has been the maintainer's
+  decision for every source so far. Those stay unread.
 
 Implementation status: `NAMES` in `kinola.py`; a line with an unknown name publishes
 nothing for that part and the run log names the film. `LanguageNamesTest`.
