@@ -131,6 +131,15 @@ class DeclarationTest(unittest.TestCase):
         self.assertEqual(run.fronts_of(biorex.SITES[0]), ())
         self.assertNotIn("biorex.fi", run.SHARED_UPSTREAMS)
 
+    def test_kino_kaustinen_is_read_locally_through_the_browser_behind_the_front(self):
+        """Since 2026-12-04: kinokaustinen.fi, the apex its base and both logs name, refused
+        the runner behind eTiketti's Cloudflare front."""
+        import run
+        site = next(s for s in etiketti.SITES if s["provider"] == "kinokaustinen")
+        self.assertEqual(registry.by_id("kinokaustinen")["where"], "local")
+        self.assertEqual((site["base"], site["transport"]), ("https://kinokaustinen.fi", "browser"))
+        self.assertEqual(run.fronts_of(site), ((run.ETIKETTI_UPSTREAM, run.ETIKETTI_CLOUDFLARE),))
+
     def test_haapamaki_keeps_urllib(self):
         site = next(s for s in etiketti.SITES if s["provider"] == "haapamaki")
         self.assertNotIn("transport", site)

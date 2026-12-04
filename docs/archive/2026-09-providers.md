@@ -4737,3 +4737,11 @@ and `www.biorex.org` in `run.SHARED_UPSTREAMS` and `run.CHALLENGE_FRONTS`. The `
 `biorex.fi` is a different registrable domain on its own address, read clean in the same
 runs, and stays cloud and off both maps. Evidence: finding 15 in
 [docs/research/browser-transport.md](../research/browser-transport.md).
+
+### Kino Kaustinen moves to the local half on the browser route (2026-12-04)
+Under the same day's rule: `kinokaustinen.fi` answered the runner `403` with
+`Server: cloudflare` in the two cloud runs that refused Bio Rex Kokkola, and the browser route
+read 3 showtimes from the home connection. Moved the same way, with the apex
+`kinokaustinen.fi` in both maps. The local step's estimate is now about 310 requests and 26
+minutes. Evidence: finding 16 in
+[docs/research/browser-transport.md](../research/browser-transport.md).

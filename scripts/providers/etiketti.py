@@ -268,8 +268,9 @@ SITES = [
     # 2026-09-15: Kotka's template with the place line "KINO KAUSTINEN", three films and
     # five screenings that day, each with a price and a /salikartta ticket link. `posters`
     # False publishes none of the site's own, so a poster comes only from a trusted TMDB
-    # match (maintainer, 2026-10-21).
-    {"provider": "kinokaustinen", "base": "https://kinokaustinen.fi",
+    # match (maintainer, 2026-10-21). Behind eTiketti's Cloudflare front since 2026-12-04, so
+    # read locally through the browser.
+    {"provider": "kinokaustinen", "base": "https://kinokaustinen.fi", "transport": "browser",
      "label": "Kino Kaustinen", "posters": False,
      "venues": [
          {"id": "ka-kaustinen", "match": "kino kaustinen", "name": "Kino Kaustinen",

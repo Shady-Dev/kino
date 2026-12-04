@@ -397,13 +397,15 @@ MAX_HOSTS = int(os.environ.get("KINO_MAX_HOSTS") or 8)
 # does, www to customers.etiketti.app, and the runner got 403 `Server: cloudflare` from
 # 2026-12-03 on. www.biorex.org joined 2026-12-04: a CNAME to customers.etiketti.app, and a
 # runner 403 with `Server: cloudflare` in the two cloud runs of that evening.
+# kinokaustinen.fi joined in the same two runs: the apex resolves to 37.27.133.175, www to
+# customers.etiketti.app.
 ETIKETTI_UPSTREAM = "etiketti.app"
 SHARED_UPSTREAMS = {h: ETIKETTI_UPSTREAM for h in (
     "kotkanleffat.fi", "www.savonkinot.fi", "www.kinopirtti.fi", "www.leffabuumi.fi",
     "studiot123.com", "studio123.fi", "ihmekompleksi.fi", "kino123.fi",
     "www.jamsankinotar.fi", "biogrand.fi", "kino.joutsa.fi", "kiertue.cine.fi",
     "lippu.elokuvateatteristar.fi", "haapamaenelokuvat.fi", "www.kinomarilyn.fi",
-    "kinoiiris.com", "www.biorex.org")}
+    "kinoiiris.com", "www.biorex.org", "kinokaustinen.fi")}
 
 # The front each host sits behind, where that front has challenged this pipeline. A
 # challenge is the front's answer, not the upstream's: on 2026-11-29 at 12:40Z eTiketti's
@@ -419,7 +421,7 @@ CHALLENGE_FRONTS = {h: ETIKETTI_CLOUDFLARE for h in (
     "studiot123.com", "studio123.fi", "ihmekompleksi.fi", "kino123.fi",
     "www.jamsankinotar.fi", "biogrand.fi", "kino.joutsa.fi", "kiertue.cine.fi",
     "lippu.elokuvateatteristar.fi", "www.kinomarilyn.fi", "kinoiiris.com",
-    "www.biorex.org")}
+    "www.biorex.org", "kinokaustinen.fi")}
 
 # Seconds between requests to a front in CHALLENGE_FRONTS, counted across its sites, from
 # when each request goes out (common._pace). On 2026-11-29 both browser runs were challenged
@@ -427,7 +429,7 @@ CHALLENGE_FRONTS = {h: ETIKETTI_CLOUDFLARE for h in (
 # fetch_site's own 1.2 s pause. Cloudflare's rate limiting rules count requests per client
 # over 10 s to 1 h (developers.cloudflare.com/waf/rate-limiting-rules/parameters/, read
 # 2026-11-29). A rule near 50 to 60 a minute across the front is an inference, not
-# established; 5 s is 12 a minute. About 305 requests then take about 25 minutes.
+# established; 5 s is 12 a minute. About 310 requests then take about 26 minutes.
 FRONT_GAP = 5.0
 
 

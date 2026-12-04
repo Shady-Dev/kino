@@ -281,7 +281,7 @@ totals.
 | Finnkino | Vista OCAPI, short-lived token | 17 | local |
 | BioRex | own site | 12 | cloud |
 | Kinoset, Kino Aurora, Kino Hirvi, Bio Säde, Kino Olympia, Järvelän Kino, Kino Metso, Bio-Salo, Bio Stara | Nexxo | 18 | cloud |
-| Kotkan Leffat, Savon Kinot, Bio Rex Kokkola, Kinopirtti, Leffabuumi, Studio 123 Järvenpää, Studio 123 Kouvola, Kino 123, Ihme Kompleksi, Kinotar 123, Kino Juha, Bio Grand, Bio Vuoksi, Kino Iiris, Joutsan Kino, K-Kino, Bio Grani, Cine, Elokuvateatteri Star, Cinema Niagara, Haapamäen Elokuvat, Kino Kaustinen, Kino Marilyn | eTiketti | 33 | cloud; local: Kotkan Leffat, Bio Rex Kokkola, Savon Kinot, Leffabuumi, Studio 123 Järvenpää, Studio 123 Kouvola, Kino 123, Ihme Kompleksi, Bio Grand, Kino Iiris, Joutsan Kino, Cine, Elokuvateatteri Star, Haapamäen Elokuvat, Kino Marilyn |
+| Kotkan Leffat, Savon Kinot, Bio Rex Kokkola, Kinopirtti, Leffabuumi, Studio 123 Järvenpää, Studio 123 Kouvola, Kino 123, Ihme Kompleksi, Kinotar 123, Kino Juha, Bio Grand, Bio Vuoksi, Kino Iiris, Joutsan Kino, K-Kino, Bio Grani, Cine, Elokuvateatteri Star, Cinema Niagara, Haapamäen Elokuvat, Kino Kaustinen, Kino Marilyn | eTiketti | 33 | cloud; local: Kotkan Leffat, Bio Rex Kokkola, Savon Kinot, Leffabuumi, Studio 123 Järvenpää, Studio 123 Kouvola, Kino 123, Ihme Kompleksi, Bio Grand, Kino Iiris, Joutsan Kino, Cine, Elokuvateatteri Star, Kino Kaustinen, Haapamäen Elokuvat, Kino Marilyn |
 | Riviera | own site | 2 | cloud |
 | Gilda | MyCloudCinema | 2 | cloud |
 | Cinema Orion | own site | 1 | cloud |

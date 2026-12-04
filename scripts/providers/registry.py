@@ -106,10 +106,11 @@ PROVIDERS = [
     dict(id="kinopirtti", label="Kinopirtti", host="kinopirtti.fi", accent="#8E44AD",
          accentDark="#9349B1", book="buy", module="etiketti", where="local"),
     # Kino Kaustinen (2026-10-21), alone in Kaustinen and in no region, so no pair binds;
-    # 5.2:1 or better against every surface in both themes.
+    # 5.2:1 or better against every surface in both themes. Local since 2026-12-04: its host
+    # refused the runner behind eTiketti's Cloudflare front.
     dict(id="kinokaustinen", label="Kino Kaustinen", host="kinokaustinen.fi",
          accent="#A0522D", accentDark="#CD7F50", book="buy", module="etiketti",
-         where="cloud"),
+         where="local"),
     # Local since 2026-10-24, with Kotkan Leffat, both Studio 123s, Kino 123, Ihme Kompleksi
     # and Bio Grand: from the cloud run of 2026-10-22 23:20 UTC on, Cloudflare answered the
     # runner 403 on all seven hosts while an ordinary connection got 200. Cloud-request
