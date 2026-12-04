@@ -1,4 +1,15 @@
 {
+ "dyyni-osa-kolme": {
+  "price": "",
+  "at": "2026-12-04T18:38:34+00:00",
+  "fields": {
+   "lang": "EN-A, FI-S, SV-S",
+   "len": "140",
+   "year": "2026",
+   "syn_fi": "Denis Villeneuven ohjaama ja Villeneuven sekä Brian K. Vaughanin yhdessä käsikirjoittama Dyyni: Osa kolme perustuu Frank Herbertin romaaniin Dyynin messias ja tarjoaa eeppisen päätöksen Villeneuven trilogialle. Elokuvan pääosissa ovat Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankolé, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson ja Javier Bardem, ja uusina tulokkaina nähdään Nakoa-Wolf Momoa ja Ida Brooke.",
+   "syn_en": "Directed by Denis Villeneuve and co-written by Denis Villeneuve and Brian K. Vaughan, Dune: Part Three is based on Frank Herbert’s novel Dune Messiah and offers an epic conclusion to Villeneuve’s trilogy. The film stars Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankolé, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson and Javier Bardem, with newcomers Nakoa-Wolf Momoa and Ida Brooke."
+  }
+ },
  "filmihullu-esittaa-seitsemas-sinetti": {
   "price": "",
   "at": "2026-12-03T00:37:41+00:00",
@@ -25,7 +36,7 @@
  },
  "kerro-kaikille": {
   "price": "",
-  "at": "2026-12-02T12:37:57+00:00",
+  "at": "2026-12-04T18:38:34+00:00",
   "fields": {
    "lang": "FI-A, EN-S",
    "len": "112",
@@ -108,7 +119,7 @@
  },
  "talvitarina": {
   "price": "",
-  "at": "2026-12-02T12:37:57+00:00",
+  "at": "2026-12-04T18:38:34+00:00",
   "fields": {
    "lang": "FR-A, EN-S",
    "len": "115",
@@ -154,7 +165,7 @@
  },
  "you-can-see-everything": {
   "price": "",
-  "at": "2026-12-02T12:37:57+00:00",
+  "at": "2026-12-04T18:38:34+00:00",
   "fields": {
    "lang": "EN-A, FI-S, SV-S",
    "len": "175",

@@ -121,16 +121,12 @@
   },
   "akira kurosawan unet": {
    "id": 12516,
-   "img": "data/posters/502808dd18acf38b.jpg",
-   "r": 7.7,
+   "r": 0,
    "s": {
-    "en": "Eight visually rich vignettes drawn from Kurosawa’s own dreams—fox weddings and vanished orchards, a soldier’s ghosts, a walk through Van Gogh’s canvases, nuclear nightmares, and a water-mill utopia—meditate on childhood, art, mortality, and humanity’s uneasy bond with nature.",
+    "en": "",
     "fi": "Ensimmäinen, lapsen silmin nähty uni on eräänlainen Karkotus paratiisista: elokuvan \"minä\" – unien kokija ja konkreettinen yhdysside eri episodien välillä – rikkoo luonnon herkän tasapainon näkemällä jotakin mitä ei pitäisi nähdä, siis maistamalla Tiedon puun kiellettyä hedelmää. Kaikissa myöhemmissä unissa hän etsii sovitusta rikokselleen, anteeksiantoa ymmärtämättömyyttään luontoa tuhoavalle ihmiskunnalle. Viimeisessä ja kauneimmassa unessa hän löytää vihdoin toivon: Vesimyllyjen kylässä vallitsee luonnonmukaisen elämän ja aidon elämänilon idylli, utopia elämänmuodosta jossa ihminen asettuu osaksi luontoa, ei sen herraksi."
    },
-   "tr": "https://www.youtube.com/watch?v=zFX_AMcPQkI",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "alligator": {
    "id": 33518,
@@ -480,6 +476,19 @@
     "en"
    ]
   },
+  "avengers doomsday k": {
+   "id": 1003596,
+   "img": "data/posters/b1eae52d6a765de3.jpg",
+   "r": 0,
+   "s": {
+    "en": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
+    "fi": ""
+   },
+   "tr": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
+   "ts": [
+    "en"
+   ]
+  },
   "avengers endgame encore": {
    "id": 299534,
    "r": 0,
@@ -702,7 +711,6 @@
     "kinoakseli",
     "kinoelo",
     "kinohirvi",
-    "kinojuha",
     "kinolumo",
     "kinomania",
     "kinomarilyn",
@@ -718,7 +726,6 @@
     "kotkanleffat",
     "leffabuumi",
     "levisummit",
-    "matintupa",
     "savonkinot",
     "star",
     "studio123jarvenpaa",
@@ -774,7 +781,6 @@
     "kinoakseli",
     "kinoelo",
     "kinohirvi",
-    "kinojuha",
     "kinolumo",
     "kinomania",
     "kinomarilyn",
@@ -790,7 +796,6 @@
     "kotkanleffat",
     "leffabuumi",
     "levisummit",
-    "matintupa",
     "savonkinot",
     "star",
     "studio123jarvenpaa",
@@ -1660,13 +1665,10 @@
    ],
    "r": 0,
    "s": {
-    "en": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
+    "en": "Directed by Denis Villeneuve and co-written by Denis Villeneuve and Brian K. Vaughan, Dune: Part Three is based on Frank Herbert’s novel Dune Messiah and offers an epic conclusion to Villeneuve’s trilogy. The film stars Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankolé, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson and Javier Bardem, with newcomers Nakoa-Wolf Momoa and Ida Brooke.",
     "fi": "Denis Villeneuven ohjaama ja Villeneuven sekä Brian K. Vaughanin yhdessä käsikirjoittama Dyyni: Osa kolme perustuu Frank Herbertin romaaniin Dyynin messias ja tarjoaa eeppisen päätöksen Villeneuven trilogialle. Elokuvan pääosissa ovat Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankolé, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson ja Javier Bardem, ja uusina tulokkaina nähdään Nakoa-Wolf Momoa ja Ida Brooke."
    },
-   "tr": "https://www.youtube.com/watch?v=uJqaGLmZpGo",
-   "ts": [
-    "en"
-   ]
+   "tr": "https://www.youtube.com/watch?v=uJqaGLmZpGo"
   },
   "dyyni osa kolme dune part three": {
    "id": 1170608,
@@ -1733,7 +1735,6 @@
    "krs": [
     "bioforum",
     "biogrand",
-    "biomarilyn",
     "biomarlon",
     "biopallas",
     "biorex",
@@ -1791,7 +1792,6 @@
    "krs": [
     "bioforum",
     "biogrand",
-    "biomarilyn",
     "biomarlon",
     "biopallas",
     "biorex",
@@ -3444,7 +3444,9 @@
    "tr": ""
   },
   "jäniksen vuosi monologi": {
-   "r": 0,
+   "id": 39008,
+   "img": "data/posters/e9dc812576c97975.jpg",
+   "r": 7.3,
    "s": {
     "en": "",
     "fi": "Jäniksen vuosi on räävitön aikuisten satu vapaudesta. Oravanpyörässä elävä kaupunkilaistoimittaja Vatanen on kyllästynyt merkityksettömältä tuntuvaan elämäänsä, kun hän sattumalta törmää jäniksenpoikaseen. Siltä seisomalta hän heittää puhelimensa ja kiristävän kravattinsa metsään, jättää työpaikkansa, rakoilevan parisuhteensa sekä koko entisen elämänsä ja katoaa jäniksen kanssa luontoon. Teatteri Pyhän sovituksessa vaihtoehtoteatteri ja Arto Paasilinnan klassikkoteos lyövät veikeästi kättä. Esitys kunnioittaa ikiaikaista tarinankerronnan perinnettä, jonka keskiössä on yksi näyttelijä, joka riittää kokonaisen maailman luomiseen - ja esittää 15 roolia! Teatteri Pyhä on Pelkosenniemellä majapaikkaansa pitävä vuonna 2026 perustettu kiertävä lappilainen ammattiteatteri. Teatterin ensimmäinen produktio on Jäniksen vuosi -monologi, jonka esittää Jukka Rasila. Hän on esiintynyt useissa kaupunginteattereissa ja tullut suurelle yleisölle tutuksi tv-sarjoista kuten Putous (jossa hän on myös yksi sarjan luojista), Studio Julmahuvi ja Kaverille ei jätetä. Rasila on myös ikoninen ääninäyttelijä; hän on toiminut Aku Ankan suomenkielisenä äänenä ja antanut äänensä myös mm. Disneyn Lilo & Stitch - elokuvan Stitchille sekä Shrekin Aasille. Esityksen on ohjannut Taneli Maljanen. Helsinkiläissyntyinen lappilaistunut ohjaaja-näytelmäkirjailija Maljanen on ohjannut 13 esitystä niin vapaalle kentälle kuin laitosteatteriinkin. Helsingissä asuessaan hän toimi myös avantgarde-ensemble Teatteri Ab Totuuden Torvi Oy:n taiteellisena johtajana. Ensemble vieraili independent-tuotannoillaan mm. Q-Teatterilla, Takomon Teatterilla, soutuveneellä suomalaisilla kesämökeillä, sekä kolmesti Suomen Kansallisteatterissa esityksillään VAPAUS, ONNELLISUUS ja Kuka Maksaa innovaation?."
@@ -3778,6 +3780,7 @@
     "kinotar",
     "kinotervakoski",
     "kinotoijala",
+    "kirkkonummi",
     "korjaamo",
     "kotkanleffat",
     "kulttuurimylly",
@@ -4333,6 +4336,14 @@
     "fi": "KIRJASTOKINO ESITTÄÄ: Cyrano / 2021\n\nJoe Wrightin ohjaama, rohkean visuaalinen ja musiikillinen uudelleentulkinta Edmond Rostandin klassisesta näytelmästä, joka riisuu tarinan perinteisistä pukudraama kliseistä. Elokuva korvaa Cyranon tavaramerkiksi muodostuneen nenän Peter Dinklagen magneettisella ja haavoittuvaisella fyysisellä preesensillä, mikä muuttaa hahmon sisäisen häpeän ja ulkopuolisuuden teemat käsinkosketeltavan moderneiksi."
    },
    "tr": "https://www.youtube.com/watch?v=fOInHcgmKus"
+  },
+  "kirjastokino disclosure day": {
+   "r": 0,
+   "s": {
+    "en": "",
+    "fi": "Lämpimästi tervetuloa KirjastoKinon kolmannelle katselukerralle! Aika : ke 13.1. klo 17 Paikka: kirjaston kotiseutuhuone Elokuva: Disclosure Day (K-12), 2026 Ohjaaja: Steven Spielberg Pääosissa: Emily Blunt, Josh O’Connor, Colin Firth, Eve Hewson ja Colman Domingo. Kesto: 2 h ja 25 min Disclosure Day on Steven Spielbergin tieteiselokuva meteorologista ja kyberturvallisuusanalyytikosta, jotka päätyvät sattumalta salaliiton keskiöön ja vaaralliseen tehtävään, johon liittyy myös maapallon ulkopuolisen elämän salaisuus. KirjastoKino on ilmainen tapahtuma, joka yhdistää elokuvan, mahdollisuuden lainata teemaan sopivia kirjoja ja keskustella. Kirjasto tarjoaa katselunaposteltavaa! Tapahtuma on osa Pakkopullasta polttoaineeksi – Voimaa ja virtaa lukemisesta -hanketta, jonka on rahoittanut Lupa- ja valvontavirasto. Tilaisuus on maksuton!"
+   },
+   "tr": ""
   },
   "kirjastokino into the wild": {
    "id": 5915,
@@ -5227,10 +5238,8 @@
     "bioforum",
     "biogrand",
     "biorex",
-    "cine",
     "engel",
     "gilda",
-    "joutsankino",
     "kinoiiris",
     "kinokilta",
     "kinokonepaja",
@@ -5342,7 +5351,6 @@
   },
   "lapin sota englanninkielinen tekstitys": {
    "id": 1450460,
-   "img": "data/posters/c15d678a31ae397e.jpg",
    "r": 0,
    "s": {
     "en": "",
@@ -5781,12 +5789,17 @@
    "tr": ""
   },
   "maan laulu": {
+   "id": 1091371,
+   "img": "data/posters/802a8936821c4e7b.jpg",
    "r": 0,
    "s": {
-    "en": "",
+    "en": "With Olin's 85-year-old father as guide, we experience Norway's most adventurous valley, Oldedalen in Nordfjord. He grew up here, and here generations before him have lived in balance with nature.",
     "fi": "SYNOPSIS Kurdilais-suomalainen lääkäri Rojin (Dilan Gwyn) on omistanut elämänsä humanitaariselle työlle, usein perheensä kustannuksella. Jatkuva poissaolo koettelee avioliittoa Ferhatin (Feyyaz Duman) kanssa, ja suhde teini-ikäiseen tyttäreen Azadiin (Zenan Tünc) kaipaa läheisyyttä. Tytär ei vielä tiedä olevansa adoptoitu, ja Rojin pohtii, kuinka kertoa tyttärelleen totuus. Kun Rojinin isä Nizam (Ali Seçkiner Alıcı) saapuu Ruotsista tapaamaan tytärtään, hän paljastaa vuosikymmeniä kantamansa salaisuuden. Rojin päättää lähteä yhdessä Azadin kanssa matkalle Kurdistaniin, selvittääkseen omaa menneisyyttä ja löytääkseen jälleen yhteyden tyttäreensä. Matka avaa oven suvun muistoihin, vaiettuihin salaisuuksiin ja mahdollisuuden uuteen yhteyteen."
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=InpVP3fn7a8",
+   "ts": [
+    "en"
+   ]
   },
   "mad max fury road": {
    "id": 76341,
@@ -5942,7 +5955,6 @@
     "biopallas",
     "biosalo",
     "biosavoy",
-    "cine",
     "gilda",
     "kinolaika"
    ],
@@ -6322,6 +6334,14 @@
    "s": {
     "en": "",
     "fi": "Tositapahtumiin perustuva Myrskyn ikkuna (Pressure) kuvaa jännittäviä 72 tuntia ennen h-hetkeä, jolloin vapaan maailman kohtalo on vaakalaudalla. Kenraali Dwight D. Eisenhower (Brendan Fraser) ja kapteeni James Stagg (Andrew Scott) joutuvat mahdottoman valinnan eteen: käynnistääkö historian suurin ja vaarallisin mereltä tehtävä maihinnousu Normandiaan – vai riskeerata koko sodan häviäminen."
+   },
+   "tr": ""
+  },
+  "mystery album club french touch blueprint 30th anniversary": {
+   "r": 0,
+   "s": {
+    "en": "",
+    "fi": "Saavuthan tapahtumaan hyvissä ajoin, sillä myöhästyneitä ei voida päästää saliin. Uppoudu yhteen kaikkien aikojen suurimmista dance-albumeista Pitchblack Playbackin mysteerikuuntelusessiossa juhlistaessamme sen 30-vuotisjuhlavuotta. Yksi French touch -aallon kulmakivilevyistä, joka muutti tanssimusiikin pysyvästi. Luota meihin ja tule ottamaan selvää, mistä on kyse… Kuule tämä pysäyttävä teos järisyttävällä äänentoistojärjestelmällämme, pakkaamattomana ja kovalla äänenvoimakkuudella. Ei häiriötekijöitä – vain sinä ja musiikki. Albumin kesto: 74 minuuttia Pitchblack Playbackista sanottua: ”This sounds great” — Rick Rubin ”A fabulous idea” — Jay Kay, Jamiroquai ”The optimal way to experience an album” — Max Richter ”This might just be my new favourite thing to do” — Nihal, BBC Radio 5 Live Lippu sisältää kierrätetystä materiaalista valmistetun pimentävän Pitchblack Playback -silmämaskin. Suositeltu mm. Helsingin Sanomien, YleX:n, The Guardianin ja BBC 6 Musicin toimesta. Lue lisää"
    },
    "tr": ""
   },
@@ -7981,7 +8001,6 @@
     "biosalo",
     "biovuoksi",
     "cinemantsala",
-    "haapamaki",
     "helios",
     "kino123",
     "kinohamina",
@@ -7998,7 +8017,6 @@
     "kotkanleffat",
     "kuvakukko",
     "leffabuumi",
-    "marita",
     "pajakkakino",
     "savonkinot",
     "star"
@@ -10620,6 +10638,11 @@
   "two seasons two strangers": {
    "id": 1462735,
    "img": "data/posters/819e3e0324072544.jpg",
+   "kr": "S",
+   "krs": [
+    "engel",
+    "kulttuurimylly"
+   ],
    "r": 0,
    "s": {
     "en": "In summer, Nagisa and Natsuo meet by the sea. Their vacant gazes reflect each other as they exchange awkward words and wade into the rain-drenched ocean. In winter, Li, a screenwriter, travels to a snow-covered village. There, she finds a guesthouse run by Benzo.",
@@ -10694,6 +10717,13 @@
    "tr": ""
   },
   "unesta tehty mies tekijävierailu": {
+   "id": 1743488,
+   "img": "data/posters/a8ac06319ada64c2.jpg",
+   "kr": "K-7",
+   "krs": [
+    "kuvakukko",
+    "niagara"
+   ],
    "r": 0,
    "s": {
     "en": "",
@@ -10703,16 +10733,12 @@
   },
   "unohdettu saari": {
    "id": 1465063,
-   "img": "data/posters/db8d634869fa04ac.jpg",
-   "r": 8.0,
+   "r": 0,
    "s": {
-    "en": "While celebrating their last night together, high school graduates and best friends Jo and Raissa stumble upon a mysterious portal that transports them to the fantastical island of Nakali. When they discover that the memories of their entire friendship are the price for returning home, Jo and Raissa must race to find a way to leave the island before they forget each other forever.",
+    "en": "",
     "fi": "DreamWorks Animation on aiemmin tuonut katsojille tarinoita unohtumattomista siteistä pojan ja lohikäärmeen välillä Näin koulutat lohikäärmeesi -elokuvissa, jätin ja aasin välillä Shrek-elokuvissa sekä robotin ja hanhenpoikasen välillä elokuvassa Villi robotti. Nyt luvassa on huikean tunteikas tarina kahdesta parhaasta ystävyksestä, joiden täytyy yhdistää voimansa eron uhatessa elokuvassa Unohdettu saari."
    },
-   "tr": "https://www.youtube.com/watch?v=PhgY8cOJiQA",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "unohdettu saari bortglömda ön på svenska": {
    "id": 1465063,
@@ -11090,7 +11116,6 @@
     "isohannu",
     "kino123",
     "kinohamina",
-    "kinojuha",
     "kinokulma",
     "kinolumo",
     "kinomarilyn",
