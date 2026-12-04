@@ -131,7 +131,8 @@ TIME_RE = re.compile(r"^klo\s*(\d{1,2})[.:](\d{2})$", re.I)
 KLO_RE = re.compile(r"^klo\b", re.I)
 # The day heading, which carries the weekday spelled out in both languages.
 HEADING_RE = re.compile(r"^[A-Za-zÅÄÖåäö]{3,}\s*/\s*[A-Za-zÅÄÖåäö]{3,}\s+(\d{1,2})\.(\d{1,2})\.?$")
-META_RE = re.compile(r"(?:(?<!\d)(\d+)\s*h\s*)?(?:(?<!\d)(\d+)\s*min\s*)?-\s*(?:[Kk]\s*)?([0-9]{1,2}|[Ss])\s*-")
+# `-K?-` is a rating not yet given (read 2026-12-04): the length publishes, the rating stays empty.
+META_RE = re.compile(r"(?:(?<!\d)(\d+)\s*h\s*)?(?:(?<!\d)(\d+)\s*min\s*)?-\s*(?:[Kk]\s*)?([0-9]{1,2}|[Ss?])\s*-")
 # A figure that is part of a price: one against a euro sign, or one joined to another by
 # a slash or a dash. Counting these is the whole rule, because what settles a row is
 # whether the block names one amount or several. `22/25€` names two and `12€ med
@@ -140,7 +141,9 @@ PRICE_PART = re.compile(r"(\d{1,3}(?:[.,]\d{1,2})?)(?=\s*(?:[/\u2013-]\s*\d|€)
 # Only a marker that names the audio language outright. A subtitle note names no audio and
 # `original ... FI/SV` names two, so neither is here. The value is the show contract's
 # `FI-A` form: a bare `fi` matched nothing the client or the pages read (2026-10-04).
-LANGS = {"suomeksi": "FI-A", "på svenska": "SV-A", "pa svenska": "SV-A"}
+LANGS = {"suomeksi": "FI-A", "på svenska": "SV-A", "pa svenska": "SV-A",
+         # The page's misspelling, on the Swedish dub of 19.12 at 16.30 (read 2026-12-04).
+         "på svesnska": "SV-A"}
 # Subtitle statements naming one language, compared like `KINDS`. Read 2026-11-02 on Naza,
 # 7.11 and 12.11: both lines say the subtitles are in English only and name no audio.
 SUBS = {"tekstitys vain englanniksi": "EN-S",
@@ -150,11 +153,14 @@ KINDS = {"neulontanäytös": "Neulontanäytös", "stikningvisning": "Neulontanä
          # Read 2026-11-29 on the two S-rated rows of 28.11. The Finnish dub prints one
          # wording and the Swedish dub the other, so each row keeps its own.
          "sopii perheen pienimmille": "Sopii perheen pienimmille",
-         "passar till familjens yngsta": "Passar till familjens yngsta"}
+         "passar till familjens yngsta": "Passar till familjens yngsta",
+         # Read 2026-12-04 on the three I Play Rocky rows of 28.-30.12.
+         "ennakkoensi-ilta karjaalla": "Ennakkoensi-ilta Karjaalla"}
 # Row lines reviewed and left unpublished, compared like `KINDS`.
 NOT_READ = {
     # Subtitle notes with no audio language, from the captures the language rule used.
     "original version with subtitles fi/sv": "names two subtitle languages, no audio",
+    "original language with subtitles fi/sv": "names two subtitle languages, no audio",
     "huom! ilman suomenkielistä tekstitystä": "a subtitle note, no audio",
     # The knitting screening of Järki ja tunteet, 5.11 at 17.00, read 2026-10-29.
     "puolivalot päällä": "the hall lighting at the knitting screening",
@@ -239,6 +245,8 @@ def _meta(paragraphs):
         hours, mins, rating = m.groups()
         total = (int(hours) * 60 if hours else 0) + (int(mins) if mins else 0)
         code = rating.upper()
+        if code == "?":
+            return (str(total) if total else ""), ""
         return (str(total) if total else ""), ("S" if code == "S" else f"K-{int(code)}")
     return "", ""
 

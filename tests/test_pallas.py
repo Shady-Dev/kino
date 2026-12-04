@@ -137,6 +137,16 @@ class RowsTest(unittest.TestCase):
         self.assertEqual([(s["len"], s["rating"]) for s in shows],
                          [("100", "K-12"), ("94", "K-16"), ("87", "K-12")])
 
+    def test_a_rating_not_yet_given_publishes_the_length_alone(self):
+        """Avengers: Doomsday and Jumanji: Open World, read 2026-12-04: `2h 31min -K?-`."""
+        shows, report = self.rows(page(heading(SAT),
+                                       row(SAT, "16.00", "Avengers: Doomsday",
+                                           meta="2h 31min -K?-"),
+                                       row(SAT, "20.00", "Jumanji: Open World",
+                                           meta="2h 6min -k?-")))
+        self.assertEqual([(s["len"], s["rating"]) for s in shows], [("151", ""), ("126", "")])
+        self.assertEqual(report["unread"], [])
+
     def test_a_row_with_no_meta_line_publishes_neither(self):
         """The concert on 23.9 has no `1h 40min -K12-` line. Dropping a row on a missing
         optional field would lose a film the day the cinema forgets one."""
@@ -290,6 +300,26 @@ class RowsTest(unittest.TestCase):
                          ["Sopii perheen pienimmille", "Passar till familjens yngsta", ""])
         self.assertEqual([s["lang"] for s in shows], ["FI-A", "SV-A", ""])
         self.assertEqual(report["unread"], [])
+
+    def test_the_december_wordings(self):
+        """Read 2026-12-04: the misspelt Swedish dub, the two-subtitle note in its second
+        wording, and the preview label. The event's Swedish name has no field and stays
+        named in the log."""
+        shows, report = self.rows(page(
+            heading(SAT),
+            row(SAT, "12.00", "Itsenäisyyspäivän juhlavastaanotto valkokankaalta", meta=None,
+                marker="Fest på Slottet"),
+            row(SAT, "14.00", "Hexed", meta="1h 49min -K7-",
+                notes=("Original language with subtitles FI/SV",)),
+            row(SAT, "16.30", "Jakten på Jultomtens verkstad", marker="På Svesnska",
+                meta="1h 12min -K7-"),
+            row(SAT, "20.00", "I Play Rocky", marker="Ennakkoensi-ilta Karjaalla",
+                meta="2h 8min -K12-")))
+        self.assertEqual([(s["lang"], s["method"]) for s in shows],
+                         [("", ""), ("", ""), ("SV-A", ""), ("", "Ennakkoensi-ilta Karjaalla")])
+        self.assertEqual(report["unread"],
+                         ["Itsenäisyyspäivän juhlavastaanotto valkokankaalta, La/Lö 19.9 "
+                          "Klo 12.00: Fest på Slottet"])
 
     def test_every_line_a_row_does_not_read_is_named(self):
         """The meta line, a language, a listed type and `NOT_READ` are read. Any other
