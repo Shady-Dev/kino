@@ -697,7 +697,6 @@
     "helios",
     "ihmekompleksi",
     "isohannu",
-    "jarvelankino",
     "julia",
     "kino123",
     "kinoakseli",
@@ -771,7 +770,6 @@
     "helios",
     "ihmekompleksi",
     "isohannu",
-    "jarvelankino",
     "julia",
     "kino123",
     "kinoakseli",
@@ -1076,13 +1074,12 @@
   },
   "casino royale": {
    "id": 36557,
-   "img": "data/posters/b0d1623bd56ac751.jpg",
-   "r": 7.6,
+   "r": 0,
    "s": {
     "en": "Le Chiffre, a banker to the world's terrorists, is scheduled to participate in a high-stakes poker game in Montenegro, where he intends to use his winnings to establish his financial grip on the terrorist market. M sends Bond—on his maiden mission as a 00 Agent—to attend this game and prevent Le Chiffre from winning. With the help of Vesper Lynd and Felix Leiter, Bond enters the most important poker game in his already dangerous career.",
     "fi": "Huom! Elokuvassa ei ole tekstitystä. Salaiseksi agentiksi ylennetty James Bond päätyy rikollispankkiiri Le Chiffren jäljille ja ottaa miehestä mittaa korkeiden panosten pokeripelissä. Avuksi tarvitaan myös Britannian valtiovarainministeriön kirjanpitäjä Vesper Lynd."
    },
-   "tr": "https://www.youtube.com/watch?v=p7D4U5YsZlM"
+   "tr": ""
   },
   "casper": {
    "id": 8839,
@@ -3124,13 +3121,12 @@
   },
   "isäni tähtien takaa ohjaajavierailu": {
    "id": 403372,
-   "img": "data/posters/b508c4d823173248.jpg",
    "r": 0,
    "s": {
     "en": "",
     "fi": "Einarin lapsuus olisi voinut olla kuten muidenkin suomalaisten poikien. Isä Veikko kävi normaalisti töissä pikkukaupungin verotoimistossa ja äiti työskenteli toimittajana. Kaikki muuttui Einarin ollessa 12-vuotias; isä Veikko koki valaistumisen ilmoittaen olevansa Maan ja ulkoavaruuden välinen sanansaattaja. Hän kertoi näkevänsä avaruusolentoja, pystyen ottamaan yhteyttä tuonpuoleiseen ja omaavansa yliluonnollisia parannustaitoja. Einarista ja Veikosta tuli tiimi, jolle koko maailmankaikkeus oli avoinna. Nyt, 25 vuotta myöhemmin, Einari kohtaa isänsä epäilyksillään. Elokuvan tuottaja Elina Pohjola Pohjola-filmistä on vaikuttunut päähenkilöiden avoimuudesta: ”Rajatiedosta ja ufo-kokemuksista ei yleensä puhuta näin suoraan. Elokuvassa se tapahtuu lämminhenkisesti perhepiirissä, mutta kuten elokuvassa käy ilmi, se ei tee siitä silti helppoa.”"
    },
-   "tr": "https://www.youtube.com/watch?v=s-xtVeigtrE"
+   "tr": ""
   },
   "isänpäivä": {
    "id": 1262748,
@@ -3693,7 +3689,7 @@
   "katti hatussa puhumme suomea": {
    "id": 1117898,
    "img": "data/posters/661a16f929041273.jpg",
-   "r": 7.3,
+   "r": 7.4,
    "s": {
     "en": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
     "fi": "Tapaa vertaansa vailla oleva Hattukatti! Dr. Seussin vinkeään tyyliin temmeltävä Hattukatti saapuu valkokankaalle ensi kertaa animaatioversiona uudessa huikeassa seikkailussa, jossa Hattukatin koiruudet, taikuus ja vauhti pääsevät valloilleen. Katti on mestari tuomaan iloa lapsille hilpeällä, omintakeisella ja anarkistisella meiningillään, kiidättäen heidät ja yleisön ennen kokemattomalle mielikuvitukselliselle matkalle. Mielikuvituksen ja innoituksen instituutin instituutti heittää sankarimme eteen toistaiseksi hankalimman haasteen: hän saa tehtäväkseen piristää sisaruksia nimeltään Gabby ja Sebastian, jotka eivät tahdo sopeutua uuteen kotikaupunkiinsa. Katti, tuo ylilyönneistään tunnettu kaaoksen kätyri, saa kenties viimeisen tilaisuuden näyttää kyntensä... tai hän on vaarassa menettää taikahattunsa! Alessandro Carlonin ja Erica Rivinojan ohjaaman ja käsikirjoittaman elokuvan tarina on Caroline Williamsin käsialaa ja sen on tuottanut Daniela Mazzucato. Warner Bros. Pictures Animationin ensimmäinen pitkä animaatioelokuva"
@@ -4326,13 +4322,12 @@
   },
   "kirjastokino into the wild": {
    "id": 5915,
-   "img": "data/posters/fa239cd7b2cf46ed.jpg",
-   "r": 7.8,
+   "r": 0,
    "s": {
     "en": "",
     "fi": "KIRJASTOKINO ESITTÄÄ: Into the Wild / 2007\n\nSean Pennin ohjaama, eksistentiaalinen ja visuaalisesti häikäisevä kuvaus amerikkalaisen materialismin hylkäämisestä ja radikaalista vapaudenkaipuusta. Elokuva ei ole pelkkä selviytymistarina, vaan syväluotaava tutkielma romantiikan ajan filosofiasta, ihmisen ja luonnon välisestä primäärisestä suhteesta sekä nuoruuden ehdottomuudesta."
    },
-   "tr": "https://www.youtube.com/watch?v=g7ArZ7VD-QQ"
+   "tr": ""
   },
   "kirjastokino järki ja tunteet 2026": {
    "id": 1503762,
@@ -4511,16 +4506,12 @@
   },
   "kojootti vs acme": {
    "id": 1204680,
-   "img": "data/posters/e1a7880d02ca0644.jpg",
-   "r": 8.2,
+   "r": 0,
    "s": {
-    "en": "After Acme products fail him one too many times in his dogged pursuit of the Roadrunner, Wile E. Coyote decides to hire a billboard lawyer to sue the Acme Corporation.",
+    "en": "",
     "fi": "Vuosikymmenten ajan pommien räjäyttämä, dynamiitin murskaama, magneettien runtelema, siirtolohkareiden litistämä, junien tallaama, tunneleiden huijaama, jousien sinkoama, höyryjyrien yliajama, viallisten laitteiden pettämä, benjiköysien kiusaama, rakettien riepottelema, lepakkoasujen selkäänpuukottama, rakettiluistinten paiskoma, yksipyöräisten kumoama, maanjäristyspillereiden tärisyttämä, villiintyneiden kuminauhojen venyttämä ja lounaisten Yhdysvaltojen jokaiselta jyrkänteeltä syösty Kelju K. Kojootti saa viimein tarpeekseen ja päättää iskeä takaisin. Mainostauluonnettomuuksiin erikoistuneen asianajajan Kevin Averyn (Will Forte) kanssa liittoutuessaan hän haastaa oikeuteen ACME Inc.:n – ahneuttaan tavoittelevan jättiyhtiön, jonka tuotteet ovat olleet jokaisen Kojoottia kohdanneen katastrofin taustalla – sekä yhtiötä edustavan lipevän yritysjuristin Buddy Cranen (John Cena)."
    },
-   "tr": "https://www.youtube.com/watch?v=kMsiD1Nky5I",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "kojootti vs acme dub": {
    "id": 1204680,
@@ -6687,7 +6678,6 @@
    "img": "data/posters/cad95ad93c0d2c85.jpg",
    "kr": "K-12",
    "krs": [
-    "biokaari",
     "biomarlon",
     "biopallas",
     "biorex",
@@ -7489,7 +7479,6 @@
     "haapamaki",
     "isohannu",
     "kinolumo",
-    "kinometso",
     "kinopiispanristi",
     "kinopirtti",
     "korjaamo",
@@ -7515,7 +7504,6 @@
     "haapamaki",
     "isohannu",
     "kinolumo",
-    "kinometso",
     "kinopiispanristi",
     "kinopirtti",
     "korjaamo",
@@ -7965,7 +7953,6 @@
     "cinemantsala",
     "haapamaki",
     "helios",
-    "isohannu",
     "kino123",
     "kinohamina",
     "kinohirvi",
@@ -9070,10 +9057,6 @@
   "sentimental value": {
    "id": 1124566,
    "img": "data/posters/960bdb12aafa0f22.jpg",
-   "kr": "K-12",
-   "krs": [
-    "biorexkokkola"
-   ],
    "r": 7.5,
    "s": {
     "en": "",
@@ -10584,12 +10567,17 @@
    "tr": ""
   },
   "twin peaks kausi 1 1990": {
+   "id": 1851103,
+   "img": "data/posters/3c2565c0f05e145c.jpg",
    "r": 0,
    "s": {
-    "en": "",
+    "en": "The body of Laura Palmer is washed up on a beach near the small Washington state town of Twin Peaks. FBI Special Agent Dale Cooper is called in to investigate her strange demise only to uncover a web of mystery that ultimately leads him deep into the heart of the surrounding woodland and his very own soul.",
     "fi": ""
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=yv3YidkMbNQ",
+   "ts": [
+    "en"
+   ]
   },
   "twin peaks kausi 2": {
    "r": 0,
@@ -10623,7 +10611,6 @@
   },
   "työmiehen päiväkirja": {
    "id": 358999,
-   "img": "data/posters/7b575030fbfff065.jpg",
    "r": 0,
    "s": {
     "en": "",
@@ -11447,5 +11434,5 @@
    "tr": ""
   }
  },
- "generated": "2026-12-03"
+ "generated": "2026-12-04"
 }

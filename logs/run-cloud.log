@@ -44,81 +44,81 @@
 [cloud] k13: exit=0
 [cloud] helios: exit=0
 [cloud] kannusali: exit=0
-[cloud] site biorex/biorex: group 0, queued 0.0s, started 0.0s, ended 88.6s
-[cloud] site nexxo/kinoset: group 1, queued 0.0s, started 0.0s, ended 10.4s
-[cloud] site nexxo/kinoaurora: group 2, queued 0.0s, started 0.0s, ended 3.2s
+[cloud] site biorex/biorex: group 0, queued 0.0s, started 0.0s, ended 129.5s
+[cloud] site nexxo/kinoset: group 1, queued 0.0s, started 0.0s, ended 10.8s
+[cloud] site nexxo/kinoaurora: group 2, queued 0.0s, started 0.0s, ended 3.5s
 [cloud] site nexxo/kinohirvi: group 3, queued 0.0s, started 0.0s, ended 4.2s
-[cloud] site nexxo/biosade: group 3, queued 4.2s, started 4.2s, ended 8.6s
-[cloud] site nexxo/kinoolympia: group 4, queued 0.0s, started 0.0s, ended 3.8s, no programme
-[cloud] site nexxo/jarvelankino: group 5, queued 0.0s, started 0.0s, ended 3.5s
-[cloud] site nexxo/kinometso: group 2, queued 3.2s, started 3.2s, ended 6.4s
-[cloud] site nexxo/biosalo: group 6, queued 0.0s, started 0.0s, ended 3.2s
-[cloud] site nexxo/biostara: group 6, queued 3.2s, started 3.2s, ended 6.3s
-[cloud] site riviera/riviera: group 7, queued 0.0s, started 0.0s, ended 38.9s
-[cloud] site gilda/gilda: group 8, queued 0.0s, started 3.5s, ended 28.7s
-[cloud] site orion/orion: group 9, queued 0.0s, started 3.8s, ended 19.7s
-[cloud] site etiketti/biorexkokkola: group 10, queued 0.0s, started 6.3s, ended 40.7s
-[cloud] site etiketti/kinojuha: group 11, queued 0.0s, started 6.4s, ended 30.3s
-[cloud] site etiketti/biovuoksi: group 12, queued 0.0s, started 8.6s, ended 30.9s
-[cloud] site etiketti/kinoiiris: group 13, queued 0.0s, started 10.4s, ended 27.4s, failed
-[cloud] site etiketti/kkino: group 14, queued 0.0s, started 19.7s, ended 27.7s
-[cloud] site etiketti/biograni: group 15, queued 0.0s, started 27.4s, ended 35.8s
-[cloud] site etiketti/niagara: group 16, queued 0.0s, started 27.7s, ended 73.0s
-[cloud] site etiketti/kinokaustinen: group 17, queued 0.0s, started 28.7s, ended 35.6s
-[cloud] site vista/korjaamo: group 18, queued 0.0s, started 30.3s, ended 38.0s
-[cloud] site tapiola/tapiola: group 19, queued 0.0s, started 30.9s, ended 60.8s
-[cloud] site cinemahouse/kinopiispanristi: group 20, queued 0.0s, started 35.6s, ended 74.4s
-[cloud] site cinemahouse/kinolumo: group 21, queued 0.0s, started 35.8s, ended 68.7s
-[cloud] site cinemahouse/laitilankino: group 22, queued 0.0s, started 38.0s, ended 48.6s
-[cloud] site isohannu/isohannu: group 23, queued 0.0s, started 38.9s, ended 60.6s
-[cloud] site tmb/kinotoijala: group 24, queued 0.0s, started 40.7s, ended 60.3s
-[cloud] site tmb/kinosampo: group 25, queued 0.0s, started 48.6s, ended 68.3s
-[cloud] site tmb/kinomania: group 26, queued 0.0s, started 60.3s, ended 79.9s
-[cloud] site tmb/kinoelo: group 27, queued 0.0s, started 60.6s, ended 80.0s
-[cloud] site julia/julia: group 28, queued 0.0s, started 60.8s, ended 63.5s
-[cloud] site biokaari/biokaari: group 29, queued 0.0s, started 63.5s, ended 90.4s
-[cloud] site vaakuna/vaakuna: group 30, queued 0.0s, started 68.3s, ended 69.1s
-[cloud] site kuvakukko/kuvakukko: group 31, queued 0.0s, started 68.7s, ended 121.4s
-[cloud] site kirkkonummi/kirkkonummi: group 32, queued 0.0s, started 69.1s, ended 69.7s
-[cloud] site biosavoy/biosavoy: group 33, queued 0.0s, started 69.7s, ended 89.7s
-[cloud] site cinemantsala/cinemantsala: group 34, queued 0.0s, started 73.0s, ended 82.5s
-[cloud] site kinola/kinokilta: group 35, queued 0.0s, started 74.4s, ended 111.0s
-[cloud] site kinola/kinolaika: group 36, queued 0.0s, started 79.9s, ended 152.5s
-[cloud] site kinola/kinomyyri: group 37, queued 0.0s, started 80.0s, ended 102.4s
-[cloud] site kinola/kinokonepaja: group 38, queued 0.0s, started 82.5s, ended 120.6s
-[cloud] site johku/biomarilyn: group 39, queued 0.0s, started 88.6s, ended 117.8s
-[cloud] site johku/vihdinkino: group 40, queued 0.0s, started 89.7s, ended 113.9s
-[cloud] site johku/bioforum: group 41, queued 0.0s, started 90.4s, ended 130.9s
-[cloud] site johku/kinokulma: group 42, queued 0.0s, started 102.4s, ended 125.1s
-[cloud] site johku/kinohannikainen: group 43, queued 0.0s, started 111.0s, ended 123.8s
-[cloud] site johku/kinovirta: group 44, queued 0.0s, started 113.9s, ended 134.3s
-[cloud] site johku/kulttuurimylly: group 45, queued 0.0s, started 117.8s, ended 140.9s
-[cloud] site johku/elokuviin: group 46, queued 0.0s, started 120.6s, ended 169.8s
-[cloud] site johku/kuvatahti: group 47, queued 0.0s, started 121.4s, ended 138.0s
-[cloud] site tribe/ritzvaasa: group 48, queued 0.0s, started 123.8s, ended 129.3s
-[cloud] site tribe/tahtikino: group 49, queued 0.0s, started 125.1s, ended 126.4s
-[cloud] site hamina/kinohamina: group 50, queued 0.0s, started 126.4s, ended 128.1s
-[cloud] site kinotour/kinotour: group 51, queued 0.0s, started 128.1s, ended 129.1s, no programme
-[cloud] site marita/marita: group 52, queued 0.0s, started 129.1s, ended 136.3s
-[cloud] site lieksa/lieksankino: group 53, queued 0.0s, started 129.3s, ended 130.8s
-[cloud] site navetta/navettakino: group 54, queued 0.0s, started 130.8s, ended 131.4s, failed
-[cloud] site vpk/pyhasalmenvpk: group 55, queued 0.0s, started 130.9s, ended 134.2s
-[cloud] site pallas/biopallas: group 56, queued 0.0s, started 131.4s, ended 131.6s
-[cloud] site alatalo/alatalo: group 57, queued 0.0s, started 131.6s, ended 132.9s
-[cloud] site matintupa/matintupa: group 58, queued 0.0s, started 132.9s, ended 135.7s
-[cloud] site kurikankino/kurikankino: group 59, queued 0.0s, started 134.2s, ended 135.3s
-[cloud] site pajakka/pajakkakino: group 60, queued 0.0s, started 134.3s, ended 135.2s
-[cloud] site kisakino/kisakino: group 61, queued 0.0s, started 135.2s, ended 138.2s
-[cloud] site biomarlon/biomarlon: group 62, queued 0.0s, started 135.3s, ended 137.7s
-[cloud] site kinokuva/kinokuva: group 63, queued 0.0s, started 135.7s, ended 136.7s
-[cloud] site tervakoski/kinotervakoski: group 64, queued 0.0s, started 136.3s, ended 137.0s
-[cloud] site levisummit/levisummit: group 65, queued 0.0s, started 136.7s, ended 138.0s
-[cloud] site virtainpirtti/virtainpirtti: group 66, queued 0.0s, started 137.0s, ended 137.7s
-[cloud] site kuusamotalo/kuusamotalo: group 67, queued 0.0s, started 137.7s, ended 138.5s
-[cloud] site localhub/kinoakustiikka: group 68, queued 0.0s, started 137.7s, ended 138.6s
-[cloud] site k13/k13: group 69, queued 0.0s, started 138.0s, ended 140.7s
-[cloud] site helios/helios: group 70, queued 0.0s, started 138.0s, ended 143.4s
-[cloud] site kannusali/kannusali: group 71, queued 0.0s, started 138.2s, ended 149.9s
-[cloud] 170.2s wall, 1174.2s of fetching added up across workers that overlap, 75 site(s) fetched
-[cloud] held at most 35 fetched site(s) and 11098 byte(s) of captured log waiting for publication
+[cloud] site nexxo/biosade: group 3, queued 4.2s, started 4.2s, ended 8.1s
+[cloud] site nexxo/kinoolympia: group 4, queued 0.0s, started 0.0s, ended 4.0s, no programme
+[cloud] site nexxo/jarvelankino: group 5, queued 0.0s, started 0.0s, ended 3.9s
+[cloud] site nexxo/kinometso: group 2, queued 3.5s, started 3.5s, ended 6.9s
+[cloud] site nexxo/biosalo: group 6, queued 0.0s, started 0.0s, ended 3.6s
+[cloud] site nexxo/biostara: group 6, queued 3.6s, started 3.6s, ended 6.9s
+[cloud] site riviera/riviera: group 7, queued 0.0s, started 0.0s, ended 2.0s
+[cloud] site gilda/gilda: group 8, queued 0.0s, started 2.0s, ended 33.9s
+[cloud] site orion/orion: group 9, queued 0.0s, started 3.9s, ended 5.1s
+[cloud] site etiketti/biorexkokkola: group 10, queued 0.0s, started 4.0s, ended 41.8s
+[cloud] site etiketti/kinojuha: group 11, queued 0.0s, started 5.1s, ended 30.3s
+[cloud] site etiketti/biovuoksi: group 12, queued 0.0s, started 6.9s, ended 30.6s
+[cloud] site etiketti/kinoiiris: group 13, queued 0.0s, started 6.9s, ended 24.0s, failed
+[cloud] site etiketti/kkino: group 14, queued 0.0s, started 8.1s, ended 17.4s
+[cloud] site etiketti/biograni: group 15, queued 0.0s, started 10.8s, ended 19.8s
+[cloud] site etiketti/niagara: group 16, queued 0.0s, started 17.4s, ended 65.5s
+[cloud] site etiketti/kinokaustinen: group 17, queued 0.0s, started 19.8s, ended 27.2s
+[cloud] site vista/korjaamo: group 18, queued 0.0s, started 24.0s, ended 28.1s
+[cloud] site tapiola/tapiola: group 19, queued 0.0s, started 27.2s, ended 58.3s
+[cloud] site cinemahouse/kinopiispanristi: group 20, queued 0.0s, started 28.1s, ended 72.3s
+[cloud] site cinemahouse/kinolumo: group 21, queued 0.0s, started 30.3s, ended 68.1s
+[cloud] site cinemahouse/laitilankino: group 22, queued 0.0s, started 30.6s, ended 42.6s
+[cloud] site isohannu/isohannu: group 23, queued 0.0s, started 33.9s, ended 58.5s
+[cloud] site tmb/kinotoijala: group 24, queued 0.0s, started 41.8s, ended 64.1s
+[cloud] site tmb/kinosampo: group 25, queued 0.0s, started 42.6s, ended 64.7s
+[cloud] site tmb/kinomania: group 26, queued 0.0s, started 58.3s, ended 80.6s
+[cloud] site tmb/kinoelo: group 27, queued 0.0s, started 58.5s, ended 80.8s
+[cloud] site julia/julia: group 28, queued 0.0s, started 64.1s, ended 67.2s
+[cloud] site biokaari/biokaari: group 29, queued 0.0s, started 64.7s, ended 74.2s
+[cloud] site vaakuna/vaakuna: group 30, queued 0.0s, started 65.5s, ended 66.5s
+[cloud] site kuvakukko/kuvakukko: group 31, queued 0.0s, started 66.5s, ended 121.5s
+[cloud] site kirkkonummi/kirkkonummi: group 32, queued 0.0s, started 67.2s, ended 68.0s
+[cloud] site biosavoy/biosavoy: group 33, queued 0.0s, started 68.0s, ended 89.7s
+[cloud] site cinemantsala/cinemantsala: group 34, queued 0.0s, started 68.1s, ended 78.2s
+[cloud] site kinola/kinokilta: group 35, queued 0.0s, started 72.3s, ended 120.3s
+[cloud] site kinola/kinolaika: group 36, queued 0.0s, started 74.2s, ended 156.6s
+[cloud] site kinola/kinomyyri: group 37, queued 0.0s, started 78.2s, ended 105.7s
+[cloud] site kinola/kinokonepaja: group 38, queued 0.0s, started 80.6s, ended 119.1s
+[cloud] site johku/biomarilyn: group 39, queued 0.0s, started 80.8s, ended 112.9s
+[cloud] site johku/vihdinkino: group 40, queued 0.0s, started 89.7s, ended 113.1s
+[cloud] site johku/bioforum: group 41, queued 0.0s, started 105.7s, ended 151.9s
+[cloud] site johku/kinokulma: group 42, queued 0.0s, started 112.9s, ended 140.5s
+[cloud] site johku/kinohannikainen: group 43, queued 0.0s, started 113.1s, ended 128.4s
+[cloud] site johku/kinovirta: group 44, queued 0.0s, started 119.1s, ended 142.9s
+[cloud] site johku/kulttuurimylly: group 45, queued 0.0s, started 120.3s, ended 148.1s
+[cloud] site johku/elokuviin: group 46, queued 0.0s, started 121.5s, ended 174.3s
+[cloud] site johku/kuvatahti: group 47, queued 0.0s, started 128.4s, ended 148.2s
+[cloud] site tribe/ritzvaasa: group 48, queued 0.0s, started 129.5s, ended 134.4s
+[cloud] site tribe/tahtikino: group 49, queued 0.0s, started 134.4s, ended 136.0s
+[cloud] site hamina/kinohamina: group 50, queued 0.0s, started 136.0s, ended 137.5s
+[cloud] site kinotour/kinotour: group 51, queued 0.0s, started 137.5s, ended 138.8s, no programme
+[cloud] site marita/marita: group 52, queued 0.0s, started 138.8s, ended 147.4s
+[cloud] site lieksa/lieksankino: group 53, queued 0.0s, started 140.5s, ended 142.2s
+[cloud] site navetta/navettakino: group 54, queued 0.0s, started 142.2s, ended 143.1s, failed
+[cloud] site vpk/pyhasalmenvpk: group 55, queued 0.0s, started 142.9s, ended 146.5s
+[cloud] site pallas/biopallas: group 56, queued 0.0s, started 143.1s, ended 144.3s
+[cloud] site alatalo/alatalo: group 57, queued 0.0s, started 144.3s, ended 145.9s
+[cloud] site matintupa/matintupa: group 58, queued 0.0s, started 145.9s, ended 148.7s
+[cloud] site kurikankino/kurikankino: group 59, queued 0.0s, started 146.5s, ended 147.8s
+[cloud] site pajakka/pajakkakino: group 60, queued 0.0s, started 147.4s, ended 148.6s
+[cloud] site kisakino/kisakino: group 61, queued 0.0s, started 147.8s, ended 151.9s
+[cloud] site biomarlon/biomarlon: group 62, queued 0.0s, started 148.1s, ended 151.5s
+[cloud] site kinokuva/kinokuva: group 63, queued 0.0s, started 148.2s, ended 149.3s
+[cloud] site tervakoski/kinotervakoski: group 64, queued 0.0s, started 148.6s, ended 149.6s
+[cloud] site levisummit/levisummit: group 65, queued 0.0s, started 148.7s, ended 150.5s
+[cloud] site virtainpirtti/virtainpirtti: group 66, queued 0.0s, started 149.3s, ended 149.9s
+[cloud] site kuusamotalo/kuusamotalo: group 67, queued 0.0s, started 149.6s, ended 150.6s
+[cloud] site localhub/kinoakustiikka: group 68, queued 0.0s, started 149.9s, ended 151.0s
+[cloud] site k13/k13: group 69, queued 0.0s, started 150.5s, ended 153.5s
+[cloud] site helios/helios: group 70, queued 0.0s, started 150.6s, ended 157.7s
+[cloud] site kannusali/kannusali: group 71, queued 0.0s, started 151.0s, ended 165.4s
+[cloud] 183.3s wall, 1262.7s of fetching added up across workers that overlap, 75 site(s) fetched
+[cloud] held at most 44 fetched site(s) and 10141 byte(s) of captured log waiting for publication
 exit=1
