@@ -6,7 +6,7 @@
 [kinokilta] Kino Kilta: 27 showtimes, 14 dates
 [kinokilta] Kino Kilta: 27 showtimes, 14 dates
 [kinokilta] synopses merged: 0
-[kinolaika] 65 screening(s) listed, 36 film page(s) read
+[kinolaika] 64 screening(s) listed, 35 film page(s) read
 [kinolaika] omitted 0 confirmed non-film(s) by evidence-backed exclusion over 0 screening(s), and 22 unresolved over 26
 [kinolaika] unresolved: Antti Autio, Avengers: Doomsday, Eternal Erection, Hopeasiivet, Kino Iglu: Bellevillen kolmoset, Livemusavisa, Lyhytelokuvapäivä: Coffee n' Movies, Lyhytelokuvapäivä: Kerttu Matinpuro -elokuvat, Lyhytelokuvapäivä: Ovis Aries, Lyhytelokuvapäivä: PÄIVÄLIPPU, Lyhytelokuvapäivä: Satumaa, Lyhytelokuvapäivä: Stadin AO-sarja
 [kinolaika] override a-fox-under-a-pink-moon: evidence-unavailable
@@ -14,8 +14,8 @@
 [kinolaika] override naza: evidence-unavailable
 [kinolaika] override pikku-kummitus-lapanen-keppostelee: evidence-unavailable
 [kinolaika] override two-seasons-two-strangers: evidence-unavailable
-[kinolaika] Kino Laika: 39 showtimes, 14 dates
-[kinolaika] Kino Laika: 39 showtimes, 14 dates
+[kinolaika] Kino Laika: 38 showtimes, 14 dates
+[kinolaika] Kino Laika: 38 showtimes, 14 dates
 [kinolaika] synopses merged: 0
 [kinomyyri] 17 screening(s) listed, 15 film page(s) read
 [kinomyyri] omitted 0 confirmed non-film(s) by evidence-backed exclusion over 0 screening(s), and 0 unresolved over 0
@@ -25,17 +25,17 @@
 [kinomyyri] Kino Myyri: 17 showtimes, 8 dates
 [kinomyyri] Kino Myyri: 17 showtimes, 8 dates
 [kinomyyri] synopses merged: 0
-[kinokonepaja] 44 screening(s) listed, 13 film page(s) read
+[kinokonepaja] 43 screening(s) listed, 13 film page(s) read
 [kinokonepaja] omitted 0 confirmed non-film(s) by evidence-backed exclusion over 0 screening(s), and 4 unresolved over 4
 [kinokonepaja] unresolved: Billie maailmojen välissä, Everest: The Other Side, High Ground, Reel Rock Film Tour 20
 [kinokonepaja] override edward-scissorhands: evidence-unavailable
 [kinokonepaja] override gremlins: evidence-unavailable
 [kinokonepaja] override nightmare-on-elm-street: evidence-unavailable
-[kinokonepaja] Kino Konepaja: 40 showtimes, 20 dates
-[kinokonepaja] Kino Konepaja: 40 showtimes, 20 dates
+[kinokonepaja] Kino Konepaja: 39 showtimes, 19 dates
+[kinokonepaja] Kino Konepaja: 39 showtimes, 19 dates
 [kinokonepaja] synopses merged: 0
-[run] http: 3 revalidated (304), 87 full, 17 not stored (origin said no-store), 20 cache entries written
+[run] http: 3 revalidated (304), 86 full, 17 not stored (origin said no-store), 20 cache entries written
 [run] hosts: 4 attempted -- kinokonepaja.fi, kinomyyri.fi, www.kinokilta.fi, www.kinolaika.fi
-[run] kinola: 4 venues, 123 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 4 site(s), 193.8s of fetching added up across workers that overlap, longest site 81.6s, longest queue wait 94.5s, 82.2s wall from this module's first fetch starting to its last ending
+[run] kinola: 4 venues, 121 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
+[run] timing: 4 site(s), 191.6s of fetching added up across workers that overlap, longest site 77.6s, longest queue wait 78.0s, 77.7s wall from this module's first fetch starting to its last ending
 exit=0

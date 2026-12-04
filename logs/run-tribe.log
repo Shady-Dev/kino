@@ -9,10 +9,10 @@
 [tahtikino] 0 of 10 screening(s) carry a portrait poster
 [tahtikino] Tähti Kino: 10 showtimes, 4 dates
 [tahtikino] Tähti Kino: 10 showtimes, 4 dates
-[tahtikino] synopses merged: 1
+[tahtikino] synopses merged: 0
 [tahtikino] synopses skipped as screening notes: 9
 [run] http: 0 revalidated (304), 2 full, 0 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 2 attempted -- muhos.fi, ritz.fi
 [run] tribe: 2 venues, 27 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 2 site(s), 4.9s of fetching added up across workers that overlap, longest site 3.4s, longest queue wait 148.8s, 4.9s wall from this module's first fetch starting to its last ending
+[run] timing: 2 site(s), 9.9s of fetching added up across workers that overlap, longest site 8.7s, longest queue wait 137.4s, 9.2s wall from this module's first fetch starting to its last ending
 exit=0
