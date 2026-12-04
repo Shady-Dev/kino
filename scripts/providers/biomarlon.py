@@ -89,7 +89,8 @@ def rows(site, page, today=None):
     venue = site["venues"][0]
     url = site["base"].rstrip("/") + site["listing"]
     out = []
-    report = {"films": 0, "coming": 0, "private": 0, "untimed": 0, "undated": 0, "unread": 0}
+    report = {"films": 0, "coming": 0, "private": 0, "untimed": 0, "undated": 0, "unread": 0,
+              "unread_rows": []}
     for w in WIDGET_RE.findall(page):
         titles = [text(t) for t in H1_RE.findall(w) if text(t)]
         lines = [text(h) for h in H4_RE.findall(w)]
@@ -99,6 +100,7 @@ def rows(site, page, today=None):
                 report["coming"] += len(titles)
             else:
                 report["unread"] += sum(unread_marks(x) for x in lines)
+                report["unread_rows"] += [x for x in lines if unread_marks(x)]
             continue
         title = titles[0]
         rating, minutes, price, lang = facts(P_RE.findall(w))
@@ -110,6 +112,7 @@ def rows(site, page, today=None):
             m = ROW_RE.match(line)
             if not m:
                 report["unread"] += unread_marks(line)
+                report["unread_rows"] += [line] if unread_marks(line) else []
                 continue
             day, month = int(m.group(3)), int(m.group(4))
             year = resolve_year(day, month, today, weekday_index(m.group(2)), WINDOW)
@@ -169,7 +172,8 @@ def fetch_site(site, today=None):
                       ("unread", "dated row(s) in a shape this parser does not read, "
                                  "left out")):
         if report[key]:
-            print(f"[{pid}] {report[key]} {what}")
+            named = sorted(set(report["unread_rows"]))[:5] if key == "unread" else []
+            print(f"[{pid}] {report[key]} {what}" + (f": {' | '.join(named)}" if named else ""))
     return per_venue
 
 

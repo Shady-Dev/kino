@@ -100,6 +100,9 @@ class PageTest(unittest.TestCase):
             two, COMING, ADDRESS))
         self.assertEqual([s["start"][:16] for s in shows], ["2026-10-24T14:00"])
         self.assertEqual(report["unread"], 4)
+        self.assertEqual(report["unread_rows"],
+                         ["lauantai 25.10. 18:00", "Ennakkonäytös su 25.10. 16:00",
+                          "ma–ti 26.–27.10. 18:00", "pe 23.10. 19:00"])
         self.assertEqual(report["coming"], 2)
 
 
@@ -156,6 +159,15 @@ class RunnerTest(unittest.TestCase):
         self.assertIn("no screenings:", log)
         self.assertIn("no film with a timed screening", log)
         self.assertEqual(self.after()["shows"][0]["title"], "Yesterday")
+
+    def test_the_log_names_a_dated_row_it_does_not_read(self):
+        """It printed only a count until 2026-12-04, so the row could not be judged."""
+        odd = "lauantai " + self.row(2, "18:00")[3:]
+        self.serve(page(widget("X", [self.row(1, "18:00"), odd])))
+        code, log = self.main()
+        self.assertEqual(code, 0, log)
+        self.assertIn(f"1 dated row(s) in a shape this parser does not read, left out: {odd}",
+                      log)
 
     def test_dated_rows_and_none_read_fail_the_site(self):
         self.kept()
