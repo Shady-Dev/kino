@@ -449,5 +449,26 @@ class FilmFactsTest(unittest.TestCase):
         self.assertEqual(lang_of('Kieli: <span class="x">Alkuperäinen</span>'), "")
         self.assertEqual(lang_of(), "")
 
+class DubNoteTest(unittest.TestCase):
+    """`5.12. Lauantai klo13.30 Puhumme suomea` and its Swedish twin, skipped until
+    2026-12-04: each row is a screening and states its own dub."""
+
+    def parse(self, *rows):
+        body = head("Joulupukin salainen paja") + facts("Kieli: Norja") + "".join(map(item, rows))
+        return kirkkonummi.parse(page(body), datetime.date(2026, 12, 4))
+
+    def test_each_row_reads_with_the_dub_it_states(self):
+        shows = self.parse("5.12. Lauantai klo13.30 Puhumme suomea",
+                           "6.12. Sunnuntai klo13.30 Puhumme ruotsia",
+                           "7.12. Maanantai klo18.00")
+        self.assertEqual([(s["start"][:16], s["lang"]) for s in shows],
+                         [("2026-12-05T13:30", "FI-A"), ("2026-12-06T13:30", "SV-A"),
+                          ("2026-12-07T18:00", "NO-A")])
+
+    def test_another_note_after_the_clock_is_still_no_screening(self):
+        shows = self.parse("5.12. Lauantai klo13.30 Puhumme saksaa", "7.12. Maanantai klo18.00")
+        self.assertEqual([s["start"][:10] for s in shows], ["2026-12-07"])
+
+
 if __name__ == "__main__":
     unittest.main()

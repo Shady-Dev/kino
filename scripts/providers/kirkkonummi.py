@@ -80,6 +80,10 @@ CLOCK_RE = re.compile(r'(\d{1,2})[.:](\d{2})')
 RANGE_RE = re.compile(r'^(\d{1,2})\s*-\s*(\d{1,2})\.(\d{1,2})\.\s*([A-Za-zÄÖäö,][A-Za-zÄÖäö, ]{1,59}?)\s*'
                       r'klo\s*(\d{1,2})[.:](\d{2})\s*$', re.I)
 TIMED_RE = re.compile(r'klo\s*\d{1,2}[.:]\d{2}', re.I)
+# `5.12. Lauantai klo13.30 Puhumme suomea`, `6.12. Sunnuntai klo13.30 Puhumme ruotsia`: the
+# dub that one screening plays, last on its row (read 2026-12-04, skipped until then).
+DUB_RE = re.compile(r'\s+Puhumme\s+(suomea|ruotsia)\s*!?\s*$', re.I)
+DUBS = {"suomea": "FI-A", "ruotsia": "SV-A"}
 
 # Headings that are not films. `tulossa` labels a film that is coming and sits *above* its
 # title, so it must not become one; the two seat counts belong to the auditoriums and sit
@@ -232,7 +236,8 @@ def parse(page, today=None):
             continue
         if not title:
             continue
-        rows = _rows(text)
+        dub = None if "/" in text else DUB_RE.search(text)
+        rows = _rows(text[:dub.start()] if dub else text)
         if rows is None:
             if TIMED_RE.search(text):
                 unread.append(text)
@@ -252,7 +257,8 @@ def parse(page, today=None):
                 continue            # the desktop and mobile copies of the same screening
             seen.add(key)
             shows.append(_show(title, eid, start, _price(title, start, prices, slots),
-                               lengths, ratings, genres, langs))
+                               lengths, ratings, genres,
+                               {title: DUBS[dub.group(1).lower()]} if dub else langs))
     if unread:
         odd = sorted(set(unread))
         print(f"[kirkkonummi] {len(odd)} row(s) with a time in a shape this parser does not "
