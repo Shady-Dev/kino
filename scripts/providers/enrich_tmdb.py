@@ -191,8 +191,9 @@ TRAIL_FORMAT = re.compile(r"(?<=\w)(?:\s+(?:2d|3d|imax|4k)\b)+\s*$", re.I)
 # 2026-11-20: Kino Tapiola's "Yön lapsi (tekijävierailu!)" brackets the visit with no "+".
 # 2026-11-28: Kino Aurora's "Minotaur (+alustus)", an introduction before the film, drew no
 # match while the plain title matched 848700 at seventeen cinemas.
+# 2026-12-04: the same cinema's "Unesta tehty mies (tekijävierailu!" never closes the bracket.
 TRAIL_EVENT = re.compile(
-    r"(?<!\s)\s*(?:\(\s*tekij[\u00e4a]vierailu\s*(?:!\s*)?\)\s*$|"
+    r"(?<!\s)\s*(?:\(\s*tekij[\u00e4a]vierailu\s*(?:!\s*)?\)?\s*$|"
     r"(?:\(\s*)?\+\s*(?:tekij[\u00e4a]vierailu|ohjaajavierailu|leffalukupiiri"
     r"|keskustelutilaisuus|keskustelu|alustus)\s*(?:\)\s*)?$)",
     re.I)
@@ -242,7 +243,8 @@ SEARCH_PREFIXES = ("elokuva",)
 SHOUT_PREFIXES = ("aijjoos-n\u00e4yt\u00f6s!", "erikoisn\u00e4yt\u00f6s!", "hui kauhava!")
 # The same chain's "Lapin sota: VÄLIAIKA!", the screening with an interval. Last only.
 TRAIL_INTERVAL = re.compile(r"\s*:\s*v\u00e4liaika!?\s*$", re.I)
-TRAIL_RATING = re.compile(r"(?<=\S)\s*\(\s*(?:k\s*-?\s*(?:7|12|16|18)|s)\s*\)\s*$", re.I)
+# 2026-12-04: Kino Tervakoski's "Avengers: Doomsday (K?)", a rating not yet given.
+TRAIL_RATING = re.compile(r"(?<=\S)\s*\(\s*(?:k\s*-?\s*(?:7|12|16|18|\?)|s)\s*\)\s*$", re.I)
 
 
 def clean(title):

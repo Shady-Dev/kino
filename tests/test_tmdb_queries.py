@@ -179,6 +179,8 @@ class SubtitledMarkerTest(unittest.TestCase):
     def test_a_bracketed_makers_visit_comes_off(self):
         # Kino Tapiola, 2026-11-20.
         self.assertEqual(enrich_tmdb.clean("Yön lapsi (tekijävierailu!)"), "Yön lapsi")
+        self.assertEqual(enrich_tmdb.clean("Unesta tehty mies (tekijävierailu!"),
+                         "Unesta tehty mies")
         self.assertEqual(enrich_tmdb.clean("Romeo + Juliet"), "Romeo + Juliet")
 
     def test_subtitled_in_english_comes_off_too(self):
@@ -317,6 +319,7 @@ class FilmPrefixAndRatingTest(unittest.TestCase):
     def test_both_come_off_the_search_string(self):
         for published, film in (("Elokuva: Kevlarsjäl (K12)", "Kevlarsjäl"),
                                 ("Elokuva: Isänpäivä (K7)", "Isänpäivä"),
+                                ("Avengers: Doomsday (K?)", "Avengers: Doomsday"),
                                 ("Elokuva: Michael (K12)", "Michael"),
                                 ("elokuva:Michael ( k-12 )", "Michael"),
                                 ("Elokuva: Flow. (K7)", "Flow."),
