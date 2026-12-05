@@ -153,9 +153,10 @@ class NameTableTest(unittest.TestCase):
         t = client_tables()
         self.assertEqual(list(t["fi"]), list(t["sv"]))
         self.assertEqual(list(t["fi"]), list(t["en"]))
-        self.assertEqual(list(t["fi"])[-11:],
-                         ["LT", "ML", "FA", "HE", "PS", "EL", "NE", "RO", "YI", "TE", "ID"])
-        self.assertEqual(len(t["fi"]), 35)
+        self.assertEqual(list(t["fi"])[-14:],
+                         ["LT", "ML", "FA", "HE", "PS", "EL", "NE", "RO", "YI", "TE", "ID",
+                          "SI", "BG", "SE"])
+        self.assertEqual(len(t["fi"]), 38)
 
     def test_the_names_follow_the_tables_style(self):
         """Lower-case nominatives in fi and sv, capitalised in en, like every neighbour."""

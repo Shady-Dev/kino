@@ -8,7 +8,7 @@
 <html lang="fi">
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-A6TR8zZzqz1bQJXjHoNNe4jctLOZRIRkyBIcvvLHKx8=' 'sha256-rdkYs2oBjOxEOzulJRrOEKxqqIyKNtkzjlC0WUkTe9o=' 'sha256-5n+EsmuYeWqnmfG9V8XzkZCDgqKx1TkI4VCsd8VGjuo=' https://eu-assets.i.posthog.com; connect-src 'self' https://eu.i.posthog.com; img-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; worker-src 'self'; manifest-src 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-A6TR8zZzqz1bQJXjHoNNe4jctLOZRIRkyBIcvvLHKx8=' 'sha256-rdkYs2oBjOxEOzulJRrOEKxqqIyKNtkzjlC0WUkTe9o=' 'sha256-tMe0A6jKJLS7P3uZkrWI9PfGVSRSkrwDX5JZ/8A+wXs=' https://eu-assets.i.posthog.com; connect-src 'self' https://eu.i.posthog.com; img-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; worker-src 'self'; manifest-src 'self'">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Leffavuoro – elokuvat ja näytösajat</title>
 <meta name="theme-color" content="#111318">
@@ -1657,24 +1657,27 @@
         NL:'hollanti', PL:'puola', PT:'portugali', UK:'ukraina', AR:'arabia',
         JA:'japani', ZH:'kiina', KO:'korea', HI:'hindi', TR:'turkki', KA:'georgia',
         TA:'tamili', LT:'liettua', ML:'malajalam', FA:'persia', HE:'heprea',
-        PS:'paštu', EL:'kreikka', NE:'nepali', RO:'romania', YI:'jiddiš', TE:'telugu', ID:'indonesia'},
+        PS:'paštu', EL:'kreikka', NE:'nepali', RO:'romania', YI:'jiddiš', TE:'telugu', ID:'indonesia',
+        SI:'sinhala', BG:'bulgaria', SE:'saame'},
     sv:{FI:'finska', EN:'engelska', SV:'svenska', ES:'spanska', DE:'tyska', FR:'franska',
         IT:'italienska', RU:'ryska', ET:'estniska', DA:'danska', NO:'norska',
         IS:'isländska', NL:'nederländska', PL:'polska', PT:'portugisiska',
         UK:'ukrainska', AR:'arabiska', JA:'japanska', ZH:'kinesiska', KO:'koreanska',
         HI:'hindi', TR:'turkiska', KA:'georgiska', TA:'tamil', LT:'litauiska',
         ML:'malayalam', FA:'persiska', HE:'hebreiska', PS:'pashto', EL:'grekiska',
-        NE:'nepali', RO:'rumänska', YI:'jiddisch', TE:'telugu', ID:'indonesiska'},
+        NE:'nepali', RO:'rumänska', YI:'jiddisch', TE:'telugu', ID:'indonesiska',
+        SI:'singalesiska', BG:'bulgariska', SE:'samiska'},
     en:{FI:'Finnish', EN:'English', SV:'Swedish', ES:'Spanish', DE:'German', FR:'French',
         IT:'Italian', RU:'Russian', ET:'Estonian', DA:'Danish', NO:'Norwegian',
         IS:'Icelandic', NL:'Dutch', PL:'Polish', PT:'Portuguese', UK:'Ukrainian',
         AR:'Arabic', JA:'Japanese', ZH:'Chinese', KO:'Korean', HI:'Hindi',
         TR:'Turkish', KA:'Georgian', TA:'Tamil', LT:'Lithuanian', ML:'Malayalam',
         FA:'Persian', HE:'Hebrew', PS:'Pashto', EL:'Greek', NE:'Nepali', RO:'Romanian',
-        YI:'Yiddish', TE:'Telugu', ID:'Indonesian'}
+        YI:'Yiddish', TE:'Telugu', ID:'Indonesian',
+        SI:'Sinhala', BG:'Bulgarian', SE:'Sami'}
   };
   // Keys are ISO 639-1 language codes. Swedish is SV; Finnkino sends SE (the country),
-  // which the adapter maps. A code with no entry renders as itself, which is how a bare
+  // which the adapter maps, so a published SE is Sámi. A code with no entry renders as itself, which is how a bare
   // "SV" sat on 644 showtimes and "ES" on 133 unnoticed. A real code missing here: add it.
   // Something that is not a language code: fix the adapter. The list covers every code in
   // the data plus the ones the adapters' name maps can emit.

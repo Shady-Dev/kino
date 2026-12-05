@@ -196,6 +196,8 @@ NAMES = {**LANG, **{
     "dubattu englanniksi": "EN",
     # Kilta's and Myyri's, named in the run log of 2026-12-04.
     "ukraina": "UK", "malayalam": "ML", "japanilainen": "JA", "korealainen": "KO",
+    # Myyri's spoken languages, named by the app since 2026-12-05 (maintainer).
+    "sinhala": "SI", "saami": "SE", "bulgarialainen": "BG", "ranskan": "FR",
     "english": "EN", "finnish": "FI", "swedish": "SV", "spanish": "ES", "german": "DE",
     "french": "FR", "italian": "IT", "russian": "RU", "polish": "PL", "japanese": "JA",
     "korean": "KO", "chinese": "ZH", "cantonese": "ZH", "mandarin": "ZH", "danish": "DA",
