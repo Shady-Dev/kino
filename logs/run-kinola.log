@@ -25,17 +25,17 @@
 [kinomyyri] Kino Myyri: 17 showtimes, 8 dates
 [kinomyyri] Kino Myyri: 17 showtimes, 8 dates
 [kinomyyri] synopses merged: 0
-[kinokonepaja] 43 screening(s) listed, 13 film page(s) read
+[kinokonepaja] 45 screening(s) listed, 15 film page(s) read
 [kinokonepaja] omitted 0 confirmed non-film(s) by evidence-backed exclusion over 0 screening(s), and 4 unresolved over 4
 [kinokonepaja] unresolved: Billie maailmojen välissä, Everest: The Other Side, High Ground, Reel Rock Film Tour 20
 [kinokonepaja] override edward-scissorhands: evidence-unavailable
 [kinokonepaja] override gremlins: evidence-unavailable
 [kinokonepaja] override nightmare-on-elm-street: evidence-unavailable
-[kinokonepaja] Kino Konepaja: 39 showtimes, 19 dates
-[kinokonepaja] Kino Konepaja: 39 showtimes, 19 dates
+[kinokonepaja] Kino Konepaja: 41 showtimes, 19 dates
+[kinokonepaja] Kino Konepaja: 41 showtimes, 19 dates
 [kinokonepaja] synopses merged: 0
-[run] http: 0 revalidated (304), 89 full, 17 not stored (origin said no-store), 23 cache entries written
+[run] http: 23 revalidated (304), 68 full, 17 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 4 attempted -- kinokonepaja.fi, kinomyyri.fi, www.kinokilta.fi, www.kinolaika.fi
-[run] kinola: 4 venues, 117 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 4 site(s), 198.4s of fetching added up across workers that overlap, longest site 82.2s, longest queue wait 69.3s, 90.3s wall from this module's first fetch starting to its last ending
+[run] kinola: 4 venues, 119 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
+[run] timing: 4 site(s), 164.5s of fetching added up across workers that overlap, longest site 65.0s, longest queue wait 69.0s, 66.1s wall from this module's first fetch starting to its last ending
 exit=0

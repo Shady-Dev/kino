@@ -1205,6 +1205,19 @@
    },
    "tr": "https://www.youtube.com/watch?v=f7jlCqdtwdM"
   },
+  "club kid": {
+   "id": 1585239,
+   "img": "data/posters/bb5160425752a512.jpg",
+   "r": 7.9,
+   "s": {
+    "en": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
+    "fi": ""
+   },
+   "tr": "https://www.youtube.com/watch?v=guKEdb_iRXw",
+   "ts": [
+    "en"
+   ]
+  },
   "colony": {
    "id": 1375646,
    "r": 0,
@@ -2065,6 +2078,7 @@
    "kr": "K-7",
    "krs": [
     "gilda",
+    "kinokonepaja",
     "kinometso"
    ],
    "r": 0,
