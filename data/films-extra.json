@@ -1750,7 +1750,6 @@
    "krs": [
     "bioforum",
     "biogrand",
-    "biomarlon",
     "biopallas",
     "biorex",
     "biorexkokkola",
@@ -1802,7 +1801,6 @@
    "krs": [
     "bioforum",
     "biogrand",
-    "biomarlon",
     "biopallas",
     "biorex",
     "biorexkokkola",
@@ -11248,12 +11246,10 @@
     "cinemantsala",
     "gilda",
     "kinoaurora",
-    "kinomyyri",
     "kirkkonummi",
     "kuvakukko",
     "orion",
-    "savonkinot",
-    "tapiola"
+    "savonkinot"
    ],
    "r": 7.9,
    "s": {
