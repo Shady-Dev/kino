@@ -710,13 +710,11 @@
     "biosavoy",
     "biostara",
     "cinemantsala",
-    "elokuviin",
     "helios",
     "ihmekompleksi",
     "isohannu",
     "julia",
     "kino123",
-    "kinoakseli",
     "kinoelo",
     "kinohirvi",
     "kinolumo",
@@ -777,13 +775,11 @@
     "biosavoy",
     "biostara",
     "cinemantsala",
-    "elokuviin",
     "helios",
     "ihmekompleksi",
     "isohannu",
     "julia",
     "kino123",
-    "kinoakseli",
     "kinoelo",
     "kinohirvi",
     "kinolumo",
@@ -1762,10 +1758,8 @@
     "biosalo",
     "biosavoy",
     "biostara",
-    "biovuoksi",
     "cinemantsala",
     "elokuviin",
-    "ihmekompleksi",
     "isohannu",
     "kino123",
     "kinoelo",
@@ -1784,7 +1778,6 @@
     "kinotoijala",
     "kotkanleffat",
     "leffabuumi",
-    "marita",
     "savonkinot",
     "star",
     "studio123jarvenpaa",
@@ -1817,10 +1810,8 @@
     "biosalo",
     "biosavoy",
     "biostara",
-    "biovuoksi",
     "cinemantsala",
     "elokuviin",
-    "ihmekompleksi",
     "isohannu",
     "kino123",
     "kinoelo",
@@ -1839,7 +1830,6 @@
     "kinotoijala",
     "kotkanleffat",
     "leffabuumi",
-    "marita",
     "savonkinot",
     "star",
     "studio123jarvenpaa",
@@ -3475,7 +3465,6 @@
    "kr": "K-7",
    "krs": [
     "biovuoksi",
-    "kinojuha",
     "kinolaika",
     "star"
    ],
@@ -3766,7 +3755,6 @@
     "kinohannikainen",
     "kinohirvi",
     "kinojuha",
-    "kinokaustinen",
     "kinokulma",
     "kinokuva",
     "kinolaika",
@@ -4928,8 +4916,7 @@
     "engel",
     "kinoiiris",
     "kinomyyri",
-    "kuvakukko",
-    "tapiola"
+    "kuvakukko"
    ],
    "r": 6.4,
    "s": {
@@ -6498,19 +6485,6 @@
    },
    "tr": ""
   },
-  "nina roza": {
-   "id": 1527449,
-   "img": "data/posters/0569b13c4ffcc11c.jpg",
-   "r": 0,
-   "s": {
-    "en": "A viral video of an 8-year-old Bulgarian artist catches the eye of a major art collector, and Mihail is sent there, 30 years after leaving his home country, to assess the value of the girl's work and confront ghosts from his past.",
-    "fi": ""
-   },
-   "tr": "https://www.youtube.com/watch?v=75kM_nd1g-U",
-   "ts": [
-    "en"
-   ]
-  },
   "nine to five dolly parton in memoriam juhlanäytös": {
    "id": 19494,
    "r": 0,
@@ -6736,7 +6710,6 @@
     "cinemantsala",
     "elokuviin",
     "gilda",
-    "ihmekompleksi",
     "isohannu",
     "kino123",
     "kinoelo",
@@ -6759,14 +6732,12 @@
     "laitilankino",
     "leffabuumi",
     "levisummit",
-    "matintupa",
     "savonkinot",
     "sheryl",
     "star",
     "studio123jarvenpaa",
     "studio123kouvola",
-    "vaakuna",
-    "vihdinkino"
+    "vaakuna"
    ],
    "r": 7.7,
    "s": {
@@ -7977,7 +7948,6 @@
     "biogrand",
     "biorex",
     "biosalo",
-    "biovuoksi",
     "cinemantsala",
     "helios",
     "kino123",
@@ -11080,7 +11050,6 @@
    "kr": "K-16",
    "krs": [
     "bioforum",
-    "biogrand",
     "biokaari",
     "biomarilyn",
     "biorex",
@@ -11279,11 +11248,9 @@
     "cinemantsala",
     "gilda",
     "kinoaurora",
-    "kinokonepaja",
     "kinomyyri",
     "kirkkonummi",
     "kuvakukko",
-    "niagara",
     "orion",
     "savonkinot",
     "tapiola"
