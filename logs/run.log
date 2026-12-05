@@ -8,10 +8,9 @@
 [schedule] 2026-12-10: 375 showtimes
 [schedule] 2026-12-11: 0 showtimes
 [tmdb] no TMDB match (9): Asterix: Nubian valtakunta | Baletti: Pähkinänsärkijä | Miehenpuolet | Mysteerinäytös VI - 5.12. | Mysteerinäytös VII - 6.12. | NHL Monday Night Hockey Live in IMAX: Co | Nelli Rapp: Portti varjomaailmaan | Ooppera: Samson et Dalila | Verikreivitär
-[tmdb] weak match, no exact title (5): Buddy -> Buddy | Godzilla Minus Zero -> ゴジラ-0.0 | Hadoota -> حدوتة | Me olemme Pariisin orkesteri -> Nous, l'Orchestre | Two Seasons, Two Strangers -> 旅と日々
-[tmdb] rating held back, under 25 votes (3): Hadoota (8.2 / 6 votes) | Me olemme Pariisin orkesteri (6.8 / 14 votes) | Two Seasons, Two Strangers (7.2 / 17 votes)
-[tmdb] rating refresh: 12 scheduled, 12 re-read, 0 failed and still due, 1 deferred (budget 12)
-[tmdb] 5 new lookups, 28 re-checks, cache 242, 147 mergeable by id
+[tmdb] weak candidate kept, not searched until 2026-12-06 (5): Buddy -> Buddy | Godzilla Minus Zero -> ゴジラ-0.0 | Hadoota -> حدوتة | Me olemme Pariisin orkesteri -> Nous, l'Orchestre | Two Seasons, Two Strangers -> 旅と日々
+[tmdb] rating refresh: 1 scheduled, 1 re-read, 0 failed and still due, 0 deferred (budget 12)
+[tmdb] 0 new lookups, 1 re-checks, cache 242, 147 mergeable by id
 [films] 67 film entries
 [attrs] dropped, neither format nor language (12): Ennakko | Erikois | Klassikko | Maxim | OCAP | Pkseutu | SEVERAL | TKU & R | Tampere | Tekijöitä | Varaus20 | myFinnkino
 [schedule] 17 venue files written, 0 kept as-is
