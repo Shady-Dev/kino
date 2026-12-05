@@ -1536,10 +1536,10 @@
     "biopallas",
     "biorex",
     "biorexkokkola",
-    "cinemantsala",
     "gilda",
     "haapamaki",
     "ihmekompleksi",
+    "jarvelankino",
     "kino123",
     "kinoelo",
     "kinojuha",
@@ -1579,10 +1579,10 @@
     "biopallas",
     "biorex",
     "biorexkokkola",
-    "cinemantsala",
     "gilda",
     "haapamaki",
     "ihmekompleksi",
+    "jarvelankino",
     "kino123",
     "kinoelo",
     "kinojuha",
@@ -1645,10 +1645,10 @@
     "biopallas",
     "biorex",
     "biorexkokkola",
-    "cinemantsala",
     "gilda",
     "haapamaki",
     "ihmekompleksi",
+    "jarvelankino",
     "kino123",
     "kinoelo",
     "kinojuha",
@@ -3531,19 +3531,6 @@
     "en"
    ]
   },
-  "jääkärin morsian 1931": {
-   "id": 680487,
-   "img": "data/posters/c8da899025a50b34.jpg",
-   "r": 0,
-   "s": {
-    "en": "",
-    "fi": "Jääkärikorpraali Martin ja varsovalaisen balettitytön Sabinan tiet kohtaavat Libaussa. Sabina tanssii tiensä suomalaisjääkärin sydämeen, mutta nuoret joutuvat erilleen, kun jääkäripataljoona hälytetään rintamalle. Häikäilemätön parooni von Lichtenstein tahtoo Sabinan itselleen keinoja kaihtamatta."
-   },
-   "tr": "",
-   "ts": [
-    "fi"
-   ]
-  },
   "kaasuvalo": {
    "id": 13528,
    "r": 0,
@@ -3763,6 +3750,7 @@
     "elokuviin",
     "ihmekompleksi",
     "isohannu",
+    "jarvelankino",
     "kino123",
     "kinoakseli",
     "kinoelo",
@@ -5539,19 +5527,6 @@
     "fi": "TALK TO ME- ja BRING HER BACK -elokuvien tuottajilta uusi, omaperäinen painajainen. Kahden teinipojan on paettava väkivaltaista olentoa, joka ottaa sen ihmisen hahmon, jota he eniten haluavat – eli toisensa."
    },
    "tr": ""
-  },
-  "lex julia": {
-   "id": 1450457,
-   "img": "data/posters/c7eca1af3b9c6236.jpg",
-   "r": 0,
-   "s": {
-    "en": "Julia travels to her new friend Anna's private island and meets Anna's husband JP, whom she recognises from a past traumatic encounter.",
-    "fi": ""
-   },
-   "tr": "",
-   "ts": [
-    "en"
-   ]
   },
   "liekki ja nuoli": {
    "id": 32563,
@@ -7523,21 +7498,6 @@
   "pikkuli ja tähtipeura": {
    "id": 1403476,
    "img": "data/posters/79b249e47f0870db.jpg",
-   "kr": "S",
-   "krs": [
-    "biorex",
-    "biosalo",
-    "cinemantsala",
-    "elokuviin",
-    "haapamaki",
-    "isohannu",
-    "kinolumo",
-    "kinopiispanristi",
-    "kinopirtti",
-    "korjaamo",
-    "savonkinot",
-    "star"
-   ],
    "r": 0,
    "s": {
     "en": "",
@@ -11271,7 +11231,6 @@
     "korjaamo",
     "kuvakukko",
     "lieksankino",
-    "niagara",
     "savonkinot",
     "star",
     "studio123kouvola"

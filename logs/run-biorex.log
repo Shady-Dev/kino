@@ -1,23 +1,23 @@
-[biorex] BioRex Tripla: 170 showtimes
-[biorex] BioRex Redi: 117 showtimes
+[biorex] BioRex Tripla: 166 showtimes
+[biorex] BioRex Redi: 112 showtimes
 [biorex] BioRex Verkatehdas: 102 showtimes
-[biorex] BioRex Sveitsi: 72 showtimes
+[biorex] BioRex Sveitsi: 70 showtimes
 [biorex] BioRex Kajaani: 46 showtimes
-[biorex] BioRex Pietarsaari: 35 showtimes
-[biorex] BioRex Porvoo: 70 showtimes
+[biorex] BioRex Pietarsaari: 33 showtimes
+[biorex] BioRex Porvoo: 68 showtimes
 [biorex] BioRex Riihimäki: 35 showtimes
 [biorex] BioRex Rovaniemi: 81 showtimes
 [biorex] BioRex Seinäjoki: 91 showtimes
 [biorex] BioRex Tornio: 55 showtimes
 [biorex] BioRex Vaasa: 97 showtimes
 [biorex] film pages: 38/38
-[biorex] BioRex Tripla: 170 showtimes, 22 dates
-[biorex] BioRex Redi: 117 showtimes, 18 dates
+[biorex] BioRex Tripla: 166 showtimes, 22 dates
+[biorex] BioRex Redi: 112 showtimes, 18 dates
 [biorex] BioRex Verkatehdas: 102 showtimes, 18 dates
-[biorex] BioRex Sveitsi: 72 showtimes, 18 dates
+[biorex] BioRex Sveitsi: 70 showtimes, 18 dates
 [biorex] BioRex Kajaani: 46 showtimes, 18 dates
-[biorex] BioRex Pietarsaari: 35 showtimes, 13 dates
-[biorex] BioRex Porvoo: 70 showtimes, 18 dates
+[biorex] BioRex Pietarsaari: 33 showtimes, 13 dates
+[biorex] BioRex Porvoo: 68 showtimes, 18 dates
 [biorex] BioRex Riihimäki: 35 showtimes, 14 dates
 [biorex] BioRex Rovaniemi: 81 showtimes, 18 dates
 [biorex] BioRex Seinäjoki: 91 showtimes, 18 dates
@@ -26,6 +26,6 @@
 [biorex] synopses merged: 0
 [run] http: 0 revalidated (304), 38 full, 0 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 1 attempted -- biorex.fi
-[run] biorex: 12 venues, 971 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 1 site(s), 88.1s of fetching added up across workers that overlap, longest site 88.1s, longest queue wait 0.0s, 88.1s wall from this module's first fetch starting to its last ending
+[run] biorex: 12 venues, 956 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
+[run] timing: 1 site(s), 87.8s of fetching added up across workers that overlap, longest site 87.8s, longest queue wait 0.0s, 87.8s wall from this module's first fetch starting to its last ending
 exit=0
