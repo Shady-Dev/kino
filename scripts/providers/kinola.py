@@ -652,6 +652,11 @@ def _rating(page, head):
     return "S" if m.group(2) else f"K-{m.group(1)}"
 
 
+# Kilta's subtitle label on five films, read 2026-12-04, in the page's spelling and the
+# correct one: `XX-S`, as at Kino Engel (maintainer, 2026-12-05).
+NO_SUBS = ("ei teksityst\u00e4", "ei tekstityst\u00e4")
+
+
 def _lang(facts):
     """-> ("FI-A, SV-S", [unread names]) from the language and subtitle labels, Finnish or
     English (Sheryl). A role holding a name `NAMES` does not know publishes nothing, and the
@@ -659,6 +664,9 @@ def _lang(facts):
     out, unread = [], []
     for labels, suffix in ((("kieli", "language"), "-A"), (("tekstitys", "subtitles"), "-S")):
         value = next((facts[k] for k in labels if facts.get(k)), "")
+        if suffix == "-S" and value.strip().lower() in NO_SUBS:
+            out.append("XX-S")
+            continue
         parts = [p.strip() for p in re.split(r"[,/]|\bja\b|\band\b", value) if p.strip()]
         missing = [p for p in parts if p.lower() not in NAMES]
         if missing:

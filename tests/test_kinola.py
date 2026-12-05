@@ -875,6 +875,14 @@ class LanguageNamesTest(unittest.TestCase):
             with self.subTest(value=value):
                 self.assertEqual(K._lang({"kieli": value}), ("", unread))
 
+    def test_no_subtitles_reads_in_the_subtitle_role_only(self):
+        """Kilta's "Ei teksityst\u00e4", misspelt on the page, read 2026-12-04."""
+        for value in ("Ei teksityst\u00e4", "Ei tekstityst\u00e4"):
+            with self.subTest(value=value):
+                self.assertEqual(K._lang({"kieli": "englanti", "tekstitys": value}),
+                                 ("EN-A, XX-S", []))
+                self.assertEqual(K._lang({"kieli": value}), ("", [value]))
+
     def test_sheryl_s_english_labels(self):
         for language, subtitles, want in (
                 ("English", "Finnish, Swedish", "EN-A, FI-S, SV-S"),
@@ -886,8 +894,8 @@ class LanguageNamesTest(unittest.TestCase):
     def test_a_role_with_an_unknown_name_publishes_nothing_for_that_role(self):
         f = K.film_facts(kilta_film(lang="suomi, klingon", subs="englanti"))
         self.assertEqual((f["lang"], f["lang_unread"]), ("EN-S", ["klingon"]))
-        f = K.film_facts(kilta_film(lang="suomi", subs="Ei teksityst\u00e4"))
-        self.assertEqual((f["lang"], f["lang_unread"]), ("FI-A", ["Ei teksityst\u00e4"]))
+        f = K.film_facts(kilta_film(lang="suomi", subs="klingon"))
+        self.assertEqual((f["lang"], f["lang_unread"]), ("FI-A", ["klingon"]))
 
     def test_the_run_names_the_films_whose_language_was_not_read(self):
         page = listing(laika_row("hetki", "Hetki ennen valoa"),
