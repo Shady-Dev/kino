@@ -1438,7 +1438,6 @@
   },
   "dokumentti kino colombia in my arms": {
    "id": 660354,
-   "img": "data/posters/c6be1b31b8e71ea1.jpg",
    "r": 0,
    "s": {
     "en": "Kino Töölön Dokumentti Kinossa palkittu kotimainen dokumentti COLOMBIA IN MY ARMS. Näytöksen jälkeen ohjaajat Jenni Kivistö ja Jussi Rastas keskustelemassa elokuvasta yleisön kanssa. \n\nENGLISH SUBTITLES\n\nLOGLINE\nThe peace agreement between FARC guerrillas and the Colombian Government throws a highly polarized society into chaos. What happens to a fragile peace in an unequal country when doing the 'wrong' thing may easily be justified as the only means of struggle?\n\nSYNOPSIS\nErnesto is one of many FARC guerrillas who dream about a better country worth fighting for, but this time without a weapon. However, the peace agreement — aimed at ending 52 years of armed conflict — throws the polarized society into chaos, with everyone fearing for the future and their own survival. What happens to a fragile peace in an unequal country when doing the 'wrong' thing may easily be justified as the only means of struggle? Colombia in My Arms is an intimate, strong and sincere portrait of people at the extremes of Colombian society. Through the situatio\n\nREVIEWS\n\n\"The directors made an admirable sacrifice for art and documentary film.\" - Tero Kartastenpää / Helsingin Sanomat (Finland)\n\n\"An impressive documentary film far from reportage style, a wide angled visual interpretation, a drama with strong characters. The filmmakers have succeeded in creating a drama as good as any fiction.\" - Tue Steen Müller / Film consultant, critic and former director of the European Documentary Network (Denmark)\n\n “It is a very good film. It was a wonderful cinematic surprise for its power and complexity. It is a film that doesn’t cheapen the situation. It is complex. I particularly like this type of cinema. I prefer cinema that makes me think.” - Luiz Zanin / Film critic / Rede TVT (Brazil) \n\n\"Eloquent and sensitive. Dreamlike quality interrupted by occasional bursts of violence. Balanced glimpse into the consequences of Colombian's much-heralded peace accord.\" - Nick Holdsworth / The European Documentary Magazine (United Kingdom)\n\n “Colombia in My Arms is an important documentary on the current panorama of Colombian society. The filmmakers go straight to the point.” - Jorge Cruz Jr. / Apostila de Cinema (Brazil)",
@@ -1906,16 +1905,12 @@
   },
   "elena ja miehet": {
    "id": 53156,
-   "img": "data/posters/e32c3830cd2869c3.jpg",
-   "r": 6.0,
+   "r": 0,
    "s": {
-    "en": "Set amid the military maneuvers and Quatorze Juillet carnivals of turn-of-the-century France, Jean Renoir’s delirious romantic comedy Elena and her Men stars a radiant Ingrid Bergman as a beautiful, but impoverished, Polish princess who drives men of all stations to fits of desperate love. When Elena elicits the fascination of a famous general, she finds herself at the center of romantic machinations and political scheming, with the hearts of several men—as well as the future of France—in her hands.",
+    "en": "",
     "fi": "1900-luvun alun Pariisissa puolalainen kreivitär Elena (Ingrid Bergman) ajaa rakastuneita miehiä epätoivon partaalle. Saatuaan kuuluisan kenraalin huomion Elena löytää itsensä poliittisen juonittelun keskeltä. Panoksena ovat sekä useiden miesten sydämet että koko Ranskan tulevaisuus. Elena ja miehet oli ranskalaisen elämänmenon pulssin tuntevan Jean Renoirin älykkäin elokuva."
    },
-   "tr": "",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "elämää kuoleman jälkeen": {
    "id": 571671,
@@ -3371,7 +3366,7 @@
   "joulutarina": {
    "id": 21501,
    "img": "data/posters/e1d133e1143a30e5.jpg",
-   "r": 7.2,
+   "r": 7.3,
    "s": {
     "en": "",
     "fi": "Taianomaisen joulutunnelman onnistuneesti tavoittava Joulutarina on lämminhenkinen ja koskettava satu siitä, kuinka orvosta Nikolas-pojasta tuli joulupukki. Kaksinkertaisella keskivertosuomalaiselokuvan budjetilla tuotettu elokuva oli suuri yleisömenestys, ja siitä on sittemmin tullut rakastettu jouluklassikko. Elokuvassa nähdään myös Antti Tuiskun valkokangasdebyytti."
@@ -3767,7 +3762,6 @@
     "kinotervakoski",
     "kinotoijala",
     "kirkkonummi",
-    "korjaamo",
     "kotkanleffat",
     "kurikankino",
     "kuvatahti",
@@ -8192,16 +8186,12 @@
   },
   "rakkautta italialaisittain": {
    "id": 41110,
-   "img": "data/posters/ed1250e6aa6ae17b.jpg",
-   "r": 6.7,
+   "r": 0,
    "s": {
-    "en": "Emma has left Russia to live with her husband in Italy. Now a member of a powerful industrial family, she is the respected mother of three, but feels unfulfilled. One day, Antonio, a talented chef and her son's friend, makes her senses kindle.",
+    "en": "",
     "fi": "Luca Guadagninon läpimurtoelokuvassa ylellistä mutta kontrolloitua elämää viettävän tehtaanomistajan vaimon (Tilda Swinton) kultainen häkki alkaa murtua hänen tutustuessaan poikansa ystävään, lahjakkaaseen kokkiin. Aistillisessa ja hienostuneessa melodraamassa kontrastin porvarilliselle Milanolle tarjoaa merellinen Sanremo."
    },
-   "tr": "https://www.youtube.com/watch?v=A6ew8N8piFU",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "rakkautta ja virtahepoja": {
    "id": 1450473,
@@ -9240,13 +9230,12 @@
   },
   "spider man brand new day": {
    "id": 969681,
-   "img": "data/posters/45f3e2165fbd29bb.jpg",
-   "r": 8.5,
+   "r": 0,
    "s": {
     "en": "",
     "fi": "Maailmanlaajuisen menestyksen saavuttaneen ja ennätyksiä rikkoneen Spider-Man: No Way Home -elokuvan jälkeen Spider-Man: Brand New Day aloittaa täysin uuden luvun Peter Parkerin ja Spider-Manin tarinassa. On kulunut neljä vuotta No Way Home -elokuvan tapahtumista, ja Peter on nyt aikuinen, joka elää täysin yksin poistettuaan itsensä vapaaehtoisesti rakastamiensa ihmisten elämästä ja muistoista. Taistellessaan rikollisuutta vastaan New Yorkissa, joka ei enää tunne hänen nimeään, hän on omistautunut täysin kaupungin suojelemiselle — täysipäiväisenä Spider-Manina. Mutta kun vaatimukset häntä kohtaan kasvavat, paine käynnistää yllättävän fyysisen muutoksen, joka uhkaa hänen olemassaoloaan. Samalla uusi outo rikosaalto synnyttää yhden voimakkaimmista uhista, jonka hän on koskaan kohdannut."
    },
-   "tr": "https://www.youtube.com/watch?v=P3uI5sLosKU"
+   "tr": ""
   },
   "spider man brand new day 2d": {
    "id": 969681,
@@ -10825,7 +10814,7 @@
   "uusin painajainen perheessä": {
    "id": 1400336,
    "img": "data/posters/9e18995cae5bcfd3.jpg",
-   "r": 7.2,
+   "r": 7.1,
    "s": {
     "en": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
     "fi": "Komediaikoni ja Emmy-voittaja Ben Stiller sekä kaksinkertainen Oscar-voittaja Robert De Niro nähdään jälleen yhdessä elokuvassa Uusin painajainen perheessä. Tähtikaartiin liittyy myös Grammy-voittaja ja Oscar-ehdokas Ariana Grande. Elokuva on uusin luku Painajainen perheessä -elokuvien sarjassa. Elokuvan on ohjannut ja käsikirjoittanut John Hamburg, joka oli mukana käsikirjoittamassa myös kolmea aiempaa elokuvaa, ja sen ovat tuottaneet Oscar-ehdokas Jane Rosenthal ja Robert De Niro Tribeca Productionsille sekä Ben Stiller ja Oscar-palkittu John Lesher Red Hour Filmsille."
@@ -11244,11 +11233,9 @@
     "biopallas",
     "biorex",
     "cinemantsala",
-    "gilda",
     "kinoaurora",
     "kirkkonummi",
     "kuvakukko",
-    "orion",
     "savonkinot"
    ],
    "r": 7.9,
@@ -11425,5 +11412,5 @@
    "tr": ""
   }
  },
- "generated": "2026-12-05"
+ "generated": "2026-12-06"
 }
