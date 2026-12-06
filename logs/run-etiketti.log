@@ -1,17 +1,18 @@
 [kinojuha] Kino Juha: 5 showtimes, 5 dates
 [kinojuha] VIP-Sali: 5 showtimes, 5 dates
 [kinojuha] synopses merged: 0
-[biovuoksi] Bio Vuoksi: 16 showtimes, 6 dates
+[biovuoksi] Bio Vuoksi: 15 showtimes, 6 dates
 [biovuoksi] synopses merged: 0
 [kkino] K-Kino: 15 showtimes, 9 dates
 [kkino] synopses merged: 0
-[biograni] Bio Grani: 1 showtimes, 1 dates
+[biograni] Bio Grani: no programme at the moment (adapter confirmed the venue empty); publishing an empty file
 [biograni] synopses merged: 0
-[niagara] Cinema Niagara: 26 showtimes, 12 dates
+[biograni] no programme published: https://biograni.fi/elokuvat/ohjelmistossa renders the template's empty programme
+[niagara] Cinema Niagara: 25 showtimes, 12 dates
 [niagara] synopses merged: 0
 [niagara] screening-note sentences left out of synopses: 1
-[run] http: 0 revalidated (304), 53 full, 53 not stored (origin said no-store), 0 cache entries written
+[run] http: 0 revalidated (304), 52 full, 52 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 5 attempted -- biograni.fi, biovuoksi.fi, cinemaniagara.fi, k-kino.fi, kinojuha.fi
-[run] etiketti: 6 venues, 68 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 5 site(s), 85.8s of fetching added up across workers that overlap, longest site 39.9s, longest queue wait 8.1s, 43.7s wall from this module's first fetch starting to its last ending
+[run] etiketti: 5 venues, 65 showtimes, 0 stale, 0 unverified, 0 pending, 1 with no programme, 0 failures
+[run] timing: 5 site(s), 91.1s of fetching added up across workers that overlap, longest site 43.0s, longest queue wait 9.4s, 45.8s wall from this module's first fetch starting to its last ending
 exit=0
