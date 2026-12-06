@@ -16,24 +16,24 @@
 [kinolaika] Kino Laika: 35 showtimes, 12 dates
 [kinolaika] Kino Laika: 35 showtimes, 12 dates
 [kinolaika] synopses merged: 0
-[kinomyyri] 13 screening(s) listed, 12 film page(s) read
+[kinomyyri] 12 screening(s) listed, 11 film page(s) read
 [kinomyyri] omitted 0 confirmed non-film(s) by evidence-backed exclusion over 0 screening(s), and 0 unresolved over 0
 [kinomyyri] override kojootti-vs-acme-dub: evidence-unavailable
 [kinomyyri] override must-pori-nakku: evidence-unavailable
-[kinomyyri] Kino Myyri: 13 showtimes, 7 dates
-[kinomyyri] Kino Myyri: 13 showtimes, 7 dates
+[kinomyyri] Kino Myyri: 12 showtimes, 7 dates
+[kinomyyri] Kino Myyri: 12 showtimes, 7 dates
 [kinomyyri] synopses merged: 0
-[kinokonepaja] 42 screening(s) listed, 14 film page(s) read
+[kinokonepaja] 41 screening(s) listed, 14 film page(s) read
 [kinokonepaja] omitted 0 confirmed non-film(s) by evidence-backed exclusion over 0 screening(s), and 4 unresolved over 4
 [kinokonepaja] unresolved: Billie maailmojen välissä, Everest: The Other Side, High Ground, Reel Rock Film Tour 20
 [kinokonepaja] override edward-scissorhands: evidence-unavailable
 [kinokonepaja] override gremlins: evidence-unavailable
 [kinokonepaja] override nightmare-on-elm-street: evidence-unavailable
-[kinokonepaja] Kino Konepaja: 38 showtimes, 18 dates
-[kinokonepaja] Kino Konepaja: 38 showtimes, 18 dates
+[kinokonepaja] Kino Konepaja: 37 showtimes, 18 dates
+[kinokonepaja] Kino Konepaja: 37 showtimes, 18 dates
 [kinokonepaja] synopses merged: 0
-[run] http: 23 revalidated (304), 62 full, 14 not stored (origin said no-store), 0 cache entries written
+[run] http: 23 revalidated (304), 61 full, 13 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 4 attempted -- kinokonepaja.fi, kinomyyri.fi, www.kinokilta.fi, www.kinolaika.fi
-[run] kinola: 4 venues, 110 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 4 site(s), 174.1s of fetching added up across workers that overlap, longest site 73.2s, longest queue wait 68.9s, 74.8s wall from this module's first fetch starting to its last ending
+[run] kinola: 4 venues, 108 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
+[run] timing: 4 site(s), 149.0s of fetching added up across workers that overlap, longest site 63.2s, longest queue wait 53.6s, 64.4s wall from this module's first fetch starting to its last ending
 exit=0
