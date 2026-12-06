@@ -1,11 +1,10 @@
-[kinohamina] 25 screening(s) over 8 film(s)
+[kinohamina] 17 screening(s) over 6 film(s)
 [kinohamina] 1 screening line(s) naming a date no row was read for, left out: Avengers: Doomsday: Raittiustalossa elokuvatoiminta aloitettiin H.R.Y:n (Haminan
-[kinohamina] 2 date(s) corrected by hand: Punaista lunta Ke 2.11. -> 2.12.; Punaista lunta To 3.11. -> 3.12.
-[kinohamina] Kino Hamina: 25 showtimes, 14 dates
-[kinohamina] Kino Hamina: 25 showtimes, 14 dates
+[kinohamina] Kino Hamina: 17 showtimes, 10 dates
+[kinohamina] Kino Hamina: 17 showtimes, 10 dates
 [kinohamina] synopses merged: 0
 [run] http: 0 revalidated (304), 1 full, 0 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 1 attempted -- www.hamina.fi
-[run] hamina: 1 venues, 25 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 1 site(s), 1.4s of fetching added up across workers that overlap, longest site 1.4s, longest queue wait 92.0s, 1.4s wall from this module's first fetch starting to its last ending
+[run] hamina: 1 venues, 17 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
+[run] timing: 1 site(s), 1.8s of fetching added up across workers that overlap, longest site 1.8s, longest queue wait 97.4s, 1.8s wall from this module's first fetch starting to its last ending
 exit=0

@@ -700,7 +700,6 @@
    "kr": "K-7",
    "krs": [
     "biogrand",
-    "biokaari",
     "biomarlon",
     "biopallas",
     "biorex",
@@ -710,6 +709,7 @@
     "biosavoy",
     "biostara",
     "cinemantsala",
+    "elokuviin",
     "helios",
     "ihmekompleksi",
     "isohannu",
@@ -763,7 +763,6 @@
    "kr": "K-7",
    "krs": [
     "biogrand",
-    "biokaari",
     "biomarlon",
     "biopallas",
     "biorex",
@@ -773,6 +772,7 @@
     "biosavoy",
     "biostara",
     "cinemantsala",
+    "elokuviin",
     "helios",
     "ihmekompleksi",
     "isohannu",
@@ -1531,10 +1531,12 @@
    "kr": "K-12",
    "krs": [
     "bioforum",
+    "biokaari",
     "biopallas",
     "biorex",
     "biorexkokkola",
     "cinemantsala",
+    "elokuviin",
     "gilda",
     "haapamaki",
     "ihmekompleksi",
@@ -1576,10 +1578,12 @@
    "kr": "K-12",
    "krs": [
     "bioforum",
+    "biokaari",
     "biopallas",
     "biorex",
     "biorexkokkola",
     "cinemantsala",
+    "elokuviin",
     "gilda",
     "haapamaki",
     "ihmekompleksi",
@@ -1644,10 +1648,12 @@
    "kr": "K-12",
    "krs": [
     "bioforum",
+    "biokaari",
     "biopallas",
     "biorex",
     "biorexkokkola",
     "cinemantsala",
+    "elokuviin",
     "gilda",
     "haapamaki",
     "ihmekompleksi",
@@ -2302,13 +2308,12 @@
   },
   "godzilla minus zero": {
    "id": 1381071,
-   "img": "data/posters/c7d77437d278666d.jpg",
-   "r": 7.7,
+   "r": 0,
    "s": {
     "en": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant.",
     "fi": "Sota nujersi Japanin nollille, ja Godzilla sysäsi sen miinukselle. Siitä on kulunut nyt kaksi vuotta, ja maa on kohdannut piinallisia haasteita toetakseen ja palatakseen tavalliseen arkielämään. Juuri, kun ihmiskunta on onnistunut takertumaan kovalla työllä ansaittuun rauhaan, uusi uhka iskee, murentaen toivon silmänräpäyksessä. Kolmatta kertaa ei ole. Kaikki päättyy tähän. Filmed for IMAX -projektina luotu GODZILLA MINUS ZERO on kuvattu IMAXin sertifioimilla digitaalisilla teräväpiirtokameroilla, ja sen äänen- ja kuvanlaatu on optimoitu ainutlaatuisella tavalla IMAX-valkokankaille. Faneja odottaa ihka uusiin, hurjiin ulottuvuuksiin yltävä Godzilla. GODZILLA MINUS ZERO on elokuvaelämys, josta ei kannata jäädä paitsi"
    },
-   "tr": "https://www.youtube.com/watch?v=Pu0pH5BuCPM"
+   "tr": ""
   },
   "good home free screening polish film weeks puolan elokuvaviikot": {
    "id": 1035047,
@@ -3317,12 +3322,16 @@
   },
   "joulupukin salainen paja puhumme suomea": {
    "id": 1578318,
+   "img": "data/posters/ce3885e6401a6f73.jpg",
    "r": 0,
    "s": {
-    "en": "",
+    "en": "Nine-year-old Mari is really looking forward to Christmas. Her journalist dad, Svein, on the other hand, loves his job so much, he barely notices the festive season. One night, Mari’s Christmas list vanishes – and in its place lies a mysterious mitten. The mitten sends Mari, Svein and her adventurous grandma on an exciting quest to find Santa Claus. Meanwhile, Stubby the Wishlist Elf is in a panic — he’s lost his mitten, which might just lead this curious family straight to the secret location of Santa’s workshop! He must stop them before it’s too late!",
     "fi": "Yhdeksänvuotias Mari herää keskellä yötä ja huomaa jonkun käyneen huoneessaan. Ainoa johtolanka öisestä vierailijasta on huoneeseen unohtunut tontun lapanen. Mari, isoäiti ja hyvin epäileväinen isä päätyvät yhdessä seikkailuntäyteiselle matkalle etsimään joulupukkia, mutta lapasen omistaja tekee kaikkensa pysäyttääkseen heidät. Joulupukin salainen paja ei saa paljastua – se olisi katastrofi! JOULUPUKIN SALAINEN PAJA elokuvateattereissa 13.11. kautta maan!"
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=Th2oNpWPSxI",
+   "ts": [
+    "en"
+   ]
   },
   "joulupukin salainen paja suomeksi": {
    "id": 1578318,
@@ -3413,8 +3422,8 @@
    "img": "data/posters/b54b094432ba9dce.jpg",
    "r": 0,
    "s": {
-    "en": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time the game comes to us—as Jumanji breaks free of its console, unleashing its chaos into our world.",
-    "fi": ""
+    "en": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
+    "fi": "Tänä jouluna Dwayne Johnson, Kevin Hart, Jack Black ja Karen Gillan palaavat yhteen elokuvassa Jumanji: Open World, joka on maailmanlaajuisesti rakastetun toimintaseikkailutrilogian hulvaton päätösosa. Sankarimme ovat aiemmin onnistuneet pakenemaan Jumanjin vaarallisista viidakoista, mutta tällä kertaa Jumanji pakenee ulos pelikonsolistaan ja päästää kaaoksensa valloilleen meidän maailmaamme."
    },
    "tr": "https://www.youtube.com/watch?v=nIw1O3zvOfE",
    "ts": [
@@ -3537,10 +3546,6 @@
   "kana": {
    "id": 1200666,
    "img": "data/posters/bce5d37074f8cd6c.jpg",
-   "kr": "K-12",
-   "krs": [
-    "kinoiiris"
-   ],
    "r": 0,
    "s": {
     "en": "Director: Cesar S.B. Abella\r Writers: Humilde ‘Meek’ Roxas, Cesar S.B. Abella\r Stars: Janine Barredo, John Regala, Toby Alejar, Jorge Estregan, Bing Davao, Edwin Reyes, Ernie David, Banjo Romero, Miles Francisco, Mariel Salvador, Kristine Zablan, Tess Orias, Gary Israel, Vic Varrion, Joe Andrade, Remy Gutierrez, Jing Caparas, Eddie Gicoso",
@@ -3756,7 +3761,6 @@
     "kinotar",
     "kinotervakoski",
     "kinotoijala",
-    "kirkkonummi",
     "kotkanleffat",
     "kurikankino",
     "kuvatahti",
@@ -5207,6 +5211,7 @@
     "kinokonepaja",
     "kinomarilyn",
     "kinomyyri",
+    "kirkkonummi",
     "korjaamo",
     "kulttuurimylly",
     "kuvakukko",
@@ -5368,7 +5373,6 @@
   },
   "lapin sota väliajalla": {
    "id": 1450460,
-   "img": "data/posters/c15d678a31ae397e.jpg",
    "r": 0,
    "s": {
     "en": "",
@@ -6426,16 +6430,12 @@
   },
   "nelly rapp porten till underjorden nelli rapp portti varjomaailmaan": {
    "id": 1749531,
-   "img": "data/posters/de9fb7507a1aa79e.jpg",
    "r": 0,
    "s": {
-    "en": "When Nelly reunites with her mother, she learns that an ancient vampire intends to open the gateway to the underworld—where a slumbering evil waits to be unleashed. Together with Valle and London, they must stop the vampire before disaster strikes.",
+    "en": "",
     "fi": "Kun Nelli tapaa jälleen äitinsä, hän saa tietää, että ikivanha vampyyri aikoo avata portin varjomaailmaan, jossa uinuva pahuus odottaa vapautumistaan. Yhdessä Vallen ja Londonin kanssa heidän on pysäytettävä vampyyri ennen kuin on liian myöhäistä."
    },
-   "tr": "",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "neulekino järki ja tunteet": {
    "r": 0,
@@ -6683,16 +6683,15 @@
     "biosalo",
     "biosavoy",
     "biostara",
-    "biovuoksi",
     "cinemantsala",
     "elokuviin",
     "gilda",
     "isohannu",
     "kino123",
     "kinoelo",
-    "kinohamina",
     "kinohirvi",
     "kinojuha",
+    "kinokulma",
     "kinolaika",
     "kinolumo",
     "kinomania",
@@ -6706,11 +6705,9 @@
     "kotkanleffat",
     "kuvakukko",
     "kuvatahti",
-    "laitilankino",
     "leffabuumi",
     "levisummit",
     "savonkinot",
-    "sheryl",
     "star",
     "studio123jarvenpaa",
     "studio123kouvola",
@@ -7479,6 +7476,7 @@
     "biorex",
     "biosalo",
     "cinemantsala",
+    "elokuviin",
     "haapamaki",
     "isohannu",
     "kinolumo",
@@ -7821,7 +7819,6 @@
     "niagara",
     "orion",
     "savonkinot",
-    "sheryl",
     "star",
     "studio123jarvenpaa",
     "studio123kouvola"
@@ -7926,9 +7923,9 @@
     "biorex",
     "biosalo",
     "cinemantsala",
+    "elokuviin",
     "helios",
     "kino123",
-    "kinohamina",
     "kinohirvi",
     "kinokuva",
     "kinolaika",
@@ -10811,16 +10808,12 @@
   },
   "uusin painajainen perheessä focker in law": {
    "id": 1400336,
-   "img": "data/posters/9e18995cae5bcfd3.jpg",
-   "r": 7.1,
+   "r": 0,
    "s": {
-    "en": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
+    "en": "",
     "fi": "Komediaikoni ja Emmy-voittaja Ben Stiller sekä kaksinkertainen Oscar-voittaja Robert De Niro nähdään jälleen yhdessä elokuvassa Uusin painajainen perheessä. Tähtikaartiin liittyy myös Grammy-voittaja ja Oscar-ehdokas Ariana Grande. Elokuva on uusin luku Painajainen perheessä -elokuvien sarjassa. Elokuvan on ohjannut ja käsikirjoittanut John Hamburg, joka oli mukana käsikirjoittamassa myös kolmea aiempaa elokuvaa, ja sen ovat tuottaneet Oscar-ehdokas Jane Rosenthal ja Robert De Niro Tribeca Productionsille sekä Ben Stiller ja Oscar-palkittu John Lesher Red Hour Filmsille."
    },
-   "tr": "https://www.youtube.com/watch?v=9CKu3WoMYCg",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "v h s beyond night visions": {
    "r": 0,
