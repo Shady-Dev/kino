@@ -1,16 +1,16 @@
 [token] using FINNKINO_TOKEN from the environment
 [sites] 17 cinemas
-[schedule] 2026-12-06: 266 showtimes
+[schedule] 2026-12-06: 33 showtimes
 [schedule] 2026-12-07: 331 showtimes
 [schedule] 2026-12-08: 313 showtimes
 [schedule] 2026-12-09: 372 showtimes
 [schedule] 2026-12-10: 375 showtimes
 [schedule] 2026-12-11: 0 showtimes
 [schedule] 2026-12-12: 2 showtimes
-[tmdb] no TMDB match (7): Miehenpuolet | Mysteerinäytös VII - 6.12. | NHL Monday Night Hockey Live in IMAX: Co | Nelli Rapp: Portti varjomaailmaan | Ooppera: Samson et Dalila | Pelaajatcom MAJOR EXPO | Verikreivitär
-[tmdb] weak candidate kept, not searched until 2026-12-07 (4): Buddy -> Buddy | Godzilla Minus Zero -> ゴジラ-0.0 | Hadoota -> حدوتة | Me olemme Pariisin orkesteri -> Nous, l'Orchestre
+[tmdb] no TMDB match (6): Miehenpuolet | NHL Monday Night Hockey Live in IMAX: Co | Nelli Rapp: Portti varjomaailmaan | Ooppera: Samson et Dalila | Pelaajatcom MAJOR EXPO | Verikreivitär
+[tmdb] weak candidate kept, not searched until 2026-12-07 (3): Buddy -> Buddy | Hadoota -> حدوتة | Me olemme Pariisin orkesteri -> Nous, l'Orchestre
 [tmdb] 0 new lookups, 0 re-checks, cache 244, 148 mergeable by id
-[films] 60 film entries
+[films] 57 film entries
 [attrs] dropped, neither format nor language (12): Ennakko | Erikois | Klassikko | Maxim | OCAP | Pkseutu | SEVERAL | TKU & R | Tampere | Tekijöitä | Varaus20 | myFinnkino
 [schedule] 17 venue files written, 0 kept as-is
 done
