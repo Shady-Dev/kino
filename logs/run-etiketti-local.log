@@ -1,53 +1,25 @@
-[kotkanleffat] Kinopalatsi Kotka: 33 showtimes, 17 dates
-[kotkanleffat] Trio 123: 48 showtimes, 6 dates
-[kotkanleffat] synopses merged: 0
-[biorexkokkola] Bio Rex Kokkola: 23 showtimes, 9 dates
-[biorexkokkola] synopses merged: 0
-[savonkinot] Tapio Joensuu: 46 showtimes, 9 dates
-[savonkinot] Killa Savonlinna: 4 showtimes, 3 dates
-[savonkinot] Kuvalinna Savonlinna: 11 showtimes, 8 dates
-[savonkinot] Kuvalipas Iisalmi: 21 showtimes, 8 dates
-[savonkinot] Maxim Varkaus: 21 showtimes, 7 dates
-[savonkinot] Kino-Hovi Kitee: 6 showtimes, 5 dates
-[savonkinot] synopses merged: 0
-[kinopirtti] Kinopirtti: 51 showtimes, 12 dates
-[kinopirtti] synopses merged: 0
-[leffabuumi] Kinolinna: 43 showtimes, 8 dates
-[leffabuumi] Kino Ritz: 20 showtimes, 16 dates
-[leffabuumi] Kino Saimaa: 2 showtimes, 2 dates
-[leffabuumi] synopses merged: 0
-[studio123jarvenpaa] Studio 123 Järvenpää: 36 showtimes, 9 dates
-[studio123jarvenpaa] synopses merged: 0
-[studio123kouvola] Studio 123 Kouvola: 45 showtimes, 18 dates
-[studio123kouvola] synopses merged: 0
-[ihmekompleksi] Ihme Kompleksi: 18 showtimes, 9 dates
-[ihmekompleksi] synopses merged: 0
-[kino123] Kino 123: 51 showtimes, 7 dates
-[kino123] synopses merged: 0
-[kinotar] Kinotar 123: 26 showtimes, 16 dates
-[kinotar] synopses merged: 0
-[biogrand] Bio Grand: 18 showtimes, 7 dates
-[biogrand] synopses merged: 0
-[kinoiiris] strand prefix split off 1 showtimes
-[kinoiiris] Kino Iiris: 28 showtimes, 16 dates
-[kinoiiris] synopses merged: 0
-[joutsankino] Joutsan Kino: 10 showtimes, 8 dates
-[joutsankino] synopses merged: 0
-[cine] Cine Keuda-Talo: no programme at the moment (adapter confirmed the venue empty); publishing an empty file
-[cine] Cine Nikkilä: no programme at the moment (adapter confirmed the venue empty); publishing an empty file
-[cine] synopses merged: 0
-[cine] no programme published: https://kiertue.cine.fi/elokuvat/ohjelmistossa renders the template's empty programme
-[star] strand prefix split off 3 showtimes
-[star] Elokuvateatteri Star: 81 showtimes, 11 dates
-[star] synopses merged: 0
-[kinokaustinen] Kino Kaustinen: 1 showtimes, 1 dates
-[kinokaustinen] synopses merged: 0
+[http] 403 from www.kotkanleffat.fi, gave up after 1 attempt(s) -- Server: cloudflare; CF-Ray: a6571218ae398d56-HEL
+[kotkanleffat] FAILED: https://www.kotkanleffat.fi/elokuvat/ohjelmistossa: the host answered the browser with a challenge (HTTP 403, HTTP 403, Server: cloudflare, CF-Ray: a6571218ae398d56-HEL). It is not executed, waited on or retried, and the site fails
+[biorexkokkola] FAILED: biorexkokkola not read: kotkanleffat met a challenge from eTiketti's Cloudflare front on etiketti.app earlier in this run (www.kotkanleffat.fi, HTTP 403). No request was sent and the site keeps its previous files
+[savonkinot] FAILED: savonkinot not read: kotkanleffat met a challenge from eTiketti's Cloudflare front on etiketti.app earlier in this run (www.kotkanleffat.fi, HTTP 403). No request was sent and the site keeps its previous files
+[kinopirtti] FAILED: kinopirtti not read: kotkanleffat met a challenge from eTiketti's Cloudflare front on etiketti.app earlier in this run (www.kotkanleffat.fi, HTTP 403). No request was sent and the site keeps its previous files
+[leffabuumi] FAILED: leffabuumi not read: kotkanleffat met a challenge from eTiketti's Cloudflare front on etiketti.app earlier in this run (www.kotkanleffat.fi, HTTP 403). No request was sent and the site keeps its previous files
+[studio123jarvenpaa] FAILED: studio123jarvenpaa not read: kotkanleffat met a challenge from eTiketti's Cloudflare front on etiketti.app earlier in this run (www.kotkanleffat.fi, HTTP 403). No request was sent and the site keeps its previous files
+[studio123kouvola] FAILED: studio123kouvola not read: kotkanleffat met a challenge from eTiketti's Cloudflare front on etiketti.app earlier in this run (www.kotkanleffat.fi, HTTP 403). No request was sent and the site keeps its previous files
+[ihmekompleksi] FAILED: ihmekompleksi not read: kotkanleffat met a challenge from eTiketti's Cloudflare front on etiketti.app earlier in this run (www.kotkanleffat.fi, HTTP 403). No request was sent and the site keeps its previous files
+[kino123] FAILED: kino123 not read: kotkanleffat met a challenge from eTiketti's Cloudflare front on etiketti.app earlier in this run (www.kotkanleffat.fi, HTTP 403). No request was sent and the site keeps its previous files
+[kinotar] FAILED: kinotar not read: kotkanleffat met a challenge from eTiketti's Cloudflare front on etiketti.app earlier in this run (www.kotkanleffat.fi, HTTP 403). No request was sent and the site keeps its previous files
+[biogrand] FAILED: biogrand not read: kotkanleffat met a challenge from eTiketti's Cloudflare front on etiketti.app earlier in this run (www.kotkanleffat.fi, HTTP 403). No request was sent and the site keeps its previous files
+[kinoiiris] FAILED: kinoiiris not read: kotkanleffat met a challenge from eTiketti's Cloudflare front on etiketti.app earlier in this run (www.kotkanleffat.fi, HTTP 403). No request was sent and the site keeps its previous files
+[joutsankino] FAILED: joutsankino not read: kotkanleffat met a challenge from eTiketti's Cloudflare front on etiketti.app earlier in this run (www.kotkanleffat.fi, HTTP 403). No request was sent and the site keeps its previous files
+[cine] FAILED: cine not read: kotkanleffat met a challenge from eTiketti's Cloudflare front on etiketti.app earlier in this run (www.kotkanleffat.fi, HTTP 403). No request was sent and the site keeps its previous files
+[star] FAILED: star not read: kotkanleffat met a challenge from eTiketti's Cloudflare front on etiketti.app earlier in this run (www.kotkanleffat.fi, HTTP 403). No request was sent and the site keeps its previous files
+[kinokaustinen] FAILED: kinokaustinen not read: kotkanleffat met a challenge from eTiketti's Cloudflare front on etiketti.app earlier in this run (www.kotkanleffat.fi, HTTP 403). No request was sent and the site keeps its previous files
 [haapamaki] Haapamäen Elokuvat: 19 showtimes, 13 dates
 [haapamaki] synopses merged: 0
-[kinomarilyn] Kino Marilyn: 78 showtimes, 24 dates
-[kinomarilyn] synopses merged: 0
+[kinomarilyn] FAILED: kinomarilyn not read: kotkanleffat met a challenge from eTiketti's Cloudflare front on etiketti.app earlier in this run (www.kotkanleffat.fi, HTTP 403). No request was sent and the site keeps its previous files
 [run] venuelists-local.json rewritten
-[run] http: 0 revalidated (304), 315 full, 315 not stored (origin said no-store), 0 cache entries written
-[run] hosts: 26 attempted -- biogrand.fi, haapamaenelokuvat.fi, ihmekompleksi.fi, kiertue.cine.fi, kino.joutsa.fi, kino123.fi, kinoiiris.com, kinokaustinen.fi, kotkanleffat.fi, lippu.elokuvateatteristar.fi, studio123.fi, studiot123.com, www.biogrand.fi, www.biorex.org, www.ihmekompleksi.fi, www.jamsankinotar.fi, www.kino123.fi, www.kinoiiris.com, www.kinokaustinen.fi, www.kinomarilyn.fi, www.kinopirtti.fi, www.kotkanleffat.fi, www.leffabuumi.fi, www.savonkinot.fi, www.studio123.fi, www.studiot123.com
-[run] etiketti: 25 venues, 740 showtimes, 0 stale, 0 unverified, 0 pending, 1 with no programme, 0 failures
-exit=0
+[run] http: 0 revalidated (304), 15 full, 15 not stored (origin said no-store), 0 cache entries written
+[run] hosts: 3 attempted -- haapamaenelokuvat.fi, kotkanleffat.fi, www.kotkanleffat.fi
+[run] etiketti: 1 venues, 19 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 17 failures
+exit=1
