@@ -1,10 +1,10 @@
-[elavienkuvien] 8 film(s) listed, 4 screening(s) over 4 date(s)
-[elavienkuvien] Elävienkuvien teatteri, Forssa: 4 showtimes, 4 dates
+[elavienkuvien] 8 film(s) listed, 3 screening(s) over 3 date(s)
+[elavienkuvien] Elävienkuvien teatteri, Forssa: 3 showtimes, 3 dates
 [elavienkuvien] 7 row(s) announced for a day with no clock time yet, left out
-[elavienkuvien] Elävienkuvien teatteri: 4 showtimes, 4 dates
+[elavienkuvien] Elävienkuvien teatteri: 3 showtimes, 3 dates
 [elavienkuvien] synopses merged: 0
 [run] venuelists-local.json rewritten
 [run] http: 0 revalidated (304), 9 full, 9 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 1 attempted -- www.elavienkuvienteatteri.fi
-[run] elavienkuvien: 1 venues, 4 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
+[run] elavienkuvien: 1 venues, 3 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
 exit=0
