@@ -8,11 +8,11 @@
 [biograni] Bio Grani: no programme at the moment (adapter confirmed the venue empty); publishing an empty file
 [biograni] synopses merged: 0
 [biograni] no programme published: https://biograni.fi/elokuvat/ohjelmistossa renders the template's empty programme
-[niagara] Cinema Niagara: 23 showtimes, 11 dates
+[niagara] Cinema Niagara: 23 showtimes, 12 dates
 [niagara] synopses merged: 0
 [niagara] screening-note sentences left out of synopses: 1
-[run] http: 0 revalidated (304), 51 full, 51 not stored (origin said no-store), 0 cache entries written
+[run] http: 0 revalidated (304), 50 full, 50 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 5 attempted -- biograni.fi, biovuoksi.fi, cinemaniagara.fi, k-kino.fi, kinojuha.fi
 [run] etiketti: 5 venues, 59 showtimes, 0 stale, 0 unverified, 0 pending, 1 with no programme, 0 failures
-[run] timing: 5 site(s), 82.3s of fetching added up across workers that overlap, longest site 39.7s, longest queue wait 7.6s, 43.6s wall from this module's first fetch starting to its last ending
+[run] timing: 5 site(s), 85.3s of fetching added up across workers that overlap, longest site 40.7s, longest queue wait 9.1s, 44.1s wall from this module's first fetch starting to its last ending
 exit=0

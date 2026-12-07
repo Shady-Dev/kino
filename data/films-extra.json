@@ -701,6 +701,7 @@
     "biorex",
     "biorexkokkola",
     "biosalo",
+    "biostara",
     "cinemantsala",
     "elokuviin",
     "helios",
@@ -724,7 +725,8 @@
     "levisummit",
     "savonkinot",
     "star",
-    "studio123jarvenpaa"
+    "studio123jarvenpaa",
+    "vihdinkino"
    ],
    "r": 6.5,
    "s": {
@@ -760,6 +762,7 @@
     "biorex",
     "biorexkokkola",
     "biosalo",
+    "biostara",
     "cinemantsala",
     "elokuviin",
     "helios",
@@ -783,7 +786,8 @@
     "levisummit",
     "savonkinot",
     "star",
-    "studio123jarvenpaa"
+    "studio123jarvenpaa",
+    "vihdinkino"
    ],
    "r": 6.5,
    "s": {
@@ -1290,6 +1294,14 @@
    },
    "tr": "https://www.youtube.com/watch?v=N4gr-uXUg1M"
   },
+  "das ziel quadruple trouble": {
+   "r": 0,
+   "s": {
+    "en": "",
+    "fi": "Berliinin poliisin murharyhmän jäsen löytyy kuolleena padelkentän parkkipaikalta. Sydänlihastulehdus. Vai onko sittenkään? Tapauksen tutkimukset johtavat uuden etsivätiimin vuosien takaisiin tapahtumiin – aikaan, jonka moni tiimissä olisi mieluiten jo jättänyt taakseen. Quadruple Trouble on turkulaisen indie-harrastajaryhmän tuottaman, Berliinin rikospoliisilaitokselle sijoittuvan komediallisen rikostrilogian kolmas osa."
+   },
+   "tr": ""
+  },
   "daughters of darkness": {
    "id": 446473,
    "r": 0,
@@ -1523,6 +1535,8 @@
     "biopallas",
     "biorex",
     "biorexkokkola",
+    "biosalo",
+    "biostara",
     "biovuoksi",
     "cinemantsala",
     "elokuviin",
@@ -1540,6 +1554,7 @@
     "kinolumo",
     "kinomania",
     "kinomarilyn",
+    "kinopiispanristi",
     "kinopirtti",
     "kinosampo",
     "kinotar",
@@ -1552,7 +1567,8 @@
     "savonkinot",
     "star",
     "studio123jarvenpaa",
-    "tapiola"
+    "tapiola",
+    "vihdinkino"
    ],
    "r": 0,
    "s": {
@@ -1571,6 +1587,8 @@
     "biopallas",
     "biorex",
     "biorexkokkola",
+    "biosalo",
+    "biostara",
     "biovuoksi",
     "cinemantsala",
     "elokuviin",
@@ -1588,6 +1606,7 @@
     "kinolumo",
     "kinomania",
     "kinomarilyn",
+    "kinopiispanristi",
     "kinopirtti",
     "kinosampo",
     "kinotar",
@@ -1600,7 +1619,8 @@
     "savonkinot",
     "star",
     "studio123jarvenpaa",
-    "tapiola"
+    "tapiola",
+    "vihdinkino"
    ],
    "r": 0,
    "s": {
@@ -1642,6 +1662,8 @@
     "biopallas",
     "biorex",
     "biorexkokkola",
+    "biosalo",
+    "biostara",
     "biovuoksi",
     "cinemantsala",
     "elokuviin",
@@ -1659,6 +1681,7 @@
     "kinolumo",
     "kinomania",
     "kinomarilyn",
+    "kinopiispanristi",
     "kinopirtti",
     "kinosampo",
     "kinotar",
@@ -1671,7 +1694,8 @@
     "savonkinot",
     "star",
     "studio123jarvenpaa",
-    "tapiola"
+    "tapiola",
+    "vihdinkino"
    ],
    "r": 0,
    "s": {
@@ -1745,6 +1769,7 @@
    "krs": [
     "bioforum",
     "biogrand",
+    "biomarilyn",
     "biopallas",
     "biorex",
     "biorexkokkola",
@@ -1754,6 +1779,7 @@
     "biostara",
     "cinemantsala",
     "elokuviin",
+    "helios",
     "isohannu",
     "kino123",
     "kinoelo",
@@ -1777,6 +1803,7 @@
     "studio123jarvenpaa",
     "studio123kouvola",
     "vaakuna",
+    "vihdinkino",
     "virtainpirtti"
    ],
    "r": 7.5,
@@ -1796,6 +1823,7 @@
    "krs": [
     "bioforum",
     "biogrand",
+    "biomarilyn",
     "biopallas",
     "biorex",
     "biorexkokkola",
@@ -1805,6 +1833,7 @@
     "biostara",
     "cinemantsala",
     "elokuviin",
+    "helios",
     "isohannu",
     "kino123",
     "kinoelo",
@@ -1828,6 +1857,7 @@
     "studio123jarvenpaa",
     "studio123kouvola",
     "vaakuna",
+    "vihdinkino",
     "virtainpirtti"
    ],
    "r": 7.5,
@@ -3721,6 +3751,7 @@
     "biorex",
     "biorexkokkola",
     "biosalo",
+    "biostara",
     "cinemantsala",
     "elokuviin",
     "ihmekompleksi",
@@ -3746,6 +3777,7 @@
     "kinotervakoski",
     "kinotoijala",
     "kotkanleffat",
+    "kulttuurimylly",
     "kurikankino",
     "kuvatahti",
     "leffabuumi",
@@ -3755,6 +3787,7 @@
     "star",
     "studio123jarvenpaa",
     "vaakuna",
+    "vihdinkino",
     "virtainpirtti"
    ],
    "r": 7.4,
@@ -5200,7 +5233,7 @@
     "studio123kouvola",
     "tapiola"
    ],
-   "r": 7.9,
+   "r": 7.8,
    "s": {
     "en": "La bola negra, which won the Best Director award in Cannes, has been described by the international press as “powerful”, “stunning” and “the most important historical queer film of all time”. The film is based on the figure of the poet Federico García Lorca, who was executed during the Spanish Civil War, and his unfinished novel. The story depicts the fates of three gay men in the years 1932, 1937 and 2017. War, forbidden desire, grief, guilt and hushed family secrets are all interwoven. Directed by Javier Calvo and Javier Ambrossi, the film features compelling performances from both young gay actors (including the singer Guitarricadelafuente) and veteran stars such as Lola Dueñas, Glenn Close, and Penélope Cruz. Supported by the Creative Europe programme – MEDIA.",
     "fi": "Cannesin pääkilpasarjan parhaan ohjauksen palkinnon voittanut La bola negra on kansainvälisen lehdistön mukaan ”vaikuttava”, ”tyrmäävä”, ”kautta aikojen tärkein historiallinen queer-kuvaelma”. Elokuvan taustalla on Espanjan sisällissodassa teloitetun runoilijan Federico García Lorcan hahmo ja hänen keskeneräiseksi jäänyt romaaninsa. Tarinassa kuvataan kolmen homoseksuaalin kohtaloita vuosina 1932, 1937 ja 2017. Yhteen nivoutuvat sota, kielletty halu, suru, syyllisyys ja vaietut perhesalaisuudet. Javier Calvon ja Javier Ambrossin ohjaaman elokuvan rooleissa vakuuttavat sekä nuoret gay-näyttelijät (mm. laulaja Guitarricadelafuente) että veteraanitähdet Lola Dueñas, Glenn Close ja Pénelope Cruz."
@@ -6120,12 +6153,34 @@
    "tr": ""
   },
   "minotaur": {
-   "r": 0,
+   "id": 848700,
+   "img": "data/posters/b01a276bcbd05b0d.jpg",
+   "kr": "K-12",
+   "krs": [
+    "bioforum",
+    "biorex",
+    "engel",
+    "gilda",
+    "kinoaurora",
+    "kinoiiris",
+    "kinokilta",
+    "kinokonepaja",
+    "kinomarilyn",
+    "kinopirtti",
+    "kulttuurimylly",
+    "kuvakukko",
+    "niagara",
+    "tapiola"
+   ],
+   "r": 7.3,
    "s": {
-    "en": "",
+    "en": "When Gleb, a successful company director, finds himself under siege from mounting corporate pressures, an increasingly unstable world, and the discovery of his wife's affair, the collapse of his carefully ordered life accelerates toward violence.",
     "fi": "Minotaur on venäläisohjaaja Andrei Zvjagintsevin odotettu uusi elokuva – sen valmistumista odotettiin yhdeksän vuotta! Se kertoo menestyneestä venäläisestä liikemiehestä Glebistä. Ammatillisten paineiden kasautuessa ja avioliiton rakoillessa Glebin huolellisessa järjestyksessä oleva elämä alkaa romahtaa väkivaltaisesti kiihtyen. Elokuvan tapahtumat sijoittuvat sijoittuvat syksyyn 2022. Rikosdraaman pääosissa nähdään Dmitri Mazuro v ja Iris Lebedeva. Elokuvatutkija Mia Öhman alustaa ennakkonäytöksen TI 24.11. KLO 19:30."
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=wdFIMrC4oW8",
+   "ts": [
+    "en"
+   ]
   },
   "minotaur alustus": {
    "id": 848700,
@@ -6660,6 +6715,7 @@
     "biorex",
     "biorexkokkola",
     "biosade",
+    "biosalo",
     "biosavoy",
     "biostara",
     "cinemantsala",
@@ -6690,7 +6746,8 @@
     "star",
     "studio123jarvenpaa",
     "studio123kouvola",
-    "vaakuna"
+    "vaakuna",
+    "vihdinkino"
    ],
    "r": 7.6,
    "s": {
@@ -6893,7 +6950,7 @@
   "onnen hetket": {
    "id": 53023,
    "img": "data/posters/e53a395f167733ed.jpg",
-   "r": 7.5,
+   "r": 7.4,
    "s": {
     "en": "Though married to the good-natured, beautiful Thérèse, young husband and father François finds himself falling unquestioningly into an affair with an attractive postal worker.",
     "fi": ""
@@ -7151,7 +7208,7 @@
     "savonkinot",
     "tapiola"
    ],
-   "r": 7.4,
+   "r": 7.0,
    "s": {
     "en": "Premiering in competition at the Cannes Film Festival, Paper Tiger is an intense and moving crime drama about two brothers chasing the American Dream, only to become entangled in a dangerous scheme. As they struggle to survive in the treacherous world of the Russian mafia, their family bonds begin to unravel, with devastating consequences. The events threaten their family and put the brothers’ trust in each other to the ultimate test. Starring Adam Driver, Miles Teller and Scarlett Johansson, the film is directed by James Gray, known for Ad Astra, Little Odessa and The Immigrant.",
     "fi": "1980-luvulle sijoittuva rikosdraama kertoo veljeksistä, joiden tuottoisat liiketoimet kietoutuvat järjestäytyneen rikollisuuden maailmaan. Koetukselle joutuvat niin veljesten perheidylli kuin näiden keskinäiset suhteensakin.",
@@ -7446,6 +7503,8 @@
    "kr": "S",
    "krs": [
     "biorex",
+    "biosalo",
+    "biostara",
     "elokuviin",
     "haapamaki",
     "isohannu",
@@ -7776,7 +7835,6 @@
    "img": "data/posters/ca46dd98e9982631.jpg",
    "kr": "K-16",
    "krs": [
-    "biopallas",
     "biorex",
     "cinemantsala",
     "gilda",
@@ -7891,6 +7949,7 @@
    "krs": [
     "biogrand",
     "biorex",
+    "biosalo",
     "elokuviin",
     "helios",
     "kino123",
@@ -10759,7 +10818,7 @@
   "uusin painajainen perheessä": {
    "id": 1400336,
    "img": "data/posters/9e18995cae5bcfd3.jpg",
-   "r": 7.1,
+   "r": 7.0,
    "s": {
     "en": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
     "fi": "Komediaikoni ja Emmy-voittaja Ben Stiller sekä kaksinkertainen Oscar-voittaja Robert De Niro nähdään jälleen yhdessä elokuvassa Uusin painajainen perheessä. Tähtikaartiin liittyy myös Grammy-voittaja ja Oscar-ehdokas Ariana Grande. Elokuva on uusin luku Painajainen perheessä -elokuvien sarjassa. Elokuvan on ohjannut ja käsikirjoittanut John Hamburg, joka oli mukana käsikirjoittamassa myös kolmea aiempaa elokuvaa, ja sen ovat tuottaneet Oscar-ehdokas Jane Rosenthal ja Robert De Niro Tribeca Productionsille sekä Ben Stiller ja Oscar-palkittu John Lesher Red Hour Filmsille."

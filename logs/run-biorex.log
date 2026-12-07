@@ -2,7 +2,7 @@
 [biorex] BioRex Redi: 97 showtimes
 [biorex] BioRex Verkatehdas: 84 showtimes
 [biorex] BioRex Sveitsi: 55 showtimes
-[biorex] BioRex Kajaani: 38 showtimes
+[biorex] BioRex Kajaani: 39 showtimes
 [biorex] BioRex Pietarsaari: 26 showtimes
 [biorex] BioRex Porvoo: 54 showtimes
 [biorex] BioRex Riihimäki: 29 showtimes
@@ -15,7 +15,7 @@
 [biorex] BioRex Redi: 97 showtimes, 17 dates
 [biorex] BioRex Verkatehdas: 84 showtimes, 17 dates
 [biorex] BioRex Sveitsi: 55 showtimes, 17 dates
-[biorex] BioRex Kajaani: 38 showtimes, 17 dates
+[biorex] BioRex Kajaani: 39 showtimes, 17 dates
 [biorex] BioRex Pietarsaari: 26 showtimes, 12 dates
 [biorex] BioRex Porvoo: 54 showtimes, 17 dates
 [biorex] BioRex Riihimäki: 29 showtimes, 13 dates
@@ -26,6 +26,6 @@
 [biorex] synopses merged: 0
 [run] http: 0 revalidated (304), 36 full, 0 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 1 attempted -- biorex.fi
-[run] biorex: 12 venues, 792 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 1 site(s), 84.3s of fetching added up across workers that overlap, longest site 84.3s, longest queue wait 0.0s, 84.3s wall from this module's first fetch starting to its last ending
+[run] biorex: 12 venues, 793 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
+[run] timing: 1 site(s), 99.4s of fetching added up across workers that overlap, longest site 99.4s, longest queue wait 0.0s, 99.4s wall from this module's first fetch starting to its last ending
 exit=0

@@ -1,13 +1,13 @@
-[helios] Kino Helios, Helsinki: 10 showtimes, 5 dates, 9 with a language, 10 of 53 event(s) are this house's cinema
+[helios] Kino Helios, Helsinki: 17 showtimes, 8 dates, 16 with a language, 17 of 60 event(s) are this house's cinema
 [helios] Vuotalo, Helsinki: 1 showtimes, 1 dates, 1 with a language, 1 of 33 event(s) are this house's cinema
 [helios] Kanneltalo, Helsinki: 1 showtimes, 1 dates, 0 with a language, 1 of 27 event(s) are this house's cinema
 [helios] strand prefix split off 2 showtimes
-[helios] Kino Helios: 10 showtimes, 5 dates
+[helios] Kino Helios: 17 showtimes, 8 dates
 [helios] Vuotalo: 1 showtimes, 1 dates
 [helios] Kanneltalo: 1 showtimes, 1 dates
 [helios] synopses merged: 0
 [helios] synopses skipped as screening notes: 1
 [run] hosts: 1 attempted -- api.hel.fi
-[run] helios: 3 venues, 12 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 1 site(s), 5.6s of fetching added up across workers that overlap, longest site 5.6s, longest queue wait 106.2s, 5.6s wall from this module's first fetch starting to its last ending
+[run] helios: 3 venues, 19 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
+[run] timing: 1 site(s), 5.5s of fetching added up across workers that overlap, longest site 5.5s, longest queue wait 129.0s, 5.5s wall from this module's first fetch starting to its last ending
 exit=0
