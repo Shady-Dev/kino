@@ -1,10 +1,10 @@
-[kinokilta] 20 screening(s) listed, 20 film page(s) read
+[kinokilta] 36 screening(s) listed, 24 film page(s) read
 [kinokilta] omitted 0 confirmed non-film(s) by evidence-backed exclusion over 0 screening(s), and 0 unresolved over 0
 [kinokilta] override retkikino-2026: evidence-unavailable
 [kinokilta] 3 synopsis/synopses withheld, no language settled: ChaO, Primetime, S Nicholas and the Lost Letter
 [kinokilta] 1 film(s) with a language name not read, that part left blank: Tiger on the Beat (Kantoninkiina)
-[kinokilta] Kino Kilta: 20 showtimes, 12 dates
-[kinokilta] Kino Kilta: 20 showtimes, 12 dates
+[kinokilta] Kino Kilta: 36 showtimes, 15 dates
+[kinokilta] Kino Kilta: 36 showtimes, 15 dates
 [kinokilta] synopses merged: 0
 [kinolaika] 60 screening(s) listed, 33 film page(s) read
 [kinolaika] omitted 0 confirmed non-film(s) by evidence-backed exclusion over 0 screening(s), and 21 unresolved over 25
@@ -24,17 +24,17 @@
 [kinomyyri] Kino Myyri: 11 showtimes, 6 dates
 [kinomyyri] Kino Myyri: 11 showtimes, 6 dates
 [kinomyyri] synopses merged: 0
-[kinokonepaja] 39 screening(s) listed, 14 film page(s) read
+[kinokonepaja] 38 screening(s) listed, 14 film page(s) read
 [kinokonepaja] omitted 0 confirmed non-film(s) by evidence-backed exclusion over 0 screening(s), and 4 unresolved over 4
 [kinokonepaja] unresolved: Billie maailmojen välissä, Everest: The Other Side, High Ground, Reel Rock Film Tour 20
 [kinokonepaja] override edward-scissorhands: evidence-unavailable
 [kinokonepaja] override gremlins: evidence-unavailable
 [kinokonepaja] override nightmare-on-elm-street: evidence-unavailable
-[kinokonepaja] Kino Konepaja: 35 showtimes, 17 dates
-[kinokonepaja] Kino Konepaja: 35 showtimes, 17 dates
+[kinokonepaja] Kino Konepaja: 34 showtimes, 17 dates
+[kinokonepaja] Kino Konepaja: 34 showtimes, 17 dates
 [kinokonepaja] synopses merged: 0
-[run] http: 21 revalidated (304), 61 full, 13 not stored (origin said no-store), 0 cache entries written
+[run] http: 20 revalidated (304), 66 full, 13 not stored (origin said no-store), 5 cache entries written
 [run] hosts: 4 attempted -- kinokonepaja.fi, kinomyyri.fi, www.kinokilta.fi, www.kinolaika.fi
-[run] kinola: 4 venues, 101 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 4 site(s), 159.5s of fetching added up across workers that overlap, longest site 64.8s, longest queue wait 65.2s, 67.1s wall from this module's first fetch starting to its last ending
+[run] kinola: 4 venues, 116 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
+[run] timing: 4 site(s), 190.5s of fetching added up across workers that overlap, longest site 82.2s, longest queue wait 71.2s, 87.8s wall from this module's first fetch starting to its last ending
 exit=0

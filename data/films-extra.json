@@ -276,7 +276,7 @@
    },
    "tr": ""
   },
-  "arne goes to spece arne lähtee avaruuteen": {
+  "arne goes to space arne lähtee avaruuteen": {
    "id": 1472679,
    "img": "data/posters/2169eb1a0d3f098e.jpg",
    "r": 0,
@@ -288,6 +288,15 @@
    "ts": [
     "en"
    ]
+  },
+  "arne goes to spece arne lähtee avaruuteen": {
+   "id": 1472679,
+   "r": 0,
+   "s": {
+    "en": "",
+    "fi": "Veljekset Arne ja Stefan elelevät pohjoisruotsalaisessa Brobyn kylässä halkojen hakkuun ja metsästysporukan nokittelun merkeissä. Kun eriskummallinen avaruusolento tekee puuliiterin taakse pakkolaskun, arki kääntyy päälaelleen – Stefan ei halua kattonsa alle yhtäkään siivellä elävää avaruusukkoa, kun taas Arne toivottaa metrinmittaisen otuksen tervetulleeksi ja nimeää tämän Rolandiksi."
+   },
+   "tr": ""
   },
   "arne lähtee avaruuteen": {
    "r": 0,
@@ -320,6 +329,19 @@
     "fi": "Millaisia asteroidit ovat? Ovatko ne harmittomia Aurinkoa kiertäviä taivaankappaleita, mahdollisia uhkia maapallon elämälle vai keinoja selvittää maailmankaikkeuden salaisuudet? Asteroid Quest -planetaarioelokuvassa opit asteroideista, niiden salaisuuksista ja siitä, miten tutkijat opettelevat ohjaamaan asteroideja pois radaltaan katastrofaalisten törmäysten ehkäisemiseksi."
    },
    "tr": ""
+  },
+  "astrid lindgrenin joulutarinoita fi dub": {
+   "id": 1212199,
+   "img": "data/posters/5e8cfa5dadbce749.jpg",
+   "r": 0,
+   "s": {
+    "en": "",
+    "fi": "Astu Astrid Lindgrenin maagiseen joulumaailmaan. Astrid Lindgrenin joulutarinoita vie katsojansa seikkailulle Astrid Lindgrenin rakastetuimpien hahmojen matkassa ja luo joulutunnelmaa kaikenikäisille!"
+   },
+   "tr": "https://www.youtube.com/watch?v=3uwFyaJ3Fm0",
+   "ts": [
+    "fi"
+   ]
   },
   "atlantic city": {
    "id": 23954,
@@ -423,6 +445,19 @@
     "fi": "Autot on seikkailu Ihmeperhe ja Nemoa etsimässä -elokuvien Oscar®-palkituilta tekijöiltä. Vauhtia, makeita menopelejä ja loistavaa animaatiota – riemua ja huumoria startista maaliin! Kilpa-auto Salama McQueen on matkalla Kaliforniaan osallistuakseen suureen Piston Cup -kisaan. Se eksyy valtatien 66:n varrella olevaan uinuvaan Syylari Cityyn. Siellä se tapaa Salli-nimisen Porschen, hinausauto Martin ja veteraaniauto Doc Hudsonin, jolla on arvoituksellinen menneisyys. Tämä sekalainen sakki auttaa Salamaa ymmärtämään, että elämässä on tärkeämpiäkin asioita kuin kilpaileminen, maine tai sponsorirahat. Kiinnitä siis turvavyösi ja valmistaudu vauhdikkaaseen menoon!"
    },
    "tr": ""
+  },
+  "avangers doomsday": {
+   "id": 1003596,
+   "img": "data/posters/b1eae52d6a765de3.jpg",
+   "r": 0,
+   "s": {
+    "en": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
+    "fi": "Marvel Studiosin Avengers: Doomsday -elokuvan ohjaavat Anthony ja Joe Russo. Tuottajina toimivat Kevin Feige, Louis D’Esposito ja Jonathan Schwartz. Elokuvan näyttelijäkaartiin kuuluvat Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie, Florence Pugh, Vanessa Kirby, Ebon Moss-Bachrach, Wyatt Russell, Channing Tatum, Simu Liu, Ian McKellen, Hayley Atwell, Tom Hiddleston, James Marsden, Patrick Stewart, Joseph Quinn, Sebastian Stan, David Harbour, Letitia Wright, Lewis Pullman, Kelsey Grammer, Kathryn Newton, Danny Ramirez, Winston Duke, Alan Cumming, Hannah John-Kamen, Rebecca Romijn, Mabel Cadena ja Tenoch Huerta Mejia. Elokuvassa Avengers: Doomsday kolmen eri universumin rakastetut sankarit ajautuvat kohtalokkaalle törmäyskurssille ja kohtaavat koko olemassaoloaan uhkaavan vaaran, jollaista he eivät ole koskaan ennen kohdanneet. Avengers: Doomsday saa ensi-iltansa vain elokuvateattereissa 16. joulukuuta 2026."
+   },
+   "tr": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
+   "ts": [
+    "en"
+   ]
   },
   "aveners doomsday": {
    "r": 0,
@@ -682,6 +717,7 @@
    "img": "data/posters/4634d78853ec8f0d.jpg",
    "kr": "K-7",
    "krs": [
+    "bioforum",
     "biogrand",
     "biomarlon",
     "biopallas",
@@ -743,6 +779,7 @@
    "img": "data/posters/4634d78853ec8f0d.jpg",
    "kr": "K-7",
    "krs": [
+    "bioforum",
     "biogrand",
     "biomarlon",
     "biopallas",
@@ -1535,6 +1572,7 @@
     "kino123",
     "kinoelo",
     "kinojuha",
+    "kinokilta",
     "kinokonepaja",
     "kinokulma",
     "kinokuva",
@@ -1545,17 +1583,21 @@
     "kinopiispanristi",
     "kinopirtti",
     "kinosampo",
+    "kinoset",
     "kinotar",
     "kinotervakoski",
     "kinotoijala",
+    "kinovirta",
     "korjaamo",
     "kotkanleffat",
+    "kuvatahti",
     "leffabuumi",
     "levisummit",
     "savonkinot",
     "star",
     "studio123jarvenpaa",
     "tapiola",
+    "vaakuna",
     "vihdinkino"
    ],
    "r": 0,
@@ -1588,6 +1630,7 @@
     "kino123",
     "kinoelo",
     "kinojuha",
+    "kinokilta",
     "kinokonepaja",
     "kinokulma",
     "kinokuva",
@@ -1598,17 +1641,21 @@
     "kinopiispanristi",
     "kinopirtti",
     "kinosampo",
+    "kinoset",
     "kinotar",
     "kinotervakoski",
     "kinotoijala",
+    "kinovirta",
     "korjaamo",
     "kotkanleffat",
+    "kuvatahti",
     "leffabuumi",
     "levisummit",
     "savonkinot",
     "star",
     "studio123jarvenpaa",
     "tapiola",
+    "vaakuna",
     "vihdinkino"
    ],
    "r": 0,
@@ -1664,6 +1711,7 @@
     "kino123",
     "kinoelo",
     "kinojuha",
+    "kinokilta",
     "kinokonepaja",
     "kinokulma",
     "kinokuva",
@@ -1674,17 +1722,21 @@
     "kinopiispanristi",
     "kinopirtti",
     "kinosampo",
+    "kinoset",
     "kinotar",
     "kinotervakoski",
     "kinotoijala",
+    "kinovirta",
     "korjaamo",
     "kotkanleffat",
+    "kuvatahti",
     "leffabuumi",
     "levisummit",
     "savonkinot",
     "star",
     "studio123jarvenpaa",
     "tapiola",
+    "vaakuna",
     "vihdinkino"
    ],
    "r": 0,
@@ -2084,12 +2136,6 @@
   },
   "fatherland": {
    "id": 1802918,
-   "kr": "K-7",
-   "krs": [
-    "gilda",
-    "kinokonepaja",
-    "kinometso"
-   ],
    "r": 0,
    "s": {
     "en": "This masterful film by Paweł Pawlikowski (Ida, Cold War), winner of the Best Director award at Cannes, delves into the relationship between the writer Thomas Mann and his daughter Erika, an actress, writer, journalist and rally driver, as they embark on a road trip through a Germany in ruins, from US-controlled Frankfurt to Weimar, which is under Soviet control. The lead roles are played by Oscar nominee Sandra Hüller and Hanns Zischler.",
@@ -2603,6 +2649,19 @@
    },
    "tr": ""
   },
+  "her private hell": {
+   "id": 1469342,
+   "img": "data/posters/5726c93ee5938468.jpg",
+   "r": 5.4,
+   "s": {
+    "en": "When a mysterious mist engulfs a futuristic metropolis, unleashing a deadly and elusive entity, a troubled young woman searches for her father. Her quest collides with an American GI on a harrowing odyssey to rescue his daughter from Hell.",
+    "fi": ""
+   },
+   "tr": "https://www.youtube.com/watch?v=C7E-0t1TfzM",
+   "ts": [
+    "en"
+   ]
+  },
   "her private hell night visions": {
    "r": 0,
    "s": {
@@ -2977,6 +3036,10 @@
   "i play rocky": {
    "id": 1286656,
    "img": "data/posters/9c082aaf04a1a909.jpg",
+   "kr": "K-12",
+   "krs": [
+    "biopallas"
+   ],
    "r": 8.3,
    "s": {
     "en": "The electrifying true story about an unknown actor with an unshakable belief that he wasn't just meant to write Rocky—he was meant to be Rocky Balboa. Told \"no\" at every turn, Sylvester Stallone bets everything on himself, holding the line on playing the lead against seemingly impossible odds.",
@@ -3768,9 +3831,9 @@
     "kinotar",
     "kinotervakoski",
     "kinotoijala",
+    "kinovirta",
     "kotkanleffat",
     "kulttuurimylly",
-    "kurikankino",
     "kuvatahti",
     "leffabuumi",
     "lieksankino",
@@ -5759,17 +5822,12 @@
    "tr": ""
   },
   "maan laulu": {
-   "id": 1091371,
-   "img": "data/posters/802a8936821c4e7b.jpg",
    "r": 0,
    "s": {
-    "en": "With Olin's 85-year-old father as guide, we experience Norway's most adventurous valley, Oldedalen in Nordfjord. He grew up here, and here generations before him have lived in balance with nature.",
+    "en": "",
     "fi": "SYNOPSIS Kurdilais-suomalainen lääkäri Rojin (Dilan Gwyn) on omistanut elämänsä humanitaariselle työlle, usein perheensä kustannuksella. Jatkuva poissaolo koettelee avioliittoa Ferhatin (Feyyaz Duman) kanssa, ja suhde teini-ikäiseen tyttäreen Azadiin (Zenan Tünc) kaipaa läheisyyttä. Tytär ei vielä tiedä olevansa adoptoitu, ja Rojin pohtii, kuinka kertoa tyttärelleen totuus. Kun Rojinin isä Nizam (Ali Seçkiner Alıcı) saapuu Ruotsista tapaamaan tytärtään, hän paljastaa vuosikymmeniä kantamansa salaisuuden. Rojin päättää lähteä yhdessä Azadin kanssa matkalle Kurdistaniin, selvittääkseen omaa menneisyyttä ja löytääkseen jälleen yhteyden tyttäreensä. Matka avaa oven suvun muistoihin, vaiettuihin salaisuuksiin ja mahdollisuuden uuteen yhteyteen."
    },
-   "tr": "https://www.youtube.com/watch?v=InpVP3fn7a8",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "mad max fury road": {
    "id": 76341,
@@ -5926,6 +5984,7 @@
     "biosalo",
     "biosavoy",
     "gilda",
+    "kinojuha",
     "kinolaika"
    ],
    "r": 0,
@@ -6159,6 +6218,7 @@
     "kinokonepaja",
     "kinomarilyn",
     "kinopirtti",
+    "korjaamo",
     "kulttuurimylly",
     "kuvakukko",
     "niagara",
@@ -6729,11 +6789,13 @@
     "kinoset",
     "kinotar",
     "kinotoijala",
+    "kinovirta",
     "kotkanleffat",
     "kuvakukko",
     "kuvatahti",
     "leffabuumi",
     "levisummit",
+    "matintupa",
     "savonkinot",
     "star",
     "studio123jarvenpaa",
@@ -8095,12 +8157,16 @@
   },
   "på svenska hexe den magiska världen": {
    "id": 1538497,
-   "r": 0,
+   "img": "data/posters/4634d78853ec8f0d.jpg",
+   "r": 6.5,
    "s": {
-    "en": "",
+    "en": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
     "fi": "BILLIE MAAILMOJEN VÄLISSÄ esittelee meille impulsiivisen ja omintakeisen teinitytön nimeltä Billie ja tämän ylisuojelevan äidin Alicen. Kun Billie saa yllättäen käyttöönsä salaisia taikavoimia, hän tempautuu saman tien kotoaan maagiseen Hexen valtakuntaan, missä häntä ovat vastaanottamassa Ms. Quill ja Elias Quire. Huikean matkansa edetessä Billie saa selville perhesalaisuuksia, jotka voivat mullistaa noitien taikamaailman ikiajoiksi."
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=9ke5KSOUl-U",
+   "ts": [
+    "en"
+   ]
   },
   "på svenska lilla spöket laban busar vidare": {
    "id": 1781923,
@@ -10653,8 +10719,7 @@
    "img": "data/posters/a8ac06319ada64c2.jpg",
    "kr": "K-7",
    "krs": [
-    "kuvakukko",
-    "niagara"
+    "kuvakukko"
    ],
    "r": 0,
    "s": {
@@ -11027,6 +11092,37 @@
   "violent night 2": {
    "id": 1078446,
    "img": "data/posters/4add0a7e08c657bd.jpg",
+   "kr": "K-16",
+   "krs": [
+    "bioforum",
+    "biokaari",
+    "biomarilyn",
+    "biorex",
+    "biorexkokkola",
+    "biosalo",
+    "biovuoksi",
+    "cinemantsala",
+    "elavienkuvien",
+    "elokuviin",
+    "ihmekompleksi",
+    "isohannu",
+    "kino123",
+    "kinohamina",
+    "kinokulma",
+    "kinokuva",
+    "kinolumo",
+    "kinomarilyn",
+    "kinopiispanristi",
+    "kinopirtti",
+    "kinoset",
+    "kinotar",
+    "kotkanleffat",
+    "kurikankino",
+    "leffabuumi",
+    "savonkinot",
+    "star",
+    "studio123jarvenpaa"
+   ],
    "r": 6.8,
    "s": {
     "en": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
@@ -11194,6 +11290,7 @@
     "biopallas",
     "biorex",
     "cinemantsala",
+    "gilda",
     "kinoaurora",
     "kirkkonummi",
     "kuvakukko",
