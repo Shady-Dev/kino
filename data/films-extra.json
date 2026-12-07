@@ -468,19 +468,6 @@
     "en"
    ]
   },
-  "avengers doomsday k": {
-   "id": 1003596,
-   "img": "data/posters/b1eae52d6a765de3.jpg",
-   "r": 0,
-   "s": {
-    "en": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-    "fi": ""
-   },
-   "tr": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
-   "ts": [
-    "en"
-   ]
-  },
   "avengers doomsday kostajat tuomiopäivä": {
    "id": 1003596,
    "img": "data/posters/b1eae52d6a765de3.jpg",
@@ -1532,6 +1519,7 @@
    "krs": [
     "bioforum",
     "biokaari",
+    "biomarlon",
     "biopallas",
     "biorex",
     "biorexkokkola",
@@ -1584,6 +1572,7 @@
    "krs": [
     "bioforum",
     "biokaari",
+    "biomarlon",
     "biopallas",
     "biorex",
     "biorexkokkola",
@@ -1659,6 +1648,7 @@
    "krs": [
     "bioforum",
     "biokaari",
+    "biomarlon",
     "biopallas",
     "biorex",
     "biorexkokkola",
@@ -1770,6 +1760,7 @@
     "bioforum",
     "biogrand",
     "biomarilyn",
+    "biomarlon",
     "biopallas",
     "biorex",
     "biorexkokkola",
@@ -1824,6 +1815,7 @@
     "bioforum",
     "biogrand",
     "biomarilyn",
+    "biomarlon",
     "biopallas",
     "biorex",
     "biorexkokkola",
@@ -7954,6 +7946,7 @@
     "helios",
     "kino123",
     "kinohirvi",
+    "kinojuha",
     "kinokuva",
     "kinolaika",
     "kinolumo",
