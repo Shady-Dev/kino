@@ -6,14 +6,10 @@
 [schedule] 2026-12-10: 375 showtimes
 [schedule] 2026-12-11: 0 showtimes
 [schedule] 2026-12-12: 2 showtimes
-[poster] c0633c9c-60c3-4204-b5eb-d6627ecf0980: no Pillow here, kept the CDN's bytes unresized
-[poster] fd223b37-d2be-4566-843c-10888c6c18fe: no Pillow here, kept the CDN's bytes unresized
 [schedule] 2026-12-13: 28 showtimes
 [tmdb] no TMDB match (7): Miehenpuolet | NHL Monday Night Hockey Live in IMAX: Co | Nelli Rapp: Portti varjomaailmaan | Ooppera: Samson et Dalila | Ooppera: The Magic Flute (encore 2006) | Pelaajatcom MAJOR EXPO | Suomen Kansallisbaletti: Pähkinänsärkijä
-[tmdb] weak match, no exact title (4): Buddy -> Buddy | Hadoota -> حدوتة | Me olemme Pariisin orkesteri -> Nous, l'Orchestre | Verikreivitär -> Die Blutgräfin
-[tmdb] rating held back, under 25 votes (5): Hadoota (8.0 / 7 votes) | Joulupukin salainen paja (7.0 / 1 votes) | Matka Piemonteen (6.2 / 4 votes) | Me olemme Pariisin orkesteri (6.8 / 14 votes) | Verikreivitär (4.0 / 2 votes)
-[tmdb] rating refresh: 9 scheduled, 9 re-read, 0 failed and still due, 0 deferred (budget 12)
-[tmdb] 5 new lookups, 23 re-checks, cache 246, 148 mergeable by id
+[tmdb] weak candidate kept, not searched until 2026-12-08 (4): Buddy -> Buddy | Hadoota -> حدوتة | Me olemme Pariisin orkesteri -> Nous, l'Orchestre | Verikreivitär -> Die Blutgräfin
+[tmdb] 0 new lookups, 0 re-checks, cache 246, 148 mergeable by id
 [films] 57 film entries
 [attrs] dropped, neither format nor language (12): Ennakko | Erikois | Klassikko | Maxim | OCAP | Pkseutu | SEVERAL | TKU & R | Tampere | Tekijöitä | Varaus20 | myFinnkino
 [schedule] 17 venue files written, 0 kept as-is
