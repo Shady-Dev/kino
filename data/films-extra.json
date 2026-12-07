@@ -341,16 +341,12 @@
   },
   "auringonnousu": {
    "id": 631,
-   "img": "data/posters/c560b9c1f476456f.jpg",
-   "r": 7.8,
+   "r": 0,
    "s": {
-    "en": "A married farmer falls under the spell of a slatternly woman from the city, who tries to convince him to drown his wife.",
+    "en": "",
     "fi": "Mykkäelokuvista runollisimmaksi ja elokuvista maailman kauneimmaksi noteerattu mestariteos on vaikuttanut moniin myöhempiin elokuvantekijöihin. Tarina nuoresta parista, joka kulkee synkeistä tunnelmista rakkauden ja luottamuksen uudelleen löytämiseen on niin näyttelijöiden, elokuvakerronnan kuin suurten tunteiden juhlaa."
    },
-   "tr": "https://www.youtube.com/watch?v=PCgbFay53BA",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "autofiktio": {
    "id": 1088548,
@@ -704,10 +700,7 @@
     "biopallas",
     "biorex",
     "biorexkokkola",
-    "biosade",
     "biosalo",
-    "biosavoy",
-    "biostara",
     "cinemantsala",
     "elokuviin",
     "helios",
@@ -716,7 +709,6 @@
     "julia",
     "kino123",
     "kinoelo",
-    "kinohirvi",
     "kinolumo",
     "kinomania",
     "kinomarilyn",
@@ -767,10 +759,7 @@
     "biopallas",
     "biorex",
     "biorexkokkola",
-    "biosade",
     "biosalo",
-    "biosavoy",
-    "biostara",
     "cinemantsala",
     "elokuviin",
     "helios",
@@ -779,7 +768,6 @@
     "julia",
     "kino123",
     "kinoelo",
-    "kinohirvi",
     "kinolumo",
     "kinomania",
     "kinomarilyn",
@@ -973,7 +961,7 @@
     "en": "Inside the colorful world of \"It's Buddy!\", a group of children spend their days singing, dancing, and helping Buddy - bright orange unicorn - spread happiness. But when one child refuses to play along, Buddy is not pleased and cracks begin to appear in this seemingly perfect world.",
     "fi": "Buddy on komediakauhuelokuva, joka kertoo surrealistiseen lastenohjelmaan loukkuun jääneistä lapsista. Heidän on löydettävä keino paeta ilkeää, yksisarvisen hahmossa esiintyvää juontajaa."
    },
-   "tr": "https://www.youtube.com/watch?v=pHPx4LzCna0",
+   "tr": "https://www.youtube.com/watch?v=bj7LulOkqUM",
    "ts": [
     "en"
    ]
@@ -3232,16 +3220,12 @@
   },
   "jesaja": {
    "id": 1750532,
-   "img": "data/posters/b73ec0b32c5eeec7.jpg",
    "r": 0,
    "s": {
-    "en": "The fifth year of the New Normal begins in 2024. Finland prepares for war. In Helsinki, Jesaja Jalonen, a remote digital worker, prepares for the run of his life.",
+    "en": "",
     "fi": "Jesaja on dokufiktiivinen kuvaus päähenkilönsä edesottamuksista vuoden 2024 Suomen todellisten tapahtumien keskellä nyky-Helsingin scifi-dystopia-maisemassa. Jesaja Jalonen, 33-vuotias etädigityöläinen ja maratoonari, joka kuuntelee profeetta Jesajan kirjaa elämänsä soundtrackina, ajautuu sotaan valmistautuvassa pääkaupungissa psykologis-poliittis- hengelliselle matkalle. Jesajan jokainen askel asioiden tiedostamisessa vie häntä eteenpäin kohti täydellistä syrjäytymistä yhteiskunnasta. Jesaja o n elokuvantekijäpari Jenni & Lauri Luhdan kolmas pitkä elokuva. Se on heidän ensimmäinen suomenkielinen täyspitkä teoksensa ja ensimmäinen joka myös käsittelee Suomea. Tutustu elokuvaan ja tekijöihin täältä:"
    },
-   "tr": "",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "jimmy and stiggs night visions": {
    "r": 0,
@@ -3736,9 +3720,7 @@
     "biomarilyn",
     "biorex",
     "biorexkokkola",
-    "biosade",
     "biosalo",
-    "biostara",
     "cinemantsala",
     "elokuviin",
     "ihmekompleksi",
@@ -3749,7 +3731,6 @@
     "kinoelo",
     "kinohamina",
     "kinohannikainen",
-    "kinohirvi",
     "kinojuha",
     "kinokulma",
     "kinokuva",
@@ -3980,7 +3961,6 @@
    "kr": "K-12",
    "krs": [
     "biorex",
-    "cinemantsala",
     "gilda",
     "haapamaki",
     "kinolumo",
@@ -4033,7 +4013,6 @@
    "kr": "K-12",
    "krs": [
     "biorex",
-    "cinemantsala",
     "gilda",
     "haapamaki",
     "kinolumo",
@@ -6681,7 +6660,6 @@
     "biorex",
     "biorexkokkola",
     "biosade",
-    "biosalo",
     "biosavoy",
     "biostara",
     "cinemantsala",
@@ -6784,13 +6762,12 @@
   },
   "obsession": {
    "id": 1339713,
-   "img": "data/posters/b087e78e6e9510ef.jpg",
-   "r": 8.2,
+   "r": 0,
    "s": {
     "en": "",
     "fi": "Kun toivoton romantikko katkaisee salaperäisen “toivepajun” saadakseen ihastuksena rakastumaan itseensä, hän tajuaa saaneensa juuri sen, mitä toivoikin. Mutta pian hänelle valkenee, että joistakin toiveista joutuu maksamaan synkän hinnan."
    },
-   "tr": "https://www.youtube.com/watch?v=gMC8kkwbIQQ"
+   "tr": ""
   },
   "oddities": {
    "id": 1486256,
@@ -7098,17 +7075,13 @@
   },
   "other mommy": {
    "id": 1400837,
-   "img": "data/posters/952438d819839253.jpg",
-   "r": 6.5,
+   "r": 0,
    "s": {
-    "en": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
+    "en": "",
     "fi": "Modernin kauhun vaikutusvaltaisimpiin tekijöihin lukeutuva tuottaja James Wan sekä Blumhouse Atomic Monster (Backrooms, Obsession) vievät katsojat pelottavalle matkalle nousevan genreohjaajan Rob Savagen johdolla. Tarina sukeltaa nuoren tytön, Belan, synkkenevään maailmaan hänen muodostaessaan suhteen kodissaan asuvaan pahansuopaan olentoon, joka näyttää hämmentävän paljon hänen omalta äidiltään.",
     "sv": "Den unga flickan Bela bygger en relation med ett skrämmande väsen som finns i hennes rum. Ett väsen som är kusligt likt hennes egen mamma. Från producenten James Wan och studion bakom \"Backrooms\" och \"Obsession\"."
    },
-   "tr": "https://www.youtube.com/watch?v=-mnTITqqiT0",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "outsider freud": {
    "id": 1398383,
@@ -7259,7 +7232,6 @@
   },
   "pelikaanimies": {
    "id": 55502,
-   "img": "data/posters/e7af75af37f02cf7.jpg",
    "r": 0,
    "s": {
     "en": "",
@@ -7475,8 +7447,6 @@
    "kr": "S",
    "krs": [
     "biorex",
-    "biosalo",
-    "cinemantsala",
     "elokuviin",
     "haapamaki",
     "isohannu",
@@ -7922,8 +7892,6 @@
    "krs": [
     "biogrand",
     "biorex",
-    "biosalo",
-    "cinemantsala",
     "elokuviin",
     "helios",
     "kino123",
@@ -8253,7 +8221,6 @@
   },
   "red rue express": {
    "id": 1479369,
-   "img": "data/posters/57d61d7b9a827610.jpg",
    "r": 0,
    "s": {
     "en": "Mykola Ivanovych gets the opportunity to mentor a young conductor, Denys. However, the young man has little interest in learning from an experienced railway worker. Instead, Denys is captivated by the charming blogger Diana, who shares a compartment with his mentor. As a result, Mykola Ivanovych is forced to rely on his own unconventional methods of training the next generation of Ukrainian Railways personnel. Mykola Ivanovych’s former colleagues, Petrovych and Pavlivna, who both work in the dining car, are at odds. Pavlivna has grown tired of waiting for Petrovych to propose. Will he realize his mistake before losing the most important woman in his life? The adventures of our heroes culminate on Independence Day. At a festive concert in the Carpathian Mountains, everyone joins in singing the legendary Red Ruta , the Ukrainian anthem of true love.",
@@ -9064,16 +9031,12 @@
   },
   "sid nancy": {
    "id": 14924,
-   "img": "data/posters/c527c6e66d6388f4.jpg",
-   "r": 6.7,
+   "r": 0,
    "s": {
-    "en": "January 1978. After their success in England, the punk rock band Sex Pistols venture out on their tour of the southern United States. Temperamental bassist Sid Vicious is forced by his band mates to travel without his troubled girlfriend, Nancy Spungen, who will meet him in New York. When the band breaks up and Sid begins his solo career in a hostile city, the turbulent couple definitely falls into the depths of drug addiction.",
+    "en": "",
     "fi": "Kulttiohjaaja Alex Coxin toinen elokuva Sid & Nancy oli dramatisointi Sex Pistols -basisti ja punkikoni Sid Viciousin ja Nancy Spungenin tuhoisasta rakkaustarinasta. Riipaiseva dekadenssikuvaus herätti närää bändikaveri John Lydonissa, mutta elokuva sai kriitikoilta suitsutusta. Sidin roolissa nähdään nuori Gary Oldman yhtä intensiivisenä kuin aina."
    },
-   "tr": "https://www.youtube.com/watch?v=TubehkbjOuI",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "siirtyy teijo lindström milana misic syysillan syleilyssä": {
    "r": 0,
@@ -11359,5 +11322,5 @@
    "tr": ""
   }
  },
- "generated": "2026-12-06"
+ "generated": "2026-12-07"
 }
