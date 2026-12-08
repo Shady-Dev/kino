@@ -17,24 +17,26 @@
 [kinolaika] Kino Laika: 35 showtimes, 12 dates
 [kinolaika] Kino Laika: 35 showtimes, 12 dates
 [kinolaika] synopses merged: 0
-[kinomyyri] 11 screening(s) listed, 11 film page(s) read
-[kinomyyri] omitted 0 confirmed non-film(s) by evidence-backed exclusion over 0 screening(s), and 0 unresolved over 0
+[kinomyyri] 20 screening(s) listed, 14 film page(s) read
+[kinomyyri] omitted 0 confirmed non-film(s) by evidence-backed exclusion over 0 screening(s), and 1 unresolved over 1
+[kinomyyri] unresolved: Avengers: Doomsday
 [kinomyyri] override kojootti-vs-acme-dub: evidence-unavailable
 [kinomyyri] override must-pori-nakku: evidence-unavailable
-[kinomyyri] Kino Myyri: 11 showtimes, 6 dates
-[kinomyyri] Kino Myyri: 11 showtimes, 6 dates
+[kinomyyri] 1 film(s) with a language name not read, that part left blank: Maan laulu (turkkilainen, kurdi)
+[kinomyyri] Kino Myyri: 19 showtimes, 9 dates
+[kinomyyri] Kino Myyri: 19 showtimes, 9 dates
 [kinomyyri] synopses merged: 0
-[kinokonepaja] 37 screening(s) listed, 13 film page(s) read
+[kinokonepaja] 36 screening(s) listed, 13 film page(s) read
 [kinokonepaja] omitted 0 confirmed non-film(s) by evidence-backed exclusion over 0 screening(s), and 4 unresolved over 4
 [kinokonepaja] unresolved: Billie maailmojen välissä, Everest: The Other Side, High Ground, Reel Rock Film Tour 20
 [kinokonepaja] override edward-scissorhands: evidence-unavailable
 [kinokonepaja] override gremlins: evidence-unavailable
 [kinokonepaja] override nightmare-on-elm-street: evidence-unavailable
-[kinokonepaja] Kino Konepaja: 33 showtimes, 16 dates
-[kinokonepaja] Kino Konepaja: 33 showtimes, 16 dates
+[kinokonepaja] Kino Konepaja: 32 showtimes, 15 dates
+[kinokonepaja] Kino Konepaja: 32 showtimes, 15 dates
 [kinokonepaja] synopses merged: 0
-[run] http: 0 revalidated (304), 85 full, 13 not stored (origin said no-store), 25 cache entries written
+[run] http: 25 revalidated (304), 63 full, 16 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 4 attempted -- kinokonepaja.fi, kinomyyri.fi, www.kinokilta.fi, www.kinolaika.fi
-[run] kinola: 4 venues, 115 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 4 site(s), 174.7s of fetching added up across workers that overlap, longest site 68.3s, longest queue wait 70.0s, 69.5s wall from this module's first fetch starting to its last ending
+[run] kinola: 4 venues, 122 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
+[run] timing: 4 site(s), 162.4s of fetching added up across workers that overlap, longest site 64.8s, longest queue wait 64.6s, 67.7s wall from this module's first fetch starting to its last ending
 exit=0

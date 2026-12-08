@@ -473,7 +473,8 @@
    "r": 0,
    "s": {
     "en": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-    "fi": "Synopsis lisätään pian."
+    "fi": "Synopsis lisätään pian.",
+    "sv": "Största händelsen i filmvärlden 2026 är utan tvekan premiären av AVENGERS: DOOMSDAY! Den mest efterlängtade Marvelfilmen efter Avengers Endgame. Avengers, Wakandaner, Fantastic Four och X-Men slår sig samman mot skurken Doctor Doom."
    },
    "tr": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8"
   },
@@ -724,7 +725,9 @@
     "biopallas",
     "biorex",
     "biorexkokkola",
+    "biosade",
     "biosalo",
+    "biosavoy",
     "biostara",
     "cinemantsala",
     "elokuviin",
@@ -734,6 +737,7 @@
     "julia",
     "kino123",
     "kinoelo",
+    "kinohirvi",
     "kinolumo",
     "kinomania",
     "kinomarilyn",
@@ -787,7 +791,9 @@
     "biopallas",
     "biorex",
     "biorexkokkola",
+    "biosade",
     "biosalo",
+    "biosavoy",
     "biostara",
     "cinemantsala",
     "elokuviin",
@@ -797,6 +803,7 @@
     "julia",
     "kino123",
     "kinoelo",
+    "kinohirvi",
     "kinolumo",
     "kinomania",
     "kinomarilyn",
@@ -1401,6 +1408,10 @@
   "die hard 1988": {
    "id": 562,
    "img": "data/posters/76321f149b809fca.jpg",
+   "kr": "K-16",
+   "krs": [
+    "biomarilyn"
+   ],
    "r": 7.8,
    "s": {
     "en": "",
@@ -1562,6 +1573,7 @@
     "biopallas",
     "biorex",
     "biorexkokkola",
+    "biosade",
     "biosalo",
     "biostara",
     "biovuoksi",
@@ -1574,6 +1586,7 @@
     "jarvelankino",
     "kino123",
     "kinoelo",
+    "kinohirvi",
     "kinojuha",
     "kinokilta",
     "kinokonepaja",
@@ -1593,9 +1606,11 @@
     "kinovirta",
     "korjaamo",
     "kotkanleffat",
+    "kurikankino",
     "kuvatahti",
     "leffabuumi",
     "levisummit",
+    "matintupa",
     "niagara",
     "savonkinot",
     "star",
@@ -1607,7 +1622,8 @@
    "r": 0,
    "s": {
     "en": "Directed by Denis Villeneuve and co-written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on Frank Herbert’s novel Dune: Messiah and provides an epic conclusion to Villeneuve’s trilogy. The film stars Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankolé, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson and Javier Bardem, with Nakoa-Wolf Momoa and Ida Brooke making their debuts.",
-    "fi": ""
+    "fi": "",
+    "sv": "THE EPIC CONCLUSION! \"Dune: Part Three\" utspelar sig nästan två decennier efter att Paul Atreides tagit kontroll över Imperiet. Nu, som en hänsynslös kejsare, tvingas Paul konfrontera konsekvenserna av sitt styre när gamla allierade återvänder, nya skrämmande hot växer fram och förräderi lurar i varje skugga. Plågad av syner om Imperiets sammanbrott och återkomsten av sin sedan länge förlorade kärlek dras Paul in i en omfattande konspiration, med Chani i centrum för det växande mysteriet. När fienderna kommer allt närmare måste Paul konfrontera maktens verkliga pris och ödet för dem han älskar mest."
    },
    "tr": "https://www.youtube.com/watch?v=uJqaGLmZpGo"
   },
@@ -1622,6 +1638,7 @@
     "biopallas",
     "biorex",
     "biorexkokkola",
+    "biosade",
     "biosalo",
     "biostara",
     "biovuoksi",
@@ -1634,6 +1651,7 @@
     "jarvelankino",
     "kino123",
     "kinoelo",
+    "kinohirvi",
     "kinojuha",
     "kinokilta",
     "kinokonepaja",
@@ -1653,9 +1671,11 @@
     "kinovirta",
     "korjaamo",
     "kotkanleffat",
+    "kurikankino",
     "kuvatahti",
     "leffabuumi",
     "levisummit",
+    "matintupa",
     "niagara",
     "savonkinot",
     "star",
@@ -1705,6 +1725,7 @@
     "biopallas",
     "biorex",
     "biorexkokkola",
+    "biosade",
     "biosalo",
     "biostara",
     "biovuoksi",
@@ -1717,6 +1738,7 @@
     "jarvelankino",
     "kino123",
     "kinoelo",
+    "kinohirvi",
     "kinojuha",
     "kinokilta",
     "kinokonepaja",
@@ -1736,9 +1758,11 @@
     "kinovirta",
     "korjaamo",
     "kotkanleffat",
+    "kurikankino",
     "kuvatahti",
     "leffabuumi",
     "levisummit",
+    "matintupa",
     "niagara",
     "savonkinot",
     "star",
@@ -1834,7 +1858,6 @@
     "isohannu",
     "kino123",
     "kinoelo",
-    "kinohannikainen",
     "kinohirvi",
     "kinojuha",
     "kinokulma",
@@ -1848,6 +1871,7 @@
     "kinotar",
     "kinotoijala",
     "kotkanleffat",
+    "kurikankino",
     "leffabuumi",
     "marita",
     "savonkinot",
@@ -1890,7 +1914,6 @@
     "isohannu",
     "kino123",
     "kinoelo",
-    "kinohannikainen",
     "kinohirvi",
     "kinojuha",
     "kinokulma",
@@ -1904,6 +1927,7 @@
     "kinotar",
     "kinotoijala",
     "kotkanleffat",
+    "kurikankino",
     "leffabuumi",
     "marita",
     "savonkinot",
@@ -3452,6 +3476,16 @@
    },
    "tr": ""
   },
+  "jouluspeciaali die hard": {
+   "id": 562,
+   "img": "data/posters/76321f149b809fca.jpg",
+   "r": 7.8,
+   "s": {
+    "en": "",
+    "fi": "Newyorkilainen poliisi John McClane saapuu jouluaattona Los Angelesiin sopimaan välejään vaimonsa Hollyn kanssa pilvenpiirtäjän joulujuhliin. Kesken juhlien Hans Gruberin johtama rikollisjoukko valtaa Nakatomi Plazan, ottaa vieraat panttivangeiksi ja pyrkii ryöstämään 640 miljoonan dollarin arvopaperit. Vapaana oleva McClane joutuu taistelemaan yksin terroristejä vastaan, pelastamaan panttivangit ja estämään ryöstön."
+   },
+   "tr": "https://www.youtube.com/watch?v=4Wi28Vsi_ZU"
+  },
   "joulutarina": {
    "id": 21501,
    "img": "data/posters/e1d133e1143a30e5.jpg",
@@ -3548,6 +3582,7 @@
    "krs": [
     "biovuoksi",
     "kinolaika",
+    "kinomyyri",
     "star",
     "tapiola"
    ],
@@ -3814,6 +3849,7 @@
     "biomarilyn",
     "biorex",
     "biorexkokkola",
+    "biosade",
     "biosalo",
     "biostara",
     "cinemantsala",
@@ -3826,7 +3862,7 @@
     "kinoakseli",
     "kinoelo",
     "kinohamina",
-    "kinohannikainen",
+    "kinohirvi",
     "kinojuha",
     "kinokulma",
     "kinokuva",
@@ -3834,6 +3870,7 @@
     "kinolumo",
     "kinomania",
     "kinomarilyn",
+    "kinomyyri",
     "kinopiispanristi",
     "kinopirtti",
     "kinosampo",
@@ -4061,9 +4098,7 @@
     "biorex",
     "gilda",
     "haapamaki",
-    "kinolumo",
     "kinomarilyn",
-    "kinomyyri",
     "kinopiispanristi",
     "leffabuumi",
     "orion",
@@ -4114,9 +4149,7 @@
     "biorex",
     "gilda",
     "haapamaki",
-    "kinolumo",
     "kinomarilyn",
-    "kinomyyri",
     "kinopiispanristi",
     "leffabuumi",
     "orion",
@@ -5169,6 +5202,19 @@
    },
    "tr": ""
   },
+  "kyllä isä osaa espanjassa elokuvanäytös": {
+   "id": 1767503,
+   "img": "data/posters/f757537641360cd7.jpg",
+   "r": 0,
+   "s": {
+    "en": "",
+    "fi": "Perheen vastustuksesta huolimatta isä päättää toteuttaa unelmansa eläkepäivistä Espanjassa. Mutta miten Suomen tunnetuin perhe pärjää Espanjan auringon alla torakoiden, salsan ensiaskeleiden ja rantatuolien lomassa?  Entä solmiiko isä kiinteistökaupoilla elämänsä diilin - vai menettääkö hän kaiken?"
+   },
+   "tr": "",
+   "ts": [
+    "fi"
+   ]
+  },
   "kyllä isä osaa espanjassa tekijävierailulla": {
    "id": 1767503,
    "r": 0,
@@ -5298,7 +5344,8 @@
     "niagara",
     "orion",
     "studio123kouvola",
-    "tapiola"
+    "tapiola",
+    "vaakuna"
    ],
    "r": 7.8,
    "s": {
@@ -6610,16 +6657,12 @@
   },
   "no rest for the wicked": {
    "id": 1486475,
-   "img": "data/posters/934c7862e880e0f1.jpg",
    "r": 0,
    "s": {
-    "en": "1862. Baldur lives a fisherman’s life on the isolated Faroe Islands far to the north in the Atlantic Ocean. His world is turned upside down when a stranger arrives: Helge, a rugged whaler, who awakens deep emotions within him. A mutual attraction starts to grow. When tragedy strikes, their forbidden passion unleashes natural forces so disturbing that the villagers rally to keep evil at bay. But Baldur and Helge refuse to let their love be buried. They will fight till the end – and after.",
+    "en": "",
     "fi": "1862. Baldur elää yksinkertaista elämää kalastajana syrjäisellä saarella Färsaarilla. Eräänä päivänä saarelle saapuu muukalainen, ja kaikki mullistuu. Tanskalainen valaanpyytäjä Helge herättää Baldurissa jotakin, ja vähitellen heidän välilleen alkaa versoa tunteita. Kun tragedia erottaa nuoret miehet toisistaan, se käynnistää väkivaltaisten tapahtumien ketjun. Pelästyneet saarelaiset kokoontuvat karkottamaan pahuuden ja tukahduttamaan sen alkuunsa. Baldur ja Helge eivät kuitenkaan suostu luopumaan rakkaudestaan. He taistelevat sen puolesta loppuun asti – ja vielä sen jälkeenkin. Elokuva on saanut Euroopan unionin Luova Eurooppa -ohjelman tuen."
    },
-   "tr": "https://www.youtube.com/watch?v=FWHydpn9xIM",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "noidat": {
    "id": 6069,
@@ -6788,8 +6831,7 @@
     "kinotoijala",
     "kinovirta",
     "kotkanleffat",
-    "kuvakukko",
-    "kuvatahti",
+    "kurikankino",
     "leffabuumi",
     "levisummit",
     "matintupa",
@@ -7168,6 +7210,30 @@
    "s": {
     "en": "The story of Aapo Heikkilä, who served as a docent of orthotopology at the University of Oulu for nearly 30 years and was the world’s sole representative of this unique \"scientific field\" . In the 1980s, Heikkilä became a superstar in the scientific community and, at the same time, the University of Oulu’s most famous scholar.",
     "fi": "Elokuva on saanut innoituksensa 30 vuotta Oulun Yliopistossa vaikuttaneen Aapo Heikkilän värikkäästä elämästä. Opiskelijat alkoivat seurata kansakoulun kesken jättäneen ajattelijan kehittämän ortotopologian luentoja ja kutsuivat häntä dosentiksi. Dosentti Heikkilä kohtaa Helsingin Yliopiston matemaattisluonnontieteellisen tiedekunnan varadekaanin Osmo Pulkkisen. Dekaani on tullut ottamaan selvää, voiko hän päästää ortotopologiaa levittävän, luennoillaan viheltävistä ultrafilttereistä, pehmeistä planeetoista ja todellisuuden peilikuvaksi kääntävästä para-avaruudesta intoilevan Heikkilän luennoimaan myös omille opiskelijoilleen. Elokuva huipentuu osin koomisia piirteitä saavaan henkien mittelöön, jossa ovat vastakkain piinkova akateeminen tieteentekijä ja olevaisuuden ja maailmankaikkeuden salaisuudet teoriallaan selittävä teoreettisen fysiikan ja kosmologian Konsta Pylkkänen. Sydämen sivistys kohtaa akateemisen oppineisuuden. Markku Pölönen käsittelee fiktiossaan Aapo Heikkilää myötätunnolla ja lämpimällä huumorilla. Elokuva koskettaa katsojaa monella tavalla: se liikuttaa, naurattaa ja inspiroi ajattelemaan mukavia."
+   },
+   "tr": "",
+   "ts": [
+    "en"
+   ]
+  },
+  "ortotopologian loputtomat alkeet elokuvanäytös": {
+   "id": 1753057,
+   "img": "data/posters/24b34ae212265b6a.jpg",
+   "kr": "K-7",
+   "krs": [
+    "kinohannikainen",
+    "kinokulma",
+    "kisakino",
+    "kuvakukko",
+    "lieksankino",
+    "niagara",
+    "orion",
+    "star"
+   ],
+   "r": 0,
+   "s": {
+    "en": "The story of Aapo Heikkilä, who served as a docent of orthotopology at the University of Oulu for nearly 30 years and was the world’s sole representative of this unique \"scientific field\" . In the 1980s, Heikkilä became a superstar in the scientific community and, at the same time, the University of Oulu’s most famous scholar.",
+    "fi": ""
    },
    "tr": "",
    "ts": [
@@ -7993,6 +8059,7 @@
    "krs": [
     "biogrand",
     "biorex",
+    "biosade",
     "biosalo",
     "elokuviin",
     "helios",
@@ -8001,15 +8068,12 @@
     "kinojuha",
     "kinokuva",
     "kinolaika",
-    "kinolumo",
-    "kinomyyri",
     "kinopiispanristi",
     "kinopirtti",
     "kinoset",
     "kinotervakoski",
     "korjaamo",
     "kotkanleffat",
-    "kuvakukko",
     "leffabuumi",
     "marita",
     "pajakkakino",
@@ -10697,7 +10761,6 @@
   },
   "unesta tehty mies": {
    "id": 1743488,
-   "img": "data/posters/a8ac06319ada64c2.jpg",
    "r": 0,
    "s": {
     "en": "",
@@ -10708,10 +10771,6 @@
   "unesta tehty mies tekijävierailu": {
    "id": 1743488,
    "img": "data/posters/a8ac06319ada64c2.jpg",
-   "kr": "K-7",
-   "krs": [
-    "kuvakukko"
-   ],
    "r": 0,
    "s": {
     "en": "",
@@ -11108,7 +11167,6 @@
     "kinoset",
     "kinotar",
     "kotkanleffat",
-    "kurikankino",
     "leffabuumi",
     "savonkinot",
     "star",
@@ -11252,6 +11310,7 @@
     "helios",
     "kinohirvi",
     "korjaamo",
+    "kuvakukko",
     "lieksankino",
     "niagara",
     "savonkinot",
@@ -11282,6 +11341,7 @@
     "bioforum",
     "biopallas",
     "biorex",
+    "cinemantsala",
     "gilda",
     "kinoaurora",
     "kirkkonummi",
