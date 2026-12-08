@@ -3707,7 +3707,7 @@
   "katti hatussa": {
    "id": 1117898,
    "img": "data/posters/661a16f929041273.jpg",
-   "r": 7.4,
+   "r": 7.3,
    "s": {
     "en": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
     "fi": "Luvassa on aivan uudenlainen Katti Hatussa! Dr. Seussin vinkeiden perinteiden tyyliin temmeltävä Katti saapuu valkokankaalle ensi kertaa animaatioversiona uudessa huikeassa seikkailussa, jossa on sielukasta särmää, kun Katin koiruudet, taikuus ja vauhti pääsevät valloilleen. Hattukatti—alkuperäisäänenä Bill Hader—on mestari tuomaan iloa lapsille hilpeällä, omintakeisella ja anarkistisella meiningillään kiidättäen heidät ja yleisön mielikuvitukselliselle matkalle halki ennennäkemättömän maailman. I.I.I.I. (Imaginaation ja inspiraation instituution instituutti Oy) heittää sankarimme eteen toistaiseksi hankalimman haasteen: hän saa tehtäväkseen piristää sisaruksia nimeltä Gabby ja Sebastian, jotka eivät oikein tahdo sopeutua uuteen kotikaupunkiinsa. Katti, tuo ylilyönneistään tunnettu kaaoksen kätyri, saa puolestaan kenties viimeisen tilaisuuden näyttää kyntensä… tai hän on vaarassa menettää taikahattunsa! Haderin lisäksi näyttelijäkaartissa mukana ovat Xochitl Gomez, Matt Berry, Quinta Brunson ja Paula Pell sekä Tiago Martinez, Giancarlo Esposito, America Ferrera, Bowen Yang ja Tituss Burgess."
@@ -3785,7 +3785,7 @@
   "katti hatussa suomeksi": {
    "id": 1117898,
    "img": "data/posters/661a16f929041273.jpg",
-   "r": 7.4,
+   "r": 7.3,
    "s": {
     "en": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
     "fi": "Tapaa vertaansa vailla oleva Hattukatti! Dr. Seussin vinkeään tyyliin temmeltävä Hattukatti saapuu valkokankaalle ensi kertaa animaatioversiona uudessa huikeassa seikkailussa, jossa Hattukatin koiruudet, taikuus ja vauhti pääsevät valloilleen. Katti on mestari tuomaan iloa lapsille hilpeällä, omintakeisella ja anarkistisella meiningillään, kiidättäen heidät ja yleisön ennen kokemattomalle mielikuvitukselliselle matkalle. Mielikuvituksen ja innoituksen instituutin instituutti heittää sankarimme eteen toistaiseksi hankalimman haasteen: hän saa tehtäväkseen piristää sisaruksia nimeltään Gabby ja Sebastian, jotka eivät tahdo sopeutua uuteen kotikaupunkiinsa. Katti, tuo ylilyönneistään tunnettu kaaoksen kätyri, saa kenties viimeisen tilaisuuden näyttää kyntensä... tai hän on vaarassa menettää taikahattunsa! Alessandro Carlonin ja Erica Rivinojan ohjaaman ja käsikirjoittaman elokuvan tarina on Caroline Williamsin käsialaa ja sen on tuottanut Daniela Mazzucato. Warner Bros. Pictures Animationin ensimmäinen pitkä animaatioelokuva Katti hatussa saa ensi-iltansa 4. joulukuuta. Elokuvan levittää maailmanlaajuisesti Warner Bros. Pictures."
@@ -7882,7 +7882,6 @@
    "kr": "K-16",
    "krs": [
     "biorex",
-    "cinemantsala",
     "gilda",
     "isohannu",
     "kinoaurora",
@@ -11281,7 +11280,6 @@
     "bioforum",
     "biopallas",
     "biorex",
-    "cinemantsala",
     "gilda",
     "kinoaurora",
     "kirkkonummi",
