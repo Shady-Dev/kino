@@ -2,11 +2,10 @@
 [biomarilyn] prices for 10 of 10 screening(s); 4 of 4 price scheme(s) read establish an ordinary ticket, from 4 shows.json read(s)
 [biomarilyn] 14 coming-soon entry/entries with no time, left out: A Place in Hell, Angry Birds 3, Cancel 2, Cocomelon -elokuva, Dyyni: osa kolme, Hyviä Vuosia, I Play Rocky, Ice Age 6-Kiehumispiste
 [biomarilyn] 2 screening(s) listed in a second block, published once
-[biomarilyn] left out as the page does: 2 already started, 0 not in the catalogue
 [biomarilyn] 1 synopsis/synopses withheld, no language settled: Violent Night 2
 [biomarilyn] Bio Marilyn: 10 showtimes, 7 dates
 [biomarilyn] Bio Marilyn: 10 showtimes, 7 dates
-[biomarilyn] synopses merged: 1
+[biomarilyn] synopses merged: 0
 [vihdinkino] 9 screening(s) in 1 schedule block(s), 8 film page(s) read
 [vihdinkino] prices for 9 of 9 screening(s); 3 of 3 price scheme(s) read establish an ordinary ticket, from 3 shows.json read(s)
 [vihdinkino] 1 synopsis/synopses withheld, no language settled: Lapin sota
@@ -15,14 +14,12 @@
 [vihdinkino] synopses merged: 0
 [bioforum] 25 screening(s) in 1 schedule block(s), 12 film page(s) read
 [bioforum] prices for 25 of 25 screening(s); 3 of 3 price scheme(s) read establish an ordinary ticket, from 3 shows.json read(s)
-[bioforum] left out as the page does: 2 already started, 0 not in the catalogue
 [bioforum] 2 synopsis/synopses withheld, no language settled: La Bola Negra, Lapin sota
 [bioforum] Bio Forum: 25 showtimes, 11 dates
 [bioforum] Bio Forum: 25 showtimes, 11 dates
 [bioforum] synopses merged: 0
 [kinokulma] 50 screening(s) in 1 schedule block(s), 12 film page(s) read
 [kinokulma] prices for 42 of 42 screening(s); 3 of 3 price scheme(s) read establish an ordinary ticket, from 2 shows.json read(s)
-[kinokulma] left out as the page does: 1 already started, 0 not in the catalogue
 [kinokulma] 2 product(s) the site lists as not a film over 8 row(s) left out: Olemme vapaalla, Oulaisten Valovoima ry
 [kinokulma] 4 synopsis/synopses withheld, no language settled: Angry Birds -elokuva 3, Dyyni: Osa kolme, Lapin sota, Violent Night 2
 [kinokulma] Kinokulma: 42 showtimes, 21 dates
@@ -30,7 +27,6 @@
 [kinokulma] synopses merged: 0
 [kinohannikainen] 9 screening(s) in 1 schedule block(s), 4 film page(s) read
 [kinohannikainen] prices for 9 of 9 screening(s); 3 of 3 price scheme(s) read establish an ordinary ticket, from 3 shows.json read(s)
-[kinohannikainen] left out as the page does: 2 already started, 0 not in the catalogue
 [kinohannikainen] Kino Hannikainen: 9 showtimes, 6 dates
 [kinohannikainen] Kino Hannikainen: 9 showtimes, 6 dates
 [kinohannikainen] synopses merged: 0
@@ -49,7 +45,7 @@
 [kulttuurimylly] synopses merged: 0
 [elokuviin] 34 screening(s) in 4 schedule block(s), 12 film page(s) read
 [elokuviin] prices for 34 of 34 screening(s); 3 of 3 price scheme(s) read establish an ordinary ticket, from 3 shows.json read(s)
-[elokuviin] 33 coming-soon entry/entries with no time, left out: Cancel 2, Dyyni: Osa kolme, Gatto, Hyviä vuosia, I Play Rocky, Ice Age 6: Kiehumispiste, K-Pop: The Debut, Narnia: Taikurin sisarenpoika
+[elokuviin] 42 coming-soon entry/entries with no time, left out: Angry Birds -elokuva 3, Cancel 2, Dyyni: Osa kolme, Gatto, Hyviä vuosia, I Play Rocky, Ice Age 6: Kiehumispiste, Jumanji: Open World
 [elokuviin] 5 private screening(s) (YKSITYISNÄYTÖS!) left out
 [elokuviin] 1 synopsis/synopses withheld, no language settled: Violent Night 2
 [elokuviin] Sun Kino: 5 showtimes, 5 dates
@@ -63,7 +59,6 @@
 [elokuviin] synopses merged: 0
 [kuvatahti] 14 screening(s) in 2 schedule block(s), 6 film page(s) read
 [kuvatahti] prices for 14 of 14 screening(s); 3 of 3 price scheme(s) read establish an ordinary ticket, from 2 shows.json read(s)
-[kuvatahti] left out as the page does: 4 already started, 0 not in the catalogue
 [kuvatahti] 2 synopsis/synopses withheld, no language settled: Dyyni: Osa kolme, Lapin sota
 [kuvatahti] Kuvala: 6 showtimes, 4 dates
 [kuvatahti] Kauttuan Kuva: 8 showtimes, 4 dates
@@ -73,5 +68,5 @@
 [run] http: 0 revalidated (304), 120 full, 32 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 11 attempted -- bioforum.fi, biomarilyn.johku.com, elokuviin.info, kinokulma.fi, kinovirta.johku.com, kulttuurimylly.johku.com, kuvatahti.johku.com, vihdinkino.fi, www.biomarilyn.com, www.kinohannikainen.net, www.kuvatahti.fi
 [run] johku: 13 venues, 169 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 9 site(s), 244.4s of fetching added up across workers that overlap, longest site 40.2s, longest queue wait 109.0s, 76.0s wall from this module's first fetch starting to its last ending
+[run] timing: 9 site(s), 244.5s of fetching added up across workers that overlap, longest site 41.1s, longest queue wait 121.8s, 74.8s wall from this module's first fetch starting to its last ending
 exit=0

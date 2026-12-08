@@ -1612,6 +1612,7 @@
     "levisummit",
     "matintupa",
     "niagara",
+    "orion",
     "savonkinot",
     "star",
     "studio123jarvenpaa",
@@ -1677,6 +1678,7 @@
     "levisummit",
     "matintupa",
     "niagara",
+    "orion",
     "savonkinot",
     "star",
     "studio123jarvenpaa",
@@ -1764,6 +1766,7 @@
     "levisummit",
     "matintupa",
     "niagara",
+    "orion",
     "savonkinot",
     "star",
     "studio123jarvenpaa",
@@ -3581,6 +3584,7 @@
    "kr": "K-7",
    "krs": [
     "biovuoksi",
+    "cinemantsala",
     "kinolaika",
     "kinomyyri",
     "star",
@@ -3865,7 +3869,6 @@
     "kinohirvi",
     "kinojuha",
     "kinokulma",
-    "kinokuva",
     "kinolaika",
     "kinolumo",
     "kinomania",
@@ -5252,12 +5255,16 @@
   },
   "kätyrit monsterit": {
    "id": 1315772,
-   "r": 0,
+   "img": "data/posters/67059865db3405c0.jpg",
+   "r": 7.5,
    "s": {
-    "en": "",
+    "en": "This is the rambunctious, ridiculous and totally true story of how the Minions conquered Hollywood, became movie stars, lost everything, unleashed monsters onto the world and then banded together to try and save the planet from the mayhem they had just created.",
     "fi": "llumination johdattaa meidät jälleen hulvattomaan animaatiomaailmaansa uudella elokuvallaan Kätyrit & Monsterit, joka tuo maailman suosituimpaan animaatio-franchiseen kokonaan uusia hahmoja. Hillitön, riehakas ja täysin tositapahtumiin perustuva elokuva kertoo, miten Kätyrit valloittavat Hollywoodin ja nousevat elokuvatähdiksi, menettävät kaiken, tulevat päästäneeksi hirviöitä maailmaan ja lopulta yhdistävät voimansa pelastaakseen planeetan itse aiheuttamaltaan kaaokselta."
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=V-O-uBaHk3c",
+   "ts": [
+    "en"
+   ]
   },
   "kätyrit monsterit dub": {
    "id": 1315772,
@@ -7616,6 +7623,7 @@
     "biorex",
     "biosalo",
     "biostara",
+    "cinemantsala",
     "elokuviin",
     "haapamaki",
     "isohannu",
@@ -7950,7 +7958,6 @@
     "biorex",
     "gilda",
     "isohannu",
-    "kinoaurora",
     "kinoiiris",
     "kinokilta",
     "kinopirtti",
@@ -8061,6 +8068,7 @@
     "biorex",
     "biosade",
     "biosalo",
+    "cinemantsala",
     "elokuviin",
     "helios",
     "kino123",

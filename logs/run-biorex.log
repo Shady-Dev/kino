@@ -1,5 +1,5 @@
-[biorex] BioRex Tripla: 223 showtimes
-[biorex] BioRex Redi: 160 showtimes
+[biorex] BioRex Tripla: 222 showtimes
+[biorex] BioRex Redi: 158 showtimes
 [biorex] BioRex Verkatehdas: 148 showtimes
 [biorex] BioRex Sveitsi: 111 showtimes
 [biorex] BioRex Kajaani: 70 showtimes
@@ -11,8 +11,8 @@
 [biorex] BioRex Tornio: 87 showtimes
 [biorex] BioRex Vaasa: 140 showtimes
 [biorex] film pages: 40/40
-[biorex] BioRex Tripla: 223 showtimes, 23 dates
-[biorex] BioRex Redi: 160 showtimes, 19 dates
+[biorex] BioRex Tripla: 222 showtimes, 22 dates
+[biorex] BioRex Redi: 158 showtimes, 18 dates
 [biorex] BioRex Verkatehdas: 148 showtimes, 18 dates
 [biorex] BioRex Sveitsi: 111 showtimes, 18 dates
 [biorex] BioRex Kajaani: 70 showtimes, 18 dates
@@ -26,6 +26,6 @@
 [biorex] synopses merged: 0
 [run] http: 0 revalidated (304), 40 full, 0 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 1 attempted -- biorex.fi
-[run] biorex: 12 venues, 1377 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 1 site(s), 94.4s of fetching added up across workers that overlap, longest site 94.4s, longest queue wait 0.0s, 94.4s wall from this module's first fetch starting to its last ending
+[run] biorex: 12 venues, 1374 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
+[run] timing: 1 site(s), 94.5s of fetching added up across workers that overlap, longest site 94.5s, longest queue wait 0.0s, 94.5s wall from this module's first fetch starting to its last ending
 exit=0
