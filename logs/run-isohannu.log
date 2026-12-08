@@ -1,8 +1,8 @@
-[isohannu] film pages: 14 parsed, 0 with nothing usable, 66/66 showtimes rated
-[isohannu] Iso-Hannu: 66 showtimes, 5 dates
+[isohannu] film pages: 14 parsed, 0 with nothing usable, 93/93 showtimes rated
+[isohannu] Iso-Hannu: 93 showtimes, 7 dates
 [isohannu] synopses merged: 0
 [run] http: 0 revalidated (304), 15 full, 0 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 1 attempted -- www.isohannu.fi
-[run] isohannu: 1 venues, 66 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 1 site(s), 22.7s of fetching added up across workers that overlap, longest site 22.7s, longest queue wait 29.6s, 22.7s wall from this module's first fetch starting to its last ending
+[run] isohannu: 1 venues, 93 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
+[run] timing: 1 site(s), 21.3s of fetching added up across workers that overlap, longest site 21.3s, longest queue wait 28.4s, 21.3s wall from this module's first fetch starting to its last ending
 exit=0

@@ -719,6 +719,7 @@
    "krs": [
     "bioforum",
     "biogrand",
+    "biograni",
     "biomarlon",
     "biopallas",
     "biorex",
@@ -781,6 +782,7 @@
    "krs": [
     "bioforum",
     "biogrand",
+    "biograni",
     "biomarlon",
     "biopallas",
     "biorex",
@@ -1136,7 +1138,7 @@
    "r": 0,
    "s": {
     "en": "In a futuristic world where humans and mermaids coexist, the life of mild-mannered office worker Stephan is upended when he is suddenly proposed to by Chao — a princess from the mermaid kingdom. With no time to make sense of what's happening, Stephan soon finds himself living with the unpredictable, wholehearted Chao, and her sincere love begins to break down his emotional barriers.",
-    "fi": ""
+    "fi": "Japanilainen animaatio sijoittuu lähitulevaisuuden Shanghaihin, jossa meren kansa ja ihmiset elävät harmonisesti yhdessä. Merten kuningas Neptunus kuitenkin hurjistuu, kun laivojen metallipotkurit aiheuttavat liikaa vahinkoa pinnan alla. Kansojen kiristyneitä välejä pyritään parantamaan telakkainsinööri Stefanin ja kalaa muistuttavan merenneitoprinsessa ChaOn avioliitolla. ChaO hurmaa värikylläisyydellään, surrealismillaan ja yksityiskohtiensa määrällä. Elokuvan esikoisohjaaja Yasuhiro Aoki on tehnyt yli 30-vuotisen uran animaattorina (mm. Neon Genesis Evangelion, Sailor Moon, The Lord of the Rings: The War of the Rohirrim). Tuotantoyhtiö Studio 4°C on tunnettu muun muassa kulttimainetta nauttivista animeista Detroit Metal City, Mind Game ja Tekkokinkreet. Maailman tärkeimmällä animaatiofestivaalilla Ranskan Annecyssä ChaO voitti kakkospalkinnon eli tuomariston palkinnon."
    },
    "tr": "https://www.youtube.com/watch?v=Cc6VyTu_SH0",
    "ts": [
@@ -1564,6 +1566,7 @@
     "biostara",
     "biovuoksi",
     "cinemantsala",
+    "elavienkuvien",
     "elokuviin",
     "gilda",
     "haapamaki",
@@ -1593,6 +1596,7 @@
     "kuvatahti",
     "leffabuumi",
     "levisummit",
+    "niagara",
     "savonkinot",
     "star",
     "studio123jarvenpaa",
@@ -1622,6 +1626,7 @@
     "biostara",
     "biovuoksi",
     "cinemantsala",
+    "elavienkuvien",
     "elokuviin",
     "gilda",
     "haapamaki",
@@ -1651,6 +1656,7 @@
     "kuvatahti",
     "leffabuumi",
     "levisummit",
+    "niagara",
     "savonkinot",
     "star",
     "studio123jarvenpaa",
@@ -1703,6 +1709,7 @@
     "biostara",
     "biovuoksi",
     "cinemantsala",
+    "elavienkuvien",
     "elokuviin",
     "gilda",
     "haapamaki",
@@ -1732,6 +1739,7 @@
     "kuvatahti",
     "leffabuumi",
     "levisummit",
+    "niagara",
     "savonkinot",
     "star",
     "studio123jarvenpaa",
@@ -2655,10 +2663,15 @@
   "her private hell": {
    "id": 1469342,
    "img": "data/posters/5726c93ee5938468.jpg",
+   "kr": "K-16",
+   "krs": [
+    "gilda",
+    "niagara"
+   ],
    "r": 5.4,
    "s": {
     "en": "When a mysterious mist engulfs a futuristic metropolis, unleashing a deadly and elusive entity, a troubled young woman searches for her father. Her quest collides with an American GI on a harrowing odyssey to rescue his daughter from Hell.",
-    "fi": ""
+    "fi": "Huom: englanninkielinen, ei tekstitystä! Drive-elokuvan ohjaajan Nicolas Winding Refnin uusi elokuva Her Private Hell kohautti tämän vuoden Cannesin elokuvajuhlilla. Scifi-rikostarina sijoittuu dystooppiseen tulevaisuuteen, jonka tarinan näyttämönä toimii omalaatuinen pilvenpiirtäjähotelli. Nuoret näyttelijättäret joutuvat sarjamurhaajan uhreiksi, samalla kun kostoa janoava amerikkalaissotilas etsii kadonnutta tytärtään. Tanskalaisohjaajan hypnoottinen ja äärimmäisen väkivaltainen elokuva vie katsojan surrealistiseen, neonvaloissa kylpevään suurkaupunkiin. Her Private Hell on tyylittelyn taidonnäyte. Pääosissa nähdään Sophie Thatcher (Heretic) ja Charles Melton (May December, Warfare). Musiikin elokuvaan on säveltänyt useiden kulttiteosten säveltäjä Pino Donaggio, jonka tunnelmalliset sävellykset luovat tunteellisen pohjan kylmääville tapahtumille."
    },
    "tr": "https://www.youtube.com/watch?v=C7E-0t1TfzM"
   },
@@ -3535,7 +3548,8 @@
    "krs": [
     "biovuoksi",
     "kinolaika",
-    "star"
+    "star",
+    "tapiola"
    ],
    "r": 7.2,
    "s": {
@@ -3616,17 +3630,12 @@
    "tr": ""
   },
   "kana": {
-   "id": 1200666,
-   "img": "data/posters/bce5d37074f8cd6c.jpg",
    "r": 0,
    "s": {
-    "en": "Director: Cesar S.B. Abella\r Writers: Humilde ‘Meek’ Roxas, Cesar S.B. Abella\r Stars: Janine Barredo, John Regala, Toby Alejar, Jorge Estregan, Bing Davao, Edwin Reyes, Ernie David, Banjo Romero, Miles Francisco, Mariel Salvador, Kristine Zablan, Tess Orias, Gary Israel, Vic Varrion, Joe Andrade, Remy Gutierrez, Jing Caparas, Eddie Gicoso",
+    "en": "",
     "fi": "Rohkea kana pakenee tehdasfarmin ahtaista oloista. Se päätyy kreikkalaiselle maaseudulle ja löytää yllättävän turvapaikan ränsistyneen ravintolan pihapiiristä. Rikkonaisten tuolien ja särkyneiden ihmissuhteiden keskellä kana löytää paitsi rakkautta, myös todellisen maailman kanalan armottoman nokkimisjärjestyksen."
    },
-   "tr": "",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "kansainvälinen animaatiopäivä 2026": {
    "r": 0,
@@ -3808,6 +3817,7 @@
     "biosalo",
     "biostara",
     "cinemantsala",
+    "elavienkuvien",
     "elokuviin",
     "ihmekompleksi",
     "isohannu",
@@ -4059,7 +4069,8 @@
     "orion",
     "regina",
     "savonkinot",
-    "star"
+    "star",
+    "tapiola"
    ],
    "r": 0,
    "s": {
@@ -4111,7 +4122,8 @@
     "orion",
     "regina",
     "savonkinot",
-    "star"
+    "star",
+    "tapiola"
    ],
    "r": 0,
    "s": {
@@ -5812,6 +5824,14 @@
    },
    "tr": ""
   },
+  "lyhytelokuvamaraton": {
+   "r": 0,
+   "s": {
+    "en": "TAMPERE FILM FESTIVAL ESITTÄÄ LYHYTELOKUVAMARATON: Das wildtemperierte Klavier Spätsommer '91 Himmel wie Seide. Voller Orangen Tako Tsubo Nema mjesta Picus Immerhin Baits and Hooks Straßenschilder Guard of Honour View Cliffhanger Mice, a small story Human Nature Peix al Forn 7 Tonnes 3 The Juggler's Guide Der Mann, der Wirklich Nichts Kann",
+    "fi": ""
+   },
+   "tr": ""
+  },
   "maailman rikkain nainen": {
    "id": 1309725,
    "r": 0,
@@ -6204,35 +6224,12 @@
    "tr": ""
   },
   "minotaur": {
-   "id": 848700,
-   "img": "data/posters/b01a276bcbd05b0d.jpg",
-   "kr": "K-12",
-   "krs": [
-    "bioforum",
-    "biorex",
-    "engel",
-    "gilda",
-    "kinoaurora",
-    "kinoiiris",
-    "kinokilta",
-    "kinokonepaja",
-    "kinomarilyn",
-    "kinopirtti",
-    "korjaamo",
-    "kulttuurimylly",
-    "kuvakukko",
-    "niagara",
-    "tapiola"
-   ],
-   "r": 7.3,
+   "r": 0,
    "s": {
-    "en": "When Gleb, a successful company director, finds himself under siege from mounting corporate pressures, an increasingly unstable world, and the discovery of his wife's affair, the collapse of his carefully ordered life accelerates toward violence.",
+    "en": "",
     "fi": "Minotaur on venäläisohjaaja Andrei Zvjagintsevin odotettu uusi elokuva – sen valmistumista odotettiin yhdeksän vuotta! Se kertoo menestyneestä venäläisestä liikemiehestä Glebistä. Ammatillisten paineiden kasautuessa ja avioliiton rakoillessa Glebin huolellisessa järjestyksessä oleva elämä alkaa romahtaa väkivaltaisesti kiihtyen. Elokuvan tapahtumat sijoittuvat sijoittuvat syksyyn 2022. Rikosdraaman pääosissa nähdään Dmitri Mazuro v ja Iris Lebedeva. Elokuvatutkija Mia Öhman alustaa ennakkonäytöksen TI 24.11. KLO 19:30."
    },
-   "tr": "https://www.youtube.com/watch?v=wdFIMrC4oW8",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "minotaur alustus": {
    "id": 848700,
@@ -6846,12 +6843,13 @@
   },
   "nälkäpeli vihan liekit": {
    "id": 101299,
-   "r": 0,
+   "img": "data/posters/ed20cb50ae5fd7a9.jpg",
+   "r": 7.4,
    "s": {
     "en": "",
     "fi": "Katniss Everdeen ja Peeta Mellark jotuvat Nälkäpelin voittajina vuotuiselle voittajakiertueelle. Ennen kiertuetta presidentti Snow vierailee Katnissin luona. Vyöhykkeillä on alkanut kyteä kapina Capitolin valtaa vastaan ja Snow syyttää Katnissia kapinan lietsomisesta. Snow tietää, että Katnissin ja Peetan suhde ei ole aivan niin aito, kuin he antavat ymmärtää. Pian kiertueen jälkeen Presidentti Snow antaa ilmoituksen, että vanhojen Nälkäpelin voittajien täytyy kilpailla toisiaan vastaan 75. Nälkäpelin kunniaksi. Katniss ja Peeta joutuvat areenalle uudestaan. Kisaa edeltävänä iltana pidettävässä haastattelussa Katnissin stailaaja Cinna pukee Katnissin hääpukuun presidentin käskystä. Kesken haastattelun Katnissin puku alkaa palaa, ja se muuttuu matkijanärhen puvuksi. Cinna saa kärsiä liian rohkeasta asuvalinnastaan, sillä matkijanärhi on symboli meneillään olevalle kapinalle."
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=zoKj7TdJk98"
   },
   "oasis don t look back in anger": {
    "id": 1447853,
@@ -7548,6 +7546,7 @@
    "img": "data/posters/79b249e47f0870db.jpg",
    "kr": "S",
    "krs": [
+    "biograni",
     "biorex",
     "biosalo",
     "biostara",
@@ -7600,6 +7599,7 @@
   },
   "pikkuli ja tähtipeura på svenska": {
    "id": 1403476,
+   "img": "data/posters/79b249e47f0870db.jpg",
    "r": 0,
    "s": {
     "en": "",
@@ -11076,7 +11076,7 @@
    "r": 0,
    "s": {
     "en": "Cinema Orion transforms into a unique temple of sound as it hosts a special screening featuring “ Orion ”, the epic instrumental track lasting over eight minutes from the vinyl edition of Master of Puppets, an album celebrating its 40th anniversary. Within the embrace of the cinema auditorium, Cliff Burton’s evocative basslines and the track’s cosmic atmosphere come into their own. Experience a piece of metal history brought to life through the power of Genelec sound. The event features a special guest: Flemming Rasmussen, the album’s producer and engineer and Grammy Award winner.",
-    "fi": ""
+    "fi": "Cinema Orion muuntautuu ainutlaatuiseksi äänitemppeliksi, kun teatterissa kuullaan 40-vuotisjuhlaansa viettävän Master of Puppets -albumin vinyylipainoksen seitsemäs raita, yli kahdeksanminuuttinen instrumentaalieepos “ Orion ”. Cliff Burtonin maalailevat bassokuviot ja kosminen tunnelma pääsevät oikeuksiinsa teatterisalin syleilyssä. Tule kokemaan pala metallimusiikin historiaa Genelec-äänentoiston voimalla. Metallican kolmas albumi Master of Puppets julkaistiin 40 vuotta sitten maaliskuussa 1986. Albumia pidetään paitsi Metallican yhtenä merkkipaaluna, myös yhtenä kaikkien aikojen parhaimpana metallimusiikin teoksena. Suomessa albumi sijoittui julkaisuvuonnaan albumilistan Top 5:een ja on myynyt tähän mennessä yli 80 000 kappaletta. Maailmanlaajuisesti albumi on puolestaan myynyt jo yli 10 miljoonaa kappaletta ja vuonna 2015 siitä tuli ensimmäinen metallilevytys, jonka Yhdysvaltain Kongressin kirjasto (Library of Congress) valitsi säilytettäväksi äänitearkistoonsa National Recording Registeriin kulttuurisesti, historiallisesti tai esteettisesti merkittävänä teoksena. Albumin äänittänyt ja yhdessä Metallican kanssa albumin tuottanut Grammy-voittaja Flemming Rasmussen saapuu Suomeen erikoisvierailulle joulukuussa 2026. Albumin 40-vuotisjuhlan kunniaksi Flemming saapuu Cinema Orioniin yhdessä vaimonsa Pernillen kanssa muistelemaan albumin tekoa sekä Metallican edesmennyttä basistia Cliff Burtonia. Tapahtuman järjestää Metallica-yhtyeen virallisen faniklubin suomalainen jaosto The Finnish Chapter, joka on yli kaksi vuosikymmentä tuonut Metallican toimintaa lähemmäs suomalaisia sekä Suomessa vierailevia Metallican musiikin ystäviä. Tapahtuma on osa Master of Puppets 40-vuotisjuhlapäivää, jonka koko ohjelmaan voit tutustua täällä."
    },
    "tr": ""
   },
@@ -11153,12 +11153,13 @@
   },
   "vuono": {
    "id": 1401459,
-   "r": 0,
+   "img": "data/posters/45effcfecb836035.jpg",
+   "r": 7.3,
    "s": {
     "en": "Winner of the Palme d’Or at the Cannes Film Festival, The Fjord is an intense drama about two families whose friendship is increasingly overshadowed by suspicion. When the Gheorghiu family moves to a Norwegian fjord village they quickly find their place in the local community and befriend their new neighbours. But suspicions soon arise over the parenting methods of the couple (Renate Reinsve and Sebastian Stan), attracting the attention of the authorities and ultimately bringing them before the local justice system. Master filmmaker Cristian Mungiu’s The Fjord is a masterfully woven, tautly suspenseful drama that challenges viewers to continually reassess who is in the right and who is in the wrong.",
     "fi": "Cannesin elokuvajuhlien Kultaisen palmun voittanut, taidokkaasti punottu draama kertoo hartaasti uskovaisesta Gheorghiun perheestä, joka muuttaa norjalaiseen vuonokylään ja ystävystyy pian naapureidensa, Halbergien, kanssa. Kahden perheen lapset lähentyvät toisiaan kasvatuseroista ja arvojen erilaisuudesta huolimatta. Pian Gheorghiun vanhempien (Renate Reinsve, Sebastian Stan) kasvatusmetodeih kohdistuu kuitenkin epäilyjä, jotka johtavat perheen tutkinnan kohteeksi ja paikallisen oikeusjärjestelmän eteen. Cristian Mungiun (4 kuukautta, 3 viikkoa, 2 päivää) ohjaaman uutuuselokuvan yhteistuottajana toimii suomalainen Elokuvayhtiö Aamu."
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=frg59VOungA"
   },
   "whalefall": {
    "id": 1255833,
@@ -11252,6 +11253,7 @@
     "kinohirvi",
     "korjaamo",
     "lieksankino",
+    "niagara",
     "savonkinot",
     "star",
     "studio123kouvola"
@@ -11284,7 +11286,9 @@
     "kinoaurora",
     "kirkkonummi",
     "kuvakukko",
-    "savonkinot"
+    "niagara",
+    "savonkinot",
+    "tapiola"
    ],
    "r": 7.9,
    "s": {
@@ -11373,7 +11377,7 @@
   "you can see everything": {
    "id": 1765072,
    "img": "data/posters/650c789b1581e9b9.jpg",
-   "r": 8.4,
+   "r": 8.3,
    "s": {
     "en": "Thirty-four days before she’s sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss. From boundary-pushing directors Nathan Fielder and Lance Oppenheim comes You Can See Everything.",
     "fi": "Kolmekymmentäneljä päivää ennen vankilaan joutumistaan pahamaineinen Piilaakson yritysperustaja Elizabeth Holmes kutsuu skeptisen kuvausryhmän dokumentoimaan jokaista liikettään. Arvoituksellisen rikollisen intiimistä muotokuvasta alkaa vähitellen muotoutua tajunnanräjäyttävä, kolme vuotta kestävä matka syvyyksiin. Rajoja rikkovien ohjaajien Nathan Fielderin ja Lance Oppenheimin käsialaa oleva YOU CAN SEE EVERYTHING vie katsojan matkalle, jolla mikään ei ole sitä, miltä näyttää.",
@@ -11384,7 +11388,7 @@
   "you can see ewerything": {
    "id": 1765072,
    "img": "data/posters/640b690d082aa355.jpg",
-   "r": 8.4,
+   "r": 8.3,
    "s": {
     "en": "",
     "fi": "Kolmekymmentäneljä päivää ennen vankilaan joutumistaan pahamaineinen Piilaakson yritysperustaja Elizabeth Holmes kutsuu skeptisen kuvausryhmän dokumentoimaan jokaista liikettään. Arvoituksellisen rikollisen intiimistä muotokuvasta alkaa vähitellen muotoutua tajunnanräjäyttävä, kolme vuotta kestävä matka syvyyksiin. Rajoja rikkovien ohjaajien Nathan Fielderin ja Lance Oppenheimin käsialaa oleva YOU CAN SEE EVERYTHING vie katsojan matkalle, jolla mikään ei ole sitä, miltä näyttää."

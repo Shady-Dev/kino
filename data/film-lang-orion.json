@@ -1,4 +1,15 @@
 {
+ "chao": {
+  "price": "",
+  "at": "2026-12-08T12:12:51+00:00",
+  "fields": {
+   "lang": "JA-A, FI-S",
+   "len": "90",
+   "rating": "K-12",
+   "original": "ChaO",
+   "year": "2025"
+  }
+ },
  "dyyni-osa-kolme": {
   "price": "",
   "at": "2026-12-06T21:59:31+00:00",
@@ -34,6 +45,18 @@
    "syn_en": "A mysterious discovery is made on the outskirts of the remote harbor town. The residents find themselves in a desperate fight for survival against something they have never encountered before."
   }
  },
+ "kana": {
+  "price": "",
+  "at": "2026-12-08T12:12:51+00:00",
+  "fields": {
+   "lang": "EL-A, FI-S",
+   "len": "96",
+   "rating": "K-12",
+   "original": "Kota",
+   "year": "2025",
+   "syn_fi": "Tragikoominen seikkailu täynnä sydäntä ja höyheniä. Rohkea kana pakenee tehdasfarmin ahtaista oloista. Se päätyy kreikkalaiselle maaseudulle ja löytää yllättävän turvapaikan ränsistyneen ravintolan pihapiiristä. Rikkonaisten tuolien ja särkyneiden ihmissuhteiden keskellä kana löytää paitsi rakkautta, myös todellisen maailman kanalan armottoman nokkimisjärjestyksen. Lannistumattoman vaistonsa ajamana kana taistelee urheasti suojellakseen arvokkaita muniaan ahneilta ihmisiltä. Sen hupaisa mutta koskettava pyrkimys äitiyteen etenee ihmisten kamppailujen, kompromissien ja kaipuun keskellä. Kana joutuu tahtomattaan todistamaan ihmisten tragedioita, ja näin sen pienestä matkasta kasvaa yllättävän syvällinen ja yleispätevä kertomus. Muun muassa kulttielokuvasta Hikka (Hukkle) ja groteskista satiirista Taxidermia tunnettu György Pálfi on luonut tähänastisen uransa sydämellisimmän ja omaperäisimmän teoksen. Elokuva on toteutettu täysin ilman CGI-tietokoneanimaatiota tai tekoälyä; pääosassa nähdään kahdeksan aitoa unkarilaista kanaa. Lopputuloksena on pieni mestariteos, joka saa katsojan todella uskomaan, että hän kykenee lukemaan kanan ajatuksia. Kana tarjoaa ainutlaatuisen elokuvakokemuksen – seikkailun, joka on täynnä höyheniä, filosofiaa ja yllättävää lämpöä. Elokuva saa sinut nauramaan ääneen, itkemään hiljaa ja katsomaan kanoja täysin uusin silmin. Kyseessä on tragikoominen helmi, joka yhdistää mestarillisesti viihdyttävyyden syvällisiin, pohdiskeleviin teemoihin."
+  }
+ },
  "kerro-kaikille": {
   "price": "",
   "at": "2026-12-06T21:59:31+00:00",
@@ -58,6 +81,17 @@
    "syn_fi": "Cannesin pääkilpasarjan parhaan ohjauksen palkinnon voittanut La bola negra on kansainvälisen lehdistön mukaan ”vaikuttava”, ”tyrmäävä”, ”kautta aikojen tärkein historiallinen queer-kuvaelma”. Elokuvan taustalla on Espanjan sisällissodassa teloitetun runoilijan Federico García Lorcan hahmo ja hänen keskeneräiseksi jäänyt romaaninsa. Tarinassa kuvataan kolmen homoseksuaalin kohtaloita vuosina 1932, 1937 ja 2017. Yhteen nivoutuvat sota, kielletty halu, suru, syyllisyys ja vaietut perhesalaisuudet. Javier Calvon ja Javier Ambrossin ohjaaman elokuvan rooleissa vakuuttavat sekä nuoret gay-näyttelijät (mm. laulaja Guitarricadelafuente) että veteraanitähdet Lola Dueñas, Glenn Close ja Pénelope Cruz."
   }
  },
+ "maan-laulu": {
+  "price": "",
+  "at": "2026-12-08T12:12:51+00:00",
+  "fields": {
+   "lang": "FI-S, SV-S",
+   "len": "119",
+   "rating": "K-12",
+   "year": "2026",
+   "syn_fi": "Kurdilais-suomalainen lääkäri Rojin (Dilan Gwyn) on omistanut elämänsä humanitaariselle työlle, usein perheensä kustannuksella. Jatkuva poissaolo koettelee avioliittoa Ferhatin (Feyyaz Duman) kanssa, ja suhde teini-ikäiseen tyttäreen Azadiin (Zenan Tünc) kaipaa läheisyyttä. Tytär ei vielä tiedä olevansa adoptoitu, ja Rojin pohtii, kuinka kertoa tyttärelleen totuus. Kun Rojinin isä Nizam (Ali Seçkiner Alıcı) saapuu Ruotsista tapaamaan tytärtään, hän paljastaa vuosikymmeniä kantamansa salaisuuden. Rojin päättää lähteä yhdessä Azadin kanssa matkalle Kurdistaniin, selvittääkseen omaa menneisyyttä ja löytääkseen jälleen yhteyden tyttäreensä. Matka avaa oven suvun muistoihin, vaiettuihin salaisuuksiin ja mahdollisuuden uuteen yhteyteen. Maan laulu on lämmin ja koskettava perhetarina juurista, muistoista, sovinnosta ja rakkaudesta yli sukupolvien ja rajojen."
+  }
+ },
  "marofi-2026-unkarilaisia-lyhytelokuvia": {
   "price": "",
   "at": "2026-12-08T00:13:31+00:00",
@@ -68,6 +102,17 @@
    "year": "2025",
    "syn_fi": "Tervetuloa erityislaatuiseen näytökseen, jossa uuden unkarilaisen lyhytelokuvan parhaimmisto saapuu Cinema Orionin valkokankaalle! Ilmaisnäytöksessä nähdään seitsemän MaRöFi 2026 -valikoimaan valittua teosta. Elokuvissa on englanninkieliset tekstitykset. Näytöksessä on vieraana MaRöFin perustaja Tamás Gábeli, joka luotsasi kansainvälistä BuSho Budapest Short Film Festivalia 20 vuoden ajan. BuSho – Budapestin lyhytelokuvafestivaali päätti 20 vuotta kestäneen toimintansa viime syksynä. Festivaalin vuosikymmenten aikana rakentuneen kansainvälisen yhteistyöverkoston säilyttämiseksi perustettiin kuitenkin MaRöFi-yhtiö. Sen tehtävänä on edustaa lyhytelokuvantekijöiden etuja, edistää vuoropuhelua tekijöiden, tukijoiden, festivaalien ja yleisöjen välillä sekä vahvistaa näiden välisiä suhteita. MaRöFi keskittyy yksinomaan unkarilaisten lyhytelokuvien edistämiseen kansainvälisellä kentällä. Vapaalippua ei tarvitse varata etukäteen. EXIT (2nd Unit -ohjaajaluokka, Unkari, 2025, 11 min) Péter on myöhässä poikansa syntymäpäiväjuhlista. Kädessään hänellä on ilmapalloja ja syntymäpäiväkakku. Astuessaan ulos parkkihalliin hän joutuu keskelle näennäisen merkityksetöntä tilannetta, joka alkaa vähitellen muuttua painajaiseksi. Ympäröivä maailma käy yhä kovemmaksi, ja tavallisen kohteliaisuuden tilalle hiipii vähitellen aggressio. Exit kertoo arjen turhautumisen kasaantumisesta ja siitä hetkestä, jolloin jopa rauhallisin ihminen menettää malttinsa. Parkkihallissa, joka toimii yhteiskunnan pienoismallina ja jossa ihmiset törmäävät toisiinsa, Péterin matka kulkee sivilisaation äärirajoille – ja lopulta niiden tuolle puolen, paikkaan, jossa jäljellä ovat enää vaistot. Mustan huumorin ja ironian sävyttämä nykyajan vertauskuvallinen tarina aggressiosta, miehen identiteetistä ja modernin elämän näkymättömistä paineista. ON DUSTY ROADS (Sébastien Varga, Unkari, 2025, 12 min) Lahjakas ja intohimoinen mekaanikko valmistautuu historiarallin karsintakilpailuun kunnostamalla vanhaa Ladaansa. Kilpailu voisi avata hänelle tien ammattilaisradoille. Viimeistä mahdollisuuttaan epätoivoisesti tavoitellen hän suostuttelee jo kauan sitten kilpa-ajot taakseen jättäneen entisen tallikaverinsa palaamaan takaisin rallin pariin kartanlukijakseen. Kun kaksikko koettelee hauraan autonsa rajoja pölyävillä ralliteillä, miesten väliset selvittämättömät jännitteet nousevat jälleen pintaan. Ajan kanssa käytävästä kilpajuoksusta kehkeytyy vähitellen vaarallinen kamppailu, jossa kunnianhimo, luottamus ja tinkimätön omistautuminen autoille kohtaavat täydellä vauhdilla. On Dusty Roads on intensiivinen lyhytelokuva ystävyydestä, pakkomielteestä ja siitä häilyvästä rajasta, joka erottaa päättäväisyyden itsetuhoisuudesta. Elokuva yhdistää klassisen kilpa-ajoelokuvan rosoisen energian modernin henkilödraaman emotionaaliseen syvyyteen. BONEFUZZ (Márk László, Unkari, 2026, 10 min) Vajk on kuulovammainen teini-ikäinen, joka säätelee kuulolaitteensa avulla yhteyttään ympäröivään maailmaan. Hänen isoveljensä tempaisee hänet ulos yksinäisyydestä ja vie salaperäisen yhtyeen konserttiin. Yleisön keskellä Vajk menettää itsehillintänsä ja antautuu täysin musiikin sykkeen vietäväksi. Samalla hän löytää oman sisäisen äänensä. PAWS IN PARADISE (Tibor Albert Kapás, Unkari, 2025, 21 min) Isänsä kuoleman jälkeen Tamásilla ei ole muuta vaihtoehtoa kuin ottaa vastuulleen perheen yritys: liikkuva lemmikkieläinten tuhkauspalvelu. Hänen ilmeinen välinpitämättömyytensä sekä eläimiä että surevia omistajia kohtaan tekee lohduttamisesta vaikeaa. Samalla hänen on kuitenkin kohdattava oma surunsa ja selvittävä ristiriitaisista muistoistaan edesmenneestä isästään. HYBRIS (Péter Dóczé, Unkari, 2025, 20 min) Zoé nousee Sarajevon köysiradan vaunuun kahden paikallisen miehen kanssa. Matka kestää 11 minuuttia. Matkan aikana he alkavat keskustella keskenään. NIGHT SKY ELEVATOR (Csanád Baksa-Soós, Unkari, 2025, 9 min) Itsetarkkailuun perustuva analoginen animaatioelokuva, joka on toteutettu luopumalla tietoisesti ennakkosuunnittelusta ja pyrkimällä intuitiiviseen luomisprosessiin. Vapaasti virtaavien ajatusten ja tunnetilojen kautta kulkeva matka vie katsojan rinnakkain sekä ihmisen sisäisessä maailmassa että ympärillämme tapahtuvien ilmiöiden äärelle. IMMORTALS (Edit Nagyistók, Unkari, 2026, 20 min) Sisarensa kuoleman jälkeen Zoli on joutunut elättämään sisarensa tytärtä ja sairasta poikaa, Lacia, hankkimalla rahaa laittomista sosiaalisessa mediassa leviävistä haasteista. Kun Lacin terveydentila heikkenee äkillisesti, Zolin on nostettava panoksia ja tartuttava entistä vaarallisempaan haasteeseen – sellaiseen, joka saattaa maksaa jopa hänen henkensä.",
    "syn_en": "We warmly invite everyone to a special screening showcasing the latest Hungarian short films at Cinema Orion! The free admission screening will feature seven short films chosen for the MaRöFi 2026 selection. All films will be screened with English subtitles. The event will be introduced by Tamás Gábeli, founder of MaRöFi, who previously served as director of the BuSho Budapest International Short Film Festival for 20 years. The Budapest Short Film Festival concluded its 20-year run in fall 2025, but to preserve the international network of relationships built up over those two decades, MaRöFi was established. Its mission is to represent the interests of shortfilm makers, facilitate dialogue among creators, supporters, festivals, and audiences, and strengthen these relationships. We focus exclusively on Hungarian short films on the international stage. The screening will take place on Wednesday, December 9, 2026, at 5:00 PM. Admission is free, and no advance reservation is required. EXIT (2nd Unit Class, Hungary, 2025, 11 min) Peter is running late for his son’s birthday party. With balloons and a cake in his hands, he steps into a parking garage, and what seems like an insignificant moment slowly turns into a nightmare. The outside world turns increasingly hostile, and everyday acts of courtesy gradually give way to anger and aggression. Exit is a contemporary parable about aggression, masculinity, and the invisible pressures of modern life – told with black humor and irony. ON DUSTY ROADS (Sébastien Varga, Hungary, 2025, 12 min) A talented and obsessive mechanic prepares his aging Lada for a historic rally qualifying race that could earn him a place in the professional circuit. Desperate for one last chance, he convinces his former teammate—who has long abandoned racing—to return as his navigator. As they push the fragile machine beyond its limits on dusty rally roads, unresolved tensions resurface between the two men. What begins as a race against time gradually turns into a dangerous struggle for control, where ambition, trust, and mechanical devotion collide at full speed. On Dusty Roads is a visceral short film about friendship, obsession, and the fine line between determination and self-destruction, blending the raw intensity of classic racing cinema with the emotional depth of modern character drama. BONEFUZZ (Márk László, Hungary, 2026, 10 min) Vajk, a deaf teenager, controls his connection to the world through his hearing aid. His older brother drags him out of his comfort zone and takes him to a concert by a mysterious band. In the crowd, he loses control and gives himself over to the rhythm as he discovers his inner voice. MOBIL KISÁLLAT HAMVASZTÁS (Tibor Albert Kapás, Hungary, 2025, 21 min) After his father’s death, Tamás has no choice but to take over the family business: a mobile pet-incineration service. His apparent indifference toward both the animals and their grieving owners makes it hard for him to comfort them, even as he must confront his own loss and the complicated memory of his late father. HYBRIS (Péter Dóczé, Hungary, 2025, 20 min) At a war memorial in Sarajevo, Zoé’s careless behavior sets off an unexpected chain of events. In the cable car cabin heading down from the mountain, she finds herself alongside two local men. One of them, Goran, is a war survivor – and the past, thought to be buried, suddenly takes shape to teach her a cruel lesson about the inhumanity of war. NIGHT SKY ELEVATOR (Csanád Baksa-Soós, Hungary, 2025, 9 min) An analogue animated film based on a self-observation experiment, made with a conscious abandonment of premeditation in favor of an intuitive method of development. We travel through free-flowing thoughts and emotional states, paralleling the world that is happening inside and around us. HALHATATLANOK (Edit Nagyistók, Hungary, 2026, 20 min) Following the death of his sister, Zoli has to take on dangerous illegal online challenges to be able to provide for his niece and ill nephew, Laci. When Laci’s condition suddenly becomes worse, Zoli has to accept a challenge that might cost his life."
+  }
+ },
+ "minotaur": {
+  "price": "",
+  "at": "2026-12-08T12:12:51+00:00",
+  "fields": {
+   "lang": "RU-A, FI-S, SV-S",
+   "len": "141",
+   "rating": "K-12",
+   "year": "2026",
+   "syn_fi": "Minotaur on venäläisohjaaja Andrei Zvjagintsevin odotettu uusi elokuva – sen valmistumista odotettiin yhdeksän vuotta! Se kertoo menestyneestä venäläisestä liikemiehestä Glebistä. Ammatillisten paineiden kasautuessa ja avioliiton rakoillessa Glebin huolellisessa järjestyksessä oleva elämä alkaa romahtaa väkivaltaisesti kiihtyen. Elokuvan tapahtumat sijoittuvat sijoittuvat syksyyn 2022 ja kuvitteelliseen venäläiseen kaupunkiin nimeltä Krasnoborsk. Rikosdraaman pääosissa nähdään Dmitri Mazuro v ja Iris Lebedeva."
   }
  },
  "ortotopologian-loputtomat-alkeet": {
@@ -107,13 +152,39 @@
    "syn_en": "Eric Rohmer’s A Tale of Winter follows Félicie, who spends Christmas in Paris with her daughter and two men, Loïc and Maxence. Five years earlier, Félicie lost contact with Charles, the man she loved, with whom she spent an unforgettable summer before they went their separate ways. Although Félicie has moved on with her life, she has never given up hope that Charles might one day return to her life. The film explores the meaning of love, chance, and faith, as well as how strongly a person can hold on to the possibility of finding a lost love again."
   }
  },
+ "verikreivitar": {
+  "price": "",
+  "at": "2026-12-08T12:12:51+00:00",
+  "fields": {
+   "lang": "DE-A, FR-A, FI-S",
+   "len": "119",
+   "rating": "K-12",
+   "original": "Die Blutgräfin",
+   "year": "2026",
+   "syn_fi": "Verikreivitär Erzsébet Báthory (Isabelle Huppert) ilmestyy vuosikymmenten takaa nykypäivän Wieniin. Uskollisen palvelijansa Herminen kanssa hän lähtee etsimään vaarallista kirjaa, jolla on voima tuhota kaikki pahuus – mukaan lukien heidän kaltaisensa vampyyrit. Kaksikon metsästysretki suuntautuu kaupungin upeisiin historiallisiin kohteisiin, ja mukaansa he ottavat kreivittären melankolisen veljenpojan, kasvissyöjävampyyri Rudi Bubin, ja tämän psykoterapeutin. Samaan aikaan kaksi vampyyritutkijaa ja poliisitarkastaja ovat heidän kannoillaan… Legendaarinen elokuvantekijä ja kuvataiteilija Ulrike Ottinger uusintaa vampyyrimyytin ylelliseksi seikkailuksi täynnä vinoa mustaa huumoria. Dialogia on ollut mukana laatimassa Nobel-palkittu kirjailija Elfriede Jelinek."
+  }
+ },
  "vinyl-sessions-orion-master-of-puppets": {
   "price": "",
-  "at": "2026-12-06T10:39:50+00:00",
+  "at": "2026-12-08T12:12:51+00:00",
   "fields": {
    "len": "60",
    "year": "1986",
-   "syn_en": "Cinema Orion transforms into a unique temple of sound as it hosts a special screening featuring “ Orion ”, the epic instrumental track lasting over eight minutes from the vinyl edition of Master of Puppets, an album celebrating its 40th anniversary. Within the embrace of the cinema auditorium, Cliff Burton’s evocative basslines and the track’s cosmic atmosphere come into their own. Experience a piece of metal history brought to life through the power of Genelec sound. The event features a special guest: Flemming Rasmussen, the album’s producer and engineer and Grammy Award winner."
+   "syn_fi": "Cinema Orion muuntautuu ainutlaatuiseksi äänitemppeliksi, kun teatterissa kuullaan 40-vuotisjuhlaansa viettävän Master of Puppets -albumin vinyylipainoksen seitsemäs raita, yli kahdeksanminuuttinen instrumentaalieepos “ Orion ”. Cliff Burtonin maalailevat bassokuviot ja kosminen tunnelma pääsevät oikeuksiinsa teatterisalin syleilyssä. Tule kokemaan pala metallimusiikin historiaa Genelec-äänentoiston voimalla. Metallican kolmas albumi Master of Puppets julkaistiin 40 vuotta sitten maaliskuussa 1986. Albumia pidetään paitsi Metallican yhtenä merkkipaaluna, myös yhtenä kaikkien aikojen parhaimpana metallimusiikin teoksena. Suomessa albumi sijoittui julkaisuvuonnaan albumilistan Top 5:een ja on myynyt tähän mennessä yli 80 000 kappaletta. Maailmanlaajuisesti albumi on puolestaan myynyt jo yli 10 miljoonaa kappaletta ja vuonna 2015 siitä tuli ensimmäinen metallilevytys, jonka Yhdysvaltain Kongressin kirjasto (Library of Congress) valitsi säilytettäväksi äänitearkistoonsa National Recording Registeriin kulttuurisesti, historiallisesti tai esteettisesti merkittävänä teoksena. Albumin äänittänyt ja yhdessä Metallican kanssa albumin tuottanut Grammy-voittaja Flemming Rasmussen saapuu Suomeen erikoisvierailulle joulukuussa 2026. Albumin 40-vuotisjuhlan kunniaksi Flemming saapuu Cinema Orioniin yhdessä vaimonsa Pernillen kanssa muistelemaan albumin tekoa sekä Metallican edesmennyttä basistia Cliff Burtonia. Tapahtuman järjestää Metallica-yhtyeen virallisen faniklubin suomalainen jaosto The Finnish Chapter, joka on yli kaksi vuosikymmentä tuonut Metallican toimintaa lähemmäs suomalaisia sekä Suomessa vierailevia Metallican musiikin ystäviä. Tapahtuma on osa Master of Puppets 40-vuotisjuhlapäivää, jonka koko ohjelmaan voit tutustua täällä.",
+   "syn_en": "Cinema Orion transforms into a unique temple of sound as it hosts a special screening featuring “ Orion ”, the epic instrumental track lasting over eight minutes from the vinyl edition of Master of Puppets, an album celebrating its 40th anniversary. Within the embrace of the cinema auditorium, Cliff Burton’s evocative basslines and the track’s cosmic atmosphere come into their own. Experience a piece of metal history brought to life through the power of Genelec sound. Metallica’s third album, Master of Puppets, was released 40 years ago, in March 1986. The album isregarded not only as one of Metallica’s defining achievements, but also as one of the greatest works in thehistory of heavy metal. In Finland, the album reached the Top 5 of the album charts in its year of release andhas since sold more than 80,000 copies. Worldwide, it has sold over 10 million copies. In 2015, it became the first metal recording to be selected by the US Library of Congress for preservation in the National Recording Registry, in recognition of its cultural, historical or aesthetic significance. Grammy Award-winning producer and sound engineer Flemming Rasmussen, who recorded the album and co-produced it with Metallica, will make a special visit to Finland in December 2026. To celebrate thealbum’s 40th anniversary, Flemming will visit Cinema Orion together with his wife, Pernille, to share memories of the making of Master of Puppets and pay tribute to Metallica’s late bassist Cliff Burton. The event is organised by The Finnish Chapter, the Finnish branch of Metallica’s official fan club. For more than two decades, the chapter has brought Metallica-related activities closer to Finnish fans and to Metallica enthusiasts visiting Finland. The event is part of the Master of Puppets 40th anniversary celebrations. You can explore the full programme here."
+  }
+ },
+ "vuono": {
+  "price": "",
+  "at": "2026-12-08T12:12:51+00:00",
+  "fields": {
+   "lang": "NO-A, RO-A, EN-A, EN-S",
+   "len": "146",
+   "rating": "K-12",
+   "original": "Fjord",
+   "year": "2027",
+   "syn_fi": "Cannesin elokuvajuhlien Kultaisen palmun voittanut Vuono on tiivistunnelmainen draama kahdesta perheestä, joiden ystävyyttä alkaa varjostaa epäilys. Kun Gheorghiun perhe muuttaa norjalaiseen vuonokylään, he löytävät nopeasti paikkansa paikallisessa yhteisössä ja ystävystyvät uusien naapuriensa kanssa. Perheen vanhempien (Renate Reinsve, Sebastian Stan) kasvatusmetodeihin alkaa kuitenkin pian kohdistua epäilyjä, jotka kiinnittävät viranomaisten huomion ja lopulta vievät parin paikallisen oikeusjärjestelmän eteen. Mestariohjaaja Cristian Mungiun taidokkaasti punottu ja piinaavan jännitteinen Vuono haastaa katsojan arvioimaan kerta toisensa jälkeen, kuka toimii oikein ja kuka väärin.",
+   "syn_en": "Winner of the Palme d’Or at the Cannes Film Festival, The Fjord is an intense drama about two families whose friendship is increasingly overshadowed by suspicion. When the Gheorghiu family moves to a Norwegian fjord village they quickly find their place in the local community and befriend their new neighbours. But suspicions soon arise over the parenting methods of the couple (Renate Reinsve and Sebastian Stan), attracting the attention of the authorities and ultimately bringing them before the local justice system. Master filmmaker Cristian Mungiu’s The Fjord is a masterfully woven, tautly suspenseful drama that challenges viewers to continually reassess who is in the right and who is in the wrong."
   }
  },
  "you-can-see-everything": {

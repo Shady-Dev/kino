@@ -2,7 +2,7 @@
 [kinokilta] omitted 0 confirmed non-film(s) by evidence-backed exclusion over 0 screening(s), and 0 unresolved over 0
 [kinokilta] override retkikino-2026: evidence-unavailable
 [kinokilta] 3 synopsis/synopses withheld, no language settled: ChaO, Primetime, S Nicholas and the Lost Letter
-[kinokilta] 1 film(s) with a language name not read, that part left blank: Tiger on the Beat (Kantoninkiina)
+[kinokilta] 2 film(s) with a language name not read, that part left blank: Staubwelt (malajalam); Tiger on the Beat (Kantoninkiina)
 [kinokilta] Kino Kilta: 36 showtimes, 15 dates
 [kinokilta] Kino Kilta: 36 showtimes, 15 dates
 [kinokilta] synopses merged: 0
@@ -33,8 +33,8 @@
 [kinokonepaja] Kino Konepaja: 33 showtimes, 16 dates
 [kinokonepaja] Kino Konepaja: 33 showtimes, 16 dates
 [kinokonepaja] synopses merged: 0
-[run] http: 25 revalidated (304), 60 full, 13 not stored (origin said no-store), 0 cache entries written
+[run] http: 0 revalidated (304), 85 full, 13 not stored (origin said no-store), 25 cache entries written
 [run] hosts: 4 attempted -- kinokonepaja.fi, kinomyyri.fi, www.kinokilta.fi, www.kinolaika.fi
 [run] kinola: 4 venues, 115 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 4 site(s), 182.3s of fetching added up across workers that overlap, longest site 79.0s, longest queue wait 66.5s, 85.8s wall from this module's first fetch starting to its last ending
+[run] timing: 4 site(s), 174.7s of fetching added up across workers that overlap, longest site 68.3s, longest queue wait 70.0s, 69.5s wall from this module's first fetch starting to its last ending
 exit=0
