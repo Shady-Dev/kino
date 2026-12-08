@@ -1841,6 +1841,7 @@
     "kinotoijala",
     "kotkanleffat",
     "leffabuumi",
+    "marita",
     "savonkinot",
     "star",
     "studio123jarvenpaa",
@@ -1896,6 +1897,7 @@
     "kinotoijala",
     "kotkanleffat",
     "leffabuumi",
+    "marita",
     "savonkinot",
     "star",
     "studio123jarvenpaa",
@@ -2367,12 +2369,13 @@
   },
   "godzilla minus zero": {
    "id": 1381071,
-   "r": 0,
+   "img": "data/posters/c7d77437d278666d.jpg",
+   "r": 7.7,
    "s": {
     "en": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant.",
     "fi": "Sota nujersi Japanin nollille, ja Godzilla sysäsi sen miinukselle. Siitä on kulunut nyt kaksi vuotta, ja maa on kohdannut piinallisia haasteita toetakseen ja palatakseen tavalliseen arkielämään. Juuri, kun ihmiskunta on onnistunut takertumaan kovalla työllä ansaittuun rauhaan, uusi uhka iskee, murentaen toivon silmänräpäyksessä. Kolmatta kertaa ei ole. Kaikki päättyy tähän. Filmed for IMAX -projektina luotu GODZILLA MINUS ZERO on kuvattu IMAXin sertifioimilla digitaalisilla teräväpiirtokameroilla, ja sen äänen- ja kuvanlaatu on optimoitu ainutlaatuisella tavalla IMAX-valkokankaille. Faneja odottaa ihka uusiin, hurjiin ulottuvuuksiin yltävä Godzilla. GODZILLA MINUS ZERO on elokuvaelämys, josta ei kannata jäädä paitsi"
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=Pu0pH5BuCPM"
   },
   "good home free screening polish film weeks puolan elokuvaviikot": {
    "id": 1035047,
@@ -2657,10 +2660,7 @@
     "en": "When a mysterious mist engulfs a futuristic metropolis, unleashing a deadly and elusive entity, a troubled young woman searches for her father. Her quest collides with an American GI on a harrowing odyssey to rescue his daughter from Hell.",
     "fi": ""
    },
-   "tr": "https://www.youtube.com/watch?v=C7E-0t1TfzM",
-   "ts": [
-    "en"
-   ]
+   "tr": "https://www.youtube.com/watch?v=C7E-0t1TfzM"
   },
   "her private hell night visions": {
    "r": 0,
@@ -6873,12 +6873,13 @@
   },
   "obsession": {
    "id": 1339713,
-   "r": 0,
+   "img": "data/posters/b087e78e6e9510ef.jpg",
+   "r": 8.2,
    "s": {
     "en": "",
     "fi": "Kun toivoton romantikko katkaisee salaperäisen “toivepajun” saadakseen ihastuksena rakastumaan itseensä, hän tajuaa saaneensa juuri sen, mitä toivoikin. Mutta pian hänelle valkenee, että joistakin toiveista joutuu maksamaan synkän hinnan."
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=gMC8kkwbIQQ"
   },
   "oddities": {
    "id": 1486256,
@@ -7186,13 +7187,17 @@
   },
   "other mommy": {
    "id": 1400837,
-   "r": 0,
+   "img": "data/posters/952438d819839253.jpg",
+   "r": 6.5,
    "s": {
-    "en": "",
+    "en": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
     "fi": "Modernin kauhun vaikutusvaltaisimpiin tekijöihin lukeutuva tuottaja James Wan sekä Blumhouse Atomic Monster (Backrooms, Obsession) vievät katsojat pelottavalle matkalle nousevan genreohjaajan Rob Savagen johdolla. Tarina sukeltaa nuoren tytön, Belan, synkkenevään maailmaan hänen muodostaessaan suhteen kodissaan asuvaan pahansuopaan olentoon, joka näyttää hämmentävän paljon hänen omalta äidiltään.",
     "sv": "Den unga flickan Bela bygger en relation med ett skrämmande väsen som finns i hennes rum. Ett väsen som är kusligt likt hennes egen mamma. Från producenten James Wan och studion bakom \"Backrooms\" och \"Obsession\"."
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=-mnTITqqiT0",
+   "ts": [
+    "en"
+   ]
   },
   "outsider freud": {
    "id": 1398383,
@@ -7238,19 +7243,6 @@
     "fi": "Tunisialaisen Moufida Tlatlin feministinen esikoiselokuva liikkuu kahdella aikatasolla 1900-luvun puolivälissä. Nuori laulajatar Alia palaa lapsuudenkotiinsa, Ranskan vallan aikaiseen palatsiin. Muistojen kautta hahmottuu kuva prinssiä alistettuna palvelleen äidin elämästä, ja rinnalla kulkee itsemääräämisoikeutta tavoittelevan Alian oma kasvutarina."
    },
    "tr": ""
-  },
-  "pamela tola teräsleidit kuin viimeistä päivää": {
-   "id": 1448231,
-   "img": "data/posters/ee15e99f98c4e826.jpg",
-   "r": 0,
-   "s": {
-    "en": "",
-    "fi": "Vastaanotolla ollessaan Inkeri kuulee lääkärin paljastavan nurkan takana hoitajalle, ettei elinaikaa tai toivoa enää ole. Inkerin tytär Maija ottaa tehtäväkseen äitinsä saattohoitamisen vaikka väkisin, mutta Inkerillä on muita suunnitelmia. Viimeisenä tekonaan hän aikoo pelastaa Maijan toistamasta itsensä tekemiä virheitä ja heittäytyä sitten iäksi Jäämereen.Inkeri pakenee palvelutalosta viimeiselle matkalleen teräsleidien ja mukaan matkaan tarttuneen Matin kanssa. Ennen Jäämerta Inkeri heittäytyy vielä elämään: kipeisiin muistoihin, suuriin tunteisiin ja metsäreiveihin."
-   },
-   "tr": "",
-   "ts": [
-    "fi"
-   ]
   },
   "paper tiger": {
    "id": 1381273,
@@ -7896,7 +7888,6 @@
     "kinoaurora",
     "kinoiiris",
     "kinokilta",
-    "kinokonepaja",
     "kinopirtti",
     "niagara",
     "orion",
@@ -8021,6 +8012,7 @@
     "kotkanleffat",
     "kuvakukko",
     "leffabuumi",
+    "marita",
     "pajakkakino",
     "savonkinot",
     "star"
@@ -9242,13 +9234,12 @@
   },
   "sopeutumaton": {
    "id": 1444061,
-   "img": "data/posters/26b3955801497bbc.jpg",
    "r": 0,
    "s": {
     "en": "Winner of the Audience Award at the Tampere Film Festival, Sopeutumaton is a documentary about Nadja (24), a highly sensitive young woman from Helsinki’s Kallio district who has become caught in an endless cycle of underground parties and substance use. As everyday life begins to overwhelm her and her mental well-being deteriorates, she retreats to an old hermit’s cabin on a remote island in Lake Päijänne to find some peace. Cut off from the world and from the hypersocial life she is accustomed to, Nadja is forced to confront her deepest fears. At the same time, she forms a mysterious connection with the long-deceased owner of the cabin, the legendary hermit Toivo. This marks the beginning of a journey toward breaking intergenerational patterns, understanding the unusual abilities that run in her family, and finding her way into adulthood. Through Nadja’s story, the film explores the mental well-being of young adults in contemporary society and the role of nature and self-help in healing and restoring the mind. The documentary was filmed over a period of six years.",
     "fi": "Tampereen elokuvafestivaalien yleisöpalkinnon voittanut Sopeutumaton -dokumenttielokuva kertoo UG-bileiden ja päihteiden loputtomaan virtaan vajonneesta erityisherkästä Kalliolaisnuoresta Nadjasta (24), joka etsii ulospääsyä tukalasta tilanteestaan. Arjen kaatuessa päälle ja mielen hyvinvoinnin rakoillessa ajautuu hän Päijänteen kaukaisimpaan saareen vanhaan erakon mökkiin rauhoittumaan. Luonnon hiljaisuudessa ja saarella eristyksissä hypersosiaalinen Nadja joutuu kohtaamaan pahimmat pelkonsa ja saa samalla yhteyden aikaa sitten menehtyneeseen mökin isäntään myyttiseen erakko Toivoon. Tästä käynnistyy matka ylisukupolvisten käyttäytymismallien nujertamiseksi, suvussa kulkevien outojen kykyjen ymmärtämiseksi ja kohti aikuisuutta. Nadjan tarinan kautta elokuva käsittelee nuorten aikuisten mielen hyvinvointia nyky-yhteiskunnassa sekä luonnon ja self-helpin vaikutusta oman mielen eheytymiseen. Elokuvan seurantaosuus on kuvattu 6 vuoden aikana."
    },
-   "tr": "https://www.youtube.com/watch?v=4u6mZQulux0"
+   "tr": ""
   },
   "sorry baby": {
    "id": 1205515,
@@ -9293,12 +9284,13 @@
   },
   "spider man brand new day": {
    "id": 969681,
-   "r": 0,
+   "img": "data/posters/45f3e2165fbd29bb.jpg",
+   "r": 8.5,
    "s": {
     "en": "",
     "fi": "Maailmanlaajuisen menestyksen saavuttaneen ja ennätyksiä rikkoneen Spider-Man: No Way Home -elokuvan jälkeen Spider-Man: Brand New Day aloittaa täysin uuden luvun Peter Parkerin ja Spider-Manin tarinassa. On kulunut neljä vuotta No Way Home -elokuvan tapahtumista, ja Peter on nyt aikuinen, joka elää täysin yksin poistettuaan itsensä vapaaehtoisesti rakastamiensa ihmisten elämästä ja muistoista. Taistellessaan rikollisuutta vastaan New Yorkissa, joka ei enää tunne hänen nimeään, hän on omistautunut täysin kaupungin suojelemiselle — täysipäiväisenä Spider-Manina. Mutta kun vaatimukset häntä kohtaan kasvavat, paine käynnistää yllättävän fyysisen muutoksen, joka uhkaa hänen olemassaoloaan. Samalla uusi outo rikosaalto synnyttää yhden voimakkaimmista uhista, jonka hän on koskaan kohdannut."
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=P3uI5sLosKU"
   },
   "spider man brand new day 2d": {
    "id": 969681,
@@ -11470,5 +11462,5 @@
    "tr": ""
   }
  },
- "generated": "2026-12-07"
+ "generated": "2026-12-08"
 }

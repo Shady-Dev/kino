@@ -24,7 +24,7 @@
  },
  "hope": {
   "price": "",
-  "at": "2026-12-05T18:37:54+00:00",
+  "at": "2026-12-08T00:13:31+00:00",
   "fields": {
    "lang": "KO-A, EN-A, FI-S, SV-S",
    "len": "157",
@@ -60,7 +60,7 @@
  },
  "marofi-2026-unkarilaisia-lyhytelokuvia": {
   "price": "",
-  "at": "2026-12-05T18:37:54+00:00",
+  "at": "2026-12-08T00:13:31+00:00",
   "fields": {
    "lang": "EN-S",
    "len": "100",
@@ -72,7 +72,7 @@
  },
  "ortotopologian-loputtomat-alkeet": {
   "price": "",
-  "at": "2026-12-05T18:37:54+00:00",
+  "at": "2026-12-08T00:13:31+00:00",
   "fields": {
    "lang": "FI-A",
    "len": "75",
@@ -84,7 +84,7 @@
  },
  "primetime": {
   "price": "",
-  "at": "2026-12-05T18:37:54+00:00",
+  "at": "2026-12-08T00:13:31+00:00",
   "fields": {
    "lang": "EN-A",
    "len": "105",
@@ -92,18 +92,6 @@
    "year": "2026",
    "syn_fi": "Lance Oppenheimin elokuva Primetime kertoo televisiojuontaja Chris Hansenista, joka päättää tehdä televisiohistoriaa keinoja kaihtamatta. Ohjelman suosion kasvaessa oikeuden tavoittelusta muodostuu vähitellen häiritsevää viihdettä, jota ohjaavat maine, kunnianhimo ja sensaatiohakuisuus. Elokuva tutkii tutkivan journalismin ja hyväksikäytön välistä häilyvää rajaa sekä kyseenalaistaa tosielämän tapahtumien muuttamisen viihteeksi.",
    "syn_en": "Lance Oppenheim’s Primetime follows television host Chris Hansen who sets out to make television history by any means necessary. As the show’s popularity grows the pursuit of justice gradually turns into disturbing entertainment driven by fame, ambition and sensationalism. The film explores the blurred line between investigative journalism and exploitation, questioning the transformation of real-life events into entertainment."
-  }
- },
- "sopeutumaton": {
-  "price": "",
-  "at": "2026-12-05T18:37:54+00:00",
-  "fields": {
-   "lang": "FI-A, EN-S",
-   "len": "95",
-   "rating": "K-12",
-   "year": "2025",
-   "syn_fi": "Tampereen elokuvafestivaalien yleisöpalkinnon voittanut Sopeutumaton -dokumenttielokuva kertoo UG-bileiden ja päihteiden loputtomaan virtaan vajonneesta erityisherkästä Kalliolaisnuoresta Nadjasta (24), joka etsii ulospääsyä tukalasta tilanteestaan. Arjen kaatuessa päälle ja mielen hyvinvoinnin rakoillessa ajautuu hän Päijänteen kaukaisimpaan saareen vanhaan erakon mökkiin rauhoittumaan. Luonnon hiljaisuudessa ja saarella eristyksissä hypersosiaalinen Nadja joutuu kohtaamaan pahimmat pelkonsa ja saa samalla yhteyden aikaa sitten menehtyneeseen mökin isäntään myyttiseen erakko Toivoon. Tästä käynnistyy matka ylisukupolvisten käyttäytymismallien nujertamiseksi, suvussa kulkevien outojen kykyjen ymmärtämiseksi ja kohti aikuisuutta. Nadjan tarinan kautta elokuva käsittelee nuorten aikuisten mielen hyvinvointia nyky-yhteiskunnassa sekä luonnon ja self-helpin vaikutusta oman mielen eheytymiseen. Elokuvan seurantaosuus on kuvattu 6 vuoden aikana.",
-   "syn_en": "Winner of the Audience Award at the Tampere Film Festival, Sopeutumaton is a documentary about Nadja (24), a highly sensitive young woman from Helsinki’s Kallio district who has become caught in an endless cycle of underground parties and substance use. As everyday life begins to overwhelm her and her mental well-being deteriorates, she retreats to an old hermit’s cabin on a remote island in Lake Päijänne to find some peace. Cut off from the world and from the hypersocial life she is accustomed to, Nadja is forced to confront her deepest fears. At the same time, she forms a mysterious connection with the long-deceased owner of the cabin, the legendary hermit Toivo. This marks the beginning of a journey toward breaking intergenerational patterns, understanding the unusual abilities that run in her family, and finding her way into adulthood. Through Nadja’s story, the film explores the mental well-being of young adults in contemporary society and the role of nature and self-help in healing and restoring the mind. The documentary was filmed over a period of six years."
   }
  },
  "talvitarina": {
