@@ -6,13 +6,12 @@
 [schedule] 2026-12-11: 133 showtimes
 [schedule] 2026-12-12: 143 showtimes
 [schedule] 2026-12-13: 152 showtimes
-[poster] 3d603a07-9cdf-4f46-afff-04aa1a0a4cb3: no Pillow here, kept the CDN's bytes unresized
 [schedule] 2026-12-14: 121 showtimes
 [tmdb] no TMDB match (7): Dyyni: Osat 1 ja 2 | Miehenpuolet | Nelli Rapp: Portti varjomaailmaan | Ooppera: Samson et Dalila | Ooppera: The Magic Flute (encore 2006) | Pelaajatcom MAJOR EXPO | Suomen Kansallisbaletti: Pähkinänsärkijä
-[tmdb] weak match, no exact title (7): Buddy -> Buddy | Godzilla Minus Zero -> ゴジラ-0.0 | Hadoota -> حدوتة | Me olemme Pariisin orkesteri -> Nous, l'Orchestre | NT LIVE: Hamlet -> National Theatre Live: Hamlet | Two Seasons, Two Strangers -> 旅と日々 | Verikreivitär -> Die Blutgräfin
-[tmdb] rating held back, under 25 votes (5): Hadoota (8.0 / 9 votes) | Hetki ennen valoa (7.0 / 1 votes) | Me olemme Pariisin orkesteri (6.8 / 14 votes) | Two Seasons, Two Strangers (7.2 / 17 votes) | Verikreivitär (4.0 / 2 votes)
-[tmdb] rating refresh: 12 scheduled, 12 re-read, 0 failed and still due, 5 deferred (budget 12)
-[tmdb] 7 new lookups, 28 re-checks, cache 250, 151 mergeable by id
+[tmdb] weak candidate kept, not searched until 2026-12-09 (7): Buddy -> Buddy | Godzilla Minus Zero -> ゴジラ-0.0 | Hadoota -> حدوتة | Me olemme Pariisin orkesteri -> Nous, l'Orchestre | NT LIVE: Hamlet -> National Theatre Live: Hamlet | Two Seasons, Two Strangers -> 旅と日々 | Verikreivitär -> Die Blutgräfin
+[tmdb] rating held back, under 25 votes (1): George Michael: The Faith Tour (7.6 / 7 votes)
+[tmdb] rating refresh: 5 scheduled, 5 re-read, 0 failed and still due, 0 deferred (budget 12)
+[tmdb] 0 new lookups, 5 re-checks, cache 250, 151 mergeable by id
 [films] 69 film entries
 [attrs] dropped, neither format nor language (12): Ennakko | Erikois | Klassikko | Maxim | OCAP | Pkseutu | SEVERAL | TKU & R | Tampere | Tekijöitä | Varaus20 | myFinnkino
 [schedule] 17 venue files written, 0 kept as-is
