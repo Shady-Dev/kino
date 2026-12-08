@@ -1,20 +1,19 @@
 [token] using FINNKINO_TOKEN from the environment
 [sites] 17 cinemas
-[schedule] 2026-12-07: 67 showtimes
 [schedule] 2026-12-08: 313 showtimes
 [schedule] 2026-12-09: 372 showtimes
 [schedule] 2026-12-10: 375 showtimes
-[poster] 101c6408-9324-4116-8af0-c8c73ce451c3: no Pillow here, kept the CDN's bytes unresized
-[poster] 2547f725-35c9-4709-9373-4212878b4292: no Pillow here, kept the CDN's bytes unresized
-[poster] dab2637f-2d5d-4b57-9678-3d97efd1e17e: no Pillow here, kept the CDN's bytes unresized
-[schedule] 2026-12-11: 17 showtimes
-[schedule] 2026-12-12: 25 showtimes
-[schedule] 2026-12-13: 45 showtimes
-[tmdb] no TMDB match (6): Miehenpuolet | Nelli Rapp: Portti varjomaailmaan | Ooppera: Samson et Dalila | Ooppera: The Magic Flute (encore 2006) | Pelaajatcom MAJOR EXPO | Suomen Kansallisbaletti: Pähkinänsärkijä
-[tmdb] weak candidate kept, not searched until 2026-12-08 (4): Buddy -> Buddy | Hadoota -> حدوتة | Me olemme Pariisin orkesteri -> Nous, l'Orchestre | Verikreivitär -> Die Blutgräfin
-[tmdb] rating held back, under 25 votes (3): ChaO (8.1 / 16 votes) | Kana (3.7 / 3 votes) | Maan laulu (7.3 / 20 votes)
-[tmdb] 3 new lookups, 0 re-checks, cache 249, 151 mergeable by id
-[films] 58 film entries
+[schedule] 2026-12-11: 133 showtimes
+[schedule] 2026-12-12: 143 showtimes
+[schedule] 2026-12-13: 152 showtimes
+[poster] 3d603a07-9cdf-4f46-afff-04aa1a0a4cb3: no Pillow here, kept the CDN's bytes unresized
+[schedule] 2026-12-14: 121 showtimes
+[tmdb] no TMDB match (7): Dyyni: Osat 1 ja 2 | Miehenpuolet | Nelli Rapp: Portti varjomaailmaan | Ooppera: Samson et Dalila | Ooppera: The Magic Flute (encore 2006) | Pelaajatcom MAJOR EXPO | Suomen Kansallisbaletti: Pähkinänsärkijä
+[tmdb] weak match, no exact title (7): Buddy -> Buddy | Godzilla Minus Zero -> ゴジラ-0.0 | Hadoota -> حدوتة | Me olemme Pariisin orkesteri -> Nous, l'Orchestre | NT LIVE: Hamlet -> National Theatre Live: Hamlet | Two Seasons, Two Strangers -> 旅と日々 | Verikreivitär -> Die Blutgräfin
+[tmdb] rating held back, under 25 votes (5): Hadoota (8.0 / 9 votes) | Hetki ennen valoa (7.0 / 1 votes) | Me olemme Pariisin orkesteri (6.8 / 14 votes) | Two Seasons, Two Strangers (7.2 / 17 votes) | Verikreivitär (4.0 / 2 votes)
+[tmdb] rating refresh: 12 scheduled, 12 re-read, 0 failed and still due, 5 deferred (budget 12)
+[tmdb] 7 new lookups, 28 re-checks, cache 250, 151 mergeable by id
+[films] 69 film entries
 [attrs] dropped, neither format nor language (12): Ennakko | Erikois | Klassikko | Maxim | OCAP | Pkseutu | SEVERAL | TKU & R | Tampere | Tekijöitä | Varaus20 | myFinnkino
 [schedule] 17 venue files written, 0 kept as-is
 done
