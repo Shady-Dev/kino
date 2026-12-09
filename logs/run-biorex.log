@@ -6,8 +6,8 @@
 [biorex] BioRex Pietarsaari: 44 showtimes
 [biorex] BioRex Porvoo: 96 showtimes
 [biorex] BioRex Riihimäki: 47 showtimes
-[biorex] BioRex Rovaniemi: 115 showtimes
-[biorex] BioRex Seinäjoki: 136 showtimes
+[biorex] BioRex Rovaniemi: 114 showtimes
+[biorex] BioRex Seinäjoki: 135 showtimes
 [biorex] BioRex Tornio: 87 showtimes
 [biorex] BioRex Vaasa: 140 showtimes
 [biorex] film pages: 40/40
@@ -19,13 +19,13 @@
 [biorex] BioRex Pietarsaari: 44 showtimes, 14 dates
 [biorex] BioRex Porvoo: 96 showtimes, 18 dates
 [biorex] BioRex Riihimäki: 47 showtimes, 15 dates
-[biorex] BioRex Rovaniemi: 115 showtimes, 18 dates
-[biorex] BioRex Seinäjoki: 136 showtimes, 18 dates
+[biorex] BioRex Rovaniemi: 114 showtimes, 18 dates
+[biorex] BioRex Seinäjoki: 135 showtimes, 18 dates
 [biorex] BioRex Tornio: 87 showtimes, 18 dates
 [biorex] BioRex Vaasa: 140 showtimes, 18 dates
 [biorex] synopses merged: 0
 [run] http: 0 revalidated (304), 40 full, 0 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 1 attempted -- biorex.fi
-[run] biorex: 12 venues, 1374 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 1 site(s), 91.5s of fetching added up across workers that overlap, longest site 91.5s, longest queue wait 0.0s, 91.5s wall from this module's first fetch starting to its last ending
+[run] biorex: 12 venues, 1372 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
+[run] timing: 1 site(s), 113.1s of fetching added up across workers that overlap, longest site 113.1s, longest queue wait 0.0s, 113.1s wall from this module's first fetch starting to its last ending
 exit=0

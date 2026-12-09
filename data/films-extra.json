@@ -873,12 +873,16 @@
   },
   "billie maailmojen välissä på svenska": {
    "id": 1538497,
-   "r": 0,
+   "img": "data/posters/4634d78853ec8f0d.jpg",
+   "r": 6.4,
    "s": {
-    "en": "",
+    "en": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
     "fi": "BILLIE MAAILMOJEN VÄLISSÄ esittelee meille impulsiivisen ja omintakeisen teinitytön nimeltä Billie (äänenä Hailee Steinfeld) ja tämän ylisuojelevan äidin Alicen (äänenä Rashida Jones). Kun Billie saa yllättäen käyttöönsä salaisia taikavoimia, hän tempautuu saman tien kotoaan maagiseen Hexen valtakuntaan, missä häntä ovat vastaanottamassa Ms. Quill (äänenä Tracey Ullman) ja Elias Quire (äänenä Stephen Fry). Huikean matkansa edetessä Billie saa selville perhesalaisuuksia, jotka voivat mullistaa noitien taikamaailman ikiajoiksi. Elokuvan edessä nähdään Malcon Piercen ja Fawn Veerasunthornin ohjaama lyhytelokuva \"Lilo & Scratch\", kesto: 00:06:10. Elokuvan \"Billie maailmojen välissä\" kesto on 01:43:17."
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=9ke5KSOUl-U",
+   "ts": [
+    "en"
+   ]
   },
   "billie maailmojen välissä suomeksi": {
    "id": 1538497,
@@ -1568,6 +1572,7 @@
    "kr": "K-12",
    "krs": [
     "bioforum",
+    "biograni",
     "biokaari",
     "biomarlon",
     "biopallas",
@@ -1586,6 +1591,7 @@
     "jarvelankino",
     "kino123",
     "kinoelo",
+    "kinohannikainen",
     "kinohirvi",
     "kinojuha",
     "kinokilta",
@@ -1635,6 +1641,7 @@
    "kr": "K-12",
    "krs": [
     "bioforum",
+    "biograni",
     "biokaari",
     "biomarlon",
     "biopallas",
@@ -1653,6 +1660,7 @@
     "jarvelankino",
     "kino123",
     "kinoelo",
+    "kinohannikainen",
     "kinohirvi",
     "kinojuha",
     "kinokilta",
@@ -1724,6 +1732,7 @@
    "kr": "K-12",
    "krs": [
     "bioforum",
+    "biograni",
     "biokaari",
     "biomarlon",
     "biopallas",
@@ -1742,6 +1751,7 @@
     "jarvelankino",
     "kino123",
     "kinoelo",
+    "kinohannikainen",
     "kinohirvi",
     "kinojuha",
     "kinokilta",
@@ -3064,6 +3074,15 @@
    "s": {
     "en": "",
     "fi": "Vietnamin sodan kiihkeimmän eskaloitumisen aikaan vuonna 1968 Ingmar Bergman ohjasi ankaran eksistentiaalisen tutkielman ihmisyyden romahduksesta. Avioparin (Max von Sydow ja Liv Ullmann) pyrkimys pysyä puolueettomana hengissä sisällissodan kaaoksen keskellä johtaa moraalin kuihtumiseen ja metafyysiseen häpeään."
+   },
+   "tr": ""
+  },
+  "hösten med göran svenskspråkig utan undertexter": {
+   "r": 0,
+   "s": {
+    "en": "",
+    "fi": "Elokuva esitetään ilman suomenkielistä tekstitystä.",
+    "sv": "I Sommaren med Göran såg vi den förvirrade och evigt hoppfulle Göran till slut få sin Grynet. 17 år senare är de skilda och delar vårdnaden om sin dotter Ella. Göran, numera naprapat och mitt uppe i en svindyr ADHD-utredning, har dock inte gett upp på kärleken. Här är den efterlängtade uppföljaren till en av de mest framgångsrika svenska komedierna i modern tid. Vi återförenas med den evigt hoppfulle Göran hans lite mer uppstyrda kompis Alex. De dras båda in i en resa fylld av förvecklingar och osannolika möten."
    },
    "tr": ""
   },
@@ -11226,6 +11245,14 @@
     "fi": "Cannesin elokuvajuhlien Kultaisen palmun voittanut, taidokkaasti punottu draama kertoo hartaasti uskovaisesta Gheorghiun perheestä, joka muuttaa norjalaiseen vuonokylään ja ystävystyy pian naapureidensa, Halbergien, kanssa. Kahden perheen lapset lähentyvät toisiaan kasvatuseroista ja arvojen erilaisuudesta huolimatta. Pian Gheorghiun vanhempien (Renate Reinsve, Sebastian Stan) kasvatusmetodeih kohdistuu kuitenkin epäilyjä, jotka johtavat perheen tutkinnan kohteeksi ja paikallisen oikeusjärjestelmän eteen. Cristian Mungiun (4 kuukautta, 3 viikkoa, 2 päivää) ohjaaman uutuuselokuvan yhteistuottajana toimii suomalainen Elokuvayhtiö Aamu."
    },
    "tr": "https://www.youtube.com/watch?v=frg59VOungA"
+  },
+  "vuono ennakko ja tekijävierailunäytös": {
+   "r": 0,
+   "s": {
+    "en": "",
+    "fi": "Cannesin elokuvajuhlien Kultaisen palmun voittanut Vuono on tiivistunnelmainen draama kahdesta perheestä, joiden ystävyyttä alkaa varjostaa epäilys. Kun Gheorghiun perhe muuttaa norjalaiseen vuonokylään, he löytävät nopeasti paikkansa paikallisessa yhteisössä ja ystävystyvät uusien naapuriensa kanssa. Perheen (Renate Reinsve, Sebastian Stan) kasvatusmetodeihin alkaa kuitenkin pian kohdistua epäilyjä, jotka kiinnittävät viranomaisten huomion ja lopulta vievät parin paikallisen oikeusjärjestelmän eteen. Mestariohjaaja Cristian Mungiun taidokkaasti punottu ja piinaavan jännitteinen Vuono pakottaa arvioimaan kerta toisensa jälkeen, kuka toimii oikein ja kuka väärin. Elokuvan on yhteistuottanut suomalainen Elokuvayhtiö Aamu (mm. Hytti nro 6)."
+   },
+   "tr": ""
   },
   "whalefall": {
    "id": 1255833,
