@@ -10,5 +10,5 @@
 [run] hosts: 1 attempted -- api.hel.fi
 [run] partial: helios has 1 venue(s) that have never produced a showtime: kanneltalo-helsinki
 [run] helios: 2 venues, 18 showtimes, 0 stale, 1 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 1 site(s), 5.4s of fetching added up across workers that overlap, longest site 5.4s, longest queue wait 141.9s, 5.4s wall from this module's first fetch starting to its last ending
+[run] timing: 1 site(s), 6.4s of fetching added up across workers that overlap, longest site 6.4s, longest queue wait 150.8s, 6.4s wall from this module's first fetch starting to its last ending
 exit=0

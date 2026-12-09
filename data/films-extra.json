@@ -1596,6 +1596,7 @@
     "kinolumo",
     "kinomania",
     "kinomarilyn",
+    "kinomyyri",
     "kinopiispanristi",
     "kinopirtti",
     "kinosampo",
@@ -1662,6 +1663,7 @@
     "kinolumo",
     "kinomania",
     "kinomarilyn",
+    "kinomyyri",
     "kinopiispanristi",
     "kinopirtti",
     "kinosampo",
@@ -1750,6 +1752,7 @@
     "kinolumo",
     "kinomania",
     "kinomarilyn",
+    "kinomyyri",
     "kinopiispanristi",
     "kinopirtti",
     "kinosampo",
@@ -2183,7 +2186,7 @@
   "fatherland ennakkonäytös": {
    "id": 1437696,
    "img": "data/posters/57c9bb739407c934.jpg",
-   "r": 7.2,
+   "r": 7.0,
    "s": {
     "en": "In 1949, German writer Thomas Mann and his daughter Erika embark on a road trip across a Germany in ruins, from US-dominated Frankfurt to Soviet-controlled Weimar.",
     "fi": "Espoo Ciné suosittelee -ennakkonäytös! Tytti Rantanen, Espoo Cinén toiminnanjohtaja Cannesissa parhaan ohjauksen palkinnon voittaneen Paweł Pawlikowskin (Ida, Cold War) mestarillinen elokuva syventyy kirjailija Thomas Mannin ja hänen tyttärensä Erikan – näyttelijän, kirjailijan, toimittajan ja rallikuskin – väliseen suhteeseen, kun he lähtevät road tripille raunioituneen Saksan halki, Yhdysvaltojen hallitsemasta Frankfurtista Neuvostoliiton määräysvallan olevaan Weimariin. Päärooleissa ovat Oscar-ehdokas Sandra Hüller sekä Hanns Zischler."
@@ -6300,7 +6303,6 @@
   },
   "minä ja riikka purra": {
    "id": 1789735,
-   "img": "data/posters/00ba33a99fa0e923.jpg",
    "r": 0,
    "s": {
     "en": "",
@@ -7962,7 +7964,6 @@
     "kinokilta",
     "kinopirtti",
     "niagara",
-    "orion",
     "savonkinot",
     "star",
     "studio123jarvenpaa",
@@ -9657,13 +9658,12 @@
   },
   "talvitarina": {
    "id": 10241,
-   "img": "data/posters/98e1b54bc8d04bd5.jpg",
-   "r": 7.0,
+   "r": 0,
    "s": {
     "en": "Eric Rohmer’s A Tale of Winter follows Félicie, who spends Christmas in Paris with her daughter and two men, Loïc and Maxence. Five years earlier, Félicie lost contact with Charles, the man she loved, with whom she spent an unforgettable summer before they went their separate ways. Although Félicie has moved on with her life, she has never given up hope that Charles might one day return to her life. The film explores the meaning of love, chance, and faith, as well as how strongly a person can hold on to the possibility of finding a lost love again.",
     "fi": "Eric Rohmerin Talvitarina kertoo Féliciestä, joka viettää joulun Pariisissa tyttärensä ja kahden miehen, Loïcin ja Maxencen, seurassa. Viisi vuotta aiemmin Félicie menetti yhteyden rakastamaansa Charlesiin, jonka kanssa hän vietti unohtumattoman kesän ennen kuin he erkanivat. Vaikka Félicie on rakentanut elämäänsä eteenpäin, hän ei ole luopunut toivosta, että Charles palaisi vielä hänen elämäänsä. Elokuva käsittelee rakkauden, sattuman ja uskon merkitystä sekä sitä, kuinka vahvasti ihminen voi pitää kiinni mahdollisuudesta löytää kadotettu rakkaus uudelleen."
    },
-   "tr": "https://www.youtube.com/watch?v=lfhcwzO0VTk"
+   "tr": ""
   },
   "tartuffe": {
    "id": 55544,
@@ -11317,7 +11317,6 @@
     "gilda",
     "helios",
     "kinohirvi",
-    "korjaamo",
     "kuvakukko",
     "lieksankino",
     "niagara",
@@ -11325,7 +11324,7 @@
     "star",
     "studio123kouvola"
    ],
-   "r": 7.5,
+   "r": 7.6,
    "s": {
     "en": "The captivating film Wicker – A Love Woven from Passion is a comedy about marriage and the absurdity of social conventions, starring Academy Award winner Olivia Colman and Alexander Skarsgård. Fed up with the narrow-mindedness of her fellow villagers, an unmarried fisherwoman (Olivia Colman)decides to commission a husband made of willow from the local basket weaver (Peter Dinklage). The willow-woven man (Alexander Skarsgård) turns out to have far more to offer as a husband than she could ever haveimagined. Her unexpected spouse awakens new feelings in her and sets off a wave of infatuation, jealousy and upheaval that threatens to turn the entire village upside down. Sharp-witted, humorous and daringly subversive, this comedy challenges audiences to look at love and marriage from an entirely new perspective.",
     "fi": "Omaperäinen ja sykähdyttävä elokuva Wicker – intohimosta punottu on Oscar-voittaja Olivia Colmanin ja Alexander Skarsgårdin tähdittämä komedia avioliitosta ja yhteiskunnan normien absurdiudesta. Naimaton kalastajanainen (Olivia Colman) saa tarpeekseen kyläläisten ahdasmielisyydestä ja päättää tilata paikalliselta korinpunojalta (Peter Dinklage) itselleen aviomiehen – pajusta. Pajusta punotussa miehessä (Alexander Skarsgård) on aviomiesainesta enemmän kuin nainen olisi osannut odottaa. Yllättävä puoliso herättää naisessa uudenlaisia tunteita ja käynnistää ihastuksen, kateuden, ja mullistusten aallon, joka uhkaa järkyttää koko kyläyhteisöä. Teräväkielinen, humoristinen ja normeja uskaliaasti rikkova komedia haastaa pohtimaan rakkautta ja avioliittoa täysin uudesta näkökulmasta. Elokuvan maailmanensi-ilta oli Sundance-elokuvajuhlilla vuonna 2026."
@@ -11388,7 +11387,7 @@
   "wildwood sysimetsä": {
    "id": 791523,
    "img": "data/posters/3243e3129f13e25d.jpg",
-   "r": 8.5,
+   "r": 8.4,
    "s": {
     "en": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
     "fi": "Kun omapäisen teinitytön Prue McKeelin pikkuveli joutuu varisparven sieppaamaksi, Prue lähtee epätoivoiselle pelastusretkelle Tiettömään korpeen – lumottuun metsään, joka kätkeytyy aivan Oregonin Portlandin kupeeseen. Seurakseen Prue saa kömpelön mutta uskollisen luokkatoverinsa Curtis Mehlbergin. Tiettömässä korvessa kaksikko kohtaa puhuvia eläimiä, rosvoja ja mahtihahmoja, joiden tekoja ohjaavat suru ja kunnianhimo. Kun Prue ja Curtis tempautuvat keskelle konfliktia, joka uhkaa koko metsän tasapainoa, Pruen on löydettävä itsestään voimaa ja uskoa, joita hän ei tiennyt omaavansa. Pelastaakseen veljensä ja suojellakseen Sysimetsän haurasta tulevaisuutta Pruen on oltava valmis panemaan kaikki peliin. Oscar®-ehdokkuuden saaneen ja BAFTA®-palkitun LAIKA -studion Sysimetsä ( Wildwood ) on suuri seikkailutarina rakkaudesta, uhrauksista ja taikuudesta, joka paljastuu, kun uskallamme katsoa tutun maailman tuolle puolen."
@@ -11532,5 +11531,5 @@
    "tr": ""
   }
  },
- "generated": "2026-12-08"
+ "generated": "2026-12-09"
 }
