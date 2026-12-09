@@ -1236,6 +1236,10 @@
   "club kid": {
    "id": 1585239,
    "img": "data/posters/bb5160425752a512.jpg",
+   "kr": "K-16",
+   "krs": [
+    "kinokonepaja"
+   ],
    "r": 7.9,
    "s": {
     "en": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
@@ -3607,7 +3611,6 @@
    "krs": [
     "biovuoksi",
     "cinemantsala",
-    "kinolaika",
     "kinomyyri",
     "star",
     "tapiola"
@@ -5043,7 +5046,6 @@
    "krs": [
     "engel",
     "kinoiiris",
-    "kinomyyri",
     "kuvakukko"
    ],
    "r": 6.2,
@@ -6432,16 +6434,12 @@
   },
   "myrskyn ikkuna": {
    "id": 1318413,
-   "img": "data/posters/fd7538dd607d13aa.jpg",
-   "r": 7.7,
+   "r": 0,
    "s": {
-    "en": "In the tense 72 hours before D-Day, and the fate of the free world hanging in the balance, General Dwight D. Eisenhower and Captain James Stagg face an impossible choice—launch the largest and most dangerous seaborne invasion in history or risk losing the war altogether.",
+    "en": "",
     "fi": "Tositapahtumiin perustuva Myrskyn ikkuna kuvaa jännittäviä 72 tuntia ennen h-hetkeä, jolloin vapaan maailman kohtalo on vaakalaudalla. Kenraali Dwight D. Eisenhower (Brendan Fraser) ja kapteeni James Stagg (Andrew Scott) joutuvat mahdottoman valinnan eteen: käynnistääkö historian suurin ja vaarallisin mereltä tehtävä maihinnousu Normandiaan – vai riskeerata koko sodan häviäminen."
    },
-   "tr": "https://www.youtube.com/watch?v=jjdOSchcobk",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "myrskyn ikkuna ennakkonäytös": {
    "r": 0,
@@ -11254,6 +11252,16 @@
    },
    "tr": ""
   },
+  "wanda": {
+   "id": 80560,
+   "img": "data/posters/a578945a2e4943bb.jpg",
+   "r": 6.8,
+   "s": {
+    "en": "",
+    "fi": "Ohjaaja-käsikirjoittaja-näyttelijä Barbara Lodenin uraauurtava Wanda sai Suomen valkokangasensi-iltansa Cinema Orionissa heinäkuussa 2021. Wandan (Loden) elämä kotiäidinä hiilitehtaiden varjostamassa pikkukaupungissa ei ollut hänen tarkoituksensa. Hän haluaa jotain enemmän ja ehkä ennen kaikkea jotain omaa. Wanda jättää kaiken taakseen, mutta ei ole helppoa luoda jotain tyhjästä. Wanda purkaa amerikkalaisen unelman. Tarina tien päällä on kuin Bonnie and Clyde ilman romanssia. Lodenin ainoaksi täyspitkäksi ohjaustyöksi jäänyt elokuva tuntee hahmonsa ja kuvaa tämän ahdistusta häikäilemättömällä tarkkuudella ja tunteiluun sortumatta. Aikanaan sivuutettu, vuosia lähes kadoksissa ollut indie-klassikko on yhden naisen voimannäyte, joka on vuosien saatossa vain kasvattanut teräänsä yleisön sekä kriitikoiden silmissä ja inspiroinut elokuvantekijöitä puolen vuosisadan ajan. ” I think that there is a miracle in Wanda ” – Marguerite Duras"
+   },
+   "tr": "https://www.youtube.com/watch?v=KF32MBvdy70"
+  },
   "whalefall": {
    "id": 1255833,
    "r": 0,
@@ -11373,6 +11381,7 @@
    "kr": "K-16",
    "krs": [
     "bioforum",
+    "biograni",
     "biopallas",
     "biorex",
     "cinemantsala",
