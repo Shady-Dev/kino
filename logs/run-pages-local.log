@@ -1,4 +1,4 @@
 [pages] 160 venues, 18 multi-venue cities (Espoo, Forssa, Helsinki, Hyvinkää, Jyväskylä, Kotka, Kouvola, Kuopio, Lahti, Mikkeli, Nurmijärvi, Oulu, Salo, Savonlinna, Tampere, Turku, Vaasa, Vantaa)
 [pages] WARNING: 21 poster references were still remote and were dropped from the markup, so those films render a placeholder tile: cdn.etiketti.app x21. mirror_posters should have rewritten these; check whether the cloud run before this one completed.
-[pages] 535 urls in sitemap, 36 files written, 511 unchanged
+[pages] 535 urls in sitemap, 84 files written, 463 unchanged
 exit=0
