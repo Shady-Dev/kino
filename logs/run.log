@@ -1,12 +1,12 @@
 [token] using FINNKINO_TOKEN from the environment
 [sites] 17 cinemas
-[schedule] 2026-12-09: 372 showtimes
+[schedule] 2026-12-09: 308 showtimes
 [schedule] 2026-12-10: 375 showtimes
 [schedule] 2026-12-11: 394 showtimes
 [schedule] 2026-12-12: 429 showtimes
 [schedule] 2026-12-13: 408 showtimes
 [schedule] 2026-12-14: 302 showtimes
-[schedule] 2026-12-15: 396 showtimes
+[schedule] 2026-12-15: 395 showtimes
 [tmdb] no TMDB match (7): Dyyni: Osat 1 ja 2 | Miehenpuolet | Nelli Rapp: Portti varjomaailmaan | Ooppera: Samson et Dalila | Ooppera: The Magic Flute (encore 2006) | Pelaajatcom MAJOR EXPO | Suomen Kansallisbaletti: Pähkinänsärkijä
 [tmdb] weak candidate kept, not searched until 2026-12-10 (8): André Rieu’s 2026 Christmas Concert: Let It Snow -> Andre Rieu's 2026 Christmas Concert Let It Snow | Buddy -> Buddy | Godzilla Minus Zero -> ゴジラ-0.0 | Hadoota -> حدوتة | Me olemme Pariisin orkesteri -> Nous, l'Orchestre | NT LIVE: Hamlet -> National Theatre Live: Hamlet | Two Seasons, Two Strangers -> 旅と日々 | Verikreivitär -> Die Blutgräfin
 [tmdb] 0 new lookups, 0 re-checks, cache 253, 153 mergeable by id
