@@ -5,9 +5,10 @@
 [kinoset] Kinema: 11 showtimes, 7 dates
 [kinoset] Bio: 12 showtimes, 7 dates
 [kinoset] synopses merged: 0
-[kinoaurora] Kino Aurora (Jyväskylä): 4 showtimes
-[kinoaurora] Kino Aurora: 4 showtimes, 2 dates
-[kinoaurora] synopses merged: 0
+[kinoaurora] Kino Aurora (Jyväskylä): 18 showtimes
+[kinoaurora] Kino Aurora: 18 showtimes, 5 dates
+[kinoaurora] synopses merged: 2
+[kinoaurora] synopses by language: en 1, fi 1
 [kinohirvi] Kino Hirvi (Äänekoski): 19 showtimes
 [kinohirvi] Kino Hirvi: 19 showtimes, 5 dates
 [kinohirvi] synopses merged: 0
@@ -47,6 +48,6 @@
 [run] http: 0 revalidated (304), 11 full, 11 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 6 attempted -- biosalo.fi, jarvelankino.fi, kino-olympia.fi, kinoaurora.fi, kinohirvi.fi, kinoset.fi
 [run] pending: kinometso has 5 venue(s) with no programme yet: km-tikkakoski, km-vaajakoski, km-laukaa, km-toivakka, km-hankasalmi
-[run] nexxo: 12 venues, 166 showtimes, 0 stale, 0 unverified, 5 pending, 1 with no programme, 0 failures
-[run] timing: 9 site(s), 44.5s of fetching added up across workers that overlap, longest site 10.7s, longest queue wait 0.0s, 10.7s wall from this module's first fetch starting to its last ending
+[run] nexxo: 12 venues, 180 showtimes, 0 stale, 0 unverified, 5 pending, 1 with no programme, 0 failures
+[run] timing: 9 site(s), 41.4s of fetching added up across workers that overlap, longest site 10.7s, longest queue wait 0.0s, 10.7s wall from this module's first fetch starting to its last ending
 exit=0
