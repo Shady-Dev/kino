@@ -1,17 +1,22 @@
 [token] using FINNKINO_TOKEN from the environment
 [sites] 17 cinemas
-[schedule] 2026-12-08: 15 showtimes
 [schedule] 2026-12-09: 372 showtimes
 [schedule] 2026-12-10: 375 showtimes
 [schedule] 2026-12-11: 394 showtimes
 [schedule] 2026-12-12: 429 showtimes
 [schedule] 2026-12-13: 408 showtimes
 [schedule] 2026-12-14: 302 showtimes
+[poster] 6dcbe75b-4693-4fe4-90d2-f644a1c60a68: no Pillow here, kept the CDN's bytes unresized
+[poster] 8c6f7b4f-9fb0-410e-adaf-fb69ea64cc87: no Pillow here, kept the CDN's bytes unresized
+[poster] 21464cf4-7a2f-4a72-b59e-23b522729ccf: no Pillow here, kept the CDN's bytes unresized
+[schedule] 2026-12-15: 396 showtimes
 [tmdb] no TMDB match (7): Dyyni: Osat 1 ja 2 | Miehenpuolet | Nelli Rapp: Portti varjomaailmaan | Ooppera: Samson et Dalila | Ooppera: The Magic Flute (encore 2006) | Pelaajatcom MAJOR EXPO | Suomen Kansallisbaletti: Pähkinänsärkijä
-[tmdb] weak candidate kept, not searched until 2026-12-09 (7): Buddy -> Buddy | Godzilla Minus Zero -> ゴジラ-0.0 | Hadoota -> حدوتة | Me olemme Pariisin orkesteri -> Nous, l'Orchestre | NT LIVE: Hamlet -> National Theatre Live: Hamlet | Two Seasons, Two Strangers -> 旅と日々 | Verikreivitär -> Die Blutgräfin
-[tmdb] 0 new lookups, 0 re-checks, cache 250, 151 mergeable by id
-[films] 71 film entries
-[attrs] dropped, neither format nor language (12): Ennakko | Erikois | Klassikko | Maxim | OCAP | Pkseutu | SEVERAL | TKU & R | Tampere | Tekijöitä | Varaus20 | myFinnkino
+[tmdb] weak match, no exact title (8): André Rieu’s 2026 Christmas Concert: Let It Snow -> Andre Rieu's 2026 Christmas Concert Let It Snow | Buddy -> Buddy | Godzilla Minus Zero -> ゴジラ-0.0 | Hadoota -> حدوتة | Me olemme Pariisin orkesteri -> Nous, l'Orchestre | NT LIVE: Hamlet -> National Theatre Live: Hamlet | Two Seasons, Two Strangers -> 旅と日々 | Verikreivitär -> Die Blutgräfin
+[tmdb] rating held back, under 25 votes (5): Hadoota (7.7 / 10 votes) | Kerro kaikille (7.5 / 2 votes) | Me olemme Pariisin orkesteri (6.8 / 14 votes) | Two Seasons, Two Strangers (7.2 / 17 votes) | Verikreivitär (4.0 / 2 votes)
+[tmdb] rating refresh: 1 scheduled, 1 re-read, 0 failed and still due, 0 deferred (budget 12)
+[tmdb] 10 new lookups, 17 re-checks, cache 253, 153 mergeable by id
+[films] 74 film entries
+[attrs] dropped, neither format nor language (13): Ennakko | Erikois | IV | Klassikko | Maxim | OCAP | Pkseutu | SEVERAL | TKU & R | Tampere | Tekijöitä | Varaus20 | myFinnkino
 [schedule] 17 venue files written, 0 kept as-is
 done
 exit=0
