@@ -2197,16 +2197,12 @@
   },
   "fatherland ennakkonäytös": {
    "id": 1437696,
-   "img": "data/posters/57c9bb739407c934.jpg",
-   "r": 7.0,
+   "r": 0,
    "s": {
-    "en": "In 1949, German writer Thomas Mann and his daughter Erika embark on a road trip across a Germany in ruins, from US-dominated Frankfurt to Soviet-controlled Weimar.",
+    "en": "",
     "fi": "Espoo Ciné suosittelee -ennakkonäytös! Tytti Rantanen, Espoo Cinén toiminnanjohtaja Cannesissa parhaan ohjauksen palkinnon voittaneen Paweł Pawlikowskin (Ida, Cold War) mestarillinen elokuva syventyy kirjailija Thomas Mannin ja hänen tyttärensä Erikan – näyttelijän, kirjailijan, toimittajan ja rallikuskin – väliseen suhteeseen, kun he lähtevät road tripille raunioituneen Saksan halki, Yhdysvaltojen hallitsemasta Frankfurtista Neuvostoliiton määräysvallan olevaan Weimariin. Päärooleissa ovat Oscar-ehdokas Sandra Hüller sekä Hanns Zischler."
    },
-   "tr": "https://www.youtube.com/watch?v=52zHLYf25M0",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "faust": {
    "id": 10728,
@@ -6202,13 +6198,12 @@
   },
   "michael": {
    "id": 936075,
-   "img": "data/posters/64cae55437ce098a.jpg",
-   "r": 8.6,
+   "r": 0,
    "s": {
     "en": "",
     "fi": "Michael on elokuva yhden kaikkien aikojen merkittävimmän artistin elämästä ja perinnöstä. Elokuva kertoo Michael Jacksonin tarinan seuraten hänen matkaansa The Jackson 5:n uskomattoman lahjakkaasta, nuoresta keulahahmosta aina visionääriseksi artistiksi, jonka kunnianhimoinen tavoite oli tulla maailman suurimmaksi tähdeksi. Tarina keskittyy Michaelin elämään konserttilavojen ulkopuolella ja soolouran alkuaikojen kuuluisimpiin esiintymisiin. Katsoja pääsee seuraamaan Michael Jacksonin elämää eturivistä ennennäkemättömällä tavalla. Tästä hänen tarinansa alkaa. Michaelin pääosissa nähdään Jaafar Jackson hänen ensimmäisessä pääroolissaan, Nia Long (Empire, The Best Man -elokuvasarja) ja Laura Harrier (BlacKkKlansman, Spider-Man: Homecoming). Mukana ovat myös Miles Teller (Top Gun: Maverick, Whiplash) ja kahdesti Oscar®-ehdokkaana ollut Colman Domingo (Sing Sing, Rustin). Elokuvan on ohjannut Antoine Fuqua, joka tunnetaan elokuvista Training Day ja Olympos on valloitettu sekä Equalizer-elokuvasarjasta. Käsikirjoituksen on laatinut kolmesti Oscar®-ehdokkaana ollut John Logan (Gladiator, Lentäjä). Elokuvan ovat tuottaneet Oscar®-voittaja Graham King (The Departed, Bohemian Rhapsody), John Branca (vastaava tuottaja: This Is It, Thriller 40) ja John McClain (vastaava tuottaja: This Is It, Michael Jackson Live at Wembley July 16, 1988)."
    },
-   "tr": "https://www.youtube.com/watch?v=k-YAcjaLuSI"
+   "tr": ""
   },
   "miehenpuolet": {
    "r": 0,
@@ -6334,16 +6329,12 @@
   },
   "muistojeni kahvila": {
    "id": 819126,
-   "img": "data/posters/acc90c6198fe154a.jpg",
    "r": 0,
    "s": {
-    "en": "A musical film about human relationships and how today's working life and the pressures of our surroundings can lead a person to the point of exhaustion.",
+    "en": "",
     "fi": "Muistojeni kahvila kertoo äitinsä kahvilassa työskentelevän Emilien ja Suomeen muuttaneen ranskalaismies Philippen koskettavan rakkaustarinan. Elokuva on inhimillinen ja kaunis tarina ihmissuhteista ja toisaalta siitä, kuinka tämän päivän työelämän kiireys ja yhteiskunnan paineet voivat ajaa ihmisen uupumukseen. Samalla elokuva on tarina toivosta."
    },
-   "tr": "https://www.youtube.com/watch?v=02PwcaS9nVU",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "musiikin rakastajia": {
    "id": 72899,
@@ -7339,6 +7330,12 @@
   "paper tiger": {
    "id": 1381273,
    "img": "data/posters/bbda87a41c61eb80.jpg",
+   "kr": "K-16",
+   "krs": [
+    "biorex",
+    "savonkinot",
+    "tapiola"
+   ],
    "r": 7.0,
    "s": {
     "en": "Premiering in competition at the Cannes Film Festival, Paper Tiger is an intense and moving crime drama about two brothers chasing the American Dream, only to become entangled in a dangerous scheme. As they struggle to survive in the treacherous world of the Russian mafia, their family bonds begin to unravel, with devastating consequences. The events threaten their family and put the brothers’ trust in each other to the ultimate test. Starring Adam Driver, Miles Teller and Scarlett Johansson, the film is directed by James Gray, known for Ad Astra, Little Odessa and The Immigrant.",
@@ -7642,6 +7639,7 @@
     "haapamaki",
     "isohannu",
     "kinoaurora",
+    "kinokulma",
     "kinolumo",
     "kinopiispanristi",
     "kinopirtti",
@@ -8414,6 +8412,19 @@
     "fi": ""
    },
    "tr": ""
+  },
+  "rental family": {
+   "id": 1208348,
+   "img": "data/posters/723f088c29806ee4.jpg",
+   "r": 7.7,
+   "s": {
+    "en": "",
+    "fi": "Tokiossa asuva yksinäinen, huonosti toimeentuleva amerikkalainen näyttelijä ryhtyy työskentelemään japanilaiselle \"vuokraperhe\"-yhtiölle ja näyttelemään erilaisia sijaisrooleja muiden ihmisten elämässä. Matkan varrella hän löytää odottamattomia iloja luodun perheensä sisältä."
+   },
+   "tr": "https://www.youtube.com/watch?v=dWSSjaIGdDI",
+   "ts": [
+    "fi"
+   ]
   },
   "resan till piemonte": {
    "id": 1545391,
@@ -11143,15 +11154,12 @@
    "img": "data/posters/4add0a7e08c657bd.jpg",
    "kr": "K-16",
    "krs": [
-    "bioforum",
-    "biokaari",
     "biomarilyn",
     "biorex",
     "biorexkokkola",
     "biosalo",
     "biovuoksi",
     "cinemantsala",
-    "elavienkuvien",
     "elokuviin",
     "ihmekompleksi",
     "isohannu",
@@ -11171,7 +11179,7 @@
     "star",
     "studio123jarvenpaa"
    ],
-   "r": 6.8,
+   "r": 6.6,
    "s": {
     "en": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
     "fi": "Jos olet kiltti, Pukki tuo lahjoja. Jos olet tuhma, saat ansiosi mukaan. David Harbour nähdään jälleen Joulupukkina vauhdikkaan jouluisessa jatko-osassa. Elokuvan ovat tuottaneet 87Northin tekijät, joiden aiempiin menestyksiin kuuluvat Bullet Train, John Wick, The Fall Guy, Atomic Blonde ja Nobody. Ohjauksesta vastaa jälleen Tommy Wirkola. Vuoden 2022 kiihkeätempoisessa jouluhitissä Violent Night katkeroitunut Joulupukki käyttää tappavia taistelutaitojaan pelastaakseen pienen tytön ja tämän perheen palkkasotureiden kynsistä. Nyt entistä äkäisempi Pukki tarttuu jälleen aseisiin kohdatakseen armottoman gangsterin (Emmy- ja Golden Globe -ehdokas Jared Harris), joka pitää Silver Bell Mallin kauppiaita otteessaan. Unohdettuaan joulun todellisen merkityksen, Joulupukki löytää itsensä keskeltä eläväistä ostoskeskusyhteisöä, joka tarvitsee kipeästi hänen apuaan. Taikavoimiensa heikennyttyä hänen on löydettävä uusi tapa pysäyttää ostoskeskusta uhkaavat roistot, eikä aikaa ole hukattavaksi. Joulupukin on palautettava uskonsa hyvyyteen ja kutsuttava apuun ainoa henkilö, jota jokainen pahis pelkää: rouva Joulupukki (Emmy- ja Golden Globe -ehdokas Kristen Bell). David Harbourin, Jared Harrisin ja Kristen Bellin lisäksi näyttelijäkaartiin kuuluvat Emmy-palkittu veteraaninäyttelijä Joe Pantoliano (The Last of Us, The Sopranos), Daniela Melchior (Fast X, Guardians of the Galaxy Vol. 3), Andrew Bachelor (Greenland, The Walking Dead) sekä AEW:n showpainitähti Maxwell Friedman (The Iron Claw, Happy Gilmore 2). Violent Night 2: elokuvan ohjaa Tommy Wirkola, ja tuottajina toimivat 87Northin perustajat Kelly McCormick ja David Leitch. Elokuvan käsikirjoituksesta vastaavat Pat Casey ja Josh Miller. Elokuvan levittää Universal Pictures."
