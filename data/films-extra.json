@@ -2537,16 +2537,12 @@
   },
   "happiness is living in our land": {
    "id": 1563698,
-   "img": "data/posters/4c20add332b9dd20.jpg",
    "r": 0,
    "s": {
-    "en": "In the midst of the most horrid stagnation era in the Soviet Union – at the end of October 1982 – the Monk (Ivo Uukkivi), Allan Vainola, Peep Männil, and Villu Tamme gather for band practice in a room above the garage of a private house in Pääsküla and form one of the most (politically) heavyweight punk bands in history – Velikiye Luki. For the 60th jubilee of the Soviet Union, Ivo and Villu bake a voodoo ginger cookie and while they gobble it down, they demonstratively establish their programme of action: to destroy the Soviet Union.",
+    "en": "",
     "fi": "Kauppojen hyllyt ammottavat tyhjyyttään, KGB hengittää niskaan ja ydinsota kolkuttelee ovella. Tallinnassa vuonna 1982 joukko nuoria päättää vastata neuvostokurjuuteen perustamalla punkbändin nimeltään Velikije Luki. Pidätykset, turpasaunat, keikkakiellot ja pakkohoito psykiatrisessa sairaalassa eivät saa bändiä hiljaiseksi. Viina virtaa, vahvistimet pauhaavat ja neuvostovalta saa kuulla kunniansa. Indrek Spunginin Happiness Is Living in Our Land on riemastuttavan räävitön ja mustan huumorin sävyttämä punk-dokumentti, jossa uskomattomat muistelot, kekseliäät uudelleenlavastukset ja neuvostoajan absurdi todellisuus muodostavat villin kokonaisuuden. Samalla avautuu kiehtova näkymä Viron itsenäistymisen historiaan, kerrottuna kaikkea muuta kuin oppikirjamaisesti."
    },
-   "tr": "",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "happiness is living in our land ohjaajavierailu": {
    "r": 0,
@@ -3977,16 +3973,12 @@
   },
   "kaupungin synty": {
    "id": 1688494,
-   "img": "data/posters/8e0112db0ef203d7.jpg",
    "r": 0,
    "s": {
-    "en": "How did Turku become Finland’s oldest city? An eager reporter sets out to find out why and on what grounds the city of Turku will celebrate its 800th anniversary in 2029.",
+    "en": "",
     "fi": "Kuinka Turusta tuli Suomen vanhin kaupunki? Innokas toimittaja yrittää selvittää, miksi ja millä perusteella Turun kaupunki juhlii 800-vuotisjuhliaan vuonna 2029. Draamadokumentissa Kaupungin synty toimittaja kohtaa kaupungin kasvoja, kuten arkkitehti Benito Casagranden , professori Timo Soikkasen ja joulurauhanjulistaja Mika Akkasen , joilla kaikilla on näkemyksensä Turun synnystä. Kysymys kaupungin iästä kuljettaa toimittajan ympäri Turkua, arkistoista kirjastoihin ja aina Nousiaisiin ja Köyliöön asti. Historialliset tapahtumat – kuten vuoden 1300 translaatiokulkue, vuoden 1928 Turun kaupunginvaltuuston kokous, jossa päätetään ensi kertaa kaupungin satavuotisjuhlista, sekä piispa Henrikin reliikkien löytyminen Juhani Rinteen (Raimo Karppinen) johtaman Turun tuomiokirkon restaurointityön aikana – heräävät henkiin toimittajan mielikuvituksessa."
    },
-   "tr": "",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "ke kino berliinin sankari": {
    "r": 0,
@@ -5037,12 +5029,6 @@
   "kuin lammas laatikossa": {
    "id": 1553969,
    "img": "data/posters/a01abe5627d7534d.jpg",
-   "kr": "K-7",
-   "krs": [
-    "engel",
-    "kinoiiris",
-    "kuvakukko"
-   ],
    "r": 6.2,
    "s": {
     "en": "In the near future, architect Otone Komoto is married to Kensuke, who runs a construction company. The married couple decide to welcome a humanoid robot into their home as their son.",
@@ -5352,7 +5338,6 @@
    "img": "data/posters/a916af8ace1a0515.jpg",
    "kr": "K-16",
    "krs": [
-    "bioforum",
     "biogrand",
     "biorex",
     "engel",
@@ -6921,13 +6906,12 @@
   },
   "nälkäpeli vihan liekit": {
    "id": 101299,
-   "img": "data/posters/ed20cb50ae5fd7a9.jpg",
-   "r": 7.4,
+   "r": 0,
    "s": {
     "en": "",
     "fi": "Katniss Everdeen ja Peeta Mellark jotuvat Nälkäpelin voittajina vuotuiselle voittajakiertueelle. Ennen kiertuetta presidentti Snow vierailee Katnissin luona. Vyöhykkeillä on alkanut kyteä kapina Capitolin valtaa vastaan ja Snow syyttää Katnissia kapinan lietsomisesta. Snow tietää, että Katnissin ja Peetan suhde ei ole aivan niin aito, kuin he antavat ymmärtää. Pian kiertueen jälkeen Presidentti Snow antaa ilmoituksen, että vanhojen Nälkäpelin voittajien täytyy kilpailla toisiaan vastaan 75. Nälkäpelin kunniaksi. Katniss ja Peeta joutuvat areenalle uudestaan. Kisaa edeltävänä iltana pidettävässä haastattelussa Katnissin stailaaja Cinna pukee Katnissin hääpukuun presidentin käskystä. Kesken haastattelun Katnissin puku alkaa palaa, ja se muuttuu matkijanärhen puvuksi. Cinna saa kärsiä liian rohkeasta asuvalinnastaan, sillä matkijanärhi on symboli meneillään olevalle kapinalle."
    },
-   "tr": "https://www.youtube.com/watch?v=zoKj7TdJk98"
+   "tr": ""
   },
   "oasis don t look back in anger": {
    "id": 1447853,
@@ -9882,13 +9866,12 @@
   },
   "the devils": {
    "id": 31767,
-   "img": "data/posters/1f8ec30de3187d84.jpg",
-   "r": 7.5,
+   "r": 0,
    "s": {
     "en": "Assembled from the original camera negative, this new 4K restoration presents Ken Russell’s definitive vision of THE DEVILS by referencing the edit he privately constructed in 2004. THE DEVILS is the uncut and unfiltered theatrical experience that Russell always envisioned – and the first time the film will be presented restored and in 4K",
     "fi": "Ainutlaatuinen elokuvataiteen mestariteos, jonka pääosissa nähdään Oscar®-voittaja Vanessa Redgrave ja Oliver Reed. THE DEVILS on eeppinen teos pakkomielteestä ja korruptiosta - sekä yhden elokuvahistorian merkittävimmän ohjaajan, Ken Russellin, taidonnäyte. Vuosikymmeniä kielletty teos nähdään nyt ensimmäistä kertaa juuri sellaisena kuin Russell sen alun perin tarkoitti: leikkaamattomana ja sensuroimattomana - ja nyt restauroituna sekä 4K-laatuisena."
    },
-   "tr": "https://www.youtube.com/watch?v=z_LVe_dUWKg"
+   "tr": ""
   },
   "the dialogue police dialogpolisen": {
    "r": 0,

@@ -1,12 +1,12 @@
-[kinokilta] 32 screening(s) listed, 22 film page(s) read
+[kinokilta] 29 screening(s) listed, 19 film page(s) read
 [kinokilta] omitted 0 confirmed non-film(s) by evidence-backed exclusion over 0 screening(s), and 0 unresolved over 0
 [kinokilta] override retkikino-2026: evidence-unavailable
 [kinokilta] 3 synopsis/synopses withheld, no language settled: ChaO, Primetime, S Nicholas and the Lost Letter
 [kinokilta] 2 film(s) with a language name not read, that part left blank: Staubwelt (malajalam); Tiger on the Beat (Kantoninkiina)
-[kinokilta] Kino Kilta: 32 showtimes, 14 dates
-[kinokilta] Kino Kilta: 32 showtimes, 14 dates
+[kinokilta] Kino Kilta: 29 showtimes, 13 dates
+[kinokilta] Kino Kilta: 29 showtimes, 13 dates
 [kinokilta] synopses merged: 0
-[kinolaika] 57 screening(s) listed, 32 film page(s) read
+[kinolaika] 56 screening(s) listed, 31 film page(s) read
 [kinolaika] omitted 0 confirmed non-film(s) by evidence-backed exclusion over 0 screening(s), and 21 unresolved over 25
 [kinolaika] unresolved: Antti Autio, Avengers: Doomsday, Eternal Erection, Hopeasiivet, Kino Iglu: Bellevillen kolmoset, Lyhytelokuvapäivä: Coffee n' Movies, Lyhytelokuvapäivä: Kerttu Matinpuro -elokuvat, Lyhytelokuvapäivä: Ovis Aries, Lyhytelokuvapäivä: PÄIVÄLIPPU, Lyhytelokuvapäivä: Satumaa, Lyhytelokuvapäivä: Stadin AO-sarja, Lyhytelokuvapäivä: Toivo
 [kinolaika] override a-fox-under-a-pink-moon: evidence-unavailable
@@ -14,29 +14,29 @@
 [kinolaika] override naza: evidence-unavailable
 [kinolaika] override pikku-kummitus-lapanen-keppostelee: evidence-unavailable
 [kinolaika] override two-seasons-two-strangers: evidence-unavailable
-[kinolaika] Kino Laika: 32 showtimes, 11 dates
-[kinolaika] Kino Laika: 32 showtimes, 11 dates
+[kinolaika] Kino Laika: 31 showtimes, 11 dates
+[kinolaika] Kino Laika: 31 showtimes, 11 dates
 [kinolaika] synopses merged: 0
-[kinomyyri] 17 screening(s) listed, 12 film page(s) read
+[kinomyyri] 16 screening(s) listed, 12 film page(s) read
 [kinomyyri] omitted 0 confirmed non-film(s) by evidence-backed exclusion over 0 screening(s), and 1 unresolved over 1
 [kinomyyri] unresolved: Avengers: Doomsday
 [kinomyyri] override kojootti-vs-acme-dub: evidence-unavailable
 [kinomyyri] override must-pori-nakku: evidence-unavailable
-[kinomyyri] 1 film(s) with a language name not read, that part left blank: Maan laulu (turkkilainen, kurdi)
-[kinomyyri] Kino Myyri: 16 showtimes, 8 dates
-[kinomyyri] Kino Myyri: 16 showtimes, 8 dates
+[kinomyyri] 2 film(s) with a language name not read, that part left blank: Lapin sota (saksan); Maan laulu (turkkilainen, kurdi)
+[kinomyyri] Kino Myyri: 15 showtimes, 8 dates
+[kinomyyri] Kino Myyri: 15 showtimes, 8 dates
 [kinomyyri] synopses merged: 0
-[kinokonepaja] 41 screening(s) listed, 14 film page(s) read
+[kinokonepaja] 40 screening(s) listed, 14 film page(s) read
 [kinokonepaja] omitted 0 confirmed non-film(s) by evidence-backed exclusion over 0 screening(s), and 4 unresolved over 4
 [kinokonepaja] unresolved: Billie maailmojen välissä, Everest: The Other Side, High Ground, Reel Rock Film Tour 20
 [kinokonepaja] override edward-scissorhands: evidence-unavailable
 [kinokonepaja] override gremlins: evidence-unavailable
 [kinokonepaja] override nightmare-on-elm-street: evidence-unavailable
-[kinokonepaja] Kino Konepaja: 37 showtimes, 17 dates
-[kinokonepaja] Kino Konepaja: 37 showtimes, 17 dates
+[kinokonepaja] Kino Konepaja: 36 showtimes, 16 dates
+[kinokonepaja] Kino Konepaja: 36 showtimes, 16 dates
 [kinokonepaja] synopses merged: 0
-[run] http: 0 revalidated (304), 84 full, 14 not stored (origin said no-store), 23 cache entries written
+[run] http: 0 revalidated (304), 80 full, 14 not stored (origin said no-store), 20 cache entries written
 [run] hosts: 4 attempted -- kinokonepaja.fi, kinomyyri.fi, www.kinokilta.fi, www.kinolaika.fi
-[run] kinola: 4 venues, 117 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 4 site(s), 160.6s of fetching added up across workers that overlap, longest site 63.6s, longest queue wait 60.8s, 63.9s wall from this module's first fetch starting to its last ending
+[run] kinola: 4 venues, 111 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
+[run] timing: 4 site(s), 153.9s of fetching added up across workers that overlap, longest site 59.4s, longest queue wait 62.5s, 59.5s wall from this module's first fetch starting to its last ending
 exit=0
