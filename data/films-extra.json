@@ -668,7 +668,7 @@
   "behemoth": {
    "id": 1452168,
    "img": "data/posters/ea03f8f2597658d3.jpg",
-   "r": 0,
+   "r": 7.2,
    "s": {
     "en": "Gifted cellist Alex Serian returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
     "fi": ""
@@ -1589,8 +1589,10 @@
     "gilda",
     "haapamaki",
     "ihmekompleksi",
+    "isohannu",
     "jarvelankino",
     "kino123",
+    "kinoakseli",
     "kinoelo",
     "kinohannikainen",
     "kinohirvi",
@@ -1658,8 +1660,10 @@
     "gilda",
     "haapamaki",
     "ihmekompleksi",
+    "isohannu",
     "jarvelankino",
     "kino123",
+    "kinoakseli",
     "kinoelo",
     "kinohannikainen",
     "kinohirvi",
@@ -1749,8 +1753,10 @@
     "gilda",
     "haapamaki",
     "ihmekompleksi",
+    "isohannu",
     "jarvelankino",
     "kino123",
+    "kinoakseli",
     "kinoelo",
     "kinohannikainen",
     "kinohirvi",
@@ -2797,7 +2803,7 @@
   "hexed": {
    "id": 1538497,
    "img": "data/posters/4634d78853ec8f0d.jpg",
-   "r": 6.5,
+   "r": 6.4,
    "s": {
     "en": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
     "fi": ""
@@ -3133,13 +3139,12 @@
   },
   "i swear minun ääneni laatusarja": {
    "id": 1317149,
-   "img": "data/posters/9481c7c73a87c143.jpg",
-   "r": 8.3,
+   "r": 0,
    "s": {
     "en": "",
     "fi": "Tositarinaan perustuva, sympaattinen ja koskettava I Swear - Minun ääneni kertoo nuoresta Johnista, joka yrittää elää “normaalia” elämää maailmassa, joka näkee hänet erilaisena. Elokuva vie katsojan 1980-luvun Skotlantiin. 15-vuotiaalla Johnilla todetaan Touretten syndrooma aikana, jolloin sairaudesta tiedetään vielä hyvin vähän. John kohtaa ennakkoluuloja ja epäilyjä. Yllättävien ja avuliaiden ihmisten avulla hän alkaa löytää keinoja selviytyä yhteiskunnassa, ja avaa samalla tietä erilaisuuden hyväksymiselle. I Swear - Minun ääneni on lämminhenkinen tarina rohkeudesta, oman äänen löytämisestä ja monimuotoisuuden arvostamisesta. Suomen elokuvasäätiön Maahantuontituki 2026."
    },
-   "tr": "https://www.youtube.com/watch?v=10ynpduiRpM"
+   "tr": ""
   },
   "i was a stranger": {
    "id": 1193128,
@@ -3692,12 +3697,17 @@
    "tr": ""
   },
   "kana": {
+   "id": 1200666,
+   "img": "data/posters/bce5d37074f8cd6c.jpg",
    "r": 0,
    "s": {
-    "en": "",
+    "en": "Director: Cesar S.B. Abella\r Writers: Humilde ‘Meek’ Roxas, Cesar S.B. Abella\r Stars: Janine Barredo, John Regala, Toby Alejar, Jorge Estregan, Bing Davao, Edwin Reyes, Ernie David, Banjo Romero, Miles Francisco, Mariel Salvador, Kristine Zablan, Tess Orias, Gary Israel, Vic Varrion, Joe Andrade, Remy Gutierrez, Jing Caparas, Eddie Gicoso",
     "fi": "Rohkea kana pakenee tehdasfarmin ahtaista oloista. Se päätyy kreikkalaiselle maaseudulle ja löytää yllättävän turvapaikan ränsistyneen ravintolan pihapiiristä. Rikkonaisten tuolien ja särkyneiden ihmissuhteiden keskellä kana löytää paitsi rakkautta, myös todellisen maailman kanalan armottoman nokkimisjärjestyksen."
    },
-   "tr": ""
+   "tr": "",
+   "ts": [
+    "en"
+   ]
   },
   "kansainvälinen animaatiopäivä 2026": {
    "r": 0,
@@ -3843,7 +3853,7 @@
   "katti hatussa på svenska": {
    "id": 1117898,
    "img": "data/posters/661a16f929041273.jpg",
-   "r": 7.4,
+   "r": 7.3,
    "s": {
     "en": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
     "fi": "Tapaa vertaansa vailla oleva Hattukatti! Dr. Seussin vinkeään tyyliin temmeltävä Hattukatti saapuu valkokankaalle ensi kertaa animaatioversiona uudessa huikeassa seikkailussa, jossa Hattukatin koiruudet, taikuus ja vauhti pääsevät valloilleen. Katti on mestari tuomaan iloa lapsille hilpeällä, omintakeisella ja anarkistisella meiningillään, kiidättäen heidät ja yleisön ennen kokemattomalle mielikuvitukselliselle matkalle. Mielikuvituksen ja innoituksen instituutin instituutti heittää sankarimme eteen toistaiseksi hankalimman haasteen: hän saa tehtäväkseen piristää sisaruksia nimeltään Gabby ja Sebastian, jotka eivät tahdo sopeutua uuteen kotikaupunkiinsa. Katti, tuo ylilyönneistään tunnettu kaaoksen kätyri, saa kenties viimeisen tilaisuuden näyttää kyntensä... tai hän on vaarassa menettää taikahattunsa! Alessandro Carlonin ja Erica Rivinojan ohjaaman ja käsikirjoittaman elokuvan tarina on Caroline Williamsin käsialaa ja sen on tuottanut Daniela Mazzucato. Warner Bros. Pictures Animationin ensimmäinen pitkä animaatioelokuva Katti hatussa saa ensi-iltansa 4. joulukuuta. Elokuvan levittää maailmanlaajuisesti Warner Bros. Pictures."
@@ -3918,7 +3928,7 @@
     "vihdinkino",
     "virtainpirtti"
    ],
-   "r": 7.4,
+   "r": 7.3,
    "s": {
     "en": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
     "fi": ""
@@ -6081,7 +6091,6 @@
     "biopallas",
     "biosalo",
     "biosavoy",
-    "gilda",
     "kinoaurora",
     "kinojuha",
     "kinolaika"
@@ -6312,16 +6321,12 @@
   },
   "minotaur alustus": {
    "id": 848700,
-   "img": "data/posters/0b29dd4a9aa21110.jpg",
-   "r": 7.3,
+   "r": 0,
    "s": {
-    "en": "When Gleb, a successful company director, finds himself under siege from mounting corporate pressures, an increasingly unstable world, and the discovery of his wife's affair, the collapse of his carefully ordered life accelerates toward violence.",
+    "en": "",
     "fi": "MINOTAUR on venäläisohjaaja Andrei Zvjagintsevin odotettu uusi elokuva. Se kertoo menestyneestä venäläisestä liikemiehestä Glebistä. Ammatillisten paineiden kasautuessa ja avioliiton rakoillessa Glebin huolellisessa järjestyksessä oleva elämä alkaa romahtaa väkivaltaisesti kiihtyen. Rikosdraaman pääosissa nähdään Dmitri Mazurov ja Iris Lebedeva. Zvjagintsevin elokuva Loveless voitti Cannesissa tuomariston palkinnon (2017) ja elokuva Leviathan puolestaan parhaan käsikirjoituksen palkinnon (2014). Kumpikin elokuva oli ehdolla parhaan kansainvälisen elokuvan Oscar-palkinnon saajaksi."
    },
-   "tr": "https://www.youtube.com/watch?v=wdFIMrC4oW8",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "minä ja riikka purra": {
    "id": 1789735,
@@ -6407,6 +6412,16 @@
     "fi": "Eräänä sateisena iltana Muumilaakson rauhaisaan idylliin saapuu filosofiksi esittäytyvä Piisamirotta ennustamaan koko maapalloa kohtaavaa katastrofia. Yhtäkkiä kesä ei olekaan enää niin kuin ennen. Muumipeikon, Nipsun ja Pikku Myyn on lähdettävä vaikeakulkuiseen seikkailuun tähtitornivuoren huipulle selvittämään, onko maailmanloppu todella tulossa. Elämän palaaminen uomiinsa edellyttää Muumilaakson väeltä ennennäkemätöntä sankaruutta. Matkalla kohdataan jännittäviä vaaroja, mutta myös luonnon ihmeitä ja uskomattomia aarteita – ja solmitaan korvaamattomia uusia ystävyyksiä. Tarinassa tavataan myös seikkailija Nuuskamuikkunen sekä viisas keksijä Niisku ja hänen siskonsa Niiskuneiti. Vahvistunein joukoin kotiin Muumilaaksoon palattuaan on ystävyksillä entistäkin paremmat eväät niin pyörremyrskyiltä kuin pyrstötähdiltä suojautumiseen ja koko Muumi-perheen pelastamiseen. Tarvitaan vain kekseliäisyyttä, yhteishenkeä ja valmiutta auttaa apua tarvitsevia, jotta kaikki pysyvät turvassa merkillisiltä luonnonilmiöiltä."
    },
    "tr": ""
+  },
+  "muumit rivieralla": {
+   "id": 293271,
+   "img": "data/posters/ae0c65a83904dfcf.jpg",
+   "r": 5.8,
+   "s": {
+    "en": "",
+    "fi": "Niiskuneiti on haikaillut pääsevänsä matkoille, niinpä Muumit, Niiskuneiti ja Pikku Myy päättävät lähteä seikkailulle merelle. Myrskyn jälkeinen taifuuni lennättää heidän pienen purjeveneensä Rivieralle, missä he päätyvät Le Grandin kuninkaalliseen sviittiin. Muumipappa alkaa käyttää nimeä de Muumi ja pääsee piireihin. Niiskuneiti on imarreltu kosmopoliitin playboyn liehittelystä. Pinnallista elämänmenoa vierastava Muumimamma muuttaa mustasukkaisuuden kourissa kamppailevan Muumi kanssa asumaan perheen vanhan veneen alle. Ensimmäistä kertaa perheen yhtenäisyys on vaakalaudalla. Muumit Rivieralla -elokuva perustuu sarjakuvaan Familjen lever högt (Muumiperhe Rivieralla), joka pohjautuu Toven ja hänen äitinsä kokemuksiin Rivieran lomalla."
+   },
+   "tr": "https://www.youtube.com/watch?v=KXv8YdvgZ50"
   },
   "muutostiloja": {
    "id": 11542,
@@ -6863,7 +6878,6 @@
     "kinopiispanristi",
     "kinopirtti",
     "kinosampo",
-    "kinoset",
     "kinotar",
     "kinotoijala",
     "kinovirta",
@@ -7348,12 +7362,6 @@
   "paper tiger": {
    "id": 1381273,
    "img": "data/posters/bbda87a41c61eb80.jpg",
-   "kr": "K-16",
-   "krs": [
-    "biorex",
-    "savonkinot",
-    "tapiola"
-   ],
    "r": 7.0,
    "s": {
     "en": "Premiering in competition at the Cannes Film Festival, Paper Tiger is an intense and moving crime drama about two brothers chasing the American Dream, only to become entangled in a dangerous scheme. As they struggle to survive in the treacherous world of the Russian mafia, their family bonds begin to unravel, with devastating consequences. The events threaten their family and put the brothers’ trust in each other to the ultimate test. Starring Adam Driver, Miles Teller and Scarlett Johansson, the film is directed by James Gray, known for Ad Astra, Little Odessa and The Immigrant.",
@@ -8103,7 +8111,6 @@
     "kino123",
     "kinohirvi",
     "kinojuha",
-    "kinokuva",
     "kinolaika",
     "kinopiispanristi",
     "kinopirtti",
@@ -8182,16 +8189,12 @@
   },
   "päivien lumo": {
    "id": 1563565,
-   "img": "data/posters/6bbde592472eb4e8.jpg",
    "r": 0,
    "s": {
-    "en": "Once a beloved playmate of her childhood, Markku had withdrawn into solitude, devoting his life to inner freedom and creativity rather than the expectations of society. Now his voice returns – sometimes playful, sometimes wounded, always searching – guiding Karin through his life’s work and opening space for an unusual collaboration between the living and the dead.",
+    "en": "",
     "fi": "Ohjaaja löytää erakoituneen taiteilijasetänsä kätketyn maailman ja ryhtyy tekemään siitä elokuvaa – omaksi yllätyksekseen setänsä kanssa. Syntyy erityislaatuinen vuoropuhelu, joka avaa näkymän intohimoiseen taiteen tekemiseen ja originelliin elämään. Päivien lumo kertoo luomisesta elämäntapana, monimutkaisista perhesuhteista, rakkaudesta ja kuoleman kosketuksesta. Samalla se on elokuva matkasta kohti itseä ja omien valintojensa hyväksymisestä. Nämä voi ehkä saavuttaa vasta kun onnistuu hyväksymään maailman ja itsen keskeneräisyyden. Päivien lumo on Karin Pennasen ensimmäinen pitkä dokumenttielokuva."
    },
-   "tr": "",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "päivien lumo leffalukupiiri": {
    "id": 1563565,
@@ -11360,7 +11363,6 @@
     "cinemantsala",
     "gilda",
     "helios",
-    "kinohirvi",
     "kuvakukko",
     "lieksankino",
     "niagara",
@@ -11576,5 +11578,5 @@
    "tr": ""
   }
  },
- "generated": "2026-12-09"
+ "generated": "2026-12-10"
 }
