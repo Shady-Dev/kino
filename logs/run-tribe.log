@@ -14,5 +14,5 @@
 [run] http: 0 revalidated (304), 2 full, 0 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 2 attempted -- muhos.fi, ritz.fi
 [run] tribe: 2 venues, 28 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 2 site(s), 7.2s of fetching added up across workers that overlap, longest site 5.4s, longest queue wait 133.6s, 7.0s wall from this module's first fetch starting to its last ending
+[run] timing: 2 site(s), 12.3s of fetching added up across workers that overlap, longest site 10.6s, longest queue wait 136.8s, 10.6s wall from this module's first fetch starting to its last ending
 exit=0

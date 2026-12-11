@@ -1,14 +1,14 @@
-[helios] Kino Helios, Helsinki: 15 showtimes, 7 dates, 14 with a language, 15 of 63 event(s) are this house's cinema
-[helios] Vuotalo, Helsinki: 1 showtimes, 1 dates, 1 with a language, 1 of 46 event(s) are this house's cinema
-[helios] Kanneltalo, Helsinki: 0 showtimes, 0 dates, 0 with a language, 0 of 36 event(s) are this house's cinema
-[helios] strand prefix split off 2 showtimes
-[helios] Kino Helios: 15 showtimes, 7 dates
+[helios] Kino Helios, Helsinki: 13 showtimes, 6 dates, 13 with a language, 13 of 61 event(s) are this house's cinema
+[helios] Vuotalo, Helsinki: 1 showtimes, 1 dates, 1 with a language, 1 of 43 event(s) are this house's cinema
+[helios] Kanneltalo, Helsinki: 0 showtimes, 0 dates, 0 with a language, 0 of 34 event(s) are this house's cinema
+[helios] strand prefix split off 1 showtimes
+[helios] Kino Helios: 13 showtimes, 6 dates
 [helios] Vuotalo: 1 showtimes, 1 dates
 [helios] Kanneltalo: no showtimes and none previously; publishing an empty file
 [helios] synopses merged: 0
 [helios] synopses skipped as screening notes: 1
 [run] hosts: 1 attempted -- api.hel.fi
 [run] partial: helios has 1 venue(s) that have never produced a showtime: kanneltalo-helsinki
-[run] helios: 2 venues, 16 showtimes, 0 stale, 1 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 1 site(s), 6.6s of fetching added up across workers that overlap, longest site 6.6s, longest queue wait 146.5s, 6.6s wall from this module's first fetch starting to its last ending
+[run] helios: 2 venues, 14 showtimes, 0 stale, 1 unverified, 0 pending, 0 with no programme, 0 failures
+[run] timing: 1 site(s), 8.0s of fetching added up across workers that overlap, longest site 8.0s, longest queue wait 150.7s, 8.0s wall from this module's first fetch starting to its last ending
 exit=0

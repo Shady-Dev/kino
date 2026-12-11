@@ -1,6 +1,6 @@
-[http] 403 from cdn.etiketti.app, gave up after 2 attempt(s) -- Server: cloudflare; CF-Ray: a67e3dcde8d3a120-SEA
-[mirror] pruned 0 poster(s) unnamed for 30 days, 0 kB freed; 3195 unnamed and waiting
-[mirror] 374 remote poster urls: 359 already mirrored, 0 downloaded (+0 kB), 15 failed, 0 too large
+[http] 403 from cdn.etiketti.app, gave up after 2 attempt(s) -- Server: cloudflare; CF-Ray: a68053ccbafdfb2d-LAX
+[mirror] pruned 0 poster(s) unnamed for 30 days, 0 kB freed; 3209 unnamed and waiting
+[mirror] 366 remote poster urls: 350 already mirrored, 1 downloaded (+45 kB), 15 failed, 0 too large
 [mirror] failed cdn.etiketti.app (15): HTTPError: HTTP Error 403: Forbidden
-[mirror] 1996 references rewritten, 0 replaced by a TMDB poster and 0 dropped in 50 files; data/posters now 4120 files, 157854 kB
+[mirror] 1945 references rewritten, 0 replaced by a TMDB poster and 0 dropped in 50 files; data/posters now 4121 files, 157900 kB
 exit=0

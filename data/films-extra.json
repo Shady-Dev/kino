@@ -731,7 +731,6 @@
     "kinopiispanristi",
     "kinopirtti",
     "kinosampo",
-    "kinoset",
     "kinotar",
     "kinotoijala",
     "kkino",
@@ -797,7 +796,6 @@
     "kinopiispanristi",
     "kinopirtti",
     "kinosampo",
-    "kinoset",
     "kinotar",
     "kinotoijala",
     "kkino",
@@ -2888,12 +2886,14 @@
    "tr": ""
   },
   "hope": {
-   "r": 0,
+   "id": 1058424,
+   "img": "data/posters/b36143b30c97b05c.jpg",
+   "r": 7.0,
    "s": {
     "en": "A mysterious discovery is made on the outskirts of the remote harbor town. The residents find themselves in a desperate fight for survival against something they have never encountered before.",
     "fi": "Syrjäisen satamakaupungin laitamilta tehdään salaperäinen löytö. Asukkaat joutuvat epätoivoiseen taisteluun selviytymisestään jotakin sellaista vastaan, mitä he eivät ole koskaan aiemmin kohdanneet."
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=OFaJzL83y0Q"
   },
   "hopeatähti hetki ennen valoa": {
    "r": 0,
@@ -3827,7 +3827,7 @@
   "katti hatussa puhumme suomea": {
    "id": 1117898,
    "img": "data/posters/661a16f929041273.jpg",
-   "r": 7.4,
+   "r": 7.3,
    "s": {
     "en": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
     "fi": "Tapaa vertaansa vailla oleva Hattukatti! Dr. Seussin vinkeään tyyliin temmeltävä Hattukatti saapuu valkokankaalle ensi kertaa animaatioversiona uudessa huikeassa seikkailussa, jossa Hattukatin koiruudet, taikuus ja vauhti pääsevät valloilleen. Katti on mestari tuomaan iloa lapsille hilpeällä, omintakeisella ja anarkistisella meiningillään, kiidättäen heidät ja yleisön ennen kokemattomalle mielikuvitukselliselle matkalle. Mielikuvituksen ja innoituksen instituutin instituutti heittää sankarimme eteen toistaiseksi hankalimman haasteen: hän saa tehtäväkseen piristää sisaruksia nimeltään Gabby ja Sebastian, jotka eivät tahdo sopeutua uuteen kotikaupunkiinsa. Katti, tuo ylilyönneistään tunnettu kaaoksen kätyri, saa kenties viimeisen tilaisuuden näyttää kyntensä... tai hän on vaarassa menettää taikahattunsa! Alessandro Carlonin ja Erica Rivinojan ohjaaman ja käsikirjoittaman elokuvan tarina on Caroline Williamsin käsialaa ja sen on tuottanut Daniela Mazzucato. Warner Bros. Pictures Animationin ensimmäinen pitkä animaatioelokuva"
@@ -4162,27 +4162,12 @@
   },
   "kerro kaikille tekijävieraat alli haapasalo ja katja kallio": {
    "id": 1304530,
-   "img": "data/posters/133d5c0758982817.jpg",
-   "kr": "K-12",
-   "krs": [
-    "biorex",
-    "gilda",
-    "haapamaki",
-    "kinoaurora",
-    "kinomarilyn",
-    "kinopiispanristi",
-    "leffabuumi",
-    "regina",
-    "savonkinot",
-    "star",
-    "tapiola"
-   ],
    "r": 0,
    "s": {
     "en": "",
     "fi": "Senioreille suunnatun HopeaCinen ohjelmistossa nähdään kotimaisia uutuuselokuvia kerran kuussa. Kuhunkin esitykseen kutsutaan vieraiksi elokuvantekijöitä tai elokuva-asiantuntijoita, jotka näytöksen jälkeen avaavat elokuvan tekoprosessia ja tarjoavat uutta ajateltavaa elokuvakatselun syventämiseksi."
    },
-   "tr": "https://www.youtube.com/watch?v=iUpszeSB7k4"
+   "tr": ""
   },
   "kerro kaikille tekijävierailunäytös": {
    "id": 1304530,
@@ -4435,13 +4420,12 @@
   },
   "kirjastokino cyrano": {
    "id": 730047,
-   "img": "data/posters/05e26c4a61045f34.jpg",
-   "r": 6.3,
+   "r": 0,
    "s": {
     "en": "",
     "fi": "KIRJASTOKINO ESITTÄÄ: Cyrano / 2021\n\nJoe Wrightin ohjaama, rohkean visuaalinen ja musiikillinen uudelleentulkinta Edmond Rostandin klassisesta näytelmästä, joka riisuu tarinan perinteisistä pukudraama kliseistä. Elokuva korvaa Cyranon tavaramerkiksi muodostuneen nenän Peter Dinklagen magneettisella ja haavoittuvaisella fyysisellä preesensillä, mikä muuttaa hahmon sisäisen häpeän ja ulkopuolisuuden teemat käsinkosketeltavan moderneiksi."
    },
-   "tr": "https://www.youtube.com/watch?v=fOInHcgmKus"
+   "tr": ""
   },
   "kirjastokino disclosure day": {
    "r": 0,
@@ -8087,9 +8071,7 @@
     "kinohirvi",
     "kinojuha",
     "kinolaika",
-    "kinopiispanristi",
     "kinopirtti",
-    "kinoset",
     "kinotervakoski",
     "korjaamo",
     "kotkanleffat",
@@ -11363,7 +11345,6 @@
     "bioforum",
     "biograni",
     "biopallas",
-    "biorex",
     "cinemantsala",
     "gilda",
     "kinoaurora",
@@ -11499,10 +11480,6 @@
   "yön lapsi": {
    "id": 964849,
    "img": "data/posters/d0630be5ff40e993.jpg",
-   "kr": "K-16",
-   "krs": [
-    "jarvelankino"
-   ],
    "r": 5.9,
    "s": {
     "en": "In Finnish forest, Saga (Seidi Haarla) and her husband Jon (Rupert Grint) embark on a new chapter as parents. But Saga’s joy is overshadowed by a chilling suspicion about their newborn, unbeknownst to Jon, causing a rift as she alone grapples with the disturbing truth.",
@@ -11547,5 +11524,5 @@
    "tr": ""
   }
  },
- "generated": "2026-12-10"
+ "generated": "2026-12-11"
 }
