@@ -42,6 +42,6 @@ Earlier hand-measured passes, and what each of them measured, are in
 | venues per adapter, largest 5 | `etiketti` 33, `nexxo` 18, `Finnkino` 17, `johku` 13, `biorex` 12 |
 | generated pages per language | 178 |
 | sitemap URLs | 535 |
-| off-origin poster references | 32 |
+| off-origin poster references | 0 |
 | `sw.js` CACHE | `leffavuoro-v320` |
 <!-- counts:end -->

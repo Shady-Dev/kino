@@ -447,6 +447,43 @@ class MirrorTest(unittest.TestCase):
         self.assertIn("127.0.0.1", joined)
 
     @unittest.skipUnless(not mirror_posters.pillow_problem(), "Pillow unusable")
+    def test_a_parked_provider_s_poster_is_not_requested(self):
+        self.srv.files["/parked.jpg"] = jpeg_bytes()
+        self.srv.files["/live.jpg"] = jpeg_bytes()
+        parked, live = f"{self.url}/parked.jpg", f"{self.url}/live.jpg"
+        self.write_data(parked, live)
+        doc = json.loads(self.area_a.read_text(encoding="utf-8"))
+        doc["shows"][0]["provider"] = "niagara"
+        self.area_a.write_text(json.dumps(doc), encoding="utf-8")
+        self.extra.write_text(json.dumps({"films": {}}), encoding="utf-8")
+
+        rc, lines = self.run_main()
+
+        self.assertEqual(rc, mirror_posters.OK)
+        self.assertEqual(self.srv.requests, ["/live.jpg"])
+        self.assertEqual(self.img_of(self.area_a), "", "no TMDB match, so the reference goes")
+        self.assertIn("1 remote poster reference(s) of parked providers not requested",
+                      " ".join(lines))
+
+    @unittest.skipUnless(not mirror_posters.pillow_problem(), "Pillow unusable")
+    def test_a_403_takes_the_refused_rule_and_other_failures_stay_remote(self):
+        """cdn.etiketti.app answers 403 every run since 2026-12; a 404 may be a blip."""
+        def forbidden(h):
+            h.send_response(403)
+            h.send_header("Content-Length", "0")
+            h.end_headers()
+        self.srv.answers["/refused.jpg"] = forbidden
+        refused, gone = f"{self.url}/refused.jpg", f"{self.url}/gone.jpg"
+        self.write_data(refused, gone)
+
+        rc, lines = self.run_main()
+
+        self.assertEqual(rc, mirror_posters.OK)
+        self.assertEqual(self.img_of(self.area_a), "")
+        self.assertEqual(self.img_of(self.area_b), gone)
+        self.assertNotIn("img", json.loads(self.extra.read_text(encoding="utf-8"))["films"]["A"])
+
+    @unittest.skipUnless(not mirror_posters.pillow_problem(), "Pillow unusable")
     def test_every_poster_failing_is_still_not_the_same_as_cannot_run(self):
         """The boundary between the two states, from the other side."""
         self.write_data(f"{self.url}/gone-a.jpg", f"{self.url}/gone-b.jpg")
@@ -643,6 +680,20 @@ class MirrorTest(unittest.TestCase):
         self.assertEqual(rc, 0)
         self.assertTrue((posters / "cccc000000000001.jpg").exists())
         self.assertTrue(any("prune skipped" in l for l in lines))
+
+
+class ParkedTest(unittest.TestCase):
+    """Nothing is requested for a parked provider (the maintainer, 2026-12-12). Its kept
+    area file still names posters that were never mirrored, on Cinema Niagara's and Bio
+    Grani's rows 22 of them on cdn.etiketti.app."""
+
+    def test_no_url_is_collected_from_a_parked_provider_s_rows(self):
+        parked = mirror_posters.parked_ids()
+        self.assertIn("niagara", parked, "the real registry parks Cinema Niagara")
+        shows = [{"provider": "niagara", "img": "https://cdn.example/n.jpg"},
+                 {"provider": "biovuoksi", "img": "https://cdn.example/v.jpg"}]
+        self.assertEqual(mirror_posters.collect([("area-x.json", shows)], parked),
+                         {"https://cdn.example/v.jpg"})
 
 
 class PruneTest(unittest.TestCase):

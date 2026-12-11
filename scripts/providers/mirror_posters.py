@@ -36,6 +36,7 @@ import pathlib
 import re
 import sys
 import time
+import urllib.error
 from urllib.parse import quote, urlsplit, urlunsplit
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
@@ -90,15 +91,22 @@ def request_url(url: str) -> str:
                        quote(p.query, safe="=&%"), ""))
 
 
-def collect(docs):
-    """Every distinct http(s) poster URL currently referenced."""
+def collect(docs, parked=frozenset()):
+    """Every distinct http(s) poster URL currently referenced, except on a parked
+    provider's rows: nothing is requested for a provider the registry has set aside."""
     urls = set()
     for _, shows in docs:
         for s in shows:
             u = (s.get("img") or "").strip()
-            if u.startswith("http"):
+            if u.startswith("http") and s.get("provider") not in parked:
                 urls.add(u)
     return urls
+
+
+def parked_ids():
+    """-> the ids of the providers the registry parks."""
+    import registry
+    return frozenset(p["id"] for p in registry.PROVIDERS if p.get("parked"))
 
 
 def area_docs():
@@ -261,7 +269,13 @@ def main() -> int:
         extra = json.loads(extra_path.read_text(encoding="utf-8"))
     films = (extra.get("films") or {}) if extra else {}
 
-    urls = collect((p, doc.get("shows") or []) for p, doc in docs)
+    parked = parked_ids()
+    urls = collect(((p, doc.get("shows") or []) for p, doc in docs), parked)
+    held = sum(1 for _, doc in docs for s in doc.get("shows") or []
+               if s.get("provider") in parked and (s.get("img") or "").startswith("http"))
+    if held:
+        print(f"[mirror] {held} remote poster reference(s) of parked providers not requested, "
+              f"replaced by a TMDB poster or removed")
     if extra:
         for f in (extra.get("films") or {}).values():
             if isinstance(f, dict):
@@ -293,6 +307,14 @@ def main() -> int:
             refused.add(url)
             too_large.setdefault(host, []).append(str(e))
             continue
+        except urllib.error.HTTPError as e:
+            # A 403 is a refusal the host repeats every run (cdn.etiketti.app since
+            # 2026-12, both halves), so it takes the refused rule; the adapter's next read
+            # republishes the URL and a later run tries again.
+            failed.setdefault(host, []).append(f"{type(e).__name__}: {e}")
+            if e.code == 403:
+                refused.add(url)
+            continue
         except Exception as e:
             failed.setdefault(host, []).append(f"{type(e).__name__}: {e}")
             continue
@@ -316,7 +338,7 @@ def main() -> int:
                 s["img"] = mapping[u]
                 changed = True
                 rewritten += 1
-            elif u in refused:
+            elif u in refused or (u.startswith("http") and s.get("provider") in parked):
                 s["img"] = tmdb_fallback(s, films, mapping)
                 if s["img"]:
                     s["isrc"] = "tmdb"
@@ -358,7 +380,8 @@ def main() -> int:
     total = sum(p.stat().st_size for p in POSTER_DIR.glob("*.jpg"))
     print(f"[mirror] {len(urls)} remote poster urls: {had} already mirrored, "
           f"{fetched} downloaded (+{bytes_added // 1024} kB), "
-          f"{sum(len(v) for v in failed.values())} failed, {len(refused)} too large")
+          f"{sum(len(v) for v in failed.values())} failed, "
+          f"{sum(len(v) for v in too_large.values())} too large")
     for host, errs in sorted(failed.items()):
         print(f"[mirror] failed {host} ({len(errs)}): {errs[0]}")
     for host, errs in sorted(too_large.items()):
