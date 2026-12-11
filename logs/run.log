@@ -8,9 +8,8 @@
 [schedule] 2026-12-16: 454 showtimes
 [schedule] 2026-12-17: 385 showtimes
 [tmdb] no TMDB match (7): Dyyni: Osat 1 ja 2 | Miehenpuolet | Nelli Rapp: Portti varjomaailmaan | Ooppera: Samson et Dalila | Ooppera: The Magic Flute (encore 2006) | Pelaajatcom MAJOR EXPO | Suomen Kansallisbaletti: Pähkinänsärkijä
-[tmdb] weak match, no exact title (8): André Rieu’s 2026 Christmas Concert: Let It Snow -> Andre Rieu's 2026 Christmas Concert Let It Snow | Buddy -> Buddy | Godzilla Minus Zero -> ゴジラ-0.0 | Hadoota -> حدوتة | Me olemme Pariisin orkesteri -> Nous, l'Orchestre | NT LIVE: Hamlet -> National Theatre Live: Hamlet | Two Seasons, Two Strangers -> 旅と日々 | Verikreivitär -> Die Blutgräfin
-[tmdb] rating held back, under 25 votes (4): Hadoota (7.8 / 9 votes) | Me olemme Pariisin orkesteri (6.8 / 14 votes) | Two Seasons, Two Strangers (7.2 / 17 votes) | Verikreivitär (4.0 / 2 votes)
-[tmdb] 8 new lookups, 16 re-checks, cache 253, 153 mergeable by id
+[tmdb] weak candidate kept, not searched until 2026-12-12 (8): André Rieu’s 2026 Christmas Concert: Let It Snow -> Andre Rieu's 2026 Christmas Concert Let It Snow | Buddy -> Buddy | Godzilla Minus Zero -> ゴジラ-0.0 | Hadoota -> حدوتة | Me olemme Pariisin orkesteri -> Nous, l'Orchestre | NT LIVE: Hamlet -> National Theatre Live: Hamlet | Two Seasons, Two Strangers -> 旅と日々 | Verikreivitär -> Die Blutgräfin
+[tmdb] 0 new lookups, 0 re-checks, cache 253, 153 mergeable by id
 [films] 67 film entries
 [attrs] dropped, neither format nor language (11): Ennakko | IV | Maxim | OCAP | Pkseutu | SEVERAL | TKU & R | Tampere | Tekijöitä | Varaus20 | myFinnkino
 [schedule] 17 venue files written, 0 kept as-is
