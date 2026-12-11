@@ -63,6 +63,11 @@ class CommittedPagesTest(unittest.TestCase):
                 self.assertTrue(h1.endswith(f"– {names[fi]}"), h1)
                 title = re.search(r"<title>([^<]*)</title>", text).group(1)
                 self.assertIn(names[fi], title)
+                # A city with no screening in its window has an empty graph and no key to
+                # keep: Mikkeli from 2026-12-11, its cinemas parked (data to 2026-12-05).
+                if '"@graph":[]' in text:
+                    self.assertNotIn("addressLocality", text)
+                    continue
                 self.assertIn(f'"addressLocality":"{fi}"', text,
                               "the structured data keeps the official Finnish key")
 
