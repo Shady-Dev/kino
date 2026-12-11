@@ -5,12 +5,12 @@
 [biovuoksi] synopses merged: 0
 [kkino] K-Kino: 15 showtimes, 9 dates
 [kkino] synopses merged: 0
-[http] 403 from biograni.fi, gave up after 3 attempt(s) -- Server: cloudflare; CF-Ray: a68677285f76c133-DFW
+[http] 403 from biograni.fi, gave up after 3 attempt(s) -- Server: cloudflare; CF-Ray: a6868d0ebf5f29c6-MSP
 [biograni] FAILED: HTTP Error 403: Forbidden
-[http] 403 from cinemaniagara.fi, gave up after 3 attempt(s) -- Server: cloudflare; CF-Ray: a68677393d2de3f9-DFW
+[http] 403 from cinemaniagara.fi, gave up after 3 attempt(s) -- Server: cloudflare; CF-Ray: a6868d164c5e1ee8-MSP
 [niagara] FAILED: HTTP Error 403: Forbidden
 [run] http: 0 revalidated (304), 28 full, 28 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 5 attempted -- biograni.fi, biovuoksi.fi, cinemaniagara.fi, k-kino.fi, kinojuha.fi
 [run] etiketti: 4 venues, 44 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 2 failures
-[run] timing: 5 site(s), 83.5s of fetching added up across workers that overlap, longest site 20.3s, longest queue wait 8.9s, 21.3s wall from this module's first fetch starting to its last ending
+[run] timing: 5 site(s), 80.4s of fetching added up across workers that overlap, longest site 19.6s, longest queue wait 8.7s, 20.4s wall from this module's first fetch starting to its last ending
 exit=1
