@@ -1,7 +1,6 @@
 [regina] schedule: 4 window(s), the last from 2027-02-08
 [regina] film pages: 59 parsed, 0 with nothing usable, 77/99 showtimes rated
-[regina] prices: 59 ticket pages due, reading 40, 19 wait for the next run
-[regina] prices: 99 screenings, 99 priced, 40 pages read, 40 reused, 0 without an ordinary ticket, 0 failed, 19 deferred
+[regina] prices: 99 screenings, 99 priced, 19 pages read, 80 reused, 0 without an ordinary ticket, 0 failed, 0 deferred
 [regina] Kino Regina: 99 showtimes, 37 dates
 [regina] synopses merged: 0
 [run] venuelists-local.json rewritten
