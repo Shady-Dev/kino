@@ -717,7 +717,6 @@
     "biosavoy",
     "biostara",
     "cinemantsala",
-    "elokuviin",
     "helios",
     "ihmekompleksi",
     "isohannu",
@@ -782,7 +781,6 @@
     "biosavoy",
     "biostara",
     "cinemantsala",
-    "elokuviin",
     "helios",
     "ihmekompleksi",
     "isohannu",
@@ -1818,7 +1816,6 @@
     "kinoelo",
     "kinohirvi",
     "kinojuha",
-    "kinokulma",
     "kinolaika",
     "kinolumo",
     "kinomania",
@@ -1874,7 +1871,6 @@
     "kinoelo",
     "kinohirvi",
     "kinojuha",
-    "kinokulma",
     "kinolaika",
     "kinolumo",
     "kinomania",
@@ -3548,7 +3544,6 @@
    "krs": [
     "biovuoksi",
     "cinemantsala",
-    "kinomyyri",
     "star",
     "tapiola"
    ],
@@ -6770,7 +6765,6 @@
     "kino123",
     "kinoelo",
     "kinohirvi",
-    "kinojuha",
     "kinokulma",
     "kinolaika",
     "kinolumo",
@@ -7265,8 +7259,7 @@
    "kr": "K-16",
    "krs": [
     "biorex",
-    "savonkinot",
-    "tapiola"
+    "savonkinot"
    ],
    "r": 7.0,
    "s": {
@@ -10634,7 +10627,6 @@
    "img": "data/posters/819e3e0324072544.jpg",
    "kr": "S",
    "krs": [
-    "engel",
     "kulttuurimylly"
    ],
    "r": 0,
@@ -11090,7 +11082,6 @@
     "biosalo",
     "biovuoksi",
     "cinemantsala",
-    "elokuviin",
     "ihmekompleksi",
     "isohannu",
     "kino123",
