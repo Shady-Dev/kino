@@ -111,13 +111,15 @@ class RegistrySitesTest(unittest.TestCase):
         adapter reads, which CLAUDE.md allows only with a recorded probe; anything else
         would be a second, unchecked way to send a reader to plain http."""
         found = {p["id"]: p["site"] for p in registry.PROVIDERS if p.get("site")}
-        self.assertEqual(sorted(found), ["alatalo"])
+        # Kinotar 123 since 2026-12-12: its https www base, the apex answering 404.
+        self.assertEqual({pid: urlsplit(s).scheme for pid, s in found.items()},
+                         {"alatalo": "http", "kinotar": "https"})
         for pid, site in found.items():
             with self.subTest(provider=pid):
                 mod = importlib.import_module(registry.by_id(pid)["module"])
                 bases = {urlsplit(s["base"]) for s in mod.SITES if s["provider"] == pid}
                 url = urlsplit(site)
-                self.assertEqual((url.scheme, url.path), ("http", "/"), site)
+                self.assertEqual(url.path, "/", site)
                 self.assertIn((url.scheme, url.netloc), {(b.scheme, b.netloc) for b in bases})
         frontend = {p["id"]: p for p in registry.frontend()}
         self.assertEqual({k: v.get("site") for k, v in frontend.items() if "site" in v}, found)

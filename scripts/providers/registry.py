@@ -41,7 +41,9 @@ Fields:
           site the repo's client cannot read from either half within the access rules.
           Its venues and last data stay published, and its theatre pages say why they no
           longer update. Removed the day a half reads the site again
-          (docs/research/ticketing-platforms.md, eTiketti)
+          (docs/research/ticketing-platforms.md, eTiketti). Set 2026-12-12 on the 19 sites
+          behind eTiketti's Cloudflare front, each dated by its first refused run
+          (docs/archive/2026-09-providers.md); their browser route stays declared
 """
 
 PROVIDERS = [
@@ -59,7 +61,8 @@ PROVIDERS = [
          accentDark="#0E9B63", book="reserve", module="nexxo", where="cloud"),
     # Local since 2026-10-24, one of seven eTiketti hosts; see Leffabuumi below.
     dict(id="kotkanleffat", label="Kotkan Leffat", host="kotkanleffat.fi",
-         accent="#C42749", accentDark="#C42D4D", book="buy", module="etiketti", where="local"),
+         accent="#C42749", accentDark="#C42D4D", book="buy", module="etiketti", where="local",
+         parked="2026-12-06"),
     # Teal, not the violet it launched with. Violet and BioRex's blue differ almost
     # entirely in the red-green channel a deuteranope does not have -- 3.9 dE00 apart,
     # in the one city where the two appear side by side. Riviera moved rather than
@@ -78,7 +81,8 @@ PROVIDERS = [
     # request from an ordinary connection gets 200. See "Savon Kinot moves to the local
     # half" in docs/archive/2026-09-providers.md.
     dict(id="savonkinot", label="Savon Kinot", host="savonkinot.fi", accent="#0C8FA8",
-         accentDark="#0C8FA8", book="buy", module="etiketti", where="local"),
+         accentDark="#0C8FA8", book="buy", module="etiketti", where="local",
+         parked="2026-12-06"),
     dict(id="orion", label="Cinema Orion", host="cinemaorion.fi", accent="#4E7A16",
          accentDark="#4B7908", book="buy", module="orion", where="cloud"),
     # Moved 2026-09-21 in the ten-chain Helsinki solve, 12.8 dE00 from its old colour.
@@ -91,7 +95,8 @@ PROVIDERS = [
     # Local since 2026-12-04: www.biorex.org refused the runner behind eTiketti's Cloudflare
     # front. biorex.fi, the BioRex module's host, is another domain and address and stays cloud.
     dict(id="biorexkokkola", label="Bio Rex Kokkola", host="biorex.org", accent="#006655",
-         accentDark="#007863", book="buy", module="etiketti", where="local"),
+         accentDark="#007863", book="buy", module="etiketti", where="local",
+         parked="2026-12-06"),
     dict(id="kinoakseli", label="Kino Akseli", host="kinoakseli.fi", accent="#B8801A",
          accentDark="#B8801A", book="door", module="kinoakseli", where="local"),
 
@@ -104,21 +109,25 @@ PROVIDERS = [
     # runner on both www hosts, while common.fetch reads them from an ordinary connection.
     # Parked for a day on a curl reading over HTTP/2 that the adapter's client does not share.
     dict(id="kinopirtti", label="Kinopirtti", host="kinopirtti.fi", accent="#8E44AD",
-         accentDark="#9349B1", book="buy", module="etiketti", where="local"),
+         accentDark="#9349B1", book="buy", module="etiketti", where="local",
+         parked="2026-12-06"),
     # Kino Kaustinen (2026-10-21), alone in Kaustinen and in no region, so no pair binds;
     # 5.2:1 or better against every surface in both themes. Local since 2026-12-04: its host
     # refused the runner behind eTiketti's Cloudflare front.
     dict(id="kinokaustinen", label="Kino Kaustinen", host="kinokaustinen.fi",
          accent="#A0522D", accentDark="#CD7F50", book="buy", module="etiketti",
-         where="local"),
+         where="local",
+         parked="2026-12-06"),
     # Local since 2026-10-24, with Kotkan Leffat, both Studio 123s, Kino 123, Ihme Kompleksi
     # and Bio Grand: from the cloud run of 2026-10-22 23:20 UTC on, Cloudflare answered the
     # runner 403 on all seven hosts while an ordinary connection got 200. Cloud-request
     # blocking; the exact rule is unconfirmed.
     dict(id="leffabuumi", label="Leffabuumi", host="leffabuumi.fi", accent="#1F7A8C",
-         accentDark="#1F7A8C", book="buy", module="etiketti", where="local"),
+         accentDark="#1F7A8C", book="buy", module="etiketti", where="local",
+         parked="2026-12-06"),
     dict(id="studio123jarvenpaa", label="Studio 123 Järvenpää", host="studiot123.com",
-         accent="#B0308F", accentDark="#B23691", book="buy", module="etiketti", where="local"),
+         accent="#B0308F", accentDark="#B23691", book="buy", module="etiketti", where="local",
+         parked="2026-12-06"),
     # Kouvola is the one town this sweep puts two of its own chains in, so these two
     # accents are measured against each other and against nothing else -- and because
     # *both* are free, the pair is taken at the maximum the L* band allows rather than
@@ -128,41 +137,51 @@ PROVIDERS = [
     # outside Kouvola and the accent renders only inside a combined city view, so the
     # two are never on screen together.
     dict(id="studio123kouvola", label="Studio 123 Kouvola", host="studio123.fi",
-         accent="#2040F0", accentDark="#474FFF", book="buy", module="etiketti", where="local"),
+         accent="#2040F0", accentDark="#474FFF", book="buy", module="etiketti", where="local",
+         parked="2026-12-06"),
     dict(id="kino123", label="Kino 123", host="kino123.fi", accent="#E07000",
-         accentDark="#E07000", book="buy", module="etiketti", where="local"),
+         accentDark="#E07000", book="buy", module="etiketti", where="local",
+         parked="2026-12-06"),
     dict(id="ihmekompleksi", label="Ihme Kompleksi", host="ihmekompleksi.fi",
-         accent="#7A5CD0", accentDark="#7A5CD0", book="buy", module="etiketti", where="local"),
+         accent="#7A5CD0", accentDark="#7A5CD0", book="buy", module="etiketti", where="local",
+         parked="2026-12-06"),
+    # `site`: the www host its listing was read from; the apex answers it with a 404.
     dict(id="kinotar", label="Kinotar 123", host="jamsankinotar.fi", accent="#2E7D5B",
-         accentDark="#2E7D5B", book="buy", module="etiketti", where="local"),
+         accentDark="#2E7D5B", book="buy", module="etiketti", where="local",
+         parked="2026-12-06", site="https://www.jamsankinotar.fi/"),
     dict(id="kinojuha", label="Kino Juha", host="kinojuha.fi", accent="#A6431F",
          accentDark="#A2533A", book="buy", module="etiketti", where="cloud"),
     # Vantaa already has Finnkino Flamingo, so this one is measured against Finnkino's
     # orange. Green is what it must not be: 13.6 dE00 under the harsher deutan model.
     dict(id="biogrand", label="Bio Grand", host="biogrand.fi", accent="#67338D",
-         accentDark="#EF64FF", book="buy", module="etiketti", where="local"),
+         accentDark="#EF64FF", book="buy", module="etiketti", where="local",
+         parked="2026-12-06"),
     dict(id="biovuoksi", label="Bio Vuoksi", host="biovuoksi.fi", accent="#3E6FA8",
          accentDark="#3E6FA8", book="buy", module="etiketti", where="cloud"),
     # Lahti already has Finnkino Kuvapalatsi. Same constraint, same measurement. Local
     # since 2026-12-04: its host refused the runner behind eTiketti's Cloudflare front.
     dict(id="kinoiiris", label="Kino Iiris", host="kinoiiris.com", accent="#2F6FD0",
-         accentDark="#2F6FD0", book="buy", module="etiketti", where="local"),
+         accentDark="#2F6FD0", book="buy", module="etiketti", where="local",
+         parked="2026-12-06"),
     # The only eTiketti site on the local half: its host 403s a datacenter IP the way
     # Finnkino and Engel do. It shares the etiketti module with sixteen cloud sites,
     # which is what site-level routing in run.py exists for.
     dict(id="joutsankino", label="Joutsan Kino", host="kino.joutsa.fi", accent="#96702A",
-         accentDark="#96702A", book="buy", module="etiketti", where="local"),
+         accentDark="#96702A", book="buy", module="etiketti", where="local",
+         parked="2026-12-06"),
     dict(id="kkino", label="K-Kino", host="k-kino.fi", accent="#4C6B1F",
          accentDark="#547236", book="buy", module="etiketti", where="cloud"),
     dict(id="biograni", label="Bio Grani", host="biograni.fi", accent="#A2023D",
-         accentDark="#FF897D", book="buy", module="etiketti", where="cloud"),
+         accentDark="#FF897D", book="buy", module="etiketti", where="cloud",
+         parked="2026-12-11"),
     # kiertue.cine.fi publishes Cine Keuda-Talo in Kerava and Cine Nikkilä in Sipoo.
     # Neither city has another provider, but both sit in Keski-Uusimaa, where four
     # more chains are listed in one row: worst case 21.4 dE00, L* 59.2.
     # Local since the first cloud run: Cloudflare answered the runner 403 at the edge
     # (CF-Ray present) while an ordinary connection got 200. Same shape as Savon Kinot.
     dict(id="cine", label="Cine", host="kiertue.cine.fi", accent="#BA7E8A",
-         accentDark="#BA7E8A", book="buy", module="etiketti", where="local"),
+         accentDark="#BA7E8A", book="buy", module="etiketti", where="local",
+         parked="2026-12-06"),
     # Oulu already has Finnkino Plaza, so this accent is constrained: 50.0 normal,
     # 73.7 Viénot, 65.1 Machado against Finnkino orange, at L* 46.1. Kino Tapiola's
     # #003CFC is pinned unique by tests/test_tapiola.py and Star's own red is
@@ -172,7 +191,8 @@ PROVIDERS = [
     # Local since the first cloud run: lippu. answered the runner a Cloudflare 403 at
     # the edge while an ordinary connection got 200.
     dict(id="star", label="Elokuvateatteri Star", host="elokuvateatteristar.fi",
-         accent="#2563EB", accentDark="#2563EB", book="buy", module="etiketti", where="local"),
+         accent="#2563EB", accentDark="#2563EB", book="buy", module="etiketti", where="local",
+         parked="2026-12-06"),
 
     # The Nexxo sweep of 2026-08-30. Six cinemas on five hosts, against the adapter that
     # already served Kinoset. Only Kino Aurora lands in a city that already had a chain.
@@ -193,7 +213,8 @@ PROVIDERS = [
     # On eTiketti since 2026-10-30, with a ticket page per screening. Local since
     # 2026-11-29, when its host joined eTiketti's Cloudflare front and refused the runner.
     dict(id="kinomarilyn", label="Kino Marilyn", host="kinomarilyn.fi", accent="#1A6E4A",
-         accentDark="#297833", book="buy", module="etiketti", where="local"),
+         accentDark="#297833", book="buy", module="etiketti", where="local",
+         parked="2026-12-06"),
     dict(id="kinoolympia", label="Kino Olympia", host="kino-olympia.fi", accent="#9C5518",
          accentDark="#9E571A", book="reserve", module="nexxo", where="cloud"),
     dict(id="jarvelankino", label="Järvelän Kino", host="jarvelankino.fi", accent="#7A6A1E",
@@ -222,7 +243,8 @@ PROVIDERS = [
     # connection with no challenge and no Cloudflare header, which is how the other
     # cloud eTiketti hosts look, and one field flips it if a runner is refused.
     dict(id="niagara", label="Cinema Niagara", host="cinemaniagara.fi", accent="#6A4FBF",
-         accentDark="#7255C6", book="buy", module="etiketti", where="cloud"),
+         accentDark="#7255C6", book="buy", module="etiketti", where="cloud",
+         parked="2026-12-09"),
     # Heurekan planetaario, Vantaa (2026-09-05). Screenings are included in the day
     # admission and there is no planetarium ticket, so `admission`. Vantaa already holds
     # Finnkino and Bio Grand: #0B8468 measures 26.5 / 26.0 dE00 (Viénot / Machado) from
@@ -793,7 +815,8 @@ FRONTEND_KEYS = ("id", "label", "host", "accent", "accentDark", "book")
 # a host with no TLS, whose adapter `base` is the documented cleartext exception in
 # CLAUDE.md (docs/research/adapter-http.md). Read 2026-10-04, biosavoy.ax refuses 443 and
 # moviecompanyalatalo.fi has no address record, so both links built from `host` failed.
-# `tests/test_registry_sites.py` holds every `site` to its adapter's `http://` base.
+# Since 2026-12-12 also Kinotar 123's https www base, its apex answering 404 (coordinator).
+# `tests/test_registry_sites.py` holds every `site` to its adapter's own base origin.
 # `parked` is published so the pages built from data/providers.json can say why a
 # programme stopped updating.
 FRONTEND_OPTIONAL = ("site", "parked")

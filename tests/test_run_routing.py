@@ -20,7 +20,7 @@ class FakeMod:
     __name__ = "fakemod"
     SITES = [
         {"provider": "orion", "venues": []},       # cloud in the registry
-        {"provider": "joutsankino", "venues": []},         # local in the registry
+        {"provider": "kinoakseli", "venues": []},          # local in the registry
     ]
 
 
@@ -34,14 +34,21 @@ def ids(sites):
     return [s["provider"] for s in sites]
 
 
+# Parked 2026-12-12: the 17 browser-route sites and the cloud half's Niagara and Bio Grani.
+PARKED = sorted(["kotkanleffat", "biorexkokkola", "savonkinot", "kinopirtti", "leffabuumi",
+                 "studio123jarvenpaa", "studio123kouvola", "ihmekompleksi", "kino123",
+                 "kinotar", "biogrand", "kinoiiris", "joutsankino", "cine", "star",
+                 "kinokaustinen", "kinomarilyn", "niagara", "biograni"])
+
+
 class SitesForTest(unittest.TestCase):
     def test_cloud_excludes_a_local_site(self):
-        self.assertNotIn("joutsankino", ids(run.sites_for(FakeMod, "cloud")))
+        self.assertNotIn("kinoakseli", ids(run.sites_for(FakeMod, "cloud")))
         self.assertIn("orion", ids(run.sites_for(FakeMod, "cloud")))
 
     def test_local_takes_the_local_site_and_not_the_cloud_one(self):
         got = ids(run.sites_for(FakeMod, "local"))
-        self.assertIn("joutsankino", got)
+        self.assertIn("kinoakseli", got)
         self.assertNotIn("orion", got)
 
     def test_all_keeps_every_site(self):
@@ -85,7 +92,7 @@ class ParkedTest(unittest.TestCase):
 
         def by_id(pid):
             p = self._by_id(pid)
-            return {**p, "parked": "2026-11-28"} if pid in ("orion", "joutsankino") \
+            return {**p, "parked": "2026-11-28"} if pid in ("orion", "kinoakseli") \
                 else p
         registry.by_id = by_id
 
@@ -99,7 +106,7 @@ class ParkedTest(unittest.TestCase):
 
     def test_all_still_reads_it(self):
         self.assertEqual(ids(run.sites_for(FakeMod, "all")),
-                         ["orion", "joutsankino"])
+                         ["orion", "kinoakseli"])
 
 
 class HalfOfTest(unittest.TestCase):
@@ -173,20 +180,25 @@ class LiveRegistryTest(unittest.TestCase):
                                  "a site in neither half and not parked is never fetched")
 
     def test_the_parked_providers_are_named(self):
-        """None since 2026-11-29: Kinopirtti and Kinotar 123, parked on 2026-11-28, read
-        locally. Explicit, so parking or unparking one is a failing test and a decision."""
-        self.assertEqual(sorted(p["id"] for p in registry.PROVIDERS if p.get("parked")), [])
+        """Since 2026-12-12 the 19 sites behind eTiketti's Cloudflare front, which refuses
+        the browser route too. Explicit, so parking or unparking one is a failing test and a
+        decision."""
+        self.assertEqual(sorted(p["id"] for p in registry.PROVIDERS if p.get("parked")),
+                         PARKED)
 
     def test_the_pages_are_told_which_providers_are_parked(self):
         """build_pages reads data/providers.json, which registry.frontend() writes."""
-        self.assertEqual(sorted(p["id"] for p in registry.frontend() if p.get("parked")), [])
+        self.assertEqual(sorted(p["id"] for p in registry.frontend() if p.get("parked")),
+                         PARKED)
 
     def test_the_local_etiketti_sites_are_read_as_one_upstream(self):
         """Eight hosts at a time drew Cloudflare's 429 on 9 of 14 sites; one at a time drew
         none (2026-11-28 UTC, run.SHARED_UPSTREAMS). Every local eTiketti site, Kinopirtti
-        and Kinotar 123 included, sits in one group, so a new local one is a decision."""
+        and Kinotar 123 included, sits in one group, so a new local one is a decision.
+        Grouped by registry routing, so the parked sites still count."""
         etiketti = importlib.import_module("etiketti")
-        groups = run.host_groups(run.sites_for(etiketti, "local"))
+        groups = run.host_groups([s for s in etiketti.SITES
+                                  if registry.by_id(s["provider"])["where"] == "local"])
         self.assertEqual(len(groups), 1)
         got = [s["provider"] for _, s in groups[0]]
         self.assertGreaterEqual(len(got), 10)
@@ -200,7 +212,7 @@ class LiveRegistryTest(unittest.TestCase):
         self.assertEqual(p["where"], "local")
         self.assertEqual(p["module"], "etiketti")
         etiketti = importlib.import_module("etiketti")
-        self.assertIn("joutsankino", ids(run.sites_for(etiketti, "local")))
+        self.assertNotIn("joutsankino", ids(run.sites_for(etiketti, "cloud")))
         self.assertGreater(len(run.sites_for(etiketti, "cloud")), 1)
 
     def test_the_local_etiketti_sites_are_the_ones_that_403_a_runner_and_haapamaki(self):
@@ -212,16 +224,12 @@ class LiveRegistryTest(unittest.TestCase):
         it. Kinopirtti and Kinotar 123 followed on 2026-11-29, for the same 403 at the
         edge, and Kino Marilyn that evening, when its host joined eTiketti's Cloudflare
         front. Kino Iiris joined the front on 2026-12-03 and followed, and Bio Rex Kokkola
-        and Kino Kaustinen on 2026-12-04. The list is explicit so a site drifting between halves is a failing test and a
-        decision, never a side effect of a registry edit."""
+        and Kino Kaustinen on 2026-12-04. All but Haapamäen Elokuvat are parked since
+        2026-12-12 and stay routed local, so unparking one is one field. The list is explicit
+        so a site drifting between halves is a failing test and a decision, never a side
+        effect of a registry edit."""
         etiketti = importlib.import_module("etiketti")
-        self.assertEqual(ids(run.sites_for(etiketti, "local")),
-                         ["kotkanleffat", "biorexkokkola", "savonkinot", "kinopirtti",
-                          "leffabuumi",
-                          "studio123jarvenpaa", "studio123kouvola", "ihmekompleksi", "kino123",
-                          "kinotar", "biogrand", "kinoiiris", "joutsankino", "cine", "star",
-                          "kinokaustinen", "haapamaki",
-                          "kinomarilyn"])
+        self.assertEqual(ids(run.sites_for(etiketti, "local")), ["haapamaki"])
         for pid in ("savonkinot", "cine", "star", "kotkanleffat", "leffabuumi",
                     "studio123jarvenpaa", "studio123kouvola", "ihmekompleksi", "kino123",
                     "biogrand", "kinopirtti", "kinotar", "kinomarilyn", "kinoiiris",

@@ -78,6 +78,13 @@ class AdapterRequestTest(unittest.TestCase):
         self.assertEqual([p.pid for p in trial.probes], [reach_trial.CANDIDATES[0]])
         self.assertEqual(trial.skipped, [f"{cloud} skipped not-a-live-local-site"])
 
+    def test_a_parked_local_candidate_is_skipped_without_a_request(self):
+        parked = next(p["id"] for p in registry.PROVIDERS
+                      if p.get("where") == "local" and p.get("parked"))
+        trial = reach_trial.Trial((parked, reach_trial.CANDIDATES[0]), today=TODAY)
+        self.assertEqual([p.pid for p in trial.probes], [reach_trial.CANDIDATES[0]])
+        self.assertEqual(trial.skipped, [f"{parked} skipped not-a-live-local-site"])
+
     def test_only_the_cloud_half_reads_candidates(self):
         self.assertTrue(reach_trial.trial_for("cloud").probes)
         for half in ("local", "all"):

@@ -36,17 +36,6 @@ Check for an existing platform first. Every candidate assessed, with its evidenc
 - **Next action:** decide what to publish for Kino K13's Serbian film days, 6.-8.11.2026.
   The festival's page gives five slots one clock each, and three slots list two films.
 
-### eTiketti's local sites read through a headless browser
-
-Since 2026-11-29 the 17 Cloudflare-fronted local eTiketti sites declare `"transport":
-"browser"`, by the maintainer's decision of that day; four more joined as they failed. Two
-runs were challenged after two sites, at 51 and 64 documents. A challenge stops the rest of
-its front, and requests to it go out 5 s apart, about 26 minutes a run. Record:
-[docs/archive/2026-09-providers.md](docs/archive/2026-09-providers.md); evidence:
-[docs/research/browser-transport.md](docs/research/browser-transport.md).
-**Next action:** read the next wrapper run's log: all 17 read, or the count at which a
-challenge came.
-
 ### Heureka's own posters still wait for written permission
 
 The initials tiles are gone. Three planetarium films draw Leffavuoro's own title cards as
@@ -122,6 +111,15 @@ below 4.3:1 without opacity changes, proposed in
 Since 2026-11-29 in `logs/reach-trial.log`. **Next action:** after 40 cloud runs, `reach_trial.py --tally`, and a site with zero refusals moves to `where="cloud"`.
 
 ## Blocked
+
+### eTiketti's Cloudflare front refuses the browser route; 19 sites parked
+
+From 2026-12-06 the front answers the browser route's first request with a challenge, and
+Cinema Niagara and Bio Grani 403 the runner since 2026-12-09 and 12-11. The maintainer
+parked all 19 on 2026-12-12: venues and last programmes stay published with a theatre-page
+notice, and the browser route and its pacing stay declared, so unparking is one `parked`
+field per site. Record: [docs/archive/2026-09-providers.md](docs/archive/2026-09-providers.md).
+**Blocked on:** eTiketti. **Next action:** the maintainer contacts eTiketti.
 
 ### A way to read a generated page's full synopsis
 

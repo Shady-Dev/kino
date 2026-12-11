@@ -162,11 +162,10 @@ L = {
         "late": "{who}: n\u00e4yt\u00f6stiedot eiv\u00e4t ole p\u00e4ivittyneet",
         "late_since": "p\u00e4ivitetty {d}.{m}. klo {h}.{mi}",
         "late_site": "Tarkista ohjelmisto: {host}", "late_status": "Katso palvelun tila",
-        "parked": "{who}: teatterin verkkosivuilla on tekninen rajoitus, jonka vuoksi emme voi "
-                  "hakea n\u00e4yt\u00f6ksi\u00e4 sielt\u00e4 rikkomatta hyvi\u00e4 k\u00e4yt\u00e4nt\u00f6j\u00e4.",
-        "parked_since": "N\u00e4yt\u00f6stiedot p\u00e4ivitettiin viimeksi {d}.{m}., eiv\u00e4tk\u00e4 ne "
-                        "p\u00e4ivity ennen kuin rajoitus poistuu.",
-        "parked_sign": "Yst\u00e4v\u00e4llisin terveisin, Leffavuoron yll\u00e4pito",
+        # The maintainer's wording of 2026-12-12; the second sentence is the link.
+        "parked": "Teatterin lipunmyyntij\u00e4rjestelm\u00e4n teknisten rajoitusten vuoksi "
+                  "ajantasaiset n\u00e4yt\u00f6sajat eiv\u00e4t t\u00e4ll\u00e4 hetkell\u00e4 n\u00e4y t\u00e4\u00e4ll\u00e4.",
+        "parked_link": "Katso n\u00e4yt\u00f6sajat teatterin sivuilta",
         "next_show": "Seuraava n\u00e4yt\u00f6s: {when}",
         "later_h": "My\u00f6hemm\u00e4t n\u00e4yt\u00f6kset",
         "later_span": "N\u00e4yt\u00f6kset {span}",
@@ -236,11 +235,9 @@ L = {
         "late": "{who}: visningstiderna har inte uppdaterats",
         "late_since": "uppdaterad {d}.{m}. kl. {h}.{mi}",
         "late_site": "Kontrollera programmet: {host}", "late_status": "Se tj\u00e4nstens status",
-        "parked": "{who}: biografens webbplats har en teknisk begr\u00e4nsning som g\u00f6r att vi "
-                  "inte kan h\u00e4mta visningarna d\u00e4rifr\u00e5n utan att bryta mot god sed.",
-        "parked_since": "Visningstiderna uppdaterades senast {d}.{m}. och uppdateras inte "
-                        "f\u00f6rr\u00e4n begr\u00e4nsningen tas bort.",
-        "parked_sign": "Med v\u00e4nliga h\u00e4lsningar, Leffavuoros administrat\u00f6rer",
+        "parked": "P\u00e5 grund av tekniska begr\u00e4nsningar i biografens biljettsystem visas "
+                  "inga aktuella visningstider h\u00e4r just nu.",
+        "parked_link": "Se visningstiderna p\u00e5 biografens webbplats",
         "next_show": "N\u00e4sta visning: {when}",
         "mins": "min", "tmdb": "TMDB",
         "photo": "Bild", "event_only": "endast i samband med evenemanget (event only)",
@@ -303,11 +300,9 @@ L = {
         "late": "{who}: schedule has not refreshed",
         "late_since": "updated {d}.{m}. at {h}:{mi}",
         "late_site": "Check the programme: {host}", "late_status": "See service status",
-        "parked": "{who}: the cinema\u2019s website has a technical restriction that means we "
-                  "can\u2019t fetch its showtimes without going against good practice.",
-        "parked_since": "The showtimes were last updated on {d}.{m}. and won\u2019t update "
-                        "until the restriction is lifted.",
-        "parked_sign": "Kind regards, the Leffavuoro maintainers",
+        "parked": "Showtimes are currently unavailable here because of a technical limitation "
+                  "in the cinema\u2019s ticketing system.",
+        "parked_link": "See showtimes on the cinema\u2019s website",
         "next_show": "Next screening: {when}",
         "mins": "min", "tmdb": "TMDB",
         "photo": "Photo", "event_only": "for use with this event only (event only)",
@@ -867,24 +862,13 @@ def late_note(vs, t, providers, status_href):
 
 
 def parked_note(v, t, provider):
-    """Why a parked provider's programme stopped updating, on its theatre page. -> html.
-
-    Replaces the late note there: that one reads as a failed run, and this one is a
-    decision with a reason (registry `parked`)."""
-    text = t["parked"].format(who=v["label"])
-    try:
-        at = datetime.fromisoformat(
-            load_area(v["id"]).get("generated") or v.get("fetched")).astimezone(FI)
-        text += " " + t["parked_since"].format(d=at.day, m=at.month)
-    except (TypeError, ValueError):
-        pass
+    """A parked provider's theatre page: one sentence and a link to the cinema's own site,
+    in the late note's place (registry `parked`). -> html"""
     host = provider.get("host", "")
-    link = ""
-    if host:
-        href = provider.get("site") or f"https://{host}/"
-        link = f' <a href="{esc(href)}">{esc(t["late_site"].format(host=host))}</a>'
-    return (f'<p class="intro late"><span data-nosnippet>{esc(text)}{link}<br>'
-            f'{esc(t["parked_sign"])}</span></p>')
+    href = provider.get("site") or (f"https://{host}/" if host else "")
+    link = (f' <a href="{esc(href)}">{esc(t["parked_link"])}</a>'
+            if common.web_url(href) else "")
+    return f'<p class="intro late"><span data-nosnippet>{esc(t["parked"])}{link}</span></p>'
 
 
 def duration(minutes):

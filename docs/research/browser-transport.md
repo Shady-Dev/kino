@@ -110,6 +110,12 @@ local eTiketti sites are read by a headless browser (2026-11-29)". The open item
    showtimes. The coordinating session's browser read at 20:25Z gave 3 showtimes for
    `ka-kaustinen`. The apex, the host its base and both logs name, resolves to 37.27.133.175,
    and `www.kinokaustinen.fi` is a CNAME to `customers.etiketti.app` on Cloudflare addresses.
+17. **The front refuses the browser route, from 2026-12-06.** Every local run from 02:13
+   Helsinki time that day (`d2143e2ce5`, 24 runs to 2026-12-12) ended `exit=1` on its first
+   request: `www.kotkanleffat.fi` answered `403` with `Server: cloudflare`, one attempt, and
+   the other 16 were held back by the front stop. The last full read was `19b692f85d`,
+   2026-12-05 20:37. A headless probe from the home connection to `www.savonkinot.fi` on
+   2026-12-06 at 20:15Z, by the coordinating session, met the same challenge.
 
 ## Inferences
 
@@ -126,7 +132,8 @@ local eTiketti sites are read by a headless browser (2026-11-29)". The open item
 
 ## Open questions
 
-- Whether a later local run at the normal cadence is served throughout.
+- Whether a later local run at the normal cadence is served throughout: no, from
+  2026-12-06 (finding 17), at the first request rather than after a count.
 - Whether a GitHub runner could use the route: no, as of finding 8.
 - The rule's real period and limit. Requests to the front now go out 5 s apart, 12 a
   minute (`run.FRONT_GAP`). If the next run reads all 17 with no challenge, a rule near 50
@@ -142,6 +149,6 @@ shared upstream before they send anything (`run.stop_at_challenge`); Haapamäki,
 upstream behind nginx, is read regardless. Requests to that front go out at least 5 s apart,
 measured from when each one leaves and across its sites, so about 310 requests take about 26
 minutes against about 7 before; nothing in `run.py` bounds the local half's time, and the
-wrapper's step has no timeout. Next step: read
-the next local run's `logs/run-etiketti-local.log` once the local wrapper's interpreter has
-Playwright and its Chromium.
+wrapper's step has no timeout. All 17 are parked since 2026-12-12 with the route kept in
+place (finding 17); next step: none in this repository until eTiketti answers the
+maintainer, then unpark one site and read its next local run.

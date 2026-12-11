@@ -4745,3 +4745,37 @@ read 3 showtimes from the home connection. Moved the same way, with the apex
 `kinokaustinen.fi` in both maps. The local step's estimate is now about 310 requests and 26
 minutes. Evidence: finding 16 in
 [docs/research/browser-transport.md](../research/browser-transport.md).
+
+### eTiketti's local sites read through a headless browser
+Closed 2026-12-12, the IDEAS.md entry as it stood: its next action was answered by the first
+wrapper run that met a challenge.
+
+Since 2026-11-29 the 17 Cloudflare-fronted local eTiketti sites declare `"transport":
+"browser"`, by the maintainer's decision of that day; four more joined as they failed. Two
+runs were challenged after two sites, at 51 and 64 documents. A challenge stops the rest of
+its front, and requests to it go out 5 s apart, about 26 minutes a run. Record:
+[docs/archive/2026-09-providers.md](docs/archive/2026-09-providers.md); evidence:
+[docs/research/browser-transport.md](docs/research/browser-transport.md).
+**Next action:** read the next wrapper run's log: all 17 read, or the count at which a
+challenge came.
+
+### Nineteen eTiketti sites parked behind its Cloudflare front (2026-12-12)
+The maintainer's decision. Every local run from 2026-12-06 02:13 Helsinki time (`d2143e2ce5`)
+ended `exit=1`: the browser's first request, `www.kotkanleffat.fi`, was answered `403` with
+`Server: cloudflare`, and the front stop held the other 16 back. The last full read was
+`19b692f85d`, 2026-12-05 20:37. On the cloud half `cinemaniagara.fi` answered `403` from the
+12:17Z run of 2026-12-09 (`266aa40e16`) and `biograni.fi` from the 12:17Z run of 2026-12-11
+(`36d8042ce9`). A headless probe from the home connection to `www.savonkinot.fi` on 2026-12-06
+at 20:15Z met the same challenge. The browser route was acceptable only while a site served it
+the page, and nothing is built to get past one. Parked with the mechanism of 2026-11-28: a
+registry `parked` date per site, its first refused run (2026-12-06 for the 17 browser sites,
+2026-12-09 Niagara, 2026-12-11 Bio Grani); both halves skip it; venues, venue lists and the
+last area files stay published; a theatre page whose window still holds a screening carries
+the notice. The notice is the maintainer's wording of 2026-12-12 in fi, sv and en, one sentence
+on the cinema's ticketing system and a second that is the link to the cinema's own site, on
+those pages and in the app's banner for a parked provider (`PARKED`, from providers.json).
+`tests/test_parked_requests.py` runs both halves with the real registry and every request
+recorded, and none reaches a parked provider's hosts.
+`"transport": "browser"`, `run.CHALLENGE_FRONTS` and `run.FRONT_GAP` stay, so unparking is one
+field per site. Evidence: finding 17 in
+[docs/research/browser-transport.md](../research/browser-transport.md).

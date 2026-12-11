@@ -30,7 +30,8 @@
    "host": "kotkanleffat.fi",
    "accent": "#C42749",
    "accentDark": "#C42D4D",
-   "book": "buy"
+   "book": "buy",
+   "parked": "2026-12-06"
   },
   {
    "id": "riviera",
@@ -54,7 +55,8 @@
    "host": "savonkinot.fi",
    "accent": "#0C8FA8",
    "accentDark": "#0C8FA8",
-   "book": "buy"
+   "book": "buy",
+   "parked": "2026-12-06"
   },
   {
    "id": "orion",
@@ -78,7 +80,8 @@
    "host": "biorex.org",
    "accent": "#006655",
    "accentDark": "#007863",
-   "book": "buy"
+   "book": "buy",
+   "parked": "2026-12-06"
   },
   {
    "id": "kinoakseli",
@@ -94,7 +97,8 @@
    "host": "kinopirtti.fi",
    "accent": "#8E44AD",
    "accentDark": "#9349B1",
-   "book": "buy"
+   "book": "buy",
+   "parked": "2026-12-06"
   },
   {
    "id": "kinokaustinen",
@@ -102,7 +106,8 @@
    "host": "kinokaustinen.fi",
    "accent": "#A0522D",
    "accentDark": "#CD7F50",
-   "book": "buy"
+   "book": "buy",
+   "parked": "2026-12-06"
   },
   {
    "id": "leffabuumi",
@@ -110,7 +115,8 @@
    "host": "leffabuumi.fi",
    "accent": "#1F7A8C",
    "accentDark": "#1F7A8C",
-   "book": "buy"
+   "book": "buy",
+   "parked": "2026-12-06"
   },
   {
    "id": "studio123jarvenpaa",
@@ -118,7 +124,8 @@
    "host": "studiot123.com",
    "accent": "#B0308F",
    "accentDark": "#B23691",
-   "book": "buy"
+   "book": "buy",
+   "parked": "2026-12-06"
   },
   {
    "id": "studio123kouvola",
@@ -126,7 +133,8 @@
    "host": "studio123.fi",
    "accent": "#2040F0",
    "accentDark": "#474FFF",
-   "book": "buy"
+   "book": "buy",
+   "parked": "2026-12-06"
   },
   {
    "id": "kino123",
@@ -134,7 +142,8 @@
    "host": "kino123.fi",
    "accent": "#E07000",
    "accentDark": "#E07000",
-   "book": "buy"
+   "book": "buy",
+   "parked": "2026-12-06"
   },
   {
    "id": "ihmekompleksi",
@@ -142,7 +151,8 @@
    "host": "ihmekompleksi.fi",
    "accent": "#7A5CD0",
    "accentDark": "#7A5CD0",
-   "book": "buy"
+   "book": "buy",
+   "parked": "2026-12-06"
   },
   {
    "id": "kinotar",
@@ -150,7 +160,9 @@
    "host": "jamsankinotar.fi",
    "accent": "#2E7D5B",
    "accentDark": "#2E7D5B",
-   "book": "buy"
+   "book": "buy",
+   "site": "https://www.jamsankinotar.fi/",
+   "parked": "2026-12-06"
   },
   {
    "id": "kinojuha",
@@ -166,7 +178,8 @@
    "host": "biogrand.fi",
    "accent": "#67338D",
    "accentDark": "#EF64FF",
-   "book": "buy"
+   "book": "buy",
+   "parked": "2026-12-06"
   },
   {
    "id": "biovuoksi",
@@ -182,7 +195,8 @@
    "host": "kinoiiris.com",
    "accent": "#2F6FD0",
    "accentDark": "#2F6FD0",
-   "book": "buy"
+   "book": "buy",
+   "parked": "2026-12-06"
   },
   {
    "id": "joutsankino",
@@ -190,7 +204,8 @@
    "host": "kino.joutsa.fi",
    "accent": "#96702A",
    "accentDark": "#96702A",
-   "book": "buy"
+   "book": "buy",
+   "parked": "2026-12-06"
   },
   {
    "id": "kkino",
@@ -206,7 +221,8 @@
    "host": "biograni.fi",
    "accent": "#A2023D",
    "accentDark": "#FF897D",
-   "book": "buy"
+   "book": "buy",
+   "parked": "2026-12-11"
   },
   {
    "id": "cine",
@@ -214,7 +230,8 @@
    "host": "kiertue.cine.fi",
    "accent": "#BA7E8A",
    "accentDark": "#BA7E8A",
-   "book": "buy"
+   "book": "buy",
+   "parked": "2026-12-06"
   },
   {
    "id": "star",
@@ -222,7 +239,8 @@
    "host": "elokuvateatteristar.fi",
    "accent": "#2563EB",
    "accentDark": "#2563EB",
-   "book": "buy"
+   "book": "buy",
+   "parked": "2026-12-06"
   },
   {
    "id": "kinoaurora",
@@ -254,7 +272,8 @@
    "host": "kinomarilyn.fi",
    "accent": "#1A6E4A",
    "accentDark": "#297833",
-   "book": "buy"
+   "book": "buy",
+   "parked": "2026-12-06"
   },
   {
    "id": "kinoolympia",
@@ -302,7 +321,8 @@
    "host": "cinemaniagara.fi",
    "accent": "#6A4FBF",
    "accentDark": "#7255C6",
-   "book": "buy"
+   "book": "buy",
+   "parked": "2026-12-09"
   },
   {
    "id": "heureka",

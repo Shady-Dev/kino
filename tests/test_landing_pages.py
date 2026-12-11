@@ -1551,8 +1551,10 @@ class StaleEmptyPageTest(unittest.TestCase):
         cls.saved = (bp.ROOT, bp.DATA)
         bp.ROOT, bp.DATA = root, data
         try:
-            chains = {p["id"]: p.get("label", p["id"]) for p in
-                      json.loads((data / "providers.json").read_text())["providers"]}
+            listed = json.loads((data / "providers.json").read_text())["providers"]
+            chains = {p["id"]: p.get("label", p["id"]) for p in listed}
+            # A parked provider's page is late whatever its stamp says, so none is drawn.
+            parked = {p["id"] for p in listed if p.get("parked")}
             venues, seen = [], set()
             for v in bp.load_venues():
                 v["city"], v["label"] = bp.city_of(v), bp.label_of(v, chains)
@@ -1567,12 +1569,13 @@ class StaleEmptyPageTest(unittest.TestCase):
                 by_city.setdefault(v["city"], []).append(v)
             multi = {c: vs for c, vs in by_city.items() if len(vs) > 1}
             single = sorted(p for p, vs in by_prov.items()
-                            if p != "finnkino" and len(vs) == 1 and vs[0]["city"] not in multi)
+                            if p != "finnkino" and len(vs) == 1 and vs[0]["city"] not in multi
+                            and p not in parked)
             cls.v_old, cls.v_new = by_prov[single[0]][0], by_prov[single[1]][0]
             used, cities = set(single[:2]), []
             for c in sorted(multi):
                 provs = {v["provider"] for v in multi[c]}
-                if "finnkino" in provs or provs & used:
+                if "finnkino" in provs or provs & used or provs & parked:
                     continue
                 cities.append(c)
                 used |= provs
@@ -1799,19 +1802,14 @@ class LatePopulatedPageTest(unittest.TestCase):
                 self.assertIn(t["late_site"].format(host=host), note)
 
     def test_a_parked_provider_says_why_instead_of_the_late_warning(self):
-        at = self.kept_at
-        host = self.providers[self.parked["provider"]]["host"]
+        """The maintainer's sentence, then the link to the cinema's own site (2026-12-12)."""
+        p = self.providers[self.parked["provider"]]
+        href = p.get("site") or f'https://{p["host"]}/'
         for lang in bp.LANGS:
             with self.subTest(lang=lang):
                 t = bp.L[lang]
                 note = self.note(self.venue_path(self.parked, lang))
-                self.assertIsNotNone(note)
-                self.assertTrue(note.startswith(t["parked"].format(who=self.parked["label"])),
-                                note)
-                self.assertIn(t["parked_since"].format(d=at.day, m=at.month), note)
-                self.assertTrue(note.endswith(f'>{t["late_site"].format(host=host)}</a><br>'
-                                              f'{t["parked_sign"]}'), note)
-                self.assertNotIn(t["late"].format(who=self.parked["label"]), note)
+                self.assertEqual(note, f'{t["parked"]} <a href="{href}">{t["parked_link"]}</a>')
 
     def test_a_fresh_programme_carries_no_warning(self):
         for lang in bp.LANGS:

@@ -8,7 +8,7 @@
 <html lang="fi">
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-A6TR8zZzqz1bQJXjHoNNe4jctLOZRIRkyBIcvvLHKx8=' 'sha256-rdkYs2oBjOxEOzulJRrOEKxqqIyKNtkzjlC0WUkTe9o=' 'sha256-tMe0A6jKJLS7P3uZkrWI9PfGVSRSkrwDX5JZ/8A+wXs=' https://eu-assets.i.posthog.com; connect-src 'self' https://eu.i.posthog.com; img-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; worker-src 'self'; manifest-src 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-A6TR8zZzqz1bQJXjHoNNe4jctLOZRIRkyBIcvvLHKx8=' 'sha256-rdkYs2oBjOxEOzulJRrOEKxqqIyKNtkzjlC0WUkTe9o=' 'sha256-HJtaQFlLF5H1QkhwzlefyyihNzYSSP8QwsKM7fS6r9E=' https://eu-assets.i.posthog.com; connect-src 'self' https://eu.i.posthog.com; img-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; worker-src 'self'; manifest-src 'self'">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Leffavuoro – elokuvat ja näytösajat</title>
 <meta name="theme-color" content="#111318">
@@ -1450,7 +1450,7 @@
          vTheatres:'teatteria', aVenueView:'Selaa kaupunkeja tai alueita',
          favCta:'Tallenna', favCtaLong:'Tallenna oma teatteri',
          allIn:'{city} – kaikki teatterit', manySources:'useita lähteitä',
-         soldout:'loppuunmyyty', tFrom:'Alkaen', tAll:'Kaikki ajat', tFromA:'Näytä näytökset, jotka alkavat tähän aikaan tai sen jälkeen', tNone:'Valittuna aikana tai sen jälkeen ei ole näytöksiä.', staleOne:'näytöstiedot eivät ole päivittyneet', staleSite:'Tarkista ohjelmisto: {host}', staleStatus:'Katso palvelun tila', checking:'Tarkistetaan päivityksiä…',
+         soldout:'loppuunmyyty', tFrom:'Alkaen', tAll:'Kaikki ajat', tFromA:'Näytä näytökset, jotka alkavat tähän aikaan tai sen jälkeen', tNone:'Valittuna aikana tai sen jälkeen ei ole näytöksiä.', staleOne:'näytöstiedot eivät ole päivittyneet', staleSite:'Tarkista ohjelmisto: {host}', staleStatus:'Katso palvelun tila', parkedOne:'Teatterin lipunmyyntij\u00e4rjestelm\u00e4n teknisten rajoitusten vuoksi ajantasaiset n\u00e4yt\u00f6sajat eiv\u00e4t t\u00e4ll\u00e4 hetkell\u00e4 n\u00e4y t\u00e4\u00e4ll\u00e4.', parkedSite:'Katso n\u00e4yt\u00f6sajat teatterin sivuilta', checking:'Tarkistetaan päivityksiä…',
          nomatch:'Valitulle päivälle ei löytynyt näytöksiä näillä hakuehdoilla.',
          searchCtx:'Hakusi: \u201d{query}\u201d', filtersCtx:'Suodattimet: {list}',
          widenTo:'Laajenna hakua: {area}', widenHelsinki:'Etsi Helsingistä',
@@ -1525,7 +1525,7 @@
          vTheatres:'biografer', aVenueView:'Bläddra bland städer eller områden',
          favCta:'Spara', favCtaLong:'Spara som startvy',
          allIn:'{city} – alla biografer', manySources:'flera källor',
-         soldout:'slutsåld', tFrom:'Från', tAll:'Alla tider', tFromA:'Visa visningar som börjar vid denna tid eller senare', tNone:'Inga visningar vid eller efter den valda tiden.', staleOne:'visningstiderna har inte uppdaterats', staleSite:'Kontrollera programmet: {host}', staleStatus:'Se tjänstens status', checking:'Kontrollerar visningstiderna…',
+         soldout:'slutsåld', tFrom:'Från', tAll:'Alla tider', tFromA:'Visa visningar som börjar vid denna tid eller senare', tNone:'Inga visningar vid eller efter den valda tiden.', staleOne:'visningstiderna har inte uppdaterats', staleSite:'Kontrollera programmet: {host}', staleStatus:'Se tjänstens status', parkedOne:'P\u00e5 grund av tekniska begr\u00e4nsningar i biografens biljettsystem visas inga aktuella visningstider h\u00e4r just nu.', parkedSite:'Se visningstiderna p\u00e5 biografens webbplats', checking:'Kontrollerar visningstiderna…',
          nomatch:'Inga visningar matchar dina filter på det valda datumet.',
          searchCtx:'Din sökning: \u201d{query}\u201d', filtersCtx:'Filter: {list}',
          widenTo:'Utöka sökningen: {area}', widenHelsinki:'Sök i Helsingfors',
@@ -1594,7 +1594,7 @@
          vTheatres:'cinemas', aVenueView:'Browse cities or areas',
          favCta:'Save', favCtaLong:'Save as home theatre',
          allIn:'{city} – all cinemas', manySources:'multiple sources',
-         soldout:'sold out', tFrom:'From', tAll:'All times', tFromA:'Show screenings starting at or after this time', tNone:'No screenings at or after the selected time.', staleOne:'schedule has not refreshed', staleSite:'Check the programme: {host}', staleStatus:'See service status', checking:'Checking for updates…',
+         soldout:'sold out', tFrom:'From', tAll:'All times', tFromA:'Show screenings starting at or after this time', tNone:'No screenings at or after the selected time.', staleOne:'schedule has not refreshed', staleSite:'Check the programme: {host}', staleStatus:'See service status', parkedOne:'Showtimes are currently unavailable here because of a technical limitation in the cinema\u2019s ticketing system.', parkedSite:'See showtimes on the cinema\u2019s website', checking:'Checking for updates…',
          nomatch:'No screenings match your filters on the selected date.',
          searchCtx:'Your search: \u201c{query}\u201d', filtersCtx:'Filters: {list}',
          widenTo:'Broaden search: {area}', widenHelsinki:'Search in Helsinki',
@@ -2526,7 +2526,7 @@
     { id:'studio123kouvola',   label:'Studio 123 Kouvola',           host:'studio123.fi',             accent:'#2040F0', accentDark:'#474FFF', book:'buy' },
     { id:'kino123',            label:'Kino 123',                     host:'kino123.fi',               accent:'#E07000', accentDark:'#E07000', book:'buy' },
     { id:'ihmekompleksi',      label:'Ihme Kompleksi',               host:'ihmekompleksi.fi',         accent:'#7A5CD0', accentDark:'#7A5CD0', book:'buy' },
-    { id:'kinotar',            label:'Kinotar 123',                  host:'jamsankinotar.fi',         accent:'#2E7D5B', accentDark:'#2E7D5B', book:'buy' },
+    { id:'kinotar',            label:'Kinotar 123',                  host:'jamsankinotar.fi',         accent:'#2E7D5B', accentDark:'#2E7D5B', book:'buy', site:'https://www.jamsankinotar.fi/' },
     { id:'kinojuha',           label:'Kino Juha',                    host:'kinojuha.fi',              accent:'#A6431F', accentDark:'#A2533A', book:'buy' },
     { id:'biogrand',           label:'Bio Grand',                    host:'biogrand.fi',              accent:'#67338D', accentDark:'#EF64FF', book:'buy' },
     { id:'biovuoksi',          label:'Bio Vuoksi',                   host:'biovuoksi.fi',             accent:'#3E6FA8', accentDark:'#3E6FA8', book:'buy' },
@@ -2610,15 +2610,17 @@
     /* providers:end */
   ];
   let PROVIDERS = [];
-  const CHAIN = {}, SOURCE = {}, BOOK = {};
+  // PARKED: providers the registry sets aside (`parked`), read by neither half.
+  const CHAIN = {}, SOURCE = {}, BOOK = {}, PARKED = {};
   function applyProviders(list){
     PROVIDERS = (Array.isArray(list) && list.length) ? list : PROV_FALLBACK;
-    for(const o of [CHAIN, SOURCE, BOOK]) for(const k of Object.keys(o)) delete o[k];
+    for(const o of [CHAIN, SOURCE, BOOK, PARKED]) for(const k of Object.keys(o)) delete o[k];
     for(const p of PROVIDERS){
       if(!p || !p.id) continue;
       CHAIN[p.id] = p.label || p.id;
       SOURCE[p.id] = [p.label || p.id, p.host || '', p.site || ''];
       BOOK[p.id] = p.book || 'buy';
+      if(p.parked) PARKED[p.id] = true;
     }
     let el = document.getElementById('chainpal');
     if(!el){ el = document.createElement('style'); el.id = 'chainpal'; document.head.appendChild(el); }
@@ -3757,8 +3759,14 @@
         ? `<a class="staleact" href="${siteHref}" target="_blank" rel="noopener">`
           + `${esc(T.staleSite.replace('{host}', host))}</a>`
         : `<a class="staleact" href="${esc(statusHref())}">${esc(T.staleStatus)}</a>`;
-      staleEl.innerHTML = `<span class="staletxt">\u26a0 ${esc(names.join(', '))}: `
-        + `${esc(T.staleOne)} (${notice.ageH} ${esc(T.hours)})</span>${act}`;
+      // A parked provider is not late but set aside: the maintainer's sentence and a link
+      // to the cinema's own site (2026-12-12).
+      staleEl.innerHTML = notice.only && PARKED[notice.only] && siteHref
+        ? `<span class="staletxt">\u26a0 ${esc(names.join(', '))}: ${esc(T.parkedOne)}</span>`
+          + `<a class="staleact" href="${siteHref}" target="_blank" rel="noopener">`
+          + `${esc(T.parkedSite)}</a>`
+        : `<span class="staletxt">\u26a0 ${esc(names.join(', '))}: `
+          + `${esc(T.staleOne)} (${notice.ageH} ${esc(T.hours)})</span>${act}`;
       staleEl.style.display = 'block';
     } else {
       staleEl.style.display = 'none';

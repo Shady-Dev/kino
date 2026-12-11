@@ -1129,7 +1129,7 @@ class RoutingTest(CloudTestCase):
         class FakeMod:
             __name__ = "fakemod"
             SITES = [{"provider": "orion", "venues": []},  # cloud in the registry
-                     {"provider": "joutsankino", "venues": []}]    # local in the registry
+                     {"provider": "kinoakseli", "venues": []}]     # local in the registry
 
         real = importlib.import_module
         importlib.import_module = lambda n: FakeMod if n == "fakemod" else real(n)
@@ -1137,7 +1137,7 @@ class RoutingTest(CloudTestCase):
         cloud = run_cloud.collect(["fakemod"], "cloud")[0]
         local = run_cloud.collect(["fakemod"], "local")[0]
         self.assertEqual([s["provider"] for s in cloud.sites], ["orion"])
-        self.assertEqual([s["provider"] for s in local.sites], ["joutsankino"])
+        self.assertEqual([s["provider"] for s in local.sites], ["kinoakseli"])
 
     def test_a_site_with_no_registry_entry_costs_its_module_and_not_the_pool(self):
         """`run.sites_for` raises for a provider the registry does not have, so that a

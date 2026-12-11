@@ -704,6 +704,59 @@ class StaleDayPastTheHorizon(Browser):
             "Valitun päivän ohjelmistoa ei ole vielä julkaistu.")
 
 
+class ParkedBanner(Browser):
+    """A parked provider's banner is the maintainer's sentence and a link to the cinema's
+    own site, redrawn in each language (2026-12-12). Cinema Orion stands in, parked here
+    only, with a run 33 hours old so the banner shows."""
+
+    WANT = {"fi": ("Teatterin lipunmyyntij\u00e4rjestelm\u00e4n teknisten rajoitusten vuoksi "
+                   "ajantasaiset n\u00e4yt\u00f6sajat eiv\u00e4t t\u00e4ll\u00e4 hetkell\u00e4 n\u00e4y "
+                   "t\u00e4\u00e4ll\u00e4.", "Katso n\u00e4yt\u00f6sajat teatterin sivuilta"),
+            "sv": ("P\u00e5 grund av tekniska begr\u00e4nsningar i biografens biljettsystem visas "
+                   "inga aktuella visningstider h\u00e4r just nu.",
+                   "Se visningstiderna p\u00e5 biografens webbplats"),
+            "en": ("Showtimes are currently unavailable here because of a technical limitation "
+                   "in the cinema\u2019s ticketing system.",
+                   "See showtimes on the cinema\u2019s website")}
+
+    CONTROL = "test_a_late_provider_that_is_not_parked_keeps_the_late_banner"
+
+    def setUp(self):
+        # Before the first load in Browser.setUp, which Chromium would answer from cache.
+        data = json.loads((FIXTURE / "data/area-or-helsinki.json").read_text(encoding="utf-8"))
+        provs = json.loads((FIXTURE / "data/providers.json").read_text(encoding="utf-8"))
+        for p in provs["providers"]:
+            if p["id"] == "orion" and self._testMethodName != self.CONTROL:
+                p["parked"] = "2026-12-06"
+        Handler.body = {
+            "area-or-helsinki.json": json.dumps(
+                {**data, "generated": "2026-09-13T00:00:00+00:00"}).encode("utf-8"),
+            "providers.json": json.dumps(provs).encode("utf-8")}
+        self.addCleanup(lambda: setattr(Handler, "body", {}))
+        super().setUp()
+
+    def serve(self):
+        self.page.goto(self.origin + "/index.html?area=or-helsinki&lang=fi")
+        return self.page.locator("#stale")
+
+    def test_the_sentence_and_the_cinema_s_link_in_each_language(self):
+        stale = self.serve()
+        for lang in ("fi", "sv", "en"):
+            with self.subTest(lang=lang):
+                if lang != "fi":
+                    self.page.locator(f'#langSeg button[data-lang="{lang}"]').click()
+                sentence, link = self.WANT[lang]
+                expect(stale).to_contain_text(sentence)
+                expect(stale.locator("a.staleact")).to_have_text(link)
+                expect(stale.locator("a.staleact")).to_have_attribute(
+                    "href", "https://cinemaorion.fi/")
+
+    def test_a_late_provider_that_is_not_parked_keeps_the_late_banner(self):
+        stale = self.serve()
+        expect(stale).to_contain_text("n\u00e4yt\u00f6stiedot eiv\u00e4t ole p\u00e4ivittyneet")
+        expect(stale).not_to_contain_text(self.WANT["fi"][0])
+
+
 class FinnkinoUnpublishedGap(Browser):
     """One advance screening sits past Finnkino's published week. The days between say
     "not yet published", not "no shows": 16.-17.10.2026 at eight Finnkino venues, ahead of
