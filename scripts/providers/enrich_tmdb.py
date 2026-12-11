@@ -192,8 +192,10 @@ TRAIL_FORMAT = re.compile(r"(?<=\w)(?:\s+(?:2d|3d|imax|4k)\b)+\s*$", re.I)
 # 2026-11-28: Kino Aurora's "Minotaur (+alustus)", an introduction before the film, drew no
 # match while the plain title matched 848700 at seventeen cinemas.
 # 2026-12-04: the same cinema's "Unesta tehty mies (tekijävierailu!" never closes the bracket.
+# 2026-12-12: its "Vuono (ennakko- ja tekijävierailunäytös!)" names a preview and the visit.
 TRAIL_EVENT = re.compile(
-    r"(?<!\s)\s*(?:\(\s*tekij[\u00e4a]vierailu\s*(?:!\s*)?\)?\s*$|"
+    r"(?<!\s)\s*(?:\(\s*(?:ennakko-\s*ja\s+)?tekij[\u00e4a]vierailu(?:n[\u00e4a]yt[\u00f6o]s)?"
+    r"\s*(?:!\s*)?\)?\s*$|"
     r"(?:\(\s*)?\+\s*(?:tekij[\u00e4a]vierailu|ohjaajavierailu|leffalukupiiri"
     r"|keskustelutilaisuus|keskustelu|alustus)\s*(?:\)\s*)?$)",
     re.I)

@@ -181,6 +181,8 @@ class SubtitledMarkerTest(unittest.TestCase):
         self.assertEqual(enrich_tmdb.clean("Yön lapsi (tekijävierailu!)"), "Yön lapsi")
         self.assertEqual(enrich_tmdb.clean("Unesta tehty mies (tekijävierailu!"),
                          "Unesta tehty mies")
+        self.assertEqual(enrich_tmdb.clean("Vuono (ennakko- ja tekij\u00e4vierailun\u00e4yt\u00f6s!)"),
+                         "Vuono")
         self.assertEqual(enrich_tmdb.clean("Romeo + Juliet"), "Romeo + Juliet")
 
     def test_subtitled_in_english_comes_off_too(self):
