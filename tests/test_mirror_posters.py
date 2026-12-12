@@ -484,6 +484,22 @@ class MirrorTest(unittest.TestCase):
         self.assertNotIn("img", json.loads(self.extra.read_text(encoding="utf-8"))["films"]["A"])
 
     @unittest.skipUnless(not mirror_posters.pillow_problem(), "Pillow unusable")
+    def test_a_refusing_host_is_not_requested_and_takes_the_refused_rule(self):
+        self.srv.files["/a.jpg"] = jpeg_bytes()
+        self.srv.files["/b.jpg"] = jpeg_bytes()
+        self.write_data(f"{self.url}/a.jpg", f"{self.url}/b.jpg")
+        host = self.url.split("/")[2]
+
+        with mock.patch.object(mirror_posters, "REFUSING", frozenset({host})):
+            rc, lines = self.run_main()
+
+        self.assertEqual(rc, mirror_posters.OK)
+        self.assertEqual(self.srv.requests, [])
+        self.assertEqual(self.img_of(self.area_a), "")
+        self.assertEqual(self.img_of(self.area_b), "")
+        self.assertIn("2 poster url(s) on a refusing host not requested", " ".join(lines))
+
+    @unittest.skipUnless(not mirror_posters.pillow_problem(), "Pillow unusable")
     def test_every_poster_failing_is_still_not_the_same_as_cannot_run(self):
         """The boundary between the two states, from the other side."""
         self.write_data(f"{self.url}/gone-a.jpg", f"{self.url}/gone-b.jpg")

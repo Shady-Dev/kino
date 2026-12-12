@@ -91,6 +91,11 @@ def request_url(url: str) -> str:
                        quote(p.query, safe="=&%"), ""))
 
 
+# Hosts that answer 403 to every picture request; their URLs take the refused rule unasked.
+# cdn.etiketti.app since 2026-12, both halves. Remove the entry when the host serves again.
+REFUSING = frozenset({"cdn.etiketti.app"})
+
+
 def collect(docs, parked=frozenset()):
     """Every distinct http(s) poster URL currently referenced, except on a parked
     provider's rows: nothing is requested for a provider the registry has set aside."""
@@ -287,7 +292,7 @@ def main() -> int:
     wide = {(s.get("img") or "").strip() for _, doc in docs for s in doc.get("shows") or []
             if s.get("nonFilm")}
     mapping = {}       # url -> repo-relative path
-    had = fetched = 0
+    had = fetched = withheld = 0
     failed = {}        # host -> [reason, ...]
     too_large = {}     # host -> [reason, ...]
     refused = set()    # urls past the body cap
@@ -301,6 +306,10 @@ def main() -> int:
             had += 1
             continue
         host = url.split("/")[2] if "//" in url else url
+        if host in REFUSING:
+            refused.add(url)
+            withheld += 1
+            continue
         try:
             download(url, dest, EVENT_W if url in wide else POSTER_W)
         except common.BodyTooLarge as e:
@@ -382,6 +391,8 @@ def main() -> int:
           f"{fetched} downloaded (+{bytes_added // 1024} kB), "
           f"{sum(len(v) for v in failed.values())} failed, "
           f"{sum(len(v) for v in too_large.values())} too large")
+    if withheld:
+        print(f"[mirror] {withheld} poster url(s) on a refusing host not requested")
     for host, errs in sorted(failed.items()):
         print(f"[mirror] failed {host} ({len(errs)}): {errs[0]}")
     for host, errs in sorted(too_large.items()):
