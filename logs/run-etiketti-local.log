@@ -1,25 +1,7 @@
-[http] 403 from www.kotkanleffat.fi, gave up after 1 attempt(s) -- Server: cloudflare; CF-Ray: a68672761fc6d802-HEL
-[kotkanleffat] FAILED: https://www.kotkanleffat.fi/elokuvat/ohjelmistossa: the host answered the browser with a challenge (HTTP 403, HTTP 403, Server: cloudflare, CF-Ray: a68672761fc6d802-HEL). It is not executed, waited on or retried, and the site fails
-[biorexkokkola] FAILED: biorexkokkola not read: kotkanleffat met a challenge from eTiketti's Cloudflare front on etiketti.app earlier in this run (www.kotkanleffat.fi, HTTP 403). No request was sent and the site keeps its previous files
-[savonkinot] FAILED: savonkinot not read: kotkanleffat met a challenge from eTiketti's Cloudflare front on etiketti.app earlier in this run (www.kotkanleffat.fi, HTTP 403). No request was sent and the site keeps its previous files
-[kinopirtti] FAILED: kinopirtti not read: kotkanleffat met a challenge from eTiketti's Cloudflare front on etiketti.app earlier in this run (www.kotkanleffat.fi, HTTP 403). No request was sent and the site keeps its previous files
-[leffabuumi] FAILED: leffabuumi not read: kotkanleffat met a challenge from eTiketti's Cloudflare front on etiketti.app earlier in this run (www.kotkanleffat.fi, HTTP 403). No request was sent and the site keeps its previous files
-[studio123jarvenpaa] FAILED: studio123jarvenpaa not read: kotkanleffat met a challenge from eTiketti's Cloudflare front on etiketti.app earlier in this run (www.kotkanleffat.fi, HTTP 403). No request was sent and the site keeps its previous files
-[studio123kouvola] FAILED: studio123kouvola not read: kotkanleffat met a challenge from eTiketti's Cloudflare front on etiketti.app earlier in this run (www.kotkanleffat.fi, HTTP 403). No request was sent and the site keeps its previous files
-[ihmekompleksi] FAILED: ihmekompleksi not read: kotkanleffat met a challenge from eTiketti's Cloudflare front on etiketti.app earlier in this run (www.kotkanleffat.fi, HTTP 403). No request was sent and the site keeps its previous files
-[kino123] FAILED: kino123 not read: kotkanleffat met a challenge from eTiketti's Cloudflare front on etiketti.app earlier in this run (www.kotkanleffat.fi, HTTP 403). No request was sent and the site keeps its previous files
-[kinotar] FAILED: kinotar not read: kotkanleffat met a challenge from eTiketti's Cloudflare front on etiketti.app earlier in this run (www.kotkanleffat.fi, HTTP 403). No request was sent and the site keeps its previous files
-[biogrand] FAILED: biogrand not read: kotkanleffat met a challenge from eTiketti's Cloudflare front on etiketti.app earlier in this run (www.kotkanleffat.fi, HTTP 403). No request was sent and the site keeps its previous files
-[kinoiiris] FAILED: kinoiiris not read: kotkanleffat met a challenge from eTiketti's Cloudflare front on etiketti.app earlier in this run (www.kotkanleffat.fi, HTTP 403). No request was sent and the site keeps its previous files
-[joutsankino] FAILED: joutsankino not read: kotkanleffat met a challenge from eTiketti's Cloudflare front on etiketti.app earlier in this run (www.kotkanleffat.fi, HTTP 403). No request was sent and the site keeps its previous files
-[cine] FAILED: cine not read: kotkanleffat met a challenge from eTiketti's Cloudflare front on etiketti.app earlier in this run (www.kotkanleffat.fi, HTTP 403). No request was sent and the site keeps its previous files
-[star] FAILED: star not read: kotkanleffat met a challenge from eTiketti's Cloudflare front on etiketti.app earlier in this run (www.kotkanleffat.fi, HTTP 403). No request was sent and the site keeps its previous files
-[kinokaustinen] FAILED: kinokaustinen not read: kotkanleffat met a challenge from eTiketti's Cloudflare front on etiketti.app earlier in this run (www.kotkanleffat.fi, HTTP 403). No request was sent and the site keeps its previous files
 [haapamaki] Haapamäen Elokuvat: 16 showtimes, 11 dates
 [haapamaki] synopses merged: 0
-[kinomarilyn] FAILED: kinomarilyn not read: kotkanleffat met a challenge from eTiketti's Cloudflare front on etiketti.app earlier in this run (www.kotkanleffat.fi, HTTP 403). No request was sent and the site keeps its previous files
 [run] venuelists-local.json rewritten
 [run] http: 0 revalidated (304), 14 full, 14 not stored (origin said no-store), 0 cache entries written
-[run] hosts: 3 attempted -- haapamaenelokuvat.fi, kotkanleffat.fi, www.kotkanleffat.fi
-[run] etiketti: 1 venues, 16 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 17 failures
-exit=1
+[run] hosts: 1 attempted -- haapamaenelokuvat.fi
+[run] etiketti: 1 venues, 16 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
+exit=0
