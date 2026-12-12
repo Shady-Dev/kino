@@ -3188,16 +3188,12 @@
   },
   "intohimorikoksia": {
    "id": 40814,
-   "img": "data/posters/5e7af050ca0bd142.jpg",
-   "r": 6.2,
+   "r": 0,
    "s": {
-    "en": "Fashion designer Joanna Crane leads a double life. By night she is China Blue, a prostitute who's attracted the attention of a sexually frustrated private detective, and a psychopathic priest in possession of a murderous sex toy.",
+    "en": "",
     "fi": "Kaksoiselämää viettävä muotisuunnittelija Joanna Crane (Kathleen Turner) on iltaisin China Blue, joka toteuttaa asiakkaidensa fetissejä ja mieltymyksiä vailla tunnesiteitä. Maanista saarnaajaa esittävä Anthony Perkins ei ole eroottisen trillerin ainoa yhteys Psykoon. ”Russell esittää kaiken houreisena näkynä, vimmaisena ja hysteerisenä valon, varjon ja värien oopperana”, Kansan Uutisten Osmo Peltonen kirjoitti."
    },
-   "tr": "https://www.youtube.com/watch?v=MA2RASz9RKE",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "isäni tähtien takaa ohjaajavierailu": {
    "id": 403372,
@@ -3755,16 +3751,12 @@
   },
   "katti hatussa orig": {
    "id": 1117898,
-   "img": "data/posters/661a16f929041273.jpg",
-   "r": 7.3,
+   "r": 0,
    "s": {
-    "en": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
+    "en": "",
     "fi": "Tapaa vertaansa vailla oleva Hattukatti! Dr. Seussin vinkeään tyyliin temmeltävä Hattukatti saapuu valkokankaalle ensi kertaa animaatioversiona uudessa huikeassa seikkailussa, jossa Hattukatin koiruudet, taikuus ja vauhti pääsevät valloilleen. Katti on mestari tuomaan iloa lapsille hilpeällä, omintakeisella ja anarkistisella meiningillään, kiidättäen heidät ja yleisön ennen kokemattomalle mielikuvitukselliselle matkalle. Mielikuvituksen ja innoituksen instituutin instituutti heittää sankarimme eteen toistaiseksi hankalimman haasteen: hän saa tehtäväkseen piristää sisaruksia nimeltään Gabby ja Sebastian, jotka eivät tahdo sopeutua uuteen kotikaupunkiinsa. Katti, tuo ylilyönneistään tunnettu kaaoksen kätyri, saa kenties viimeisen tilaisuuden näyttää kyntensä... tai hän on vaarassa menettää taikahattunsa! Alessandro Carlonin ja Erica Rivinojan ohjaaman ja käsikirjoittaman elokuvan tarina on Caroline Williamsin käsialaa ja sen on tuottanut Daniela Mazzucato. Warner Bros. Pictures Animationin ensimmäinen pitkä animaatioelokuva Katti hatussa saa ensi-iltansa 4. joulukuuta. Elokuvan levittää maailmanlaajuisesti Warner Bros. Pictures."
    },
-   "tr": "https://www.youtube.com/watch?v=tkZpcypT8Z4",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "katti hatussa puhumme suomea": {
    "id": 1117898,
@@ -5381,6 +5373,62 @@
   "lapin sota": {
    "id": 1450460,
    "img": "data/posters/c15d678a31ae397e.jpg",
+   "kr": "K-16",
+   "krs": [
+    "bioforum",
+    "biogrand",
+    "biograni",
+    "biomarlon",
+    "biorex",
+    "biorexkokkola",
+    "biosade",
+    "biosalo",
+    "biostara",
+    "biovuoksi",
+    "cinemantsala",
+    "elokuviin",
+    "gilda",
+    "haapamaki",
+    "ihmekompleksi",
+    "isohannu",
+    "kino123",
+    "kinoakseli",
+    "kinoaurora",
+    "kinoelo",
+    "kinohamina",
+    "kinohirvi",
+    "kinoiiris",
+    "kinojuha",
+    "kinokaustinen",
+    "kinolaika",
+    "kinolumo",
+    "kinomania",
+    "kinomarilyn",
+    "kinometso",
+    "kinomyyri",
+    "kinopiispanristi",
+    "kinopirtti",
+    "kinosampo",
+    "kinoset",
+    "kinotar",
+    "kinotoijala",
+    "kkino",
+    "kotkanleffat",
+    "kuvatahti",
+    "leffabuumi",
+    "levisummit",
+    "marita",
+    "matintupa",
+    "navettakino",
+    "niagara",
+    "savonkinot",
+    "star",
+    "studio123jarvenpaa",
+    "studio123kouvola",
+    "vaakuna",
+    "vihdinkino",
+    "virtainpirtti"
+   ],
    "r": 0,
    "s": {
     "en": "",
@@ -5409,6 +5457,62 @@
   "lapin sota kahvi ja kino": {
    "id": 1450460,
    "img": "data/posters/c15d678a31ae397e.jpg",
+   "kr": "K-16",
+   "krs": [
+    "bioforum",
+    "biogrand",
+    "biograni",
+    "biomarlon",
+    "biorex",
+    "biorexkokkola",
+    "biosade",
+    "biosalo",
+    "biostara",
+    "biovuoksi",
+    "cinemantsala",
+    "elokuviin",
+    "gilda",
+    "haapamaki",
+    "ihmekompleksi",
+    "isohannu",
+    "kino123",
+    "kinoakseli",
+    "kinoaurora",
+    "kinoelo",
+    "kinohamina",
+    "kinohirvi",
+    "kinoiiris",
+    "kinojuha",
+    "kinokaustinen",
+    "kinolaika",
+    "kinolumo",
+    "kinomania",
+    "kinomarilyn",
+    "kinometso",
+    "kinomyyri",
+    "kinopiispanristi",
+    "kinopirtti",
+    "kinosampo",
+    "kinoset",
+    "kinotar",
+    "kinotoijala",
+    "kkino",
+    "kotkanleffat",
+    "kuvatahti",
+    "leffabuumi",
+    "levisummit",
+    "marita",
+    "matintupa",
+    "navettakino",
+    "niagara",
+    "savonkinot",
+    "star",
+    "studio123jarvenpaa",
+    "studio123kouvola",
+    "vaakuna",
+    "vihdinkino",
+    "virtainpirtti"
+   ],
    "r": 0,
    "s": {
     "en": "",
@@ -7209,17 +7313,13 @@
   },
   "other mommy": {
    "id": 1400837,
-   "img": "data/posters/952438d819839253.jpg",
-   "r": 6.5,
+   "r": 0,
    "s": {
-    "en": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
+    "en": "",
     "fi": "Modernin kauhun vaikutusvaltaisimpiin tekijöihin lukeutuva tuottaja James Wan sekä Blumhouse Atomic Monster (Backrooms, Obsession) vievät katsojat pelottavalle matkalle nousevan genreohjaajan Rob Savagen johdolla. Tarina sukeltaa nuoren tytön, Belan, synkkenevään maailmaan hänen muodostaessaan suhteen kodissaan asuvaan pahansuopaan olentoon, joka näyttää hämmentävän paljon hänen omalta äidiltään.",
     "sv": "Den unga flickan Bela bygger en relation med ett skrämmande väsen som finns i hennes rum. Ett väsen som är kusligt likt hennes egen mamma. Från producenten James Wan och studion bakom \"Backrooms\" och \"Obsession\"."
    },
-   "tr": "https://www.youtube.com/watch?v=-mnTITqqiT0",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "outsider freud": {
    "id": 1398383,
@@ -8016,7 +8116,6 @@
    "krs": [
     "biogrand",
     "biorex",
-    "biosade",
     "biosalo",
     "cinemantsala",
     "elokuviin",
