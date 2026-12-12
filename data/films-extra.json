@@ -729,9 +729,7 @@
     "kinomarilyn",
     "kinopiispanristi",
     "kinopirtti",
-    "kinosampo",
     "kinotar",
-    "kinotoijala",
     "kkino",
     "kotkanleffat",
     "leffabuumi",
@@ -793,9 +791,7 @@
     "kinomarilyn",
     "kinopiispanristi",
     "kinopirtti",
-    "kinosampo",
     "kinotar",
-    "kinotoijala",
     "kkino",
     "kotkanleffat",
     "leffabuumi",
@@ -1812,7 +1808,6 @@
    "krs": [
     "bioforum",
     "biogrand",
-    "biomarilyn",
     "biomarlon",
     "biopallas",
     "biorex",
@@ -1822,13 +1817,11 @@
     "biosavoy",
     "biostara",
     "cinemantsala",
-    "elokuviin",
     "helios",
     "isohannu",
     "kino123",
     "kinoelo",
     "kinohirvi",
-    "kinojuha",
     "kinolaika",
     "kinolumo",
     "kinomania",
@@ -1841,13 +1834,11 @@
     "kotkanleffat",
     "kurikankino",
     "leffabuumi",
-    "marita",
     "savonkinot",
     "star",
     "studio123jarvenpaa",
     "studio123kouvola",
     "vaakuna",
-    "vihdinkino",
     "virtainpirtti"
    ],
    "r": 7.5,
@@ -1867,7 +1858,6 @@
    "krs": [
     "bioforum",
     "biogrand",
-    "biomarilyn",
     "biomarlon",
     "biopallas",
     "biorex",
@@ -1877,13 +1867,11 @@
     "biosavoy",
     "biostara",
     "cinemantsala",
-    "elokuviin",
     "helios",
     "isohannu",
     "kino123",
     "kinoelo",
     "kinohirvi",
-    "kinojuha",
     "kinolaika",
     "kinolumo",
     "kinomania",
@@ -1896,13 +1884,11 @@
     "kotkanleffat",
     "kurikankino",
     "leffabuumi",
-    "marita",
     "savonkinot",
     "star",
     "studio123jarvenpaa",
     "studio123kouvola",
     "vaakuna",
-    "vihdinkino",
     "virtainpirtti"
    ],
    "r": 7.5,
@@ -3553,8 +3539,7 @@
    "krs": [
     "biovuoksi",
     "cinemantsala",
-    "star",
-    "tapiola"
+    "star"
    ],
    "r": 7.2,
    "s": {
@@ -3817,7 +3802,6 @@
    "krs": [
     "biogrand",
     "biokaari",
-    "biomarilyn",
     "biorex",
     "biorexkokkola",
     "biosade",
@@ -3840,7 +3824,6 @@
     "kinolumo",
     "kinomania",
     "kinomarilyn",
-    "kinomyyri",
     "kinopiispanristi",
     "kinopirtti",
     "kinosampo",
@@ -5302,7 +5285,6 @@
     "niagara",
     "orion",
     "studio123kouvola",
-    "tapiola",
     "vaakuna"
    ],
    "r": 7.8,
@@ -5397,7 +5379,6 @@
     "biostara",
     "biovuoksi",
     "cinemantsala",
-    "elokuviin",
     "gilda",
     "haapamaki",
     "ihmekompleksi",
@@ -5481,7 +5462,6 @@
     "biostara",
     "biovuoksi",
     "cinemantsala",
-    "elokuviin",
     "gilda",
     "haapamaki",
     "ihmekompleksi",
@@ -6900,21 +6880,17 @@
     "kinomarilyn",
     "kinopiispanristi",
     "kinopirtti",
-    "kinosampo",
     "kinotar",
-    "kinotoijala",
     "kinovirta",
     "kotkanleffat",
     "kurikankino",
     "leffabuumi",
     "levisummit",
-    "matintupa",
     "savonkinot",
     "star",
     "studio123jarvenpaa",
     "studio123kouvola",
-    "vaakuna",
-    "vihdinkino"
+    "vaakuna"
    ],
    "r": 7.6,
    "s": {
@@ -7684,7 +7660,6 @@
     "biosalo",
     "biostara",
     "cinemantsala",
-    "elokuviin",
     "haapamaki",
     "isohannu",
     "kinoaurora",
@@ -7992,16 +7967,12 @@
   },
   "primavera": {
    "id": 1365683,
-   "img": "data/posters/8fe80e3891276876.jpg",
-   "r": 7.0,
+   "r": 0,
    "s": {
-    "en": "A talented violinist, Cecilia, confined in an orphanage, meets Vivaldi who becomes her teacher. Under his mentorship and through his music, she gains courage to break free from the life she was destined for and pursue her passion.",
+    "en": "",
     "fi": "Matineanäytös. Oopperaohjaajana tunnetun Damiano Michieletton esikoiselokuva Vivaldista ja hänen lahjakkaasta oppilaastaan Ceciliasta elää ja hengittää Venetsian kevään, kanavien ja musiikin ehdoilla."
    },
-   "tr": "https://www.youtube.com/watch?v=J-fEjuVy5cQ",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "primavera matinea": {
    "id": 1365683,
@@ -8132,7 +8103,6 @@
     "helios",
     "kino123",
     "kinohirvi",
-    "kinojuha",
     "kinolaika",
     "kinopirtti",
     "kinotervakoski",
@@ -11205,7 +11175,6 @@
     "biorex",
     "biorexkokkola",
     "biosalo",
-    "biovuoksi",
     "cinemantsala",
     "ihmekompleksi",
     "isohannu",
@@ -11517,13 +11486,12 @@
   },
   "you can see ewerything": {
    "id": 1765072,
-   "img": "data/posters/640b690d082aa355.jpg",
-   "r": 8.3,
+   "r": 0,
    "s": {
     "en": "",
     "fi": "Kolmekymmentäneljä päivää ennen vankilaan joutumistaan pahamaineinen Piilaakson yritysperustaja Elizabeth Holmes kutsuu skeptisen kuvausryhmän dokumentoimaan jokaista liikettään. Arvoituksellisen rikollisen intiimistä muotokuvasta alkaa vähitellen muotoutua tajunnanräjäyttävä, kolme vuotta kestävä matka syvyyksiin. Rajoja rikkovien ohjaajien Nathan Fielderin ja Lance Oppenheimin käsialaa oleva YOU CAN SEE EVERYTHING vie katsojan matkalle, jolla mikään ei ole sitä, miltä näyttää."
    },
-   "tr": "https://www.youtube.com/watch?v=IEx8D1Wb__U"
+   "tr": ""
   },
   "your lovely smile": {
    "id": 1025517,
