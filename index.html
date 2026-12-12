@@ -8,7 +8,7 @@
 <html lang="fi">
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-A6TR8zZzqz1bQJXjHoNNe4jctLOZRIRkyBIcvvLHKx8=' 'sha256-rdkYs2oBjOxEOzulJRrOEKxqqIyKNtkzjlC0WUkTe9o=' 'sha256-E0USoMz5V6WiNNETWfefD7FgfT854X+9/v7NTOe+Hm4=' https://eu-assets.i.posthog.com; connect-src 'self' https://eu.i.posthog.com; img-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; worker-src 'self'; manifest-src 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-A6TR8zZzqz1bQJXjHoNNe4jctLOZRIRkyBIcvvLHKx8=' 'sha256-rdkYs2oBjOxEOzulJRrOEKxqqIyKNtkzjlC0WUkTe9o=' 'sha256-X9qgmPtpqkIuICSBa4GuwHwFUHzYpgThs35h0Be984k=' https://eu-assets.i.posthog.com; connect-src 'self' https://eu.i.posthog.com; img-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; worker-src 'self'; manifest-src 'self'">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Leffavuoro – elokuvat ja näytösajat</title>
 <meta name="theme-color" content="#111318">
@@ -3731,9 +3731,15 @@
       return;
     }
     const notice = staleNotice(state.sources, Date.now(), STALE_H);
-    const up = updateState(!!notice, groupIdsOf(state.area) || [state.area], checking,
-                           Date.now(), FETCH_MS);
-    if(up.kind === 'checking'){
+    // A view of one parked provider says why whatever the data's age (2026-12-12).
+    const parked = parkedView();
+    const up = parked ? { kind: 'parked' }
+      : updateState(!!notice, groupIdsOf(state.area) || [state.area], checking,
+                    Date.now(), FETCH_MS);
+    if(parked){
+      staleEl.innerHTML = parkedBanner(parked);
+      staleEl.style.display = 'block';
+    } else if(up.kind === 'checking'){
       // Late data on screen and the worker's answer not in yet: neither confirmed current
       // nor confirmed late. Decided again when the answer lands, or at the cap.
       staleEl.classList.add('checking');
@@ -3759,12 +3765,9 @@
         ? `<a class="staleact" href="${siteHref}" target="_blank" rel="noopener">`
           + `${esc(T.staleSite.replace('{host}', host))}</a>`
         : `<a class="staleact" href="${esc(statusHref())}">${esc(T.staleStatus)}</a>`;
-      // A parked provider is not late but set aside: the maintainer's sentence and a link
-      // to the cinema's own site (2026-12-12).
-      staleEl.innerHTML = notice.only && PARKED[notice.only] && siteHref
-        ? `<span class="staletxt">\u26a0 ${esc(names.join(', '))}: ${esc(T.parkedOne)}</span>`
-          + `<a class="staleact" href="${siteHref}" target="_blank" rel="noopener">`
-          + `${esc(T.parkedSite)}</a>`
+      // A parked provider is not late but set aside (2026-12-12).
+      staleEl.innerHTML = notice.only && PARKED[notice.only]
+        ? parkedBanner(notice.only)
         : `<span class="staletxt">\u26a0 ${esc(names.join(', '))}: `
           + `${esc(T.staleOne)} (${notice.ageH} ${esc(T.hours)})</span>${act}`;
       staleEl.style.display = 'block';
@@ -4236,6 +4239,20 @@
     if(ids) return ids;
     return venueIndex[state.area] ? [state.area] : [];
   }
+  // The one parked provider every venue in view belongs to, or ''.
+  function parkedView(){
+    const provs = [...new Set(viewVenueIds().map(id => (venueIndex[id] || {}).provider))];
+    return provs.length === 1 && PARKED[provs[0]] ? provs[0] : '';
+  }
+  // The maintainer's sentence and a link to the cinema's own site, in the stale banner.
+  function parkedBanner(pid){
+    const T = L[state.lang];
+    const [name, host, site] = SOURCE[pid] || [pid, '', ''];
+    const siteHref = host ? safeUrl(site || 'https://' + host + '/') : '';
+    return `<span class="staletxt">\u26a0 ${esc(name)}: ${esc(T.parkedOne)}</span>`
+      + (siteHref ? `<a class="staleact" href="${siteHref}" target="_blank" rel="noopener">`
+                + `${esc(T.parkedSite)}</a>` : '');
+  }
 
   // Finnkino publishes Friday to Thursday on Tuesdays (docs/research/publication-rhythm.md),
   // and one advance screening can sit beyond the published week. The days between have not
@@ -4254,6 +4271,8 @@
 
   function emptyMsg(){
     const t = L[state.lang];
+    // A parked provider with no row left: the reason, not an empty-state guess.
+    if(parkedView() && !(state.shows || []).length) return t.parkedOne;
     // Ahead of the filter and date messages.
     const ids = viewVenueIds();
     if(pendingNotice(ids, ids.filter(id => (venueIndex[id] || {}).pending),

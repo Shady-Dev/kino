@@ -1628,14 +1628,20 @@ LATE_CSS = (".late{color:var(--ink)}"
 
 def page(*, lang, paths, title, desc, h1, sub, intro, days, today, t,
          extra, gmap, city, with_venue, legend, also, og_image, app_href, area, chain_css,
-         kind, next_day="", native=None, stale=False, late="", later=""):
+         kind, next_day="", native=None, stale=False, late="", later="", parked=""):
     # One per published language plus x-default on the Finnish page, which is the one a
     # reader with no matching language gets.
     hreflangs = "\n".join(
         [f'<link rel="alternate" hreflang="{c}" href="{SITE}{paths[c]}">' for c in LANGS]
         + [f'<link rel="alternate" hreflang="x-default" href="{SITE}{paths["fi"]}">'])
     body, syn_seen, syn_src = [], set(), set()
-    if not days:
+    if parked:
+        # A parked provider's notice, rows or none; the kept rows stay below (2026-12-12).
+        body.append(parked)
+        if not days and next_day:
+            body.append(f'<p class="intro"><span data-nosnippet>'
+                        f'{esc(t["next_show"].format(when=day_label(next_day, t)))}</span></p>')
+    elif not days:
         # The same sentence as before, plus the date the cinema does have something on,
         # when it has one. Same element, same place: a reader is told where to go next
         # rather than only that there is nothing here.
@@ -1703,7 +1709,7 @@ def page(*, lang, paths, title, desc, h1, sub, intro, days, today, t,
 <link rel="icon" href="/icon-192.png">
 <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>{CSS}
-{chain_css}{SHEET_LINK_CSS if sheet_keys else ''}{LATE_CSS if late else ''}{PILOT_CSS if later else ''}</style>
+{chain_css}{SHEET_LINK_CSS if sheet_keys else ''}{LATE_CSS if late or parked else ''}{PILOT_CSS if later else ''}</style>
 <script type="application/ld+json">{ld_json(days, today, city, extra)}</script>
 </head>
 <body>
@@ -1965,8 +1971,9 @@ def main(today=None) -> int:
                 days=days, today=today, t=t, extra=extra, gmap=gmap, city=v["city"], native=native,
                 with_venue=False, legend="", also=also, og_image=og,
                 next_day=next_day, stale=not days and (is_late or v.get("unverified", False)),
-                late=(parked_note(v, t, prov) if parked else
+                late=("" if parked else
                       late_note([v] if is_late else [], t, providers, status_href(v["id"], lang))),
+                parked=parked_note(v, t, prov) if parked else "",
                 # Deep link, so a reader arriving from search opens on this venue in this
                 # language instead of whatever the app last had selected. Both halves are
                 # decided by startupArea()/startupLang() in index.html.

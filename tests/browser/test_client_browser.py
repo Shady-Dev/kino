@@ -720,6 +720,7 @@ class ParkedBanner(Browser):
                    "See showtimes on the cinema\u2019s website")}
 
     CONTROL = "test_a_late_provider_that_is_not_parked_keeps_the_late_banner"
+    EMPTY = "test_with_no_row_left_and_fresh_data_the_reason_replaces_the_empty_state"
 
     def setUp(self):
         # Before the first load in Browser.setUp, which Chromium would answer from cache.
@@ -728,9 +729,13 @@ class ParkedBanner(Browser):
         for p in provs["providers"]:
             if p["id"] == "orion" and self._testMethodName != self.CONTROL:
                 p["parked"] = "2026-12-06"
+        if self._testMethodName == self.EMPTY:              # an hour old, nothing left
+            data = {**data, "generated": "2026-09-14T08:00:00+00:00", "dates": [],
+                    "shows": []}
+        else:
+            data = {**data, "generated": "2026-09-13T00:00:00+00:00"}
         Handler.body = {
-            "area-or-helsinki.json": json.dumps(
-                {**data, "generated": "2026-09-13T00:00:00+00:00"}).encode("utf-8"),
+            "area-or-helsinki.json": json.dumps(data).encode("utf-8"),
             "providers.json": json.dumps(provs).encode("utf-8")}
         self.addCleanup(lambda: setattr(Handler, "body", {}))
         super().setUp()
@@ -750,6 +755,21 @@ class ParkedBanner(Browser):
                 expect(stale.locator("a.staleact")).to_have_text(link)
                 expect(stale.locator("a.staleact")).to_have_attribute(
                     "href", "https://cinemaorion.fi/")
+
+    def test_with_no_row_left_and_fresh_data_the_reason_replaces_the_empty_state(self):
+        """Until 2026-12-12 the banner waited for STALE_H and the list said it could not be
+        checked; a parked venue now says why whatever its data's age."""
+        stale = self.serve()
+        status = self.page.locator("#main .status")
+        for lang in ("fi", "sv", "en"):
+            with self.subTest(lang=lang):
+                if lang != "fi":
+                    self.page.locator(f'#langSeg button[data-lang="{lang}"]').click()
+                sentence, link = self.WANT[lang]
+                expect(stale).to_contain_text(sentence)
+                expect(stale.locator("a.staleact")).to_have_text(link)
+                expect(status).to_contain_text(sentence)
+        expect(status).not_to_contain_text("could not be checked")
 
     def test_a_late_provider_that_is_not_parked_keeps_the_late_banner(self):
         stale = self.serve()
