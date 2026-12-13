@@ -1,15 +1,4 @@
 {
- "chao": {
-  "price": "",
-  "at": "2026-12-12T17:06:26+00:00",
-  "fields": {
-   "lang": "JA-A, FI-S",
-   "len": "90",
-   "rating": "K-12",
-   "original": "ChaO",
-   "year": "2025"
-  }
- },
  "dyyni-osa-kolme": {
   "price": "",
   "at": "2026-12-11T00:15:18+00:00",
@@ -58,17 +47,6 @@
    "syn_fi": "Cannesin pääkilpasarjan parhaan ohjauksen palkinnon voittanut La bola negra on kansainvälisen lehdistön mukaan ”vaikuttava”, ”tyrmäävä”, ”kautta aikojen tärkein historiallinen queer-kuvaelma”. Elokuvan taustalla on Espanjan sisällissodassa teloitetun runoilijan Federico García Lorcan hahmo ja hänen keskeneräiseksi jäänyt romaaninsa. Tarinassa kuvataan kolmen homoseksuaalin kohtaloita vuosina 1932, 1937 ja 2017. Yhteen nivoutuvat sota, kielletty halu, suru, syyllisyys ja vaietut perhesalaisuudet. Javier Calvon ja Javier Ambrossin ohjaaman elokuvan rooleissa vakuuttavat sekä nuoret gay-näyttelijät (mm. laulaja Guitarricadelafuente) että veteraanitähdet Lola Dueñas, Glenn Close ja Pénelope Cruz."
   }
  },
- "maan-laulu": {
-  "price": "",
-  "at": "2026-12-12T17:06:26+00:00",
-  "fields": {
-   "lang": "FI-A, SV-A, EN-A, TR-A, KU-A, FI-S, SV-S",
-   "len": "119",
-   "rating": "K-12",
-   "year": "2026",
-   "syn_fi": "Kurdilais-suomalainen lääkäri Rojin (Dilan Gwyn) on omistanut elämänsä humanitaariselle työlle, usein perheensä kustannuksella. Jatkuva poissaolo koettelee avioliittoa Ferhatin (Feyyaz Duman) kanssa, ja suhde teini-ikäiseen tyttäreen Azadiin (Zenan Tünc) kaipaa läheisyyttä. Tytär ei vielä tiedä olevansa adoptoitu, ja Rojin pohtii, kuinka kertoa tyttärelleen totuus. Kun Rojinin isä Nizam (Ali Seçkiner Alıcı) saapuu Ruotsista tapaamaan tytärtään, hän paljastaa vuosikymmeniä kantamansa salaisuuden. Rojin päättää lähteä yhdessä Azadin kanssa matkalle Kurdistaniin, selvittääkseen omaa menneisyyttä ja löytääkseen jälleen yhteyden tyttäreensä. Matka avaa oven suvun muistoihin, vaiettuihin salaisuuksiin ja mahdollisuuden uuteen yhteyteen. Maan laulu on lämmin ja koskettava perhetarina juurista, muistoista, sovinnosta ja rakkaudesta yli sukupolvien ja rajojen."
-  }
- },
  "minotaur": {
   "price": "",
   "at": "2026-12-12T17:06:26+00:00",
@@ -78,18 +56,6 @@
    "rating": "K-12",
    "year": "2026",
    "syn_fi": "Minotaur on venäläisohjaaja Andrei Zvjagintsevin odotettu uusi elokuva – sen valmistumista odotettiin yhdeksän vuotta! Se kertoo menestyneestä venäläisestä liikemiehestä Glebistä. Ammatillisten paineiden kasautuessa ja avioliiton rakoillessa Glebin huolellisessa järjestyksessä oleva elämä alkaa romahtaa väkivaltaisesti kiihtyen. Elokuvan tapahtumat sijoittuvat sijoittuvat syksyyn 2022 ja kuvitteelliseen venäläiseen kaupunkiin nimeltä Krasnoborsk. Rikosdraaman pääosissa nähdään Dmitri Mazuro v ja Iris Lebedeva."
-  }
- },
- "ortotopologian-loputtomat-alkeet": {
-  "price": "",
-  "at": "2026-12-12T06:12:31+00:00",
-  "fields": {
-   "lang": "FI-A",
-   "len": "75",
-   "rating": "K-7",
-   "original": "Ortotopologian loputtomat alkeet",
-   "year": "2026",
-   "syn_fi": "Vaillinaisen kansakoulun käynyt omaperäinen ajattelija kehitti oman oppisuuntansa, jonka hän nimesi ortotopologiaksi. Oulun yliopiston opiskelijat alkoivat kutsua häntä dosentiksi. Yliopisto antoi Heikkilälle työhuoneen ja luvan pitää luentoja. Dosentti Heikkilä kohtaa elokuvassa Helsingin yliopiston varadekaani Osmo Pulkkisen. Dekaani on tullut selvittämään, voiko ortotopologian dosentin päästää luennoimaan myös hänen omille opiskelijoilleen. Elokuva huipentuu osin koomisia piirteitä saavaan mittelöön akateemisen tieteentekijän ja olevaisuuden salaisuudet omalla teorillaan selvittävän Heikkilän kesken. Sydämen sivistys kohtaa akateemisen oppineisuuden. Ohjaaja Markku Pölönen käsittelee fiktiossaan Heikkilää myötätunnolla ja lämpimällä huumorilla, Elokuva koskettaa katsojaa monella tavalla: se liikuttaa, naurattaa ja inspiroi ajattelemaan mukavia. Forrest Gump meets Albert Einstein."
   }
  },
  "verikreivitar": {

@@ -713,11 +713,9 @@
     "biorex",
     "biorexkokkola",
     "biosade",
-    "biosalo",
     "biosavoy",
     "biostara",
     "cinemantsala",
-    "helios",
     "ihmekompleksi",
     "isohannu",
     "julia",
@@ -739,7 +737,7 @@
     "studio123jarvenpaa",
     "vihdinkino"
    ],
-   "r": 6.5,
+   "r": 6.4,
    "s": {
     "en": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
     "fi": "Billie maailmojen välissä esittelee meille impulsiivisen ja omintakeisen teinitytön nimeltä Billie ja tämän ylisuojelevan äidin Alicen. Kun Billie saa yllättäen käyttöönsä salaisia taikavoimia, hän tempautuu saman tien kotoaan maagiseen Hexen valtakuntaan, missä häntä ovat vastaanottamassa Ms. Quill ja Elias Quire. Huikean matkansa edetessä Billie saa selville perhesalaisuuksia, jotka voivat mullistaa noitien taikamaailman ikiajoiksi. Puhuttu suomeksi!"
@@ -775,11 +773,9 @@
     "biorex",
     "biorexkokkola",
     "biosade",
-    "biosalo",
     "biosavoy",
     "biostara",
     "cinemantsala",
-    "helios",
     "ihmekompleksi",
     "isohannu",
     "julia",
@@ -1812,7 +1808,6 @@
     "biopallas",
     "biorex",
     "biorexkokkola",
-    "biosade",
     "biosalo",
     "biosavoy",
     "biostara",
@@ -1862,7 +1857,6 @@
     "biopallas",
     "biorex",
     "biorexkokkola",
-    "biosade",
     "biosalo",
     "biosavoy",
     "biostara",
@@ -2632,18 +2626,15 @@
   "her private hell": {
    "id": 1469342,
    "img": "data/posters/5726c93ee5938468.jpg",
-   "kr": "K-16",
-   "krs": [
-    "gilda",
-    "kinoaurora",
-    "niagara"
-   ],
    "r": 5.4,
    "s": {
     "en": "When a mysterious mist engulfs a futuristic metropolis, unleashing a deadly and elusive entity, a troubled young woman searches for her father. Her quest collides with an American GI on a harrowing odyssey to rescue his daughter from Hell.",
     "fi": "Huom: englanninkielinen, ei tekstitystä! Drive-elokuvan ohjaajan Nicolas Winding Refnin uusi elokuva Her Private Hell kohautti tämän vuoden Cannesin elokuvajuhlilla. Scifi-rikostarina sijoittuu dystooppiseen tulevaisuuteen, jonka tarinan näyttämönä toimii omalaatuinen pilvenpiirtäjähotelli. Nuoret näyttelijättäret joutuvat sarjamurhaajan uhreiksi, samalla kun kostoa janoava amerikkalaissotilas etsii kadonnutta tytärtään. Tanskalaisohjaajan hypnoottinen ja äärimmäisen väkivaltainen elokuva vie katsojan surrealistiseen, neonvaloissa kylpevään suurkaupunkiin. Her Private Hell on tyylittelyn taidonnäyte. Pääosissa nähdään Sophie Thatcher (Heretic) ja Charles Melton (May December, Warfare). Musiikin elokuvaan on säveltänyt useiden kulttiteosten säveltäjä Pino Donaggio, jonka tunnelmalliset sävellykset luovat tunteellisen pohjan kylmääville tapahtumille."
    },
-   "tr": "https://www.youtube.com/watch?v=C7E-0t1TfzM"
+   "tr": "https://www.youtube.com/watch?v=C7E-0t1TfzM",
+   "ts": [
+    "en"
+   ]
   },
   "her private hell night visions": {
    "r": 0,
@@ -5278,7 +5269,6 @@
     "kinomarilyn",
     "kinomyyri",
     "kirkkonummi",
-    "korjaamo",
     "kulttuurimylly",
     "niagara",
     "orion",
@@ -7274,7 +7264,6 @@
     "kuvakukko",
     "lieksankino",
     "niagara",
-    "orion",
     "star"
    ],
    "r": 0,
@@ -8107,7 +8096,6 @@
     "korjaamo",
     "kotkanleffat",
     "leffabuumi",
-    "marita",
     "savonkinot",
     "star"
    ],
@@ -9373,13 +9361,12 @@
   },
   "spider man brand new day": {
    "id": 969681,
-   "img": "data/posters/45f3e2165fbd29bb.jpg",
-   "r": 8.5,
+   "r": 0,
    "s": {
     "en": "",
     "fi": "Maailmanlaajuisen menestyksen saavuttaneen ja ennätyksiä rikkoneen Spider-Man: No Way Home -elokuvan jälkeen Spider-Man: Brand New Day aloittaa täysin uuden luvun Peter Parkerin ja Spider-Manin tarinassa. On kulunut neljä vuotta No Way Home -elokuvan tapahtumista, ja Peter on nyt aikuinen, joka elää täysin yksin poistettuaan itsensä vapaaehtoisesti rakastamiensa ihmisten elämästä ja muistoista. Taistellessaan rikollisuutta vastaan New Yorkissa, joka ei enää tunne hänen nimeään, hän on omistautunut täysin kaupungin suojelemiselle — täysipäiväisenä Spider-Manina. Mutta kun vaatimukset häntä kohtaan kasvavat, paine käynnistää yllättävän fyysisen muutoksen, joka uhkaa hänen olemassaoloaan. Samalla uusi outo rikosaalto synnyttää yhden voimakkaimmista uhista, jonka hän on koskaan kohdannut."
    },
-   "tr": "https://www.youtube.com/watch?v=P3uI5sLosKU"
+   "tr": ""
   },
   "spider man brand new day 2d": {
    "id": 969681,
@@ -10950,7 +10937,7 @@
   },
   "uusin painajainen perheessä": {
    "id": 1400336,
-   "img": "data/posters/9e18995cae5bcfd3.jpg",
+   "img": "data/posters/91273719fcc6bf26.jpg",
    "r": 7.0,
    "s": {
     "en": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
@@ -11169,10 +11156,8 @@
    "img": "data/posters/4add0a7e08c657bd.jpg",
    "kr": "K-16",
    "krs": [
-    "biomarilyn",
     "biorex",
     "biorexkokkola",
-    "biosalo",
     "cinemantsala",
     "ihmekompleksi",
     "isohannu",
@@ -11306,16 +11291,12 @@
   },
   "white riot": {
    "id": 627051,
-   "img": "data/posters/437f0d4985f6e86b.jpg",
-   "r": 6.1,
+   "r": 0,
    "s": {
-    "en": "Exploring how punk influenced politics in late-1970s Britain, when a group of artists united to take on the National Front, armed only with a fanzine and a love of music.",
+    "en": "",
     "fi": "The Clashin Joe Strummer kaipasi valkoiselta valtaväestöltä samanlaista yhteiskunnallista kapinaa ja oman tilan ottoa kuin hän oli nähnyt tummaihoisen väestönosan harjoittavan 70-luvun Englannissa. Bändin kappale White Riot antoi nimen myös dokumentille, joka kertaa Rock Against Racism -liikkeen synnyn, kasvun ja huipentuman jättikonserttiin Lontoon Victoria Parkissa. Samalla se kasvaa aihettaan laajemmaksi kuvaukseksi 70-luvun Englannin konservatiivis-oikeistolaisesta ilmapiiristä. National Front -liikkeen suosion nousu sai vastavoiman RAR-liikkeestä DIY-hengestä. La 12.12. näytöksen saapuu alustamaan Punkmuseon Timo Kiippa."
    },
-   "tr": "https://www.youtube.com/watch?v=794vlC_wKJQ",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "wholetrain 2006": {
    "id": 14231,
@@ -11556,5 +11537,5 @@
    "tr": ""
   }
  },
- "generated": "2026-12-12"
+ "generated": "2026-12-13"
 }
