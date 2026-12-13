@@ -1,5 +1,5 @@
-[mirror] pruned 0 poster(s) unnamed for 30 days, 0 kB freed; 3245 unnamed and waiting
-[mirror] 328 remote poster urls: 324 already mirrored, 1 downloaded (+32 kB), 0 failed, 0 too large
+[mirror] pruned 0 poster(s) unnamed for 30 days, 0 kB freed; 3255 unnamed and waiting
+[mirror] 318 remote poster urls: 315 already mirrored, 0 downloaded (+0 kB), 0 failed, 0 too large
 [mirror] 3 poster url(s) on a refusing host not requested
-[mirror] 1528 references rewritten, 9 replaced by a TMDB poster and 0 dropped in 54 files; data/posters now 4127 files, 158146 kB
+[mirror] 1505 references rewritten, 9 replaced by a TMDB poster and 0 dropped in 46 files; data/posters now 4127 files, 158146 kB
 exit=0

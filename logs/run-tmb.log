@@ -13,5 +13,5 @@
 [run] http: 0 revalidated (304), 38 full, 38 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 4 attempted -- elokuvat-elo.info, kino-mania.info, kinosampo.info, toijalan-kino.info
 [run] tmb: 4 venues, 62 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 4 site(s), 69.5s of fetching added up across workers that overlap, longest site 20.7s, longest queue wait 36.0s, 32.9s wall from this module's first fetch starting to its last ending
+[run] timing: 4 site(s), 69.5s of fetching added up across workers that overlap, longest site 20.8s, longest queue wait 40.6s, 34.4s wall from this module's first fetch starting to its last ending
 exit=0

@@ -1811,7 +1811,6 @@
     "biosalo",
     "biosavoy",
     "biostara",
-    "cinemantsala",
     "helios",
     "isohannu",
     "kino123",
@@ -1860,7 +1859,6 @@
     "biosalo",
     "biosavoy",
     "biostara",
-    "cinemantsala",
     "helios",
     "isohannu",
     "kino123",
@@ -3529,7 +3527,6 @@
    "kr": "K-7",
    "krs": [
     "biovuoksi",
-    "cinemantsala",
     "star"
    ],
    "r": 7.2,
@@ -3728,7 +3725,7 @@
   "katti hatussa englanniksi": {
    "id": 1117898,
    "img": "data/posters/661a16f929041273.jpg",
-   "r": 7.4,
+   "r": 7.3,
    "s": {
     "en": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
     "fi": "Tapaa vertaansa vailla oleva Hattukatti! Dr. Seussin vinkeään tyyliin temmeltävä Hattukatti saapuu valkokankaalle ensi kertaa animaatioversiona uudessa huikeassa seikkailussa, jossa Hattukatin koiruudet, taikuus ja vauhti pääsevät valloilleen. Katti on mestari tuomaan iloa lapsille hilpeällä, omintakeisella ja anarkistisella meiningillään, kiidättäen heidät ja yleisön ennen kokemattomalle mielikuvitukselliselle matkalle. Mielikuvituksen ja innoituksen instituutin instituutti heittää sankarimme eteen toistaiseksi hankalimman haasteen: hän saa tehtäväkseen piristää sisaruksia nimeltään Gabby ja Sebastian, jotka eivät tahdo sopeutua uuteen kotikaupunkiinsa. Katti, tuo ylilyönneistään tunnettu kaaoksen kätyri, saa kenties viimeisen tilaisuuden näyttää kyntensä... tai hän on vaarassa menettää taikahattunsa! Alessandro Carlonin ja Erica Rivinojan ohjaaman ja käsikirjoittaman elokuvan tarina on Caroline Williamsin käsialaa ja sen on tuottanut Daniela Mazzucato. Warner Bros. Pictures Animationin ensimmäinen pitkä animaatioelokuva Katti hatussa saa ensi-iltansa 4. joulukuuta. Elokuvan levittää maailmanlaajuisesti Warner Bros. Pictures."
@@ -3798,14 +3795,12 @@
     "biosade",
     "biosalo",
     "biostara",
-    "cinemantsala",
     "elavienkuvien",
     "elokuviin",
     "ihmekompleksi",
     "isohannu",
     "jarvelankino",
     "kino123",
-    "kinoakseli",
     "kinoelo",
     "kinohamina",
     "kinohirvi",
@@ -6574,7 +6569,7 @@
   "naza": {
    "id": 1755291,
    "img": "data/posters/92e7b2647887b27d.jpg",
-   "r": 8.0,
+   "r": 8.1,
    "s": {
     "en": "Filmed at night from Tel Aviv rooftops, the film reveals in detail the systems behind the systematic destruction of Palestinian civilians by the Israeli military in Gaza. It is directed by Rachel Szor and Yuval Abraham, known for the Oscar-winning documentary No Other Land. The screening begins with a 26-minute short film about Gaza and is followed by a discussion. Details regarding the speakers will be announced later. The screening is organized in collaboration with B-plan Distribution and the Refugee Film Festival.",
     "fi": "Tel Avivin katoilla öisin kuvattu elokuva paljastaa yksityiskohtaisesti järjestelmät, jotka ovat Israelin Gazassa toteuttaman palestiinalaissiviilien suunnitelmallisen tuhoamisen taustalla. Elokuva sai Venetsian elokuvajuhlien ensi-iltayleisöltä festivaalin historian kaikkien aikojen pisimmät, 25 minuuttia kestäneet suosionosoitukset. Tekoälyn ja automaattivalvonnan käyttöä Israelin armeijan Palestiinaan kohdistamassa hyökkäyksessä käsittelevä elokuva on herättänyt ensiesityksensä jälkeen kansainvälisen kohun. Elokuva nimi viittaa Israelin armeijan käyttämään termiin siviiliuhrien lukumäärästä. Siinä haastatellaan 24 anonyyminä esiintyvää Israelin puolustusvoimien ja tiedustelupalvelun työntekijää, jotka kertovat muun muassa laskelmoiduista siviilien murhaamisista. Elokuvan on tuottanut brittilehti The Guardian osana uutismedian sitoutumista riippumattoman journalismin levittämiseen. Tuotannon taustalla ovat myös Oscar-palkitun The Zone of Interest -elokuvan (R&A 2023) ohjaaja Jonathan Glazer ja tuottaja James Wilson, jotka toimivat elokuvan vastaavina tuottajina."
@@ -6854,7 +6849,6 @@
     "biosalo",
     "biosavoy",
     "biostara",
-    "cinemantsala",
     "elokuviin",
     "gilda",
     "isohannu",
@@ -7646,7 +7640,6 @@
     "biorex",
     "biosalo",
     "biostara",
-    "cinemantsala",
     "haapamaki",
     "isohannu",
     "kinoaurora",
@@ -8085,7 +8078,6 @@
     "biogrand",
     "biorex",
     "biosalo",
-    "cinemantsala",
     "elokuviin",
     "helios",
     "kino123",
