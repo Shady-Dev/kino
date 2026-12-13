@@ -705,7 +705,6 @@
    "img": "data/posters/4634d78853ec8f0d.jpg",
    "kr": "K-7",
    "krs": [
-    "bioforum",
     "biogrand",
     "biograni",
     "biomarlon",
@@ -725,7 +724,6 @@
     "kinolumo",
     "kinomania",
     "kinomarilyn",
-    "kinopiispanristi",
     "kinopirtti",
     "kinotar",
     "kkino",
@@ -734,8 +732,7 @@
     "levisummit",
     "savonkinot",
     "star",
-    "studio123jarvenpaa",
-    "vihdinkino"
+    "studio123jarvenpaa"
    ],
    "r": 6.4,
    "s": {
@@ -765,7 +762,6 @@
    "img": "data/posters/4634d78853ec8f0d.jpg",
    "kr": "K-7",
    "krs": [
-    "bioforum",
     "biogrand",
     "biograni",
     "biomarlon",
@@ -785,7 +781,6 @@
     "kinolumo",
     "kinomania",
     "kinomarilyn",
-    "kinopiispanristi",
     "kinopirtti",
     "kinotar",
     "kkino",
@@ -794,8 +789,7 @@
     "levisummit",
     "savonkinot",
     "star",
-    "studio123jarvenpaa",
-    "vihdinkino"
+    "studio123jarvenpaa"
    ],
    "r": 6.5,
    "s": {
@@ -1616,6 +1610,7 @@
     "kuvatahti",
     "leffabuumi",
     "levisummit",
+    "lieksankino",
     "matintupa",
     "niagara",
     "orion",
@@ -1721,6 +1716,7 @@
     "kuvatahti",
     "leffabuumi",
     "levisummit",
+    "lieksankino",
     "matintupa",
     "niagara",
     "orion",
@@ -1826,7 +1822,6 @@
     "kinotar",
     "kinotoijala",
     "kotkanleffat",
-    "kurikankino",
     "leffabuumi",
     "savonkinot",
     "star",
@@ -1874,7 +1869,6 @@
     "kinotar",
     "kinotoijala",
     "kotkanleffat",
-    "kurikankino",
     "leffabuumi",
     "savonkinot",
     "star",
@@ -3018,16 +3012,17 @@
   },
   "i play rocky": {
    "id": 1286656,
-   "img": "data/posters/9c082aaf04a1a909.jpg",
+   "img": "data/posters/5a0c43a20ed380f7.jpg",
    "kr": "K-12",
    "krs": [
+    "bioforum",
     "biopallas",
     "kinokonepaja"
    ],
    "r": 8.3,
    "s": {
-    "en": "The electrifying true story about an unknown actor with an unshakable belief that he wasn't just meant to write Rocky—he was meant to be Rocky Balboa. Told \"no\" at every turn, Sylvester Stallone bets everything on himself, holding the line on playing the lead against seemingly impossible odds.",
-    "fi": ""
+    "en": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
+    "fi": "I Play Rocky on uskomaton tositarina ikonisen Rocky-elokuvan synnystä ja Sylvester Stallonen tähden syttymisestä. I Play Rocky kertoo vuoden 1976 suurimmaksi kassamenestykseksi nousseen Rockyn syntytarinan – elokuvan, joka sai kymmenen Oscar-ehdokkuutta ja voitti parhaan elokuvan palkinnon. Rahavaikeuksissa oleva tuntematon näyttelijä, jonka kasvot ovat osittain halvaantuneet ja puhetta haittaa puhevika, kirjoittaa käsikirjoituksen, jonka suuri elokuvastudio haluaa ostaa. Hän kieltäytyy kuitenkin myymästä sitä, ellei saa itse näytellä elokuvan pääosaa. Elämää mullistavan rahatarjouksen sijaan hän työskentelee minimipalkalla saadakseen elokuvan toteutettua – itse sen pääroolissa."
    },
    "tr": "https://www.youtube.com/watch?v=jq5oCjhQtIc",
    "ts": [
@@ -3373,16 +3368,12 @@
   },
   "joulupukin salainen paja puhumme suomea": {
    "id": 1578318,
-   "img": "data/posters/ce3885e6401a6f73.jpg",
    "r": 0,
    "s": {
-    "en": "Nine-year-old Mari is really looking forward to Christmas. Her journalist dad, Svein, on the other hand, loves his job so much, he barely notices the festive season. One night, Mari’s Christmas list vanishes – and in its place lies a mysterious mitten. The mitten sends Mari, Svein and her adventurous grandma on an exciting quest to find Santa Claus. Meanwhile, Stubby the Wishlist Elf is in a panic — he’s lost his mitten, which might just lead this curious family straight to the secret location of Santa’s workshop! He must stop them before it’s too late!",
+    "en": "",
     "fi": "Yhdeksänvuotias Mari herää keskellä yötä ja huomaa jonkun käyneen huoneessaan. Ainoa johtolanka öisestä vierailijasta on huoneeseen unohtunut tontun lapanen. Mari, isoäiti ja hyvin epäileväinen isä päätyvät yhdessä seikkailuntäyteiselle matkalle etsimään joulupukkia, mutta lapasen omistaja tekee kaikkensa pysäyttääkseen heidät. Joulupukin salainen paja ei saa paljastua – se olisi katastrofi! JOULUPUKIN SALAINEN PAJA elokuvateattereissa 13.11. kautta maan!"
    },
-   "tr": "https://www.youtube.com/watch?v=Th2oNpWPSxI",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "joulupukin salainen paja suomeksi": {
    "id": 1578318,
@@ -3399,16 +3390,12 @@
   },
   "joulupukin salainen paja suomeksi puhuttu": {
    "id": 1578318,
-   "img": "data/posters/ce3885e6401a6f73.jpg",
    "r": 0,
    "s": {
-    "en": "Nine-year-old Mari is really looking forward to Christmas. Her journalist dad, Svein, on the other hand, loves his job so much, he barely notices the festive season. One night, Mari’s Christmas list vanishes – and in its place lies a mysterious mitten. The mitten sends Mari, Svein and her adventurous grandma on an exciting quest to find Santa Claus. Meanwhile, Stubby the Wishlist Elf is in a panic — he’s lost his mitten, which might just lead this curious family straight to the secret location of Santa’s workshop! He must stop them before it’s too late!",
+    "en": "",
     "fi": "Yhdeksänvuotias Mari herää keskellä yötä ja huomaa jonkun käyneen huoneessaan. Ainoa johtolanka öisestä vierailijasta on huoneeseen unohtunut tontun lapanen."
    },
-   "tr": "https://www.youtube.com/watch?v=Th2oNpWPSxI",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "joulupukin salainen paja vi talar svenska": {
    "r": 0,
@@ -3789,26 +3776,22 @@
    "kr": "K-7",
    "krs": [
     "biogrand",
-    "biokaari",
     "biorex",
     "biorexkokkola",
     "biosade",
     "biosalo",
     "biostara",
     "elavienkuvien",
-    "elokuviin",
     "ihmekompleksi",
     "isohannu",
     "jarvelankino",
     "kino123",
-    "kinoelo",
     "kinohamina",
     "kinohirvi",
     "kinojuha",
     "kinokulma",
     "kinolaika",
     "kinolumo",
-    "kinomania",
     "kinomarilyn",
     "kinopiispanristi",
     "kinopirtti",
@@ -3817,10 +3800,8 @@
     "kinotar",
     "kinotervakoski",
     "kinotoijala",
-    "kinovirta",
     "kotkanleffat",
     "kulttuurimylly",
-    "kuvatahti",
     "leffabuumi",
     "lieksankino",
     "matintupa",
@@ -5360,7 +5341,6 @@
     "biosade",
     "biosalo",
     "biostara",
-    "biovuoksi",
     "cinemantsala",
     "gilda",
     "haapamaki",
@@ -5389,11 +5369,8 @@
     "kinotoijala",
     "kkino",
     "kotkanleffat",
-    "kuvatahti",
     "leffabuumi",
     "levisummit",
-    "marita",
-    "matintupa",
     "navettakino",
     "niagara",
     "savonkinot",
@@ -5401,7 +5378,6 @@
     "studio123jarvenpaa",
     "studio123kouvola",
     "vaakuna",
-    "vihdinkino",
     "virtainpirtti"
    ],
    "r": 0,
@@ -5443,7 +5419,6 @@
     "biosade",
     "biosalo",
     "biostara",
-    "biovuoksi",
     "cinemantsala",
     "gilda",
     "haapamaki",
@@ -5472,11 +5447,8 @@
     "kinotoijala",
     "kkino",
     "kotkanleffat",
-    "kuvatahti",
     "leffabuumi",
     "levisummit",
-    "marita",
-    "matintupa",
     "navettakino",
     "niagara",
     "savonkinot",
@@ -5484,7 +5456,6 @@
     "studio123jarvenpaa",
     "studio123kouvola",
     "vaakuna",
-    "vihdinkino",
     "virtainpirtti"
    ],
    "r": 0,
@@ -6600,12 +6571,16 @@
   },
   "nelly rapp porten till underjorden nelli rapp portti varjomaailmaan": {
    "id": 1749531,
+   "img": "data/posters/de9fb7507a1aa79e.jpg",
    "r": 0,
    "s": {
-    "en": "",
+    "en": "When Nelly reunites with her mother, she learns that an ancient vampire intends to open the gateway to the underworld—where a slumbering evil waits to be unleashed. Together with Valle and London, they must stop the vampire before disaster strikes.",
     "fi": "Kun Nelli tapaa jälleen äitinsä, hän saa tietää, että ikivanha vampyyri aikoo avata portin varjomaailmaan, jossa uinuva pahuus odottaa vapautumistaan. Yhdessä Vallen ja Londonin kanssa heidän on pysäytettävä vampyyri ennen kuin on liian myöhäistä."
    },
-   "tr": ""
+   "tr": "",
+   "ts": [
+    "en"
+   ]
   },
   "neulekino järki ja tunteet": {
    "r": 0,
@@ -6856,14 +6831,12 @@
     "kinoelo",
     "kinohirvi",
     "kinokulma",
-    "kinolaika",
     "kinolumo",
     "kinomania",
     "kinomarilyn",
     "kinopiispanristi",
     "kinopirtti",
     "kinotar",
-    "kinovirta",
     "kotkanleffat",
     "kurikankino",
     "leffabuumi",
@@ -7252,7 +7225,6 @@
    "img": "data/posters/24b34ae212265b6a.jpg",
    "kr": "K-7",
    "krs": [
-    "kinohannikainen",
     "kinokulma",
     "kisakino",
     "kuvakukko",
@@ -7644,8 +7616,6 @@
     "isohannu",
     "kinoaurora",
     "kinokulma",
-    "kinolumo",
-    "kinopiispanristi",
     "kinopirtti",
     "korjaamo",
     "savonkinot",
@@ -8219,16 +8189,12 @@
   },
   "på svenska hexe den magiska världen": {
    "id": 1538497,
-   "img": "data/posters/4634d78853ec8f0d.jpg",
-   "r": 6.5,
+   "r": 0,
    "s": {
-    "en": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
+    "en": "",
     "fi": "BILLIE MAAILMOJEN VÄLISSÄ esittelee meille impulsiivisen ja omintakeisen teinitytön nimeltä Billie ja tämän ylisuojelevan äidin Alicen. Kun Billie saa yllättäen käyttöönsä salaisia taikavoimia, hän tempautuu saman tien kotoaan maagiseen Hexen valtakuntaan, missä häntä ovat vastaanottamassa Ms. Quill ja Elias Quire. Huikean matkansa edetessä Billie saa selville perhesalaisuuksia, jotka voivat mullistaa noitien taikamaailman ikiajoiksi."
    },
-   "tr": "https://www.youtube.com/watch?v=9ke5KSOUl-U",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "på svenska lilla spöket laban busar vidare": {
    "id": 1781923,
@@ -8980,16 +8946,12 @@
   },
   "royal ballet opera 2026 27 the nutcracker": {
    "id": 1702761,
-   "img": "data/posters/89927b25f064425c.jpg",
    "r": 0,
    "s": {
-    "en": "At a cosy Christmas party, young Clara meets the mysterious magician Drosselmeyer, who gives her a nutcracker doll. When the guests have departed and the house is asleep, Clara sneaks downstairs in search of her favourite gift. Instead, she finds Drosselmeyer, who whisks her away on a journey into a whole world of enchantment: fantastical landscapes of flurried snow and glittering confection where toys come alive and the magic never stops.",
+    "en": "",
     "fi": "Taikuri Herra Drosselmeyerin on pelastettava veljenpoikansa. Hans-Peter on muuttunut pähkinänsärkijäksi, ja ainoa tapa pelastaa hänet on, että pähkinänsärkijä voittaa Hiirikuninkaan ja löytää tytön, joka rakastaa ja huolehtii hänestä. Toivoa herättää nuori Clara, jonka Drosselmeyer tapaa joulujuhlissa. Taikuuden avulla kodikas joulujuhla muuttuu upeaksi seikkailuksi. Peter Wrightin Pähkinänsärkijä on lumonnut yleisön jo vuodesta 1984, jolloin se sai ensi-iltansa balettiseurueen esittämänä. Pähkinänsärkijä, jossa kuullaan Tšaikovskin tunnetuimpia melodioita ja joka herää eloon Julia Trevelyan Omanin upeiden lavastusten ansiosta, on taatusti juhlava ilotulitus kaikenikäisille."
    },
-   "tr": "",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "ryhmä hau dinoelokuva": {
    "id": 1185806,
@@ -10197,7 +10159,6 @@
    "img": "data/posters/89927b25f064425c.jpg",
    "kr": "S",
    "krs": [
-    "biorex",
     "gilda"
    ],
    "r": 0,
@@ -11146,29 +11107,6 @@
   "violent night 2": {
    "id": 1078446,
    "img": "data/posters/4add0a7e08c657bd.jpg",
-   "kr": "K-16",
-   "krs": [
-    "biorex",
-    "biorexkokkola",
-    "cinemantsala",
-    "ihmekompleksi",
-    "isohannu",
-    "kino123",
-    "kinohamina",
-    "kinokulma",
-    "kinokuva",
-    "kinolumo",
-    "kinomarilyn",
-    "kinopiispanristi",
-    "kinopirtti",
-    "kinoset",
-    "kinotar",
-    "kotkanleffat",
-    "leffabuumi",
-    "savonkinot",
-    "star",
-    "studio123jarvenpaa"
-   ],
    "r": 6.6,
    "s": {
     "en": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
