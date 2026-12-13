@@ -1,6 +1,10 @@
 [regina] schedule: 4 window(s), the last from 2027-02-08
 [regina] film pages: 56 parsed, 0 with nothing usable, 72/94 showtimes rated
-[regina] prices: 94 screenings, 94 priced, 39 pages read, 55 reused, 0 without an ordinary ticket, 0 failed, 0 deferred
+[regina] prices: 55 ticket pages due, reading 40, 15 wait for the next run
+[http] 404 from kauppa.kavi.fi, gave up after 2 attempt(s) -- Server: nginx
+[regina] price page 6a9e9e9a7f9ee785008b4567: HTTPError: HTTP Error 404: Not Found
+[regina] price page 6a9e9ed47f9ee7d1008b4567: HTTPError: HTTP Error 404: Not Found
+[regina] prices: 94 screenings, 94 priced, 38 pages read, 39 reused, 0 without an ordinary ticket, 2 failed, 15 deferred
 [regina] Kino Regina: 94 showtimes, 35 dates
 [regina] synopses merged: 0
 [run] venuelists-local.json rewritten
