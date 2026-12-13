@@ -1798,7 +1798,6 @@
    "img": "data/posters/445a6b495360d819.jpg",
    "kr": "K-12",
    "krs": [
-    "bioforum",
     "biogrand",
     "biomarlon",
     "biopallas",
@@ -1845,7 +1844,6 @@
    "img": "data/posters/445a6b495360d819.jpg",
    "kr": "K-12",
    "krs": [
-    "bioforum",
     "biogrand",
     "biomarlon",
     "biopallas",
@@ -2336,13 +2334,12 @@
   },
   "godzilla minus zero": {
    "id": 1381071,
-   "img": "data/posters/c7d77437d278666d.jpg",
-   "r": 7.7,
+   "r": 0,
    "s": {
     "en": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant.",
     "fi": "Sota nujersi Japanin nollille, ja Godzilla sysäsi sen miinukselle. Siitä on kulunut nyt kaksi vuotta, ja maa on kohdannut piinallisia haasteita toetakseen ja palatakseen tavalliseen arkielämään. Juuri, kun ihmiskunta on onnistunut takertumaan kovalla työllä ansaittuun rauhaan, uusi uhka iskee, murentaen toivon silmänräpäyksessä. Kolmatta kertaa ei ole. Kaikki päättyy tähän. Filmed for IMAX -projektina luotu GODZILLA MINUS ZERO on kuvattu IMAXin sertifioimilla digitaalisilla teräväpiirtokameroilla, ja sen äänen- ja kuvanlaatu on optimoitu ainutlaatuisella tavalla IMAX-valkokankaille. Faneja odottaa ihka uusiin, hurjiin ulottuvuuksiin yltävä Godzilla. GODZILLA MINUS ZERO on elokuvaelämys, josta ei kannata jäädä paitsi"
    },
-   "tr": "https://www.youtube.com/watch?v=Pu0pH5BuCPM"
+   "tr": ""
   },
   "good home free screening polish film weeks puolan elokuvaviikot": {
    "id": 1035047,
@@ -3017,6 +3014,7 @@
    "krs": [
     "bioforum",
     "biopallas",
+    "biorex",
     "kinokonepaja"
    ],
    "r": 8.3,
@@ -3576,6 +3574,19 @@
     "en"
    ]
   },
+  "jönssonligan wall enberg": {
+   "id": 1502173,
+   "img": "data/posters/b9584e4ddb97f79f.jpg",
+   "r": 0,
+   "s": {
+    "en": "After being deceived by Wall Enberg, the Jönsson Gang decides to strike back with their most daring heist yet: to snatch Walls beloved artwork 'Pluto's Throne'—worth 400 million kronor, locked away in his private Franz Jäger vault. To succeed, they must outsmart a vain police chief, a desperate small-time gangster known as the 'The Shrimp', and Wall Enberg himself—who will stop at nothing to get his revenge.",
+    "fi": "Kun Wall Enberg huijaa Jönssonligania, jengi päättää iskeä takaisin varastamalla tämän kaikkein rakkaimman omaisuuden: 400 miljoonan kruunun arvoisen taideteoksen, joka on kätketty hänen yksityiseen Franz Jäger -holviinsa."
+   },
+   "tr": "",
+   "ts": [
+    "en"
+   ]
+  },
   "kaasuvalo": {
    "id": 13528,
    "r": 0,
@@ -3781,7 +3792,6 @@
     "biosade",
     "biosalo",
     "biostara",
-    "elavienkuvien",
     "ihmekompleksi",
     "isohannu",
     "jarvelankino",
@@ -4012,7 +4022,6 @@
    "krs": [
     "biorex",
     "gilda",
-    "haapamaki",
     "kinoaurora",
     "kinomarilyn",
     "kinopiispanristi",
@@ -5156,16 +5165,12 @@
   },
   "kätyrit monsterit": {
    "id": 1315772,
-   "img": "data/posters/67059865db3405c0.jpg",
-   "r": 7.5,
+   "r": 0,
    "s": {
-    "en": "This is the rambunctious, ridiculous and totally true story of how the Minions conquered Hollywood, became movie stars, lost everything, unleashed monsters onto the world and then banded together to try and save the planet from the mayhem they had just created.",
+    "en": "",
     "fi": "llumination johdattaa meidät jälleen hulvattomaan animaatiomaailmaansa uudella elokuvallaan Kätyrit & Monsterit, joka tuo maailman suosituimpaan animaatio-franchiseen kokonaan uusia hahmoja. Hillitön, riehakas ja täysin tositapahtumiin perustuva elokuva kertoo, miten Kätyrit valloittavat Hollywoodin ja nousevat elokuvatähdiksi, menettävät kaiken, tulevat päästäneeksi hirviöitä maailmaan ja lopulta yhdistävät voimansa pelastaakseen planeetan itse aiheuttamaltaan kaaokselta."
    },
-   "tr": "https://www.youtube.com/watch?v=V-O-uBaHk3c",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "kätyrit monsterit dub": {
    "id": 1315772,
@@ -5343,7 +5348,6 @@
     "biostara",
     "cinemantsala",
     "gilda",
-    "haapamaki",
     "ihmekompleksi",
     "isohannu",
     "kino123",
@@ -5421,7 +5425,6 @@
     "biostara",
     "cinemantsala",
     "gilda",
-    "haapamaki",
     "ihmekompleksi",
     "isohannu",
     "kino123",
@@ -10199,16 +10202,12 @@
   },
   "the royal opera carmen": {
    "id": 1702759,
-   "img": "data/posters/5c635632011ed12d.jpg",
    "r": 0,
    "s": {
-    "en": "Under the oppressive heat of the Spanish sun, the fiercely independent Carmen attracts the\r attention of Don José. She warns him not to fall in love with her, but his obsession knows no bounds.\r Damiano Michieletto’s searing production returns, casting scorching light on the lust, violence and\r destructive desire of Bizet’s ever-popular opera.\r An all-star cast brings this white-hot drama to life, with Ginger Costa-Jackson in the fiery title role,\r alongside Russell Thomas as the jealous and despairing Don José. Following his 2023 Royal Opera\r debut, Sesto Quatrini returns to conduct Bizet’s electrifying and sensual score.",
+    "en": "",
     "fi": "The Royal Opera: Carmen Kesto: 3h 35min / 215min, yksi väliaika Kieli: ranska, tekstitetty englanniksi Rooleissa: Carmen GINGER COSTA-JACKSON Don José RUSSELL THOMAS Micaëla ADRIANA GONZÁLEZ Escamillo ALEXANDER VINOGRADOV Zuniga BARNABY REA Työryhmä: Music GEORGES BIZET Libretto HENRI MEILHAC, LUDOVIC HALÉVY Conductor SESTO QUATRINI Director DAMIANO MICHIELETTO Set Designer PAOLO FANTIN Costume Designer CARLA TETI Lighting Designer ALESSANDRO CARLETTI Dramaturg ELISA ZANINOTTO Espanjan auringon paahtavan kuumuuden alla äärimmäisen itsenäinen Carmen herättää Don Josén huomion. Hän varoittaa miestä olemasta rakastumatta häneen, mutta tämän pakkomielle ei tunne rajoja. Damiano Michieletton vaikuttava tuotanto palaa näyttämölle ja näyttää Bizet’n ikisuosikin oopperan himon ja voimakkuuden. Tähtikaarti herättää tämän tulikuuman draaman eloon: Ginger Costa-Jackson loistaa tulisen pääroolin esittäjänä, ja hänen rinnallaan Russell Thomas näyttelee mustasukkaista ja epätoivoista Don Joséa. Vuoden 2023 Royal Opera -debyyttinsä jälkeen Sesto Quatrini palaa johtamaan Bizetin sähköistä ja aistillista partituuria. ENGLISH Under the oppressive heat of the Spanish sun, the fiercely independent Carmen attracts the attention of Don José. She warns him not to fall in love with her, but his obsession knows no bounds. Damiano Michieletto’s searing production returns, casting scorching light on the lust, violence and destructive desire of Bizet’s ever-popular opera. An all-star cast brings this white-hot drama to life, with Ginger Costa-Jackson in the fiery title role, alongside Russell Thomas as the jealous and despairing Don José. Following his 2023 Royal Opera debut, Sesto Quatrini returns to conduct Bizet’s electrifying and sensual score.Juonittelevan kääpiön kasvattama ja todellisesta sukutaustastaan tietämätön nuori mies lähtee eeppiselle matkalle. Pian kohtalo tuo hänet kasvotusten särkyneen miekan, pelottavan lohikäärmeen ja sen vartioiman kirotun sormuksen sekä lumottuun uneen pakotetun valkyrian kanssa…"
    },
-   "tr": "",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "the royal opera cosi fan tutte": {
    "id": 1702775,
