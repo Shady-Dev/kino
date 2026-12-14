@@ -1,16 +1,20 @@
 [token] using FINNKINO_TOKEN from the environment
 [sites] 17 cinemas
-[schedule] 2026-12-14: 302 showtimes
-[schedule] 2026-12-15: 394 showtimes
-[schedule] 2026-12-16: 454 showtimes
-[schedule] 2026-12-17: 385 showtimes
-[schedule] 2026-12-18: 150 showtimes
-[schedule] 2026-12-19: 176 showtimes
-[schedule] 2026-12-20: 145 showtimes
+[schedule] 2026-12-14: 45 showtimes
+[schedule] 2026-12-15: 395 showtimes
+[schedule] 2026-12-16: 459 showtimes
+[schedule] 2026-12-17: 387 showtimes
+[poster] 0814f28c-8551-4c5b-982c-b80b64db814e: no Pillow here, kept the CDN's bytes unresized
+[schedule] 2026-12-18: 190 showtimes
+[schedule] 2026-12-19: 227 showtimes
+[poster] 9169af0f-f44a-4e79-a0a9-c06282596b4c: no Pillow here, kept the CDN's bytes unresized
+[schedule] 2026-12-20: 186 showtimes
 [tmdb] no TMDB match (3): Dyyni: Osat 1 ja 2 | Miehenpuolet | Nelli Rapp: Portti varjomaailmaan
-[tmdb] weak candidate kept, not searched until 2026-12-15 (5): André Rieu’s 2026 Christmas Concert: Let It Snow -> Andre Rieu's 2026 Christmas Concert Let It Snow | Buddy -> Buddy | Me olemme Pariisin orkesteri -> Nous, l'Orchestre | NT LIVE: Hamlet -> National Theatre Live: Hamlet | Verikreivitär -> Die Blutgräfin
-[tmdb] 0 new lookups, 0 re-checks, cache 253, 153 mergeable by id
-[films] 51 film entries
+[tmdb] weak match, no exact title (2): Arne lähtee avaruuteen -> Arne Goes to Space | Fatherland -> Fatherland
+[tmdb] weak candidate kept, not searched until 2026-12-15 (4): André Rieu’s 2026 Christmas Concert: Let It Snow -> Andre Rieu's 2026 Christmas Concert Let It Snow | Buddy -> Buddy | Me olemme Pariisin orkesteri -> Nous, l'Orchestre | Verikreivitär -> Die Blutgräfin
+[tmdb] rating held back, under 25 votes (1): Arne lähtee avaruuteen (5.0 / 4 votes)
+[tmdb] 2 new lookups, 0 re-checks, cache 255, 153 mergeable by id
+[films] 52 film entries
 [attrs] dropped, neither format nor language (10): Ennakko | IV | Maxim | OCAP | Pkseutu | SEVERAL | TKU & R | Tampere | Varaus20 | myFinnkino
 [schedule] 17 venue files written, 0 kept as-is
 done
