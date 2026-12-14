@@ -208,6 +208,19 @@
    },
    "tr": ""
   },
+  "angry birds 3": {
+   "id": 1300926,
+   "img": "data/posters/ce7f0ed16106d59e.jpg",
+   "r": 0,
+   "s": {
+    "en": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
+    "fi": ""
+   },
+   "tr": "https://www.youtube.com/watch?v=FjYzudbOzlY",
+   "ts": [
+    "en"
+   ]
+  },
   "anni tahtoo äidin ja kala": {
    "id": 599152,
    "r": 0,
@@ -262,6 +275,19 @@
     "fi": "Finnish Classics - with English subtitles! Ainoa näytös, klubialennus. Aki Kaurismäen vakava komedia outsidereista Stadin syövereissä."
    },
    "tr": ""
+  },
+  "arne goes to space": {
+   "id": 1472679,
+   "img": "data/posters/947b4d6d31cc8f04.jpg",
+   "r": 0,
+   "s": {
+    "en": "Two small-town brothers are visited by an alien. Having crash-landed in the forests of Norrbotten, the visitor is named Roland. The brothers, Arne and Stefan, teach him everything important about life on Earth, including moonshine, hunting, and the mystery of love.",
+    "fi": "Veljekset Arne ja Stefan elelevät pohjoisruotsalaisessa Brobyn kylässä halkojen hakkuun ja metsästysporukan nokittelun merkeissä. Kun eriskummallinen avaruusolento tekee puuliiterin taakse pakkolaskun, arki kääntyy päälaelleen – Stefan ei halua kattonsa alle yhtäkään siivellä elävää avaruusukkoa, kun taas Arne toivottaa metrinmittaisen otuksen tervetulleeksi ja nimeää tämän Rolandiksi."
+   },
+   "tr": "",
+   "ts": [
+    "en"
+   ]
   },
   "arne goes to space arne lähtee avaruuteen": {
    "id": 1472679,
@@ -711,6 +737,8 @@
     "biopallas",
     "biorex",
     "biorexkokkola",
+    "biosalo",
+    "biostara",
     "ihmekompleksi",
     "isohannu",
     "julia",
@@ -719,6 +747,7 @@
     "kinolumo",
     "kinomania",
     "kinomarilyn",
+    "kinopiispanristi",
     "kinopirtti",
     "kinotar",
     "kkino",
@@ -763,6 +792,8 @@
     "biopallas",
     "biorex",
     "biorexkokkola",
+    "biosalo",
+    "biostara",
     "ihmekompleksi",
     "isohannu",
     "julia",
@@ -771,6 +802,7 @@
     "kinolumo",
     "kinomania",
     "kinomarilyn",
+    "kinopiispanristi",
     "kinopirtti",
     "kinotar",
     "kkino",
@@ -1042,6 +1074,10 @@
   "cancel 2": {
    "id": 1742895,
    "img": "data/posters/88d3e7e5ff525ffe.jpg",
+   "kr": "K-7",
+   "krs": [
+    "levisummit"
+   ],
    "r": 0,
    "s": {
     "en": "When the entire social media faces an unprecedented wave of \"cancel culture,\" Santtu and Weksi are recruited to uncover the story behind the events, leading the duo on a fast-paced adventure.",
@@ -1790,12 +1826,12 @@
    "krs": [
     "biogrand",
     "biomarlon",
-    "biopallas",
     "biorex",
     "biorexkokkola",
     "biosalo",
     "biosavoy",
     "biostara",
+    "elokuviin",
     "helios",
     "isohannu",
     "kino123",
@@ -1811,13 +1847,14 @@
     "kinotar",
     "kinotoijala",
     "kotkanleffat",
+    "kulttuurimylly",
     "leffabuumi",
     "savonkinot",
     "star",
     "studio123jarvenpaa",
     "studio123kouvola",
     "vaakuna",
-    "virtainpirtti"
+    "vihdinkino"
    ],
    "r": 7.5,
    "s": {
@@ -1829,6 +1866,19 @@
     "en"
    ]
   },
+  "ebenezer saiturin joulu 8": {
+   "id": 1749825,
+   "img": "data/posters/430df0e1777bdc72.jpg",
+   "r": 0,
+   "s": {
+    "en": "A horror take on the classic tale. When cruel businessman Ebenezer Scrooge is visited by ghosts on Christmas Eve, he will have to decide whether to heed their warning to change for the better or remain cold-hearted and merciless.",
+    "fi": "Johnny Depp on Ebenezer Scrooge. Nimi on tuttu, tarina ei. Ti Westin ohjaamaa elokuvaa tähdittävät myös Rupert Grint, Andrea Riseborough, Sam Claflin, Daisy Ridley, Arthur Conti, Ellie Bamber, Henry Lloyd-Hughes, Charlie Murphy sekä Tramell Tillman ja Ian McKellen."
+   },
+   "tr": "",
+   "ts": [
+    "en"
+   ]
+  },
   "ebenezer saiturin joulu elokuvanäytös": {
    "id": 1567605,
    "img": "data/posters/445a6b495360d819.jpg",
@@ -1836,12 +1886,12 @@
    "krs": [
     "biogrand",
     "biomarlon",
-    "biopallas",
     "biorex",
     "biorexkokkola",
     "biosalo",
     "biosavoy",
     "biostara",
+    "elokuviin",
     "helios",
     "isohannu",
     "kino123",
@@ -1857,13 +1907,14 @@
     "kinotar",
     "kinotoijala",
     "kotkanleffat",
+    "kulttuurimylly",
     "leffabuumi",
     "savonkinot",
     "star",
     "studio123jarvenpaa",
     "studio123kouvola",
     "vaakuna",
-    "virtainpirtti"
+    "vihdinkino"
    ],
    "r": 7.5,
    "s": {
@@ -2609,10 +2660,7 @@
     "en": "When a mysterious mist engulfs a futuristic metropolis, unleashing a deadly and elusive entity, a troubled young woman searches for her father. Her quest collides with an American GI on a harrowing odyssey to rescue his daughter from Hell.",
     "fi": "Huom: englanninkielinen, ei tekstitystä! Drive-elokuvan ohjaajan Nicolas Winding Refnin uusi elokuva Her Private Hell kohautti tämän vuoden Cannesin elokuvajuhlilla. Scifi-rikostarina sijoittuu dystooppiseen tulevaisuuteen, jonka tarinan näyttämönä toimii omalaatuinen pilvenpiirtäjähotelli. Nuoret näyttelijättäret joutuvat sarjamurhaajan uhreiksi, samalla kun kostoa janoava amerikkalaissotilas etsii kadonnutta tytärtään. Tanskalaisohjaajan hypnoottinen ja äärimmäisen väkivaltainen elokuva vie katsojan surrealistiseen, neonvaloissa kylpevään suurkaupunkiin. Her Private Hell on tyylittelyn taidonnäyte. Pääosissa nähdään Sophie Thatcher (Heretic) ja Charles Melton (May December, Warfare). Musiikin elokuvaan on säveltänyt useiden kulttiteosten säveltäjä Pino Donaggio, jonka tunnelmalliset sävellykset luovat tunteellisen pohjan kylmääville tapahtumille."
    },
-   "tr": "https://www.youtube.com/watch?v=C7E-0t1TfzM",
-   "ts": [
-    "en"
-   ]
+   "tr": "https://www.youtube.com/watch?v=C7E-0t1TfzM"
   },
   "her private hell night visions": {
    "r": 0,
@@ -2978,6 +3026,19 @@
    },
    "tr": ""
   },
+  "hösten med göran": {
+   "id": 1530151,
+   "img": "data/posters/0e7830083988960b.jpg",
+   "r": 0,
+   "s": {
+    "en": "The film follows the narcissist and divorced father Göran as he tries to balance his life between having children, an expensive ADHD diagnosis and the search for love. At the same time, his best friend Alex struggles with a failing marriage. Together, they try to find joy in life, hope and maybe even love.",
+    "fi": "Sommaren med Göran -elokuvassa näimme, kuinka hieman hämmentynyt mutta ikuisesti toiveikas Göran sai lopulta Grynethinsä. Nyt, 17 vuotta myöhemmin, pari on eronnut ja jakaa tyttärensä Ellan huoltajuuden. Nykyään naprapaattina työskentelevä Göran on keskellä tähtitieteellisen kallista ADHD-tutkimusta, mutta usko rakkauteen ei ole vieläkään hiipunut."
+   },
+   "tr": "",
+   "ts": [
+    "en"
+   ]
+  },
   "hösten med göran svenskspråkig utan undertexter": {
    "r": 0,
    "s": {
@@ -3327,6 +3388,14 @@
     "en"
    ]
   },
+  "joulupukin salainen paja 8": {
+   "r": 0,
+   "s": {
+    "en": "",
+    "fi": "Yhdeksänvuotias Mari herää keskellä yötä ja huomaa jonkun käyneen huoneessaan. Ainoa johtolanka öisestä vierailijasta on huoneeseen unohtunut tontun lapanen. Mari, isoäiti ja hyvin epäileväinen isä päätyvät yhdessä seikkailuntäyteiselle matkalle etsimään joulupukkia, mutta lapasen omistaja tekee kaikkensa pysäyttääkseen heidät. Joulupukin salainen paja ei saa paljastua – se olisi katastrofi!"
+   },
+   "tr": ""
+  },
   "joulupukin salainen paja dub": {
    "id": 1578318,
    "img": "data/posters/ce3885e6401a6f73.jpg",
@@ -3506,6 +3575,7 @@
    "kr": "K-7",
    "krs": [
     "biovuoksi",
+    "kinomyyri",
     "star"
    ],
    "r": 7.2,
@@ -3781,26 +3851,28 @@
    "kr": "K-7",
    "krs": [
     "biogrand",
+    "biomarilyn",
     "biorex",
     "biorexkokkola",
+    "biosalo",
+    "biostara",
     "ihmekompleksi",
     "isohannu",
     "jarvelankino",
     "kino123",
-    "kinohamina",
     "kinojuha",
     "kinokulma",
     "kinolaika",
     "kinolumo",
     "kinomania",
     "kinomarilyn",
+    "kinomyyri",
     "kinopiispanristi",
     "kinopirtti",
-    "kinosampo",
     "kinoset",
     "kinotar",
     "kinotervakoski",
-    "kinotoijala",
+    "kinovirta",
     "kotkanleffat",
     "kulttuurimylly",
     "leffabuumi",
@@ -3810,6 +3882,7 @@
     "star",
     "studio123jarvenpaa",
     "vaakuna",
+    "vihdinkino",
     "virtainpirtti"
    ],
    "r": 7.3,
@@ -4912,7 +4985,7 @@
   "kuin lammas laatikossa": {
    "id": 1553969,
    "img": "data/posters/a01abe5627d7534d.jpg",
-   "r": 6.2,
+   "r": 6.6,
    "s": {
     "en": "In the near future, architect Otone Komoto is married to Kensuke, who runs a construction company. The married couple decide to welcome a humanoid robot into their home as their son.",
     "fi": "Lähitulevaisuuden japanilaisessa pikkukaupungissa pariskunta elää surun varjossa menetettyään poikansa onnettomuudessa. Äiti Otone (Haruka Ayase) suunnittelee eteerisen esteettisiä asuntoja. Poikaa yhtä lailla kaipaava puuseppäisä Kensuke (Daigo Yamamoto) on luonteeltaan maanläheisempi. Eräänä päivänä drooni tuo mainoksen REBirth-yhtiöltä, joka tuottaa tekoälyn avulla humanoidireplikoita. Pariskunta päätyy hakemaan kotiinsa humanoidipojan, joka on aivan ilmetty kopio 7-vuotiaasta Kakerusta. Koreeda Hirokazun lempeän humanistiset elokuvat liikkuvat todellisuuksien ja moraalien rajamailla. Rauhallisen pinnan alla väreilee uhkaavia vaihtoehtoja, ja surun ajamana on helppo päätyä kaltevalle pinnalle. Voiko ihmislapsen kopio kokea kuuluvansa perheeseen?"
@@ -5242,6 +5315,7 @@
     "kinomyyri",
     "kirkkonummi",
     "kulttuurimylly",
+    "kuvakukko",
     "niagara",
     "orion",
     "studio123kouvola",
@@ -5279,6 +5353,14 @@
    "s": {
     "en": "",
     "fi": "Toni Servillo on leskeksi jäänyt Italian presidentti Mariano De Santis, joka kamppailee moraalisten päätösten kanssa ja murehtii vaimonsa muiston kainalossa. Rikoslakiin erikoistunut tuomari ei haluaisi tuomita ketään, vaikka kollegat ja poliittiset pelurit vallan huipulla pyrkivät painostamaan presidenttiä mielensä mukaan. Presidentin kauden lähestyessä vääjäämätöntä loppuaan hän hakee tukea tyttärestään Doroteasta (Anna Ferzetti). Presidentin sydänystävä Coco Valori (Milvia Marigliano) on ikiaikainen seurapiirikuningatar, joka edelleen jaksaa arvostella kaikkia ja kaikkea. Venetsian elokuvajuhlien avajaiselokuva LA GRAZIA on Suuri kauneus -ohjaajan Paolo Sorrentinon paluu huipulle. Sorrentino lataa isoja kysymyksiä: mitä merkitystä on eletyllä elämällä? Toni Servillo palkittiin Venetsiassa parhaasta miespääosasta."
+   },
+   "tr": ""
+  },
+  "laatusarja calle málaga muistojeni katu": {
+   "r": 0,
+   "s": {
+    "en": "",
+    "fi": "María Ángeles on aina asunut Tangerin kaupungissa Pohjois-Marokossa. Eläkkeellä olevan naisen aviomies on kuollut jo vuosia sitten ja tytär asuu Madridissa lastensa kanssa. Hän nauttii päivittäisistä rutiineistaan rakkaan kotikaupunkinsa monikulttuurisessa ympäristössä. Kun hänen tyttärensä yllättäen ilmoittaa aikovansa myydä hänen Málaga-kadulla sijaitsevan asuntonsa, María Ángelesin koko elämä uhkaa muuttua. Edessä on muutto joko Madridiin tai vanhainkotiin. Yrittäessään pitää kiinni kodistaan ja muistoistaan hän joutuu kohtaamaan vaikeuksia, mutta tilanne tuo mukanaan myös iloa ja uuden rakkauden. Elokuva vie katsojan elämänmyönteiselle matkalle pitkin Marokon katuja. Calle Málaga - muistojeni katu on palkitun marokkolaisohjaaja Maryam Touzanin ensimmäinen espanjankielinen elokuva. Touzanin edellinen elokuva Kaftaanin sini oli Marokon Oscar-ehdokkaana 2022. Calle Málagan pääosassa nähdään espanjalaisen elokuvan legenda ja Pedro Almodóvarin luottonäyttelijänä tunnettu Carmen Maura. Luova Eurooppa -ohjelman - MEDIA -tuella."
    },
    "tr": ""
   },
@@ -5328,16 +5410,15 @@
    "img": "data/posters/c15d678a31ae397e.jpg",
    "kr": "K-16",
    "krs": [
-    "bioforum",
     "biogrand",
     "biograni",
-    "biomarlon",
     "biorex",
     "biorexkokkola",
     "biosade",
     "biosalo",
     "biostara",
     "cinemantsala",
+    "elokuviin",
     "gilda",
     "ihmekompleksi",
     "isohannu",
@@ -5345,7 +5426,6 @@
     "kinoakseli",
     "kinoaurora",
     "kinoelo",
-    "kinohamina",
     "kinoiiris",
     "kinojuha",
     "kinokaustinen",
@@ -5371,8 +5451,7 @@
     "star",
     "studio123jarvenpaa",
     "studio123kouvola",
-    "vaakuna",
-    "virtainpirtti"
+    "vaakuna"
    ],
    "r": 0,
    "s": {
@@ -5404,16 +5483,15 @@
    "img": "data/posters/c15d678a31ae397e.jpg",
    "kr": "K-16",
    "krs": [
-    "bioforum",
     "biogrand",
     "biograni",
-    "biomarlon",
     "biorex",
     "biorexkokkola",
     "biosade",
     "biosalo",
     "biostara",
     "cinemantsala",
+    "elokuviin",
     "gilda",
     "ihmekompleksi",
     "isohannu",
@@ -5421,7 +5499,6 @@
     "kinoakseli",
     "kinoaurora",
     "kinoelo",
-    "kinohamina",
     "kinoiiris",
     "kinojuha",
     "kinokaustinen",
@@ -5447,8 +5524,7 @@
     "star",
     "studio123jarvenpaa",
     "studio123kouvola",
-    "vaakuna",
-    "virtainpirtti"
+    "vaakuna"
    ],
    "r": 0,
    "s": {
@@ -6029,12 +6105,13 @@
    "kr": "K-7",
    "krs": [
     "bioforum",
-    "biopallas",
     "biosalo",
     "biosavoy",
+    "gilda",
     "kinoaurora",
     "kinojuha",
-    "kinolaika"
+    "kinolaika",
+    "kulttuurimylly"
    ],
    "r": 0,
    "s": {
@@ -6794,29 +6871,24 @@
    "img": "data/posters/cad95ad93c0d2c85.jpg",
    "kr": "K-12",
    "krs": [
-    "biomarlon",
-    "biopallas",
     "biorex",
     "biorexkokkola",
     "biosade",
     "biosalo",
     "biosavoy",
     "biostara",
-    "elokuviin",
     "gilda",
     "isohannu",
     "kino123",
     "kinoelo",
     "kinohirvi",
     "kinokulma",
-    "kinolumo",
     "kinomania",
     "kinomarilyn",
     "kinopiispanristi",
     "kinopirtti",
     "kinotar",
     "kotkanleffat",
-    "kurikankino",
     "leffabuumi",
     "levisummit",
     "savonkinot",
@@ -7202,7 +7274,6 @@
    "img": "data/posters/24b34ae212265b6a.jpg",
    "kr": "K-7",
    "krs": [
-    "kinokulma",
     "kisakino",
     "kuvakukko",
     "lieksankino",
@@ -7589,12 +7660,16 @@
     "biorex",
     "biosalo",
     "biostara",
+    "elokuviin",
     "haapamaki",
     "isohannu",
     "kinoaurora",
     "kinokulma",
+    "kinolumo",
+    "kinopiispanristi",
     "kinopirtti",
     "korjaamo",
+    "kulttuurimylly",
     "savonkinot",
     "star"
    ],
@@ -8023,7 +8098,7 @@
    "krs": [
     "biogrand",
     "biorex",
-    "elokuviin",
+    "biosalo",
     "helios",
     "kino123",
     "kinohirvi",
@@ -8168,6 +8243,14 @@
    "s": {
     "en": "",
     "fi": "BILLIE MAAILMOJEN VÄLISSÄ esittelee meille impulsiivisen ja omintakeisen teinitytön nimeltä Billie ja tämän ylisuojelevan äidin Alicen. Kun Billie saa yllättäen käyttöönsä salaisia taikavoimia, hän tempautuu saman tien kotoaan maagiseen Hexen valtakuntaan, missä häntä ovat vastaanottamassa Ms. Quill ja Elias Quire. Huikean matkansa edetessä Billie saa selville perhesalaisuuksia, jotka voivat mullistaa noitien taikamaailman ikiajoiksi."
+   },
+   "tr": ""
+  },
+  "på svenska katten i hatten": {
+   "r": 0,
+   "s": {
+    "en": "",
+    "fi": "Tapaa vertaansa vailla oleva Hattukatti! Dr. Seussin vinkeään tyyliin temmeltävä Hattukatti saapuu valkokankaalle ensi kertaa animaatioversiona uudessa huikeassa seikkailussa, jossa Hattukatin koiruudet, taikuus ja vauhti pääsevät valloilleen. Katti on mestari tuomaan iloa lapsille hilpeällä, omintakeisella ja anarkistisella meiningillään, kiidättäen heidät ja yleisön ennen kokemattomalle mielikuvitukselliselle matkalle. Mielikuvituksen ja innoituksen instituutin instituutti heittää sankarimme eteen toistaiseksi hankalimman haasteen: hän saa tehtäväkseen piristää sisaruksia nimeltään Gabby ja Sebastian, jotka eivät tahdo sopeutua uuteen kotikaupunkiinsa. Katti, tuo ylilyönneistään tunnettu kaaoksen kätyri, saa kenties viimeisen tilaisuuden näyttää kyntensä... tai hän on vaarassa menettää taikahattunsa!"
    },
    "tr": ""
   },
@@ -11251,11 +11334,11 @@
    "krs": [
     "bioforum",
     "biograni",
-    "biopallas",
     "cinemantsala",
     "gilda",
     "kinoaurora",
     "kinokonepaja",
+    "kuvakukko",
     "niagara",
     "savonkinot",
     "tapiola"

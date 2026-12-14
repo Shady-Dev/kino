@@ -1,10 +1,10 @@
-[kinokilta] 23 screening(s) listed, 17 film page(s) read
+[kinokilta] 24 screening(s) listed, 18 film page(s) read
 [kinokilta] omitted 0 confirmed non-film(s) by evidence-backed exclusion over 0 screening(s), and 0 unresolved over 0
 [kinokilta] override retkikino-2026: evidence-unavailable
-[kinokilta] 2 synopsis/synopses withheld, no language settled: ChaO, S Nicholas and the Lost Letter
-[kinokilta] 1 film(s) with a language name not read, that part left blank: Tiger on the Beat (Kantoninkiina)
-[kinokilta] Kino Kilta: 23 showtimes, 10 dates
-[kinokilta] Kino Kilta: 23 showtimes, 10 dates
+[kinokilta] 3 synopsis/synopses withheld, no language settled: ChaO, Lyhytelokuvapäivä, S Nicholas and the Lost Letter
+[kinokilta] 2 film(s) with a language name not read, that part left blank: Lyhytelokuvapäivä (Useita); Tiger on the Beat (Kantoninkiina)
+[kinokilta] Kino Kilta: 24 showtimes, 11 dates
+[kinokilta] Kino Kilta: 24 showtimes, 11 dates
 [kinokilta] synopses merged: 0
 [kinolaika] 41 screening(s) listed, 30 film page(s) read
 [kinolaika] omitted 0 confirmed non-film(s) by evidence-backed exclusion over 0 screening(s), and 21 unresolved over 25
@@ -17,26 +17,26 @@
 [kinolaika] Kino Laika: 16 showtimes, 7 dates
 [kinolaika] Kino Laika: 16 showtimes, 7 dates
 [kinolaika] synopses merged: 0
-[kinomyyri] 9 screening(s) listed, 9 film page(s) read
-[kinomyyri] omitted 0 confirmed non-film(s) by evidence-backed exclusion over 0 screening(s), and 1 unresolved over 1
+[kinomyyri] 26 screening(s) listed, 15 film page(s) read
+[kinomyyri] omitted 0 confirmed non-film(s) by evidence-backed exclusion over 0 screening(s), and 1 unresolved over 3
 [kinomyyri] unresolved: Avengers: Doomsday
 [kinomyyri] override kojootti-vs-acme-dub: evidence-unavailable
 [kinomyyri] override must-pori-nakku: evidence-unavailable
-[kinomyyri] 2 film(s) with a language name not read, that part left blank: Lapin sota (saksan); Maan laulu (turkkilainen, kurdi)
-[kinomyyri] Kino Myyri: 8 showtimes, 4 dates
-[kinomyyri] Kino Myyri: 8 showtimes, 4 dates
+[kinomyyri] 3 film(s) with a language name not read, that part left blank: Fatherland (saksan); Lapin sota (saksan); Maan laulu (turkkilainen, kurdi)
+[kinomyyri] Kino Myyri: 23 showtimes, 9 dates
+[kinomyyri] Kino Myyri: 23 showtimes, 9 dates
 [kinomyyri] synopses merged: 0
-[kinokonepaja] 44 screening(s) listed, 15 film page(s) read
+[kinokonepaja] 43 screening(s) listed, 15 film page(s) read
 [kinokonepaja] omitted 0 confirmed non-film(s) by evidence-backed exclusion over 0 screening(s), and 3 unresolved over 3
 [kinokonepaja] unresolved: Everest: The Other Side, High Ground, Reel Rock Film Tour 20
 [kinokonepaja] override edward-scissorhands: evidence-unavailable
 [kinokonepaja] override gremlins: evidence-unavailable
 [kinokonepaja] override nightmare-on-elm-street: evidence-unavailable
-[kinokonepaja] Kino Konepaja: 41 showtimes, 22 dates
-[kinokonepaja] Kino Konepaja: 41 showtimes, 22 dates
+[kinokonepaja] Kino Konepaja: 40 showtimes, 21 dates
+[kinokonepaja] Kino Konepaja: 40 showtimes, 21 dates
 [kinokonepaja] synopses merged: 0
-[run] http: 18 revalidated (304), 57 full, 11 not stored (origin said no-store), 0 cache entries written
+[run] http: 0 revalidated (304), 82 full, 17 not stored (origin said no-store), 19 cache entries written
 [run] hosts: 4 attempted -- kinokonepaja.fi, kinomyyri.fi, www.kinokilta.fi, www.kinolaika.fi
-[run] kinola: 4 venues, 88 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 4 site(s), 148.0s of fetching added up across workers that overlap, longest site 64.2s, longest queue wait 47.5s, 64.7s wall from this module's first fetch starting to its last ending
+[run] kinola: 4 venues, 103 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
+[run] timing: 4 site(s), 181.3s of fetching added up across workers that overlap, longest site 73.7s, longest queue wait 57.3s, 75.5s wall from this module's first fetch starting to its last ending
 exit=0
