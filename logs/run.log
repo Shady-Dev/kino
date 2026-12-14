@@ -1,16 +1,18 @@
 [token] using FINNKINO_TOKEN from the environment
 [sites] 17 cinemas
-[schedule] 2026-12-13: 43 showtimes
 [schedule] 2026-12-14: 302 showtimes
 [schedule] 2026-12-15: 394 showtimes
 [schedule] 2026-12-16: 454 showtimes
 [schedule] 2026-12-17: 385 showtimes
 [schedule] 2026-12-18: 150 showtimes
-[schedule] 2026-12-19: 177 showtimes
+[schedule] 2026-12-19: 176 showtimes
+[schedule] 2026-12-20: 145 showtimes
 [tmdb] no TMDB match (3): Dyyni: Osat 1 ja 2 | Miehenpuolet | Nelli Rapp: Portti varjomaailmaan
-[tmdb] weak candidate kept, not searched until 2026-12-14 (5): André Rieu’s 2026 Christmas Concert: Let It Snow -> Andre Rieu's 2026 Christmas Concert Let It Snow | Buddy -> Buddy | Me olemme Pariisin orkesteri -> Nous, l'Orchestre | NT LIVE: Hamlet -> National Theatre Live: Hamlet | Verikreivitär -> Die Blutgräfin
-[tmdb] 0 new lookups, 0 re-checks, cache 253, 153 mergeable by id
-[films] 52 film entries
+[tmdb] weak match, no exact title (5): André Rieu’s 2026 Christmas Concert: Let It Snow -> Andre Rieu's 2026 Christmas Concert Let It Snow | Buddy -> Buddy | Me olemme Pariisin orkesteri -> Nous, l'Orchestre | NT LIVE: Hamlet -> National Theatre Live: Hamlet | Verikreivitär -> Die Blutgräfin
+[tmdb] rating held back, under 25 votes (6): ChaO (8.1 / 16 votes) | Joulupukin salainen paja (6.5 / 2 votes) | Maan laulu (7.3 / 20 votes) | Matka Piemonteen (6.2 / 4 votes) | Me olemme Pariisin orkesteri (6.8 / 14 votes) | Verikreivitär (4.0 / 2 votes)
+[tmdb] rating refresh: 10 scheduled, 10 re-read, 0 failed and still due, 0 deferred (budget 12)
+[tmdb] 5 new lookups, 22 re-checks, cache 253, 153 mergeable by id
+[films] 51 film entries
 [attrs] dropped, neither format nor language (10): Ennakko | IV | Maxim | OCAP | Pkseutu | SEVERAL | TKU & R | Tampere | Varaus20 | myFinnkino
 [schedule] 17 venue files written, 0 kept as-is
 done
