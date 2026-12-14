@@ -4,14 +4,14 @@
 [kuvakukko] film page https://www.kuvakukko.fi/ohjelmisto/kuvakukon-ja-kino-mantun-ohjelmisto/kino-manttu-lapin-sota/: HTTPError: HTTP Error 404: Not Found
 [kuvakukko] film page https://www.kuvakukko.fi/ohjelmisto/kuvakukon-ja-kino-mantun-ohjelmisto/kino-manttu-hetki-ennen-valoa/: HTTPError: HTTP Error 404: Not Found
 [kuvakukko] film page https://www.kuvakukko.fi/ohjelmisto/kuvakukon-ja-kino-mantun-ohjelmisto/kino-manttu-punaista-lunta/: HTTPError: HTTP Error 404: Not Found
-[kuvakukko] film pages: 9 read for 14 films, 9 stating facts for their title
-[kuvakukko] kk-kuopio: 13 showtimes, 5 dates, 12 priced (tariff 11.5€)
+[kuvakukko] film pages: 7 read for 12 films, 7 stating facts for their title
+[kuvakukko] kk-kuopio: 9 showtimes, 4 dates, 8 priced (tariff 11.5€)
 [kuvakukko] kk-nilsia: 8 showtimes, 3 dates, 8 priced (tariff 11€)
-[kuvakukko] Kino Kuvakukko: 13 showtimes, 5 dates
+[kuvakukko] Kino Kuvakukko: 9 showtimes, 4 dates
 [kuvakukko] Kino Manttu: 8 showtimes, 3 dates
 [kuvakukko] synopses merged: 0
-[run] http: 0 revalidated (304), 11 full, 0 not stored (origin said no-store), 11 cache entries written
+[run] http: 0 revalidated (304), 9 full, 0 not stored (origin said no-store), 9 cache entries written
 [run] hosts: 1 attempted -- www.kuvakukko.fi
-[run] kuvakukko: 2 venues, 21 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 1 site(s), 119.7s of fetching added up across workers that overlap, longest site 119.7s, longest queue wait 34.4s, 119.7s wall from this module's first fetch starting to its last ending
+[run] kuvakukko: 2 venues, 17 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
+[run] timing: 1 site(s), 114.1s of fetching added up across workers that overlap, longest site 114.1s, longest queue wait 33.8s, 114.1s wall from this module's first fetch starting to its last ending
 exit=0

@@ -436,7 +436,7 @@
   "avangers doomsday": {
    "id": 1003596,
    "img": "data/posters/b1eae52d6a765de3.jpg",
-   "r": 0,
+   "r": 7.9,
    "s": {
     "en": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
     "fi": "Marvel Studiosin Avengers: Doomsday -elokuvan ohjaavat Anthony ja Joe Russo. Tuottajina toimivat Kevin Feige, Louis D’Esposito ja Jonathan Schwartz. Elokuvan näyttelijäkaartiin kuuluvat Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie, Florence Pugh, Vanessa Kirby, Ebon Moss-Bachrach, Wyatt Russell, Channing Tatum, Simu Liu, Ian McKellen, Hayley Atwell, Tom Hiddleston, James Marsden, Patrick Stewart, Joseph Quinn, Sebastian Stan, David Harbour, Letitia Wright, Lewis Pullman, Kelsey Grammer, Kathryn Newton, Danny Ramirez, Winston Duke, Alan Cumming, Hannah John-Kamen, Rebecca Romijn, Mabel Cadena ja Tenoch Huerta Mejia. Elokuvassa Avengers: Doomsday kolmen eri universumin rakastetut sankarit ajautuvat kohtalokkaalle törmäyskurssille ja kohtaavat koko olemassaoloaan uhkaavan vaaran, jollaista he eivät ole koskaan ennen kohdanneet. Avengers: Doomsday saa ensi-iltansa vain elokuvateattereissa 16. joulukuuta 2026."
@@ -481,7 +481,7 @@
   "avengers doomsday 3d": {
    "id": 1003596,
    "img": "data/posters/b1eae52d6a765de3.jpg",
-   "r": 0,
+   "r": 7.9,
    "s": {
     "en": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
     "fi": "Marvel Studiosin Avengers: Doomsday -elokuvan ohjaavat Anthony ja Joe Russo. Tuottajina toimivat Kevin Feige, Louis D’Esposito ja Jonathan Schwartz. Elokuvan näyttelijäkaartiin kuuluvat Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie, Florence Pugh, Vanessa Kirby, Ebon Moss-Bachrach, Wyatt Russell, Channing Tatum, Simu Liu, Ian McKellen, Hayley Atwell, Tom Hiddleston, James Marsden, Patrick Stewart, Joseph Quinn, Sebastian Stan, David Harbour, Letitia Wright, Lewis Pullman, Kelsey Grammer, Kathryn Newton, Danny Ramirez, Winston Duke, Alan Cumming, Hannah John-Kamen, Rebecca Romijn, Mabel Cadena ja Tenoch Huerta Mejia. Elokuvassa Avengers: Doomsday kolmen eri universumin rakastetut sankarit ajautuvat kohtalokkaalle törmäyskurssille ja kohtaavat koko olemassaoloaan uhkaavan vaaran, jollaista he eivät ole koskaan ennen kohdanneet. Avengers: Doomsday saa ensi-iltansa vain elokuvateattereissa 16. joulukuuta 2026."
@@ -711,16 +711,11 @@
     "biopallas",
     "biorex",
     "biorexkokkola",
-    "biosade",
-    "biosavoy",
-    "biostara",
-    "cinemantsala",
     "ihmekompleksi",
     "isohannu",
     "julia",
     "kino123",
     "kinoelo",
-    "kinohirvi",
     "kinolumo",
     "kinomania",
     "kinomarilyn",
@@ -747,7 +742,7 @@
   "billie maailmojen välissä dub": {
    "id": 1538497,
    "img": "data/posters/4634d78853ec8f0d.jpg",
-   "r": 6.5,
+   "r": 6.4,
    "s": {
     "en": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
     "fi": "BILLIE MAAILMOJEN VÄLISSÄ esittelee meille impulsiivisen ja omintakeisen teinitytön nimeltä Billie (äänenä Hailee Steinfeld) ja tämän ylisuojelevan äidin Alicen (äänenä Rashida Jones). Kun Billie saa yllättäen käyttöönsä salaisia taikavoimia, hän tempautuu saman tien kotoaan maagiseen Hexen valtakuntaan, missä häntä ovat vastaanottamassa Ms. Quill (äänenä Tracey Ullman) ja Elias Quire (äänenä Stephen Fry). Huikean matkansa edetessä Billie saa selville perhesalaisuuksia, jotka voivat mullistaa noitien taikamaailman ikiajoiksi."
@@ -768,16 +763,11 @@
     "biopallas",
     "biorex",
     "biorexkokkola",
-    "biosade",
-    "biosavoy",
-    "biostara",
-    "cinemantsala",
     "ihmekompleksi",
     "isohannu",
     "julia",
     "kino123",
     "kinoelo",
-    "kinohirvi",
     "kinolumo",
     "kinomania",
     "kinomarilyn",
@@ -804,7 +794,7 @@
   "billie maailmojen välissä englanniksi": {
    "id": 1538497,
    "img": "data/posters/4634d78853ec8f0d.jpg",
-   "r": 6.5,
+   "r": 6.4,
    "s": {
     "en": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
     "fi": "BILLIE MAAILMOJEN VÄLISSÄ esittelee meille impulsiivisen ja omintakeisen teinitytön nimeltä Billie (äänenä Hailee Steinfeld) ja tämän ylisuojelevan äidin Alicen (äänenä Rashida Jones). Kun Billie saa yllättäen käyttöönsä salaisia taikavoimia, hän tempautuu saman tien kotoaan maagiseen Hexen valtakuntaan, missä häntä ovat vastaanottamassa Ms. Quill (äänenä Tracey … Ullman) ja Elias Quire (äänenä Stephen Fry). Huikean matkansa edetessä Billie saa selville perhesalaisuuksia, jotka voivat mullistaa noitien taikamaailman ikiajoiksi. Elokuvan edessä nähdään Malcon Piercen ja Fawn Veerasunthornin ohjaama lyhytelokuva \"Lilo & Scratch\", kesto: 00:06:10. Elokuvan \"Billie maailmojen välissä\" kesto on 01:43:17."
@@ -1622,7 +1612,7 @@
     "vaakuna",
     "vihdinkino"
    ],
-   "r": 0,
+   "r": 5.7,
    "s": {
     "en": "Directed by Denis Villeneuve and co-written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on Frank Herbert’s novel Dune: Messiah and provides an epic conclusion to Villeneuve’s trilogy. The film stars Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankolé, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson and Javier Bardem, with Nakoa-Wolf Momoa and Ida Brooke making their debuts.",
     "fi": "",
@@ -2539,13 +2529,12 @@
   },
   "hei me rokataan": {
    "id": 11031,
-   "img": "data/posters/8cc9ee9fb393ceba.jpg",
-   "r": 7.4,
+   "r": 0,
    "s": {
     "en": "",
     "fi": "Rock-elokuvien kulttiklassikko, ja ehkä kaikkien aikojen kuuluisin mockumentary, seuraa brittiläisen heavy rock -yhtyeen Yhdysvaltain-kiertuetta, jolla vastaan tulevat pienenevät yleisöt, epäonniset lavasteet, loputtomat bändidraamat. Hulvaton satiiri sukeltaa rockmaailman kulisseihin, joissa ego, luovat erimielisyydet ja loputon itsensä vakavasti ottaminen johtavat toinen toistaan absurdeimpiin tilanteisiin."
    },
-   "tr": "https://www.youtube.com/watch?v=_9leMez8sQ8"
+   "tr": ""
   },
   "heikki katajisto in memoriam": {
    "r": 0,
@@ -3366,12 +3355,16 @@
   },
   "joulupukin salainen paja puhumme suomea": {
    "id": 1578318,
+   "img": "data/posters/ce3885e6401a6f73.jpg",
    "r": 0,
    "s": {
-    "en": "",
+    "en": "Nine-year-old Mari is really looking forward to Christmas. Her journalist dad, Svein, on the other hand, loves his job so much, he barely notices the festive season. One night, Mari’s Christmas list vanishes – and in its place lies a mysterious mitten. The mitten sends Mari, Svein and her adventurous grandma on an exciting quest to find Santa Claus. Meanwhile, Stubby the Wishlist Elf is in a panic — he’s lost his mitten, which might just lead this curious family straight to the secret location of Santa’s workshop! He must stop them before it’s too late!",
     "fi": "Yhdeksänvuotias Mari herää keskellä yötä ja huomaa jonkun käyneen huoneessaan. Ainoa johtolanka öisestä vierailijasta on huoneeseen unohtunut tontun lapanen. Mari, isoäiti ja hyvin epäileväinen isä päätyvät yhdessä seikkailuntäyteiselle matkalle etsimään joulupukkia, mutta lapasen omistaja tekee kaikkensa pysäyttääkseen heidät. Joulupukin salainen paja ei saa paljastua – se olisi katastrofi! JOULUPUKIN SALAINEN PAJA elokuvateattereissa 13.11. kautta maan!"
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=Th2oNpWPSxI",
+   "ts": [
+    "en"
+   ]
   },
   "joulupukin salainen paja suomeksi": {
    "id": 1578318,
@@ -3468,6 +3461,7 @@
    "img": "data/posters/b54b094432ba9dce.jpg",
    "kr": "K-12",
    "krs": [
+    "bioforum",
     "levisummit"
    ],
    "r": 0,
@@ -3789,19 +3783,16 @@
     "biogrand",
     "biorex",
     "biorexkokkola",
-    "biosade",
-    "biosalo",
-    "biostara",
     "ihmekompleksi",
     "isohannu",
     "jarvelankino",
     "kino123",
     "kinohamina",
-    "kinohirvi",
     "kinojuha",
     "kinokulma",
     "kinolaika",
     "kinolumo",
+    "kinomania",
     "kinomarilyn",
     "kinopiispanristi",
     "kinopirtti",
@@ -5355,7 +5346,6 @@
     "kinoaurora",
     "kinoelo",
     "kinohamina",
-    "kinohirvi",
     "kinoiiris",
     "kinojuha",
     "kinokaustinen",
@@ -5432,7 +5422,6 @@
     "kinoaurora",
     "kinoelo",
     "kinohamina",
-    "kinohirvi",
     "kinoiiris",
     "kinojuha",
     "kinokaustinen",
@@ -5786,7 +5775,6 @@
   },
   "lumikuningatar": {
    "id": 64022,
-   "img": "data/posters/399e87bc7bf8368b.jpg",
    "r": 0,
    "s": {
     "en": "",
@@ -5902,19 +5890,6 @@
     "fi": "SYNOPSIS Kurdilais-suomalainen lääkäri Rojin (Dilan Gwyn) on omistanut elämänsä humanitaariselle työlle, usein perheensä kustannuksella. Jatkuva poissaolo koettelee avioliittoa Ferhatin (Feyyaz Duman) kanssa, ja suhde teini-ikäiseen tyttäreen Azadiin (Zenan Tünc) kaipaa läheisyyttä. Tytär ei vielä tiedä olevansa adoptoitu, ja Rojin pohtii, kuinka kertoa tyttärelleen totuus. Kun Rojinin isä Nizam (Ali Seçkiner Alıcı) saapuu Ruotsista tapaamaan tytärtään, hän paljastaa vuosikymmeniä kantamansa salaisuuden. Rojin päättää lähteä yhdessä Azadin kanssa matkalle Kurdistaniin, selvittääkseen omaa menneisyyttä ja löytääkseen jälleen yhteyden tyttäreensä. Matka avaa oven suvun muistoihin, vaiettuihin salaisuuksiin ja mahdollisuuden uuteen yhteyteen."
    },
    "tr": ""
-  },
-  "mad max fury road": {
-   "id": 76341,
-   "img": "data/posters/3033ccf2f2f9d7c4.jpg",
-   "r": 7.6,
-   "s": {
-    "en": "",
-    "fi": "Mad Maxin apokalyptinen tarina sijoittuu planeettamme syrjäisimpään kolkkaan, karulle aavikkoseudulle, jossa ihminen on ajettu hulluuden partaalle taistelemaan henkiinjäämisestään. Tässä maailmassa on kaksi kapinallista, jotka saattavat pystyä palauttamaan järjestyksen. Max on toiminnan ja harvojen sanojen mies, joka etsii rauhaa menetettyään vaimonsa ja lapsensa kaaoksen keskelle. Furiosa puolestaan on toiminnan nainen, joka uskoo selviävänsä, mikäli onnistuu matkaamaan halki aavikon synnyinseuduilleen."
-   },
-   "tr": "https://www.youtube.com/watch?v=MonFNCgK4WE",
-   "ts": [
-    "fi"
-   ]
   },
   "mad max night visions": {
    "r": 0,
@@ -6920,13 +6895,12 @@
   },
   "obsession": {
    "id": 1339713,
-   "img": "data/posters/b087e78e6e9510ef.jpg",
-   "r": 8.2,
+   "r": 0,
    "s": {
     "en": "",
     "fi": "Kun toivoton romantikko katkaisee salaperäisen “toivepajun” saadakseen ihastuksena rakastumaan itseensä, hän tajuaa saaneensa juuri sen, mitä toivoikin. Mutta pian hänelle valkenee, että joistakin toiveista joutuu maksamaan synkän hinnan."
    },
-   "tr": "https://www.youtube.com/watch?v=gMC8kkwbIQQ"
+   "tr": ""
   },
   "oddities": {
    "id": 1486256,
@@ -7943,7 +7917,6 @@
    "krs": [
     "biorex",
     "gilda",
-    "isohannu",
     "kinoiiris",
     "kinopirtti",
     "niagara",
@@ -8050,7 +8023,6 @@
    "krs": [
     "biogrand",
     "biorex",
-    "biosalo",
     "elokuviin",
     "helios",
     "kino123",
@@ -8958,16 +8930,12 @@
   },
   "ryhmä hau dinoelokuva": {
    "id": 1185806,
-   "img": "data/posters/b7775ab25a7de6bc.jpg",
-   "r": 8.2,
+   "r": 0,
    "s": {
-    "en": "The Paw Patrol lands on a mysterious dinosaur island after a storm, where they meet Rex, a stranded pup. When Humdinger's reckless mining triggers a volcano, the team faces their biggest rescue mission yet to save the island.",
+    "en": "",
     "fi": "Ryhmä Haun laiva joutuu mystisen myrskyn kouriin ja haaksirikkoutuu trooppiselle saarelle, joka kuhisee dinosauruksia. He tapaavat Rexin – pennun, joka on jo vuosia ollut saarella jumissa ja josta on kehkeytynyt melkoinen dinosaurusekspertti. Kun Ryhmä Haun arkkivihollinen, Pormestari Hanttinen, aloittaa valtavat kaivuutyöt voidakseen hyödyntää saaren luonnonvaroja, hän saa vahingossa valtavan nukuksissa olleen tulivuoren purkautumaan. Pennut tempautuvat mukaan riskialttiiseen, dinon kokoiseen, kaikkien aikojen suurimpaan pelastusoperaatioonsa tavoitteenaan pysäyttää Hanttinen ennen kuin kaikki saarella katoaa ikiajoiksi."
    },
-   "tr": "https://www.youtube.com/watch?v=xgI5iYmOf5Q",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "ryhmä hau dinoelokuva dub": {
    "id": 1185806,
@@ -9477,16 +9445,12 @@
   },
   "suurkaupungin tyttö": {
    "id": 34796,
-   "img": "data/posters/37f6307086e71edc.jpg",
-   "r": 7.5,
+   "r": 0,
    "s": {
-    "en": "A waitress from Chicago falls in love with a man from rural Minnesota and marries him, with the intent of living a better life - but life on the farm has its own challenges.",
+    "en": "",
     "fi": "Vaikka Murnau ei saanut toteuttaa visiotaan vapaana studion kontrollista, tuloksena syntyi silti elokuvahistoriaan jäänyt ja monien mielestä Auringonnousun tasoinen klassikko, joka on myös muunnelma samantapaisesta teemasta. Maalaispojan ja kaupunkilaistytön tarina asettaa vastakkain kaupungin ja maasedun, mutta osoittaa, ettei elo maallakaan ole pelkkää ruusuilla tanssimista. Erityisesti nuoren avioparin kisailu tuulessa lainehtivalla pellolla antaa lyyrisyydessään viitteitä Murnaun alkuperäisestä visiosta."
    },
-   "tr": "https://www.youtube.com/watch?v=Pop64E6uOD8",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "svecias the visitor": {
    "id": 1427167,
@@ -11292,7 +11256,6 @@
     "gilda",
     "kinoaurora",
     "kinokonepaja",
-    "kuvakukko",
     "niagara",
     "savonkinot",
     "tapiola"
@@ -11466,5 +11429,5 @@
    "tr": ""
   }
  },
- "generated": "2026-12-13"
+ "generated": "2026-12-14"
 }
