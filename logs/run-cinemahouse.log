@@ -3,13 +3,13 @@
 [kinopiispanristi] synopses merged: 0
 [kinolumo] film pages: 12 with a synopsis, 1 without, 13 films
 [kinolumo] strand prefix split off 1 showtimes
-[kinolumo] Kino Lumo: 102 showtimes, 10 dates
+[kinolumo] Kino Lumo: 101 showtimes, 9 dates
 [kinolumo] synopses merged: 0
 [laitilankino] film pages: 3 with a synopsis, 1 without, 4 films
 [laitilankino] Laitilan Kino: 8 showtimes, 4 dates
 [laitilankino] synopses merged: 0
 [run] http: 0 revalidated (304), 36 full, 0 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 3 attempted -- www.kinolumo.fi, www.kinopiispanristi.fi, www.laitilankino.fi
-[run] cinemahouse: 3 venues, 240 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 3 site(s), 81.1s of fetching added up across workers that overlap, longest site 38.5s, longest queue wait 21.5s, 44.3s wall from this module's first fetch starting to its last ending
+[run] cinemahouse: 3 venues, 239 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
+[run] timing: 3 site(s), 67.5s of fetching added up across workers that overlap, longest site 33.0s, longest queue wait 17.0s, 33.0s wall from this module's first fetch starting to its last ending
 exit=0
