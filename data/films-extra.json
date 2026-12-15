@@ -302,12 +302,14 @@
    "krs": [
     "bioforum",
     "biorex",
+    "biosavoy",
     "gilda"
    ],
    "r": 0,
    "s": {
     "en": "Brothers Arne and Stefan live in the village of Brobyn in northern Sweden, spending their days chopping wood and hanging out with the hunting party. When a peculiar alien makes an emergency landing behind the woodshed, their everyday lives are turned upside down – Stefan doesn’t want a single winged alien under his roof, whilst Arne welcomes the metre-tall creature and names him Roland.",
-    "fi": "Veljekset Arne ja Stefan elelevät pohjoisruotsalaisessa Brobyn kylässä halkojen hakkuun ja metsästysporukan nokittelun merkeissä. Kun eriskummallinen avaruusolento tekee puuliiterin taakse pakkolaskun, arki kääntyy päälaelleen – Stefan ei halua kattonsa alle yhtäkään siivellä elävää avaruusukkoa, kun taas Arne toivottaa metrinmittaisen otuksen tervetulleeksi ja nimeää tämän Rolandiksi."
+    "fi": "Veljekset Arne ja Stefan elelevät pohjoisruotsalaisessa Brobyn kylässä halkojen hakkuun ja metsästysporukan nokittelun merkeissä. Kun eriskummallinen avaruusolento tekee puuliiterin taakse pakkolaskun, arki kääntyy päälaelleen – Stefan ei halua kattonsa alle yhtäkään siivellä elävää avaruusukkoa, kun taas Arne toivottaa metrinmittaisen otuksen tervetulleeksi ja nimeää tämän Rolandiksi.",
+    "sv": "Lassgård och Jähkel i en svensk sci/fi-komedi! Bröderna Arne (Lennart Jähkel) och Stefan (Rolf Lassgård) fyller dagarna i norrländska Brobyn med vedhuggning och jaktlagsgnabb. När en utomjording kraschlandar bakom vedboden vänds tillvaron upp och ned – Stefan vill inte ha någon snyltande rymdgubbe under sitt tak, medan Arne välkomnar den meterhöga figuren och döper honom till Roland. När Arnes hälsa sviktar tvingas Stefan hantera både sin nya inneboende och insikten att livet kanske aldrig blir detsamma. Arne Goes to Space är en varm dramakomedi som återförenar Lassgård och Jähkel för första gången sedan Jägarna."
    },
    "tr": ""
   },
@@ -775,15 +777,14 @@
     "biorexkokkola",
     "biosade",
     "biosalo",
+    "biosavoy",
     "biostara",
     "ihmekompleksi",
     "isohannu",
     "julia",
     "kino123",
-    "kinoelo",
     "kinohirvi",
     "kinolumo",
-    "kinomania",
     "kinomarilyn",
     "kinopiispanristi",
     "kinopirtti",
@@ -832,15 +833,14 @@
     "biorexkokkola",
     "biosade",
     "biosalo",
+    "biosavoy",
     "biostara",
     "ihmekompleksi",
     "isohannu",
     "julia",
     "kino123",
-    "kinoelo",
     "kinohirvi",
     "kinolumo",
-    "kinomania",
     "kinomarilyn",
     "kinopiispanristi",
     "kinopirtti",
@@ -891,16 +891,12 @@
   },
   "billie maailmojen välissä puhumme suomea": {
    "id": 1538497,
-   "img": "data/posters/4634d78853ec8f0d.jpg",
-   "r": 6.4,
+   "r": 0,
    "s": {
-    "en": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
+    "en": "",
     "fi": "BILLIE MAAILMOJEN VÄLISSÄ esittelee meille impulsiivisen ja omintakeisen teinitytön nimeltä Billie (äänenä Hailee Steinfeld) ja tämän ylisuojelevan äidin Alicen (äänenä Rashida Jones). Kun Billie saa yllättäen käyttöönsä salaisia taikavoimia, hän tempautuu saman tien kotoaan maagiseen Hexen valtakuntaan, missä häntä ovat vastaanottamassa Ms. Quill (äänenä Tracey Ullman) ja Elias Quire (äänenä Stephen Fry). Huikean matkansa edetessä Billie saa selville perhesalaisuuksia, jotka voivat mullistaa noitien taikamaailman ikiajoiksi."
    },
-   "tr": "https://www.youtube.com/watch?v=9ke5KSOUl-U",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "billie maailmojen välissä på svenska": {
    "id": 1538497,
@@ -1469,10 +1465,6 @@
   "die hard 1988": {
    "id": 562,
    "img": "data/posters/76321f149b809fca.jpg",
-   "kr": "K-16",
-   "krs": [
-    "biomarilyn"
-   ],
    "r": 7.8,
    "s": {
     "en": "",
@@ -1880,15 +1872,14 @@
     "kino123",
     "kinoelo",
     "kinohirvi",
+    "kinojuha",
     "kinolaika",
     "kinolumo",
     "kinomania",
     "kinomarilyn",
     "kinopiispanristi",
     "kinopirtti",
-    "kinosampo",
     "kinotar",
-    "kinotoijala",
     "kotkanleffat",
     "kulttuurimylly",
     "leffabuumi",
@@ -1941,15 +1932,14 @@
     "kino123",
     "kinoelo",
     "kinohirvi",
+    "kinojuha",
     "kinolaika",
     "kinolumo",
     "kinomania",
     "kinomarilyn",
     "kinopiispanristi",
     "kinopirtti",
-    "kinosampo",
     "kinotar",
-    "kinotoijala",
     "kotkanleffat",
     "kulttuurimylly",
     "leffabuumi",
@@ -3523,13 +3513,12 @@
   },
   "jouluspeciaali die hard": {
    "id": 562,
-   "img": "data/posters/76321f149b809fca.jpg",
-   "r": 7.8,
+   "r": 0,
    "s": {
     "en": "",
     "fi": "Newyorkilainen poliisi John McClane saapuu jouluaattona Los Angelesiin sopimaan välejään vaimonsa Hollyn kanssa pilvenpiirtäjän joulujuhliin. Kesken juhlien Hans Gruberin johtama rikollisjoukko valtaa Nakatomi Plazan, ottaa vieraat panttivangeiksi ja pyrkii ryöstämään 640 miljoonan dollarin arvopaperit. Vapaana oleva McClane joutuu taistelemaan yksin terroristejä vastaan, pelastamaan panttivangit ja estämään ryöstön."
    },
-   "tr": "https://www.youtube.com/watch?v=4Wi28Vsi_ZU"
+   "tr": ""
   },
   "joulutarina": {
    "id": 21501,
@@ -3679,16 +3668,12 @@
   },
   "jävla karlar miehenpuolet": {
    "id": 1481789,
-   "img": "data/posters/3387dca3b41ca836.jpg",
    "r": 0,
    "s": {
-    "en": "In 1980s Sweden, we follow a boy’s love for a mother who tries her best, all the bloody men who come and go, and about not becoming one yourself.",
+    "en": "",
     "fi": "Jälleen yhden rajun riidan jälkeen seitsemänvuotiaan Andrevin äiti paljastaa hänelle salaisuuden: hänen isänsä ei todellisuudessa olekaan hänen isänsä. Sen sijaan että Andrev järkyttyisi, hän innostuu paljastuksen avaamista mahdollisuuksista. Lapsen sitkeydellä hän luovii läpi elämän ja äitinsä enemmän tai vähemmän tuhoisien miessuhteiden."
    },
-   "tr": "https://www.youtube.com/watch?v=tJLobkre14Y",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "jönssonligan wall enberg": {
    "id": 1502173,
@@ -3931,9 +3916,7 @@
     "kotkanleffat",
     "kulttuurimylly",
     "leffabuumi",
-    "lieksankino",
     "marita",
-    "matintupa",
     "savonkinot",
     "star",
     "studio123jarvenpaa",
@@ -6160,6 +6143,7 @@
    "krs": [
     "bioforum",
     "biosalo",
+    "biosavoy",
     "gilda",
     "kinoaurora",
     "kinojuha",
@@ -7659,16 +7643,12 @@
   },
   "pikku kummitus lapanen keppostelee": {
    "id": 1781923,
-   "img": "data/posters/8a9129f55b1b3d43.jpg",
    "r": 0,
    "s": {
-    "en": "Laban the Little Ghost is back with a new collection of cozy and just-spooky-enough adventures at the Good Morning Sun Castle. Together with his little sister Labolina and his best friend, the Little Prince, their days are filled with everything from trick-or-treating, birthday celebrations, and lost Christmas presents to unexpected guests and many other fun experiences.",
+    "en": "",
     "fi": "Yhdessä Lapaniinan, Pikkuprinssin ja ystäviensä kanssa hän joutuu hauskoihin, jännittäviin ja välillä hieman pelottaviinkin tilanteisiin, joissa ystävyys, rohkeus ja mielikuvitus ovat aina keskiössä."
    },
-   "tr": "",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "pikku kummitus lapanen keppostelee dub": {
    "id": 1781923,
@@ -7719,6 +7699,7 @@
     "isohannu",
     "kinoakseli",
     "kinoaurora",
+    "kinojuha",
     "kinokulma",
     "kinolumo",
     "kinopiispanristi",
@@ -7750,6 +7731,7 @@
     "isohannu",
     "kinoakseli",
     "kinoaurora",
+    "kinojuha",
     "kinokulma",
     "kinolumo",
     "kinopiispanristi",
@@ -8532,13 +8514,17 @@
   },
   "resan till piemonte": {
    "id": 1545391,
+   "img": "data/posters/de699abbfe84cdd0.jpg",
    "r": 0,
    "s": {
     "en": "",
-    "fi": "",
+    "fi": "Matka Piemonteen (alkuperäiseltä nimeltään Resan till Piemonte) on lokakuussa 2026 Suomen elokuvateattereihin saapunut ruotsalainen draamakomedia. Elokuvan on ohjannut ja käsikirjoittanut Alexandra-Therese Keining. Tarina seuraa neljää vastikään eläkkeelle jäänyttä ruotsalaisystävää, jotka matkustavat Italiaan auttamaan Eva-nimistä ystäväänsä tämän perimän oliivitilan myynnissä. Piemonten auringon alla, hyvän ruuan ja tryffeleiden äärellä ystävykset alkavat kuitenkin kyseenalaistaa elämäänsä kotimaassa ja pohtia, olisiko nyt oikea hetki tarttua unelmiin ja aloittaa alusta.",
     "sv": "En av de mest hyllade svenska filmerna detta år kommer nu till Bio Savoy! Fyra vänner åker tillsammans till Italien där Eva ärvt en olivgård. Tanken är sälja gården, men väl där väcks frågan; vad har dom egentligen i Sverige att återvända till? Italien däremot har sol, god mat och charmiga bybor. Och är det inte nu man ska fånga dagen och se till att förverkliga alla sina drömmar."
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=9U5Kwlm4KcQ",
+   "ts": [
+    "fi"
+   ]
   },
   "resan till piemonte matka piemonteen": {
    "id": 1545391,
@@ -10796,6 +10782,10 @@
   "two seasons two strangers": {
    "id": 1462735,
    "img": "data/posters/819e3e0324072544.jpg",
+   "kr": "S",
+   "krs": [
+    "engel"
+   ],
    "r": 0,
    "s": {
     "en": "In summer, Nagisa and Natsuo meet by the sea. Their vacant gazes reflect each other as they exchange awkward words and wade into the rain-drenched ocean. In winter, Li, a screenwriter, travels to a snow-covered village. There, she finds a guesthouse run by Benzo.",
@@ -11423,7 +11413,6 @@
    "img": "data/posters/ce1a7e45f2509c41.jpg",
    "kr": "K-16",
    "krs": [
-    "bioforum",
     "biograni",
     "cinemantsala",
     "gilda",
