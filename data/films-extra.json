@@ -165,6 +165,16 @@
    },
    "tr": ""
   },
+  "among the wolves": {
+   "id": 1220432,
+   "img": "data/posters/f78daee585e8317e.jpg",
+   "r": 0,
+   "s": {
+    "en": "Some journeys begin when you stop in the right place. In a world that’s constantly running and touting speed, to have the luxury of pushing ”pause”, you need a good reason. This is the story of two men with a common dream: to share a year in the life of a pack of wild wolves. A motionless adventure, to observe wolves in this part of Europe, it’s no use hunting the pack – it’s better to wait for them. For years, wildlife painter Yves Fagniart and photographer Olivier Larrey have been travelling the world to meet wildlife, from one pole to the other, privileged and concerned witnesses to the fragile beauty of our planet. Finally, their search leads them to a no-man’s-land hideout between Finland and Russia. How long will they stay? As long as it takes for their dream to come true: to see a wolf pack live, grow and spread out. From winter to autumn, they stay virtually motionless and silent for weeks on end. They want to relearn how to stand still, to live confined in the middle of nature, to move and talk as little as possible, to let themselves be immersed in the same moving landscape before them. A vast territory where hunting and habitation are forbidden, and where wild nature can express itself in all its greatness. The screening is organized by the Finnish Nature League’s Wolf Action Group. The Wolf Action Group works to protect the wolf, a species classified as highly endangered in Finland. All proceeds from the Among the Wolves screening will go towards supporting the group’s long-term conservation efforts. The Wolf Action Group’s work is carried out entirely by volunteers and funded through donations. Following the screening there will be a discussion about wolves (in Finnish). More details will be announced closer to the date. A warm welcome to everyone who loves wolves and nature!",
+    "fi": "Näytöksen järjestää Luontoliiton susiryhmä. Tapahtuman jälkeen järjestetään keskustelutilaisuus susista, tarkemmat tiedot lähempänä. Jotkut matkat alkavat siitä, kun pysähdyt oikeassa paikassa. Maailmassa, jossa kaikki tuntuu kulkevan yhä kiihtyvällä vauhdilla ja nopeutta ylistetään hyveenä, pysähtymisen ylellisyyteen tarvitaan hyvä syy. Tämä on tarina kahdesta miehestä, joilla on yhteinen haave: viettää vuosi susilauman elämää tarkkaillen. Kun susia halutaan tarkkailla tässä osassa Eurooppaa, lauman jahtaamisesta ei ole hyötyä – on parempi odottaa heitä paikallaan. Luontotaiteilija Yves Fagniart ja valokuvaaja Olivier Larrey ovat vuosien ajan matkustaneet ympäri maailmaa pohjoisnavalta etelänavalle, kohdatakseen luonnonvaraisia eläimiä. He ovat saaneet etuoikeutetun näköalapaikan tarkkailla maapallon haurasta kauneutta ja ovat todistaneet sen tilaa huolestuneina. Lopulta heidän matkansa johtaa piilokojulle harvaan asutulla erämaa-alueella Suomen ja Venäjän rajaseudulla. Kuinka kauan he aikovat viipyä? Niin kauan kuin on tarpeen, jotta heidän unelmansa toteutuisi: että he saisivat nähdä susilauman elävän, kasvavan ja levittäytyvän. Yves Fagniart ja Olivier Larrey viettävät talvesta syksyyn viikkokausia lähes liikkumatta ja hiiskumatta. He haluavat opetella uudelleen paikallaan olemisen taitoa, elää eristäytyneinä luonnon keskellä, liikkua ja puhua mahdollisimman vähän sekä uppoutua heitä ympäröivään maisemaan. Edessä avautuu laaja erämaa-alue, jossa ei ole varsinaista asutusta ja jossa luonto saa kukoistaa kaikessa mahtavuudessaan. Among the Wolves on 2000-luvulle sijoittuva seikkailu, joka tuo esiin myös oman epätäydellisyytensä, epäilyksensä ja kysymyksensä ihmisen niin kovin monimutkaisesta suhteesta luontoon. Se heijastelee yhteiskuntamme suhtautumista luontoon ja erityisesti luonnossa eläviin suurpetoihin. Ennen kaikkea elokuva on kutsu pysähtyä ja ottaa aikaa meitä ympäröivän, hauraan luonnon tarkkailemiseen. Kärsivällisyys on välttämätöntä, jos haluamme ymmärtää susien reviirejä. Luontoliiton susiryhmä toimii Suomessa erittäin uhanalaisen suden suojelemisen hyväksi. Among the Wolves -näytöksen kaikki tuotot ohjataan susiryhmän pitkäjänteisen työn tukemiseen. Susiryhmän toiminta toteutetaan vapaaehtoisvoimin sekä lahjoitusvaroin. Tapahtuman jälkeen järjestetään keskustelutilaisuus susista (suomeksi), tarkemmat tiedot lähempänä. Elokuva on tekstitetty englanniksi. Tervetuloa kaikki suden- ja luonnonystävät!"
+   },
+   "tr": ""
+  },
   "amrum": {
    "id": 1269644,
    "r": 0,
@@ -291,6 +301,7 @@
    "kr": "K-7",
    "krs": [
     "bioforum",
+    "biorex",
     "gilda"
    ],
    "r": 0,
@@ -762,6 +773,7 @@
     "biopallas",
     "biorex",
     "biorexkokkola",
+    "biosade",
     "biosalo",
     "biostara",
     "ihmekompleksi",
@@ -818,6 +830,7 @@
     "biopallas",
     "biorex",
     "biorexkokkola",
+    "biosade",
     "biosalo",
     "biostara",
     "ihmekompleksi",
@@ -1857,6 +1870,7 @@
     "biomarlon",
     "biorex",
     "biorexkokkola",
+    "biosade",
     "biosalo",
     "biosavoy",
     "biostara",
@@ -1917,6 +1931,7 @@
     "biomarlon",
     "biorex",
     "biorexkokkola",
+    "biosade",
     "biosalo",
     "biosavoy",
     "biostara",
@@ -2047,6 +2062,14 @@
    "s": {
     "en": "",
     "fi": "Pikkuli on suomalainen animaatiosarja, joka perustuu Metsämarja Aittokosken luomiin hahmoihin ja maailmaan. Vuonna 2011 julkaistun kirjan jälkeen Pikkuli tuli tutuksi Pikku Kakkosen ja Buu-klubbenin animaatiosarjasta sekä lastenkirjoista, musiikista, peleistä ja laululeikkiesityksistä. Pikkuli-hahmon seikkailut tarjoavat samaistuttavia tarinoita kaikenikäisille. Pikkulin leikkisä tunnetaitokasvatus rohkaisee lapsia näkemään, että kaikki … tunteet ovat sallittuja, vahvistaen lapsen uskoa positiiviseen ajatteluun. Pikkuli-kirjojen uusi kustantamo WSOY julkaisee syksyllä 2026 kolme Pikkuli-kirjaa, joista yksi on elokuvaan pohjaava kirja Pikkuli ja Tähtipeura. Tarina julkaistaan sekä kuvakirjana että äänikirjana. Pikkuli-kirjat lukee äänikirjoiksi Pikkuli-elokuvan ääninäyttelijäkaartistakin tuttu Krista Kosonen."
+   },
+   "tr": ""
+  },
+  "ensi ilta avengers doomsday": {
+   "r": 0,
+   "s": {
+    "en": "",
+    "fi": "Varaa jo paikat ensi-iltaan 16.12.! AVENGERS: DOOMSDAY sisältää kohtauksia, joissa esiintyy välkkyviä valoja, jotka voivat toimia ärsykkeinä niille, jotka ovat alttiita valoherkälle epilepsialle tai muille valoherkkyysoireille."
    },
    "tr": ""
   },
@@ -2683,6 +2706,12 @@
   "her private hell": {
    "id": 1469342,
    "img": "data/posters/5726c93ee5938468.jpg",
+   "kr": "K-16",
+   "krs": [
+    "gilda",
+    "kinoaurora",
+    "niagara"
+   ],
    "r": 5.4,
    "s": {
     "en": "When a mysterious mist engulfs a futuristic metropolis, unleashing a deadly and elusive entity, a troubled young woman searches for her father. Her quest collides with an American GI on a harrowing odyssey to rescue his daughter from Hell.",
@@ -2868,14 +2897,12 @@
    "tr": ""
   },
   "hope": {
-   "id": 1058424,
-   "img": "data/posters/b36143b30c97b05c.jpg",
-   "r": 7.0,
+   "r": 0,
    "s": {
     "en": "A mysterious discovery is made on the outskirts of the remote harbor town. The residents find themselves in a desperate fight for survival against something they have never encountered before.",
     "fi": "Syrjäisen satamakaupungin laitamilta tehdään salaperäinen löytö. Asukkaat joutuvat epätoivoiseen taisteluun selviytymisestään jotakin sellaista vastaan, mitä he eivät ole koskaan aiemmin kohdanneet."
    },
-   "tr": "https://www.youtube.com/watch?v=OFaJzL83y0Q"
+   "tr": ""
   },
   "hopeatähti hetki ennen valoa": {
    "r": 0,
@@ -3093,7 +3120,8 @@
     "bioforum",
     "biopallas",
     "biorex",
-    "kinokonepaja"
+    "kinokonepaja",
+    "kinolaika"
    ],
    "r": 8.3,
    "s": {
@@ -3878,8 +3906,10 @@
     "biomarilyn",
     "biorex",
     "biorexkokkola",
+    "biosade",
     "biosalo",
     "biostara",
+    "cinemantsala",
     "ihmekompleksi",
     "isohannu",
     "jarvelankino",
@@ -4113,6 +4143,7 @@
     "biorex",
     "gilda",
     "kinoaurora",
+    "kinolaika",
     "kinomarilyn",
     "kinopiispanristi",
     "leffabuumi",
@@ -5008,6 +5039,16 @@
    },
    "tr": ""
   },
+  "kronos kairos": {
+   "id": 1495096,
+   "img": "data/posters/da9d6fc127f77ff9.jpg",
+   "r": 0,
+   "s": {
+    "en": "",
+    "fi": "Avioero ja tinnitus taide-scifi-elokuvassa. Ohjaajan omiin kokemuksiin perustuva tarina avioerosta, joka johtaa tinnitukseen, miehiseen irrationaalisuuteen ja epätoivoiseen tasapainon etsimiseen. Päähenkilömme virheet johtavat vaurioihin, jotka voidaan korjata vain uudella tanssitangolla. Riittääkö sekään? Äyriäisille allerginen palkkamurhaaja on ainoa, joka voi auttaa häntä selvittämään asian. Kronos Kairos on rockmuusikkona ja taiteilijana tunnetun Herra Ylpön ensimmäinen pitkä ohjaus."
+   },
+   "tr": "https://www.youtube.com/watch?v=yBeE2w8a-h4"
+  },
   "kuin lammas laatikossa": {
    "id": 1553969,
    "img": "data/posters/a01abe5627d7534d.jpg",
@@ -5015,19 +5056,6 @@
    "s": {
     "en": "In the near future, architect Otone Komoto is married to Kensuke, who runs a construction company. The married couple decide to welcome a humanoid robot into their home as their son.",
     "fi": "Lähitulevaisuuden japanilaisessa pikkukaupungissa pariskunta elää surun varjossa menetettyään poikansa onnettomuudessa. Äiti Otone (Haruka Ayase) suunnittelee eteerisen esteettisiä asuntoja. Poikaa yhtä lailla kaipaava puuseppäisä Kensuke (Daigo Yamamoto) on luonteeltaan maanläheisempi. Eräänä päivänä drooni tuo mainoksen REBirth-yhtiöltä, joka tuottaa tekoälyn avulla humanoidireplikoita. Pariskunta päätyy hakemaan kotiinsa humanoidipojan, joka on aivan ilmetty kopio 7-vuotiaasta Kakerusta. Koreeda Hirokazun lempeän humanistiset elokuvat liikkuvat todellisuuksien ja moraalien rajamailla. Rauhallisen pinnan alla väreilee uhkaavia vaihtoehtoja, ja surun ajamana on helppo päätyä kaltevalle pinnalle. Voiko ihmislapsen kopio kokea kuuluvansa perheeseen?"
-   },
-   "tr": "https://www.youtube.com/watch?v=j5mlc8TAPNw",
-   "ts": [
-    "en"
-   ]
-  },
-  "kuin lammas laatikossa hako no naka no hitsuji": {
-   "id": 1553969,
-   "img": "data/posters/a01abe5627d7534d.jpg",
-   "r": 6.4,
-   "s": {
-    "en": "In the near future, architect Otone Komoto is married to Kensuke, who runs a construction company. The married couple decide to welcome a humanoid robot into their home as their son.",
-    "fi": ""
    },
    "tr": "https://www.youtube.com/watch?v=j5mlc8TAPNw",
    "ts": [
@@ -5338,12 +5366,13 @@
     "kinokilta",
     "kinokonepaja",
     "kinomarilyn",
-    "kinomyyri",
     "kirkkonummi",
     "kulttuurimylly",
     "kuvakukko",
     "niagara",
+    "orion",
     "studio123kouvola",
+    "tapiola",
     "vaakuna"
    ],
    "r": 7.8,
@@ -5450,6 +5479,7 @@
     "kino123",
     "kinoaurora",
     "kinoelo",
+    "kinohirvi",
     "kinoiiris",
     "kinojuha",
     "kinokaustinen",
@@ -5522,6 +5552,7 @@
     "kino123",
     "kinoaurora",
     "kinoelo",
+    "kinohirvi",
     "kinoiiris",
     "kinojuha",
     "kinokaustinen",
@@ -6253,8 +6284,6 @@
    "tr": ""
   },
   "metsäsota ja rauha": {
-   "id": 1787721,
-   "img": "data/posters/1e467ccd5634db5b.jpg",
    "r": 0,
    "s": {
     "en": "Metsäsota ja rauha follows emeritus professor Erkki Lähde’s more than five-decade struggle for forests and for their ecologically and economically sustainable use. When Lähde, then a young forest scientist, was sent to Finnish Lapland in 1970 to investigate the repeated failure of plantations on vast clear-cut areas, he quickly concluded that the clear-cutting-based model of forestry made little sense – not for nature, nor for forest owners. In the 1970s, he began challenging Finland’s prevailing forestry policy and, in the 1980s, developed the method known as continuous-cover forestry as an alternative to clear-cutting, seeking to bring ecology and economics together. Through Lähde’s story, the film also traces the history of Finnish forest policy from the post-war era to the present, exploring how a forestry model once imposed across Finland has contributed to declining carbon sinks and biodiversity. Although a 2014 reform finally gave forest owners the freedom to choose their method of forest management, the forestry sector remains largely built around clear-cutting, even as interest in continuous-cover forestry continues to grow. As Lähde puts it, a real forest is more than trees: it is also fungi, berries, birds and countless other forms of life and clear-cutting destroys this wider ecosystem. The guests will include director Jari Kokko, producer Pertti Veijalainen, and Liisa Toopakka, a forest specialist from the Finnish Association for Nature Conservation. The discussion will be held in Finnish and moderated by Suomen Luonto journalist Mari Pihlajaniemi.",
@@ -6410,6 +6439,19 @@
     "fi": "Ylistettyjä säveltäjämuotokuvia televisioon BBC:lle ohjannut Ken Russell pääsi uransa huipulla jatkamaan lempiaiheidensa parissa valkokankaalla. Pjotr Tšaikovskin (Richard Chamberlain) keskeisiin vuosiin 1874–76 sijoittuva pakahduttava melodraama etenee takaumien, painajaisten ja fantasiajaksojen kautta. Russell varmisti United Artistsin rahoituksen kuvailemalla elokuvan tarinaksi homoseksuaalista, joka rakastuu nymfomaaniin."
    },
    "tr": ""
+  },
+  "musta joulu": {
+   "id": 1799092,
+   "img": "data/posters/afd7f8d1d08e4c94.jpg",
+   "r": 0,
+   "s": {
+    "en": "When a mysterious stand-in Santa is humiliated at a luxury influencer Christmas gala, he unleashes a brutal killing spree inside a remote manor—forcing a rising social media star to fight for survival while confronting her past.",
+    "fi": "Kynttilät tuikkivat ja jouluvalot sädehtivät, kun Vanajanlinnan kartano pukeutuu jouluiseen juhlakuntoon hulppeita kutsuvierasillallisia varten. Paikalle odotetaan somemaailman tähtösiä prameissa koruissaan ja juhlapuvuissaan postaamaan someen kaiken viimeistä jääpalaa myöten. Myös rikkinäisistä taustoista tuleva ja ryysyistä rikkauksiin -tyyppisellä sisällöllä mainetta hankkinut vaikuttajanousukas Katariina on saanut kutsun. Hän ottaa avosylin vastaan elämänsä tilaisuuden päästä piireihin, kunnes illan huippunumeroksi kaavailtu joulupukki peruu tulonsa. Hätäpäissään tilalle värvätään mystinen tuuraaja, joka joutuu kestämään yliampuvia jouluttajia, ylimielisiä somettajia ja tulee juhlan tuoksinassa lopulta nolatuksi viraalisti. Kihisevässä raivossaan punanuttu ryhtyy jakamaan verisiä joululahjoja nöyryyttäjilleen ja etenee kuusen luota kuusen luokse levittäen mustaa joulumieltä ympärilleen"
+   },
+   "tr": "",
+   "ts": [
+    "en"
+   ]
   },
   "musta pori näkku": {
    "id": 1512967,
@@ -6902,6 +6944,7 @@
     "kinoelo",
     "kinohirvi",
     "kinokulma",
+    "kinolaika",
     "kinomania",
     "kinomarilyn",
     "kinopiispanristi",
@@ -7293,6 +7336,7 @@
    "img": "data/posters/24b34ae212265b6a.jpg",
    "kr": "K-7",
    "krs": [
+    "kinolaika",
     "kisakino",
     "kuvakukko",
     "lieksankino",
@@ -7379,6 +7423,7 @@
    "kr": "K-16",
    "krs": [
     "biorex",
+    "kinolaika",
     "savonkinot"
    ],
    "r": 7.0,
@@ -7663,6 +7708,27 @@
   "pikkuli ja tähtipeura": {
    "id": 1403476,
    "img": "data/posters/79b249e47f0870db.jpg",
+   "kr": "S",
+   "krs": [
+    "biograni",
+    "biorex",
+    "biosalo",
+    "biostara",
+    "elokuviin",
+    "haapamaki",
+    "isohannu",
+    "kinoakseli",
+    "kinoaurora",
+    "kinokulma",
+    "kinolumo",
+    "kinopiispanristi",
+    "kinopirtti",
+    "korjaamo",
+    "kulttuurimylly",
+    "savonkinot",
+    "star",
+    "vaakuna"
+   ],
    "r": 0,
    "s": {
     "en": "",
@@ -9960,6 +10026,19 @@
     "fi"
    ]
   },
+  "the human centipede first sequence": {
+   "id": 37169,
+   "img": "data/posters/6f89ec6c60dc90b4.jpg",
+   "r": 5.2,
+   "s": {
+    "en": "",
+    "fi": "Kahden tytön loma saa kauhistuttavan käänteen, kun matkalla juhliin heidän autostaan puhkeaa rengas keskellä pimeää maaseutua. Tytöt etsiytyvät lähimpään taloon hakemaan apua ja päätyvät tietämättään mielipuolisen kirurgin kynsiin."
+   },
+   "tr": "https://www.youtube.com/watch?v=glfBurdSUS8",
+   "ts": [
+    "fi"
+   ]
+  },
   "the hunger games sunrise on the reaping": {
    "id": 1300968,
    "img": "data/posters/08a418319b615a6e.jpg",
@@ -10562,7 +10641,7 @@
   "tony": {
    "id": 1329016,
    "img": "data/posters/ef343d1fb55e5d1c.jpg",
-   "r": 7.2,
+   "r": 7.1,
    "s": {
     "en": "Tony follows 19-year-old Anthony Bourdain at a turning point in his life in 1970s Provincetown, Massachusetts. Restless and uncertain about his future, Tony takes a job in a restaurant kitchen and becomes immersed in the intense and chaotic world of professional cooking. Amid friendships, romance, drugs, and the pressures of kitchen life, he begins to discover discipline and a passion for food. The film captures a pivotal period in which a directionless young man begins to find his own voice and passion, setting him on the path to becoming a world-famous chef.",
     "fi": "19-vuotias Anthony Bourdain matkustaa Provincetowniin ja ajautuu sattumalta ravintolakeittiön kaoottiseen maailmaan. Edessä on kesä, joka mullistaa hänen elämänsä suunnan."
@@ -10717,10 +10796,6 @@
   "two seasons two strangers": {
    "id": 1462735,
    "img": "data/posters/819e3e0324072544.jpg",
-   "kr": "S",
-   "krs": [
-    "kulttuurimylly"
-   ],
    "r": 0,
    "s": {
     "en": "In summer, Nagisa and Natsuo meet by the sea. Their vacant gazes reflect each other as they exchange awkward words and wade into the rain-drenched ocean. In winter, Li, a screenwriter, travels to a snow-covered village. There, she finds a guesthouse run by Benzo.",
@@ -11303,7 +11378,7 @@
   "wicker": {
    "id": 1195803,
    "img": "data/posters/aca6e1cdaad07a60.jpg",
-   "r": 7.6,
+   "r": 7.5,
    "s": {
     "en": "Wicker is a comedy starring Oscar-winner Olivia Colman and Alexander Skarsgård, exploring marriage and the absurdity of societal norms. An unmarried fisherwoman (Olivia Colman) has had enough of the villagers’ narrow-mindedness and decides to commission a husband for herself, made of wicker, from the local basket weaver (Peter Dinklage). The wicker-man (Alexander Skarsgård) turns out to be far more husband-material than the woman imagined. Her surprising spouse awakens new emotions in her and sets off a wave of infatuation, jealousy, and upheaval that threatens to shake the entire village community to its core. This sharp-tongued, humorous and boldly unconventional comedy takes on a completely new perspective on love and marriage. The film had its world premiere at the Sundance Film Festival in 2026.",
     "fi": "Omaperäinen ja sykähdyttävä elokuva Wicker – intohimosta punottu on Oscar-voittaja Olivia Colmanin ja Alexander Skarsgårdin tähdittämä komedia avioliitosta ja yhteiskunnan normien absurdiudesta. Naimaton kalastajanainen (Olivia Colman) saa tarpeekseen kyläläisten ahdasmielisyydestä ja päättää tilata paikalliselta korinpunojalta (Peter Dinklage) itselleen aviomiehen – pajusta. Pajusta punotussa miehessä (Alexander Skarsgård) on aviomiesainesta enemmän kuin nainen olisi osannut odottaa. Yllättävä puoliso herättää naisessa uudenlaisia tunteita ja käynnistää ihastuksen, kateuden, ja mullistusten aallon, joka uhkaa järkyttää koko kyläyhteisöä.",
