@@ -1,4 +1,17 @@
-[token] no usable JWT from the browser session after 3 attempts
-[finnkino] skipped: no token, so this run published no Finnkino data
-[finnkino] every provider that does not need this token still ran
-exit=1
+[token] using FINNKINO_TOKEN from the environment
+[sites] 17 cinemas
+[schedule] 2026-12-15: 162 showtimes
+[schedule] 2026-12-16: 461 showtimes
+[schedule] 2026-12-17: 387 showtimes
+[schedule] 2026-12-18: 411 showtimes
+[schedule] 2026-12-19: 483 showtimes
+[schedule] 2026-12-20: 421 showtimes
+[schedule] 2026-12-21: 382 showtimes
+[tmdb] no TMDB match (1): Miehenpuolet
+[tmdb] weak candidate kept, not searched until 2026-12-16 (4): Arne lähtee avaruuteen -> Arne Goes to Space | Buddy -> Buddy | Fatherland -> Fatherland | Verikreivitär -> Die Blutgräfin
+[tmdb] 0 new lookups, 0 re-checks, cache 255, 153 mergeable by id
+[films] 45 film entries
+[attrs] dropped, neither format nor language (10): Ennakko | IV | Maxim | OCAP | Pkseutu | SEVERAL | TKU & R | Tampere | Varaus20 | myFinnkino
+[schedule] 17 venue files written, 0 kept as-is
+done
+exit=0
