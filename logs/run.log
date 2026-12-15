@@ -1,17 +1,4 @@
-[token] using FINNKINO_TOKEN from the environment
-[sites] 17 cinemas
-[schedule] 2026-12-15: 395 showtimes
-[schedule] 2026-12-16: 459 showtimes
-[schedule] 2026-12-17: 387 showtimes
-[schedule] 2026-12-18: 258 showtimes
-[schedule] 2026-12-19: 300 showtimes
-[schedule] 2026-12-20: 255 showtimes
-[schedule] 2026-12-21: 232 showtimes
-[tmdb] no TMDB match (3): Dyyni: Osat 1 ja 2 | Miehenpuolet | Nelli Rapp: Portti varjomaailmaan
-[tmdb] weak candidate kept, not searched until 2026-12-16 (6): André Rieu’s 2026 Christmas Concert: Let It Snow -> Andre Rieu's 2026 Christmas Concert Let It Snow | Arne lähtee avaruuteen -> Arne Goes to Space | Buddy -> Buddy | Fatherland -> Fatherland | Me olemme Pariisin orkesteri -> Nous, l'Orchestre | Verikreivitär -> Die Blutgräfin
-[tmdb] 0 new lookups, 0 re-checks, cache 255, 153 mergeable by id
-[films] 53 film entries
-[attrs] dropped, neither format nor language (10): Ennakko | IV | Maxim | OCAP | Pkseutu | SEVERAL | TKU & R | Tampere | Varaus20 | myFinnkino
-[schedule] 17 venue files written, 0 kept as-is
-done
-exit=0
+[token] no usable JWT from the browser session after 3 attempts
+[finnkino] skipped: no token, so this run published no Finnkino data
+[finnkino] every provider that does not need this token still ran
+exit=1

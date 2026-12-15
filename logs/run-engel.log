@@ -1,10 +1,4 @@
-[engel] 3 date(s) listed with no time anywhere, skipped: 01-06, 01-08, 12-18 -- Club Kid | Behemoth! | Rakastettu | Siinä hetkessä | Arne lähtee avaruuteen | Fatherland
-[engel] film pages: 10 parsed, 0 with nothing usable, 17/17 showtimes rated
-[engel] strand prefix split off 5 showtimes
-[engel] Kino Engel: 17 showtimes, 6 dates
-[engel] synopses merged: 0
-[run] venuelists-local.json rewritten
-[run] http: 0 revalidated (304), 11 full, 0 not stored (origin said no-store), 0 cache entries written
+[engel] FAILED: <urlopen error [Errno 8] nodename nor servname provided, or not known>
 [run] hosts: 1 attempted -- kinoengel.fi
-[run] engel: 1 venues, 17 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-exit=0
+[run] engel: 0 venues, 0 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 1 failures
+exit=1
