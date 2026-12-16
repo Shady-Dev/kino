@@ -3928,8 +3928,7 @@
     "star",
     "studio123jarvenpaa",
     "vaakuna",
-    "vihdinkino",
-    "virtainpirtti"
+    "vihdinkino"
    ],
    "r": 7.3,
    "s": {
@@ -9302,6 +9301,14 @@
    },
    "tr": ""
   },
+  "siinä hetkessä": {
+   "r": 0,
+   "s": {
+    "en": "",
+    "fi": "Nykyelokuvan suurnimiin lukeutuvan japanilaisohjaaja Ryūsuke Hamaguchin ( Drive My Car , Evil Does Not Exist ) uusi elokuva Siinä hetkessä on draama elämän äkkikäänteistä, kohtaamisesta, joka on yhtä aikaa odotettu ja odottamaton, sekä itsepintaisesta halusta tehdä mahdottomasta mahdollista. Marie-Lou johtaa Pariisin laitamilla sijaitsevaa iäkkäiden ihmisten hoivakotia ja pyrkii muutosvastarinnasta ja vallitsevista rakenteista huolimatta ottamaan käyttöön metodin, joka perustuu asukkaiden kohtaamiseen heidän ehdoillaan. Sattumanvarainen tapaaminen ja keskustelut vakavasti sairaan japanilaisen teatteriohjaajan Marin kanssa auttavat molempia syventämään ajatuksiaan ja ymmärtämään, miksi elämme. Pääosien esittäjät Virginie Efira ja Tao Okamoto voittivat yhdessä parhaan naispääosan esittäjän palkinnon Cannesissa 2026. Filosofi Maho Isonon ja lääketieteellisen antropologin Makiko Miyanon yhteydenpitoon perustuva Siinä hetkessä on myös Japanin Oscar-ehdokas. Luova Eurooppa -ohjelman - MEDIA -tuella."
+   },
+   "tr": ""
+  },
   "siirtyy teijo lindström milana misic syysillan syleilyssä": {
    "r": 0,
    "s": {
@@ -11302,6 +11309,19 @@
     "fi": "Ohjaaja-käsikirjoittaja-näyttelijä Barbara Lodenin uraauurtava Wanda sai Suomen valkokangasensi-iltansa Cinema Orionissa heinäkuussa 2021. Wandan (Loden) elämä kotiäidinä hiilitehtaiden varjostamassa pikkukaupungissa ei ollut hänen tarkoituksensa. Hän haluaa jotain enemmän ja ehkä ennen kaikkea jotain omaa. Wanda jättää kaiken taakseen, mutta ei ole helppoa luoda jotain tyhjästä. Wanda purkaa amerikkalaisen unelman. Tarina tien päällä on kuin Bonnie and Clyde ilman romanssia. Lodenin ainoaksi täyspitkäksi ohjaustyöksi jäänyt elokuva tuntee hahmonsa ja kuvaa tämän ahdistusta häikäilemättömällä tarkkuudella ja tunteiluun sortumatta. Aikanaan sivuutettu, vuosia lähes kadoksissa ollut indie-klassikko on yhden naisen voimannäyte, joka on vuosien saatossa vain kasvattanut teräänsä yleisön sekä kriitikoiden silmissä ja inspiroinut elokuvantekijöitä puolen vuosisadan ajan. ” I think that there is a miracle in Wanda ” – Marguerite Duras"
    },
    "tr": "https://www.youtube.com/watch?v=KF32MBvdy70"
+  },
+  "werwulf": {
+   "id": 1421903,
+   "img": "data/posters/4e07dafe25b1039a.jpg",
+   "r": 0,
+   "s": {
+    "en": "A harrowing tale of devotion, damnation and the devil within.",
+    "fi": "Rober Eggersin WERWULF on hänen tähänastisista teoksistaan intensiivisin ja hyytävin. Se on armoton tarina uskollisuudesta, kadotuksesta ja sisällämme piilevästä pahuudesta."
+   },
+   "tr": "https://www.youtube.com/watch?v=CL1EFACsWag",
+   "ts": [
+    "en"
+   ]
   },
   "whalefall": {
    "id": 1255833,

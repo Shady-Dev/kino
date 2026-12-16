@@ -1,12 +1,12 @@
 [kinojuha] Kino Juha: 8 showtimes, 6 dates
 [kinojuha] VIP-Sali: 9 showtimes, 7 dates
 [kinojuha] synopses merged: 0
-[biovuoksi] Bio Vuoksi: 18 showtimes, 7 dates
+[biovuoksi] Bio Vuoksi: 17 showtimes, 7 dates
 [biovuoksi] synopses merged: 0
-[http] 403 from k-kino.fi, gave up after 3 attempt(s) -- Server: cloudflare; CF-Ray: a6ad99a06a2e5efe-SJC
+[http] 403 from k-kino.fi, gave up after 3 attempt(s) -- Server: cloudflare; CF-Ray: a6ae1650d98fb06c-IAD
 [kkino] FAILED: HTTP Error 403: Forbidden
-[run] http: 0 revalidated (304), 16 full, 16 not stored (origin said no-store), 0 cache entries written
+[run] http: 0 revalidated (304), 15 full, 15 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 3 attempted -- biovuoksi.fi, k-kino.fi, kinojuha.fi
-[run] etiketti: 3 venues, 35 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 1 failures
-[run] timing: 3 site(s), 43.7s of fetching added up across workers that overlap, longest site 19.1s, longest queue wait 7.7s, 19.1s wall from this module's first fetch starting to its last ending
+[run] etiketti: 3 venues, 34 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 1 failures
+[run] timing: 3 site(s), 36.9s of fetching added up across workers that overlap, longest site 15.8s, longest queue wait 6.4s, 18.0s wall from this module's first fetch starting to its last ending
 exit=1

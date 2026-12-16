@@ -1,11 +1,11 @@
-[kinokilta] 53 screening(s) listed, 20 film page(s) read
+[kinokilta] 56 screening(s) listed, 22 film page(s) read
 [kinokilta] omitted 0 confirmed non-film(s) by evidence-backed exclusion over 0 screening(s), and 0 unresolved over 0
 [kinokilta] override retkikino-2026: evidence-unavailable
 [kinokilta] 3 synopsis/synopses withheld, no language settled: ChaO, Lyhytelokuvapäivä, S Nicholas and the Lost Letter
 [kinokilta] 3 film(s) with a language name not read, that part left blank: Lyhytelokuvapäivä (Useita); Maan laulu (kurdi); Tiger on the Beat (Kantoninkiina)
-[kinokilta] Kino Kilta: 53 showtimes, 20 dates
-[kinokilta] Kino Kilta: 53 showtimes, 20 dates
-[kinokilta] synopses merged: 0
+[kinokilta] Kino Kilta: 56 showtimes, 23 dates
+[kinokilta] Kino Kilta: 56 showtimes, 23 dates
+[kinokilta] synopses merged: 2
 [kinolaika] 89 screening(s) listed, 41 film page(s) read
 [kinolaika] omitted 0 confirmed non-film(s) by evidence-backed exclusion over 0 screening(s), and 21 unresolved over 30
 [kinolaika] unresolved: Antti Autio, Avengers: Doomsday, Eternal Erection, Hopeasiivet, Kino Iglu: Bellevillen kolmoset, Lyhytelokuvapäivä: Coffee n' Movies, Lyhytelokuvapäivä: Kerttu Matinpuro -elokuvat, Lyhytelokuvapäivä: Ovis Aries, Lyhytelokuvapäivä: PÄIVÄLIPPU, Lyhytelokuvapäivä: Satumaa, Lyhytelokuvapäivä: Stadin AO-sarja, Lyhytelokuvapäivä: Toivo
@@ -18,14 +18,14 @@
 [kinolaika] Kino Laika: 59 showtimes, 19 dates
 [kinolaika] Kino Laika: 59 showtimes, 19 dates
 [kinolaika] synopses merged: 0
-[kinomyyri] 23 screening(s) listed, 14 film page(s) read
+[kinomyyri] 22 screening(s) listed, 14 film page(s) read
 [kinomyyri] omitted 0 confirmed non-film(s) by evidence-backed exclusion over 0 screening(s), and 2 unresolved over 4
 [kinomyyri] unresolved: Avengers: Doomsday, Erikoisnäytös: Maan laulu
 [kinomyyri] override kojootti-vs-acme-dub: evidence-unavailable
 [kinomyyri] override must-pori-nakku: evidence-unavailable
 [kinomyyri] 2 film(s) with a language name not read, that part left blank: Fatherland (saksan); Lapin sota (saksan)
-[kinomyyri] Kino Myyri: 19 showtimes, 8 dates
-[kinomyyri] Kino Myyri: 19 showtimes, 8 dates
+[kinomyyri] Kino Myyri: 18 showtimes, 8 dates
+[kinomyyri] Kino Myyri: 18 showtimes, 8 dates
 [kinomyyri] synopses merged: 0
 [kinokonepaja] 45 screening(s) listed, 15 film page(s) read
 [kinokonepaja] omitted 0 confirmed non-film(s) by evidence-backed exclusion over 0 screening(s), and 2 unresolved over 2
@@ -36,8 +36,8 @@
 [kinokonepaja] Kino Konepaja: 43 showtimes, 23 dates
 [kinokonepaja] Kino Konepaja: 43 showtimes, 23 dates
 [kinokonepaja] synopses merged: 0
-[run] http: 0 revalidated (304), 94 full, 16 not stored (origin said no-store), 22 cache entries written
+[run] http: 0 revalidated (304), 96 full, 16 not stored (origin said no-store), 24 cache entries written
 [run] hosts: 4 attempted -- kinokonepaja.fi, kinomyyri.fi, www.kinokilta.fi, www.kinolaika.fi
-[run] kinola: 4 venues, 174 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 4 site(s), 208.3s of fetching added up across workers that overlap, longest site 96.5s, longest queue wait 51.5s, 98.3s wall from this module's first fetch starting to its last ending
+[run] kinola: 4 venues, 176 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
+[run] timing: 4 site(s), 189.6s of fetching added up across workers that overlap, longest site 83.6s, longest queue wait 44.3s, 85.1s wall from this module's first fetch starting to its last ending
 exit=0
