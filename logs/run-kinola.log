@@ -1,12 +1,12 @@
-[kinokilta] 31 screening(s) listed, 19 film page(s) read
+[kinokilta] 53 screening(s) listed, 20 film page(s) read
 [kinokilta] omitted 0 confirmed non-film(s) by evidence-backed exclusion over 0 screening(s), and 0 unresolved over 0
 [kinokilta] override retkikino-2026: evidence-unavailable
 [kinokilta] 3 synopsis/synopses withheld, no language settled: ChaO, Lyhytelokuvapäivä, S Nicholas and the Lost Letter
-[kinokilta] 2 film(s) with a language name not read, that part left blank: Lyhytelokuvapäivä (Useita); Tiger on the Beat (Kantoninkiina)
-[kinokilta] Kino Kilta: 31 showtimes, 14 dates
-[kinokilta] Kino Kilta: 31 showtimes, 14 dates
+[kinokilta] 3 film(s) with a language name not read, that part left blank: Lyhytelokuvapäivä (Useita); Maan laulu (kurdi); Tiger on the Beat (Kantoninkiina)
+[kinokilta] Kino Kilta: 53 showtimes, 20 dates
+[kinokilta] Kino Kilta: 53 showtimes, 20 dates
 [kinokilta] synopses merged: 0
-[kinolaika] 90 screening(s) listed, 42 film page(s) read
+[kinolaika] 89 screening(s) listed, 41 film page(s) read
 [kinolaika] omitted 0 confirmed non-film(s) by evidence-backed exclusion over 0 screening(s), and 21 unresolved over 30
 [kinolaika] unresolved: Antti Autio, Avengers: Doomsday, Eternal Erection, Hopeasiivet, Kino Iglu: Bellevillen kolmoset, Lyhytelokuvapäivä: Coffee n' Movies, Lyhytelokuvapäivä: Kerttu Matinpuro -elokuvat, Lyhytelokuvapäivä: Ovis Aries, Lyhytelokuvapäivä: PÄIVÄLIPPU, Lyhytelokuvapäivä: Satumaa, Lyhytelokuvapäivä: Stadin AO-sarja, Lyhytelokuvapäivä: Toivo
 [kinolaika] override a-fox-under-a-pink-moon: evidence-unavailable
@@ -15,8 +15,8 @@
 [kinolaika] override pikku-kummitus-lapanen-keppostelee: evidence-unavailable
 [kinolaika] override two-seasons-two-strangers: evidence-unavailable
 [kinolaika] 1 film(s) with a language name not read, that part left blank: Maan laulu (kurdi)
-[kinolaika] Kino Laika: 60 showtimes, 19 dates
-[kinolaika] Kino Laika: 60 showtimes, 19 dates
+[kinolaika] Kino Laika: 59 showtimes, 19 dates
+[kinolaika] Kino Laika: 59 showtimes, 19 dates
 [kinolaika] synopses merged: 0
 [kinomyyri] 23 screening(s) listed, 14 film page(s) read
 [kinomyyri] omitted 0 confirmed non-film(s) by evidence-backed exclusion over 0 screening(s), and 2 unresolved over 4
@@ -27,17 +27,17 @@
 [kinomyyri] Kino Myyri: 19 showtimes, 8 dates
 [kinomyyri] Kino Myyri: 19 showtimes, 8 dates
 [kinomyyri] synopses merged: 0
-[kinokonepaja] 44 screening(s) listed, 14 film page(s) read
+[kinokonepaja] 45 screening(s) listed, 15 film page(s) read
 [kinokonepaja] omitted 0 confirmed non-film(s) by evidence-backed exclusion over 0 screening(s), and 2 unresolved over 2
 [kinokonepaja] unresolved: Everest: The Other Side, High Ground
 [kinokonepaja] override edward-scissorhands: evidence-unavailable
 [kinokonepaja] override gremlins: evidence-unavailable
 [kinokonepaja] override nightmare-on-elm-street: evidence-unavailable
-[kinokonepaja] Kino Konepaja: 42 showtimes, 22 dates
-[kinokonepaja] Kino Konepaja: 42 showtimes, 22 dates
+[kinokonepaja] Kino Konepaja: 43 showtimes, 23 dates
+[kinokonepaja] Kino Konepaja: 43 showtimes, 23 dates
 [kinokonepaja] synopses merged: 0
-[run] http: 0 revalidated (304), 93 full, 16 not stored (origin said no-store), 20 cache entries written
+[run] http: 0 revalidated (304), 94 full, 16 not stored (origin said no-store), 22 cache entries written
 [run] hosts: 4 attempted -- kinokonepaja.fi, kinomyyri.fi, www.kinokilta.fi, www.kinolaika.fi
-[run] kinola: 4 venues, 152 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 4 site(s), 194.4s of fetching added up across workers that overlap, longest site 91.1s, longest queue wait 46.1s, 97.0s wall from this module's first fetch starting to its last ending
+[run] kinola: 4 venues, 174 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
+[run] timing: 4 site(s), 208.3s of fetching added up across workers that overlap, longest site 96.5s, longest queue wait 51.5s, 98.3s wall from this module's first fetch starting to its last ending
 exit=0

@@ -1,8 +1,14 @@
-[kinopiispanristi] FAILED: https://www.kinopiispanristi.fi/: the host served a bot-check page in place of the programme (12120 B served, titled "One moment, please...", Server: openresty/1.31.1.1)
-[kinolumo] FAILED: https://www.kinolumo.fi/: the host served a bot-check page in place of the programme (12112 B served, titled "One moment, please...", Server: openresty/1.31.1.1)
-[laitilankino] FAILED: https://www.laitilankino.fi/: the host served a bot-check page in place of the programme (12122 B served, titled "One moment, please...", Server: openresty/1.31.1.1)
-[run] http: 0 revalidated (304), 3 full, 3 not stored (origin said no-store), 0 cache entries written
+[kinopiispanristi] film pages: 15 with a synopsis, 0 without, 15 films
+[kinopiispanristi] Kino Piispanristi: 112 showtimes, 9 dates
+[kinopiispanristi] synopses merged: 0
+[kinolumo] film pages: 11 with a synopsis, 0 without, 11 films
+[kinolumo] Kino Lumo: 92 showtimes, 8 dates
+[kinolumo] synopses merged: 0
+[laitilankino] film pages: 3 with a synopsis, 1 without, 4 films
+[laitilankino] Laitilan Kino: 8 showtimes, 4 dates
+[laitilankino] synopses merged: 0
+[run] http: 0 revalidated (304), 33 full, 0 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 3 attempted -- www.kinolumo.fi, www.kinopiispanristi.fi, www.laitilankino.fi
-[run] cinemahouse: 0 venues, 0 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 3 failures
-[run] timing: 3 site(s), 3.3s of fetching added up across workers that overlap, longest site 1.2s, longest queue wait 24.0s, 2.1s wall from this module's first fetch starting to its last ending
-exit=1
+[run] cinemahouse: 3 venues, 212 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
+[run] timing: 3 site(s), 70.7s of fetching added up across workers that overlap, longest site 32.1s, longest queue wait 20.0s, 32.1s wall from this module's first fetch starting to its last ending
+exit=0
