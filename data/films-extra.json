@@ -779,6 +779,7 @@
     "biosalo",
     "biosavoy",
     "biostara",
+    "cinemantsala",
     "ihmekompleksi",
     "isohannu",
     "julia",
@@ -835,6 +836,7 @@
     "biosalo",
     "biosavoy",
     "biostara",
+    "cinemantsala",
     "ihmekompleksi",
     "isohannu",
     "julia",
@@ -901,7 +903,7 @@
   "billie maailmojen välissä på svenska": {
    "id": 1538497,
    "img": "data/posters/4634d78853ec8f0d.jpg",
-   "r": 6.4,
+   "r": 6.5,
    "s": {
     "en": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
     "fi": "BILLIE MAAILMOJEN VÄLISSÄ esittelee meille impulsiivisen ja omintakeisen teinitytön nimeltä Billie (äänenä Hailee Steinfeld) ja tämän ylisuojelevan äidin Alicen (äänenä Rashida Jones). Kun Billie saa yllättäen käyttöönsä salaisia taikavoimia, hän tempautuu saman tien kotoaan maagiseen Hexen valtakuntaan, missä häntä ovat vastaanottamassa Ms. Quill (äänenä Tracey Ullman) ja Elias Quire (äänenä Stephen Fry). Huikean matkansa edetessä Billie saa selville perhesalaisuuksia, jotka voivat mullistaa noitien taikamaailman ikiajoiksi. Elokuvan edessä nähdään Malcon Piercen ja Fawn Veerasunthornin ohjaama lyhytelokuva \"Lilo & Scratch\", kesto: 00:06:10. Elokuvan \"Billie maailmojen välissä\" kesto on 01:43:17."
@@ -1866,6 +1868,7 @@
     "biosalo",
     "biosavoy",
     "biostara",
+    "cinemantsala",
     "elokuviin",
     "helios",
     "isohannu",
@@ -1926,6 +1929,7 @@
     "biosalo",
     "biosavoy",
     "biostara",
+    "cinemantsala",
     "elokuviin",
     "helios",
     "isohannu",
@@ -2375,13 +2379,14 @@
   },
   "george michael the faith tour": {
    "id": 1649403,
+   "img": "data/posters/ab35e373af42f3c1.jpg",
    "r": 0,
    "s": {
     "en": "George Michael was one of the most influential stars of his generation; his voice and songwriting defined an era. Assembled from rediscovered, previously unseen and unheard 35mm footage of his 1988 performance at the Palais Omnisports de Paris-Bercy, this new concert film captures George at the height of his creative power during the record-breaking Faith Tour. Expertly restored and remastered, the film transforms a defining cultural moment into a spectacular cinema experience. An original short film by Mary McCartney opens the feature, using newly discovered audio and imagery from 1986–1988 – the Faith era – creating a rare and intimate ‘time capsule’, offering a vivid insight into George’s mindset at this pivotal moment in his life.",
     "fi": "George Michael oli sukupolvensa vaikutusvaltaisimpia tähtiä. Hänen äänensä ja lahjakkuutensa lauluntekijänä määrittelivät kokonaisen aikakauden. Ennennäkemättömästä 35 mm:n filmimateriaalista koottu konserttielokuva vangitsee George Michaelin vuoden 1988 esiintymisen Pariisin Palais Omnisports de Paris-Bercyssä. Upeasti restauroitu ja uudelleen masteroitu elokuva tallentaa yhden populaarikulttuurin merkittävimmistä hetkistä vaikuttavaksi elokuvateatterikokemukseksi. Elokuvan avaa Mary McCartneyn ohjaama alkuperäinen lyhytelokuva, joka hyödyntää vastikään löydettyä ääni- ja kuvamateriaalia vuosilta 1986-1988, tarjoten intiimin katsauksen Georgen ajatusmaailmaan hänen elämänsä käänteentekevällä hetkellä.",
     "sv": "En ny konsertfilm med och om legenden George Michael. George Michael var en av sin generations mest inflytelserika stjärnor; hans röst och låtskrivande definierade en era. Den här nya konsertfilmen, sammansatt av återupptäckt, aldrig tidigare sett eller hört 35mm-material från hans uppträdande på Palais Omnisports de Paris-Bercy 1988, fångar George på toppen av sin kreativa förmåga under den rekordbrytande Faith-turnén. Mästerligt återställd och remastrad, omvandlar filmen ett kulturdefinierande ögonblick till en spektakulär bioupplevelse. En originalkortfilm av Mary McCartney, som använder nyligen upptäckt ljud- och bildmaterial från 1986-1988 - Faith-eran - inleder filmen och skapar en ovanlig och intim \"tidskapsel\", som ger en levande inblick i hur George tänkte och kände under den här avgörande perioden av sitt liv."
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=H_NwyHRY9yk"
   },
   "george michael the faith tour yksittäisnäytös": {
    "id": 1649403,
@@ -2970,17 +2975,13 @@
   },
   "how to rob a bank": {
    "id": 1437511,
-   "img": "data/posters/8b1166ae143c79d4.jpg",
-   "r": 6.6,
+   "r": 0,
    "s": {
-    "en": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
+    "en": "",
     "fi": "HOW TO ROB A BANK -elokuvassa sosiaalisen median taitava pankkiryöstäjäjoukko lähettää uhkarohkeat ryöstönsä suorina lähetyksinä tietämättä, että heidän alati kasvava viraalijulkisuutensa on saanut kokeneen FBI-agentin ja nerokkaan ohjelmistoinsinöörin heidän jäljilleen. Vaikka tämä epätodennäköinen kaksikko pääsee yhä lähemmäs, rikollisjoukkio koettelee rajojaan ja panee kaiken peliin vakaumuksensa – ja tähänastisen kunnianhimoisimman ryöstönsä – puolesta.",
     "sv": "Livestreamande bankrånare i en actionfilm med en exceptionell rollista. Ett gäng bankrånare livesänder sina kupper för en växande publik på nätet. Men medan deras virala berömmelse skjuter i höjden, inser de inte att de samtidigt har hamnat i siktet för en rutinerad FBI-agent och en smart hacker. Trots att den osannolika duon kommer allt närmare vägrar rånarligan att backa. I stället pressar de sig själva till bristningsgränsen och riskerar allt för sina övertygelser - för sin största kupp."
    },
-   "tr": "https://www.youtube.com/watch?v=MVvWKh336m4",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "hui kauhava clayface": {
    "id": 1400940,
@@ -3909,7 +3910,6 @@
     "kinomyyri",
     "kinopiispanristi",
     "kinopirtti",
-    "kinoset",
     "kinotar",
     "kinotervakoski",
     "kinovirta",
@@ -4542,13 +4542,12 @@
   },
   "klara ja aurinko": {
    "id": 858035,
-   "img": "data/posters/7633771831e9d4b8.jpg",
-   "r": 6.3,
+   "r": 0,
    "s": {
     "en": "Based on the bestselling novel from Nobel Prize-winner Kazuo Ishiguro and written and directed by Academy-Award® winner Taika Waititi (Jojo Rabbit), Klara and the Sun introduces audiences to Klara (Jenna Ortega), an Artificial Friend who wants nothing more than to find the perfect home. When Klara meets Josie (Mia Tharia), each immediately senses a kindred spirit in the other. Josie has a fraught relationship with her mother (Amy Adams) and they’ve suffered great loss, but Klara’s innocent wonder and unwavering loyalty begin to heal the family and bring light to Josie’s complicated world.",
     "fi": "Klara (Jenna Ortega) on keinotekoinen ystävä, jonka suurin toive on löytää täydellinen koti. Kun Klara kohtaa Josien (Mia Tharia), he tunnistavat heti toisissaan hengenheimolaisen. Josien suhde äitiinsä (Amy Adams) on vaikea, ja perhettä ovat koetelleet raskaat menetykset. Klaran viaton ihmettely ja horjumaton uskollisuus alkavat kuitenkin eheyttää perhettä ja tuoda valoa Josien monimutkaiseen maailmaan. Oscar®-palkitun Taika Waititin (Jojo Rabbit) käsikirjoittama ja ohjaama Klara ja Aurinko perustuu Nobel-palkitun Kazuo Ishiguron samannimiseen menestysromaaniin."
    },
-   "tr": "https://www.youtube.com/watch?v=wixzainceAE"
+   "tr": ""
   },
   "klassikkoelokuva a better tomorrow": {
    "r": 0,
@@ -5475,7 +5474,6 @@
     "kinopiispanristi",
     "kinopirtti",
     "kinosampo",
-    "kinoset",
     "kinotar",
     "kinotoijala",
     "kkino",
@@ -5548,7 +5546,6 @@
     "kinopiispanristi",
     "kinopirtti",
     "kinosampo",
-    "kinoset",
     "kinotar",
     "kinotoijala",
     "kkino",
@@ -5736,19 +5733,6 @@
     "fi": "TALK TO ME- ja BRING HER BACK -elokuvien tuottajilta uusi, omaperäinen painajainen. Kahden teinipojan on paettava väkivaltaista olentoa, joka ottaa sen ihmisen hahmon, jota he eniten haluavat – eli toisensa."
    },
    "tr": ""
-  },
-  "lex julia": {
-   "id": 1450457,
-   "img": "data/posters/c7eca1af3b9c6236.jpg",
-   "r": 0,
-   "s": {
-    "en": "Julia travels to her new friend Anna's private island and meets Anna's husband JP, whom she recognises from a past traumatic encounter.",
-    "fi": ""
-   },
-   "tr": "",
-   "ts": [
-    "en"
-   ]
   },
   "liekki ja nuoli": {
    "id": 32563,
@@ -6920,13 +6904,11 @@
    "krs": [
     "biorex",
     "biorexkokkola",
-    "biosade",
     "biosavoy",
     "gilda",
     "isohannu",
     "kino123",
     "kinoelo",
-    "kinohirvi",
     "kinokulma",
     "kinolaika",
     "kinomania",
@@ -7320,7 +7302,6 @@
    "kr": "K-7",
    "krs": [
     "kinolaika",
-    "kisakino",
     "kuvakukko",
     "lieksankino",
     "niagara",
@@ -11382,7 +11363,6 @@
    "krs": [
     "biorex",
     "biosavoy",
-    "gilda",
     "helios",
     "kuvakukko",
     "lieksankino",
@@ -11391,7 +11371,7 @@
     "star",
     "studio123kouvola"
    ],
-   "r": 7.6,
+   "r": 7.5,
    "s": {
     "en": "The captivating film Wicker – A Love Woven from Passion is a comedy about marriage and the absurdity of social conventions, starring Academy Award winner Olivia Colman and Alexander Skarsgård. Fed up with the narrow-mindedness of her fellow villagers, an unmarried fisherwoman (Olivia Colman)decides to commission a husband made of willow from the local basket weaver (Peter Dinklage). The willow-woven man (Alexander Skarsgård) turns out to have far more to offer as a husband than she could ever haveimagined. Her unexpected spouse awakens new feelings in her and sets off a wave of infatuation, jealousy and upheaval that threatens to turn the entire village upside down. Sharp-witted, humorous and daringly subversive, this comedy challenges audiences to look at love and marriage from an entirely new perspective.",
     "fi": "Omaperäinen ja sykähdyttävä elokuva Wicker – intohimosta punottu on Oscar-voittaja Olivia Colmanin ja Alexander Skarsgårdin tähdittämä komedia avioliitosta ja yhteiskunnan normien absurdiudesta. Naimaton kalastajanainen (Olivia Colman) saa tarpeekseen kyläläisten ahdasmielisyydestä ja päättää tilata paikalliselta korinpunojalta (Peter Dinklage) itselleen aviomiehen – pajusta. Pajusta punotussa miehessä (Alexander Skarsgård) on aviomiesainesta enemmän kuin nainen olisi osannut odottaa. Yllättävä puoliso herättää naisessa uudenlaisia tunteita ja käynnistää ihastuksen, kateuden, ja mullistusten aallon, joka uhkaa järkyttää koko kyläyhteisöä. Teräväkielinen, humoristinen ja normeja uskaliaasti rikkova komedia haastaa pohtimaan rakkautta ja avioliittoa täysin uudesta näkökulmasta. Elokuvan maailmanensi-ilta oli Sundance-elokuvajuhlilla vuonna 2026."
@@ -11413,7 +11393,6 @@
    "kr": "K-16",
    "krs": [
     "biograni",
-    "cinemantsala",
     "gilda",
     "kinoaurora",
     "kinokonepaja",
@@ -11591,5 +11570,5 @@
    "tr": ""
   }
  },
- "generated": "2026-12-15"
+ "generated": "2026-12-16"
 }
