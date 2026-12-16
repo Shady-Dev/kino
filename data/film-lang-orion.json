@@ -60,7 +60,7 @@
  },
  "kana": {
   "price": "",
-  "at": "2026-12-14T17:47:21+00:00",
+  "at": "2026-12-16T18:12:40+00:00",
   "fields": {
    "lang": "EL-A, FI-S",
    "len": "96",
@@ -82,6 +82,18 @@
    "syn_fi": "Cannesin pääkilpasarjan parhaan ohjauksen palkinnon voittanut La bola negra on kansainvälisen lehdistön mukaan ”vaikuttava”, ”tyrmäävä”, ”kautta aikojen tärkein historiallinen queer-kuvaelma”. Elokuvan taustalla on Espanjan sisällissodassa teloitetun runoilijan Federico García Lorcan hahmo ja hänen keskeneräiseksi jäänyt romaaninsa. Tarinassa kuvataan kolmen homoseksuaalin kohtaloita vuosina 1932, 1937 ja 2017. Yhteen nivoutuvat sota, kielletty halu, suru, syyllisyys ja vaietut perhesalaisuudet. Javier Calvon ja Javier Ambrossin ohjaaman elokuvan rooleissa vakuuttavat sekä nuoret gay-näyttelijät (mm. laulaja Guitarricadelafuente) että veteraanitähdet Lola Dueñas, Glenn Close ja Pénelope Cruz."
   }
  },
+ "lumikuningatar": {
+  "price": "",
+  "at": "2026-12-16T18:12:40+00:00",
+  "fields": {
+   "lang": "FI-A, EN-S",
+   "len": "88",
+   "rating": "K-7",
+   "year": "1986",
+   "syn_fi": "Suomalainen lastenelokuva pääsi kukoistukseensa vasta 1980-luvun myötä. Vuosikymmenen merkittäviin lajityyppiä edustajiin kuuluu Päivi Hartzellin ohjaama fantasiasävytteinen Lumikuningatar. Sen pohjana on H.C. Andersenin samanniminen satu vuodelta 1845. Satu Silvo tulkitsee yhdessä varhaisista elokuvapäärooleistaan kylmäävän nimiosan maailmanvaltiudesta himoitsevasta kuningattaresta. Jukka Linkola voitti Jussin musiikista.",
+   "syn_en": "Finnish children’s cinema did not truly flourish until the 1980s. Among the decade’s most significant examples of the genre is Päivi Hartzell’s fantasy-tinged The Snow Queen, based on Hans Christian Andersen’s 1845 fairy tale of the same name. In one of her early leading film roles, Satu Silvo gives a chilling performance in the title role as a queen lusting after world domination. Jukka Linkola won a Jussi Award for his score."
+  }
+ },
  "metsasota-ja-rauha": {
   "price": "",
   "at": "2026-12-15T14:02:42+00:00",
@@ -96,7 +108,7 @@
  },
  "minotaur": {
   "price": "",
-  "at": "2026-12-14T17:47:21+00:00",
+  "at": "2026-12-16T18:12:40+00:00",
   "fields": {
    "lang": "RU-A, FI-S, SV-S",
    "len": "141",
@@ -107,7 +119,7 @@
  },
  "vinyl-sessions-orion-master-of-puppets": {
   "price": "",
-  "at": "2026-12-14T17:47:21+00:00",
+  "at": "2026-12-16T18:12:40+00:00",
   "fields": {
    "len": "60",
    "year": "1986",
@@ -117,7 +129,7 @@
  },
  "vuono": {
   "price": "",
-  "at": "2026-12-14T17:47:21+00:00",
+  "at": "2026-12-16T18:12:40+00:00",
   "fields": {
    "lang": "NO-A, RO-A, EN-A, EN-S",
    "len": "146",

@@ -231,6 +231,14 @@
     "en"
    ]
   },
+  "angry birds elokuva 3": {
+   "r": 0,
+   "s": {
+    "en": "",
+    "fi": "Tänä jouluna yksi vihainen lintu kohtaa suurimman haasteensa koskaan. Vanhemmuudesta selviäminen… samalla kun pelastaa koko maailman!"
+   },
+   "tr": ""
+  },
   "angry birds movie 3": {
    "r": 0,
    "s": {
@@ -794,11 +802,12 @@
     "kotkanleffat",
     "leffabuumi",
     "levisummit",
+    "lieksankino",
     "savonkinot",
     "star",
     "studio123jarvenpaa"
    ],
-   "r": 6.4,
+   "r": 6.5,
    "s": {
     "en": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
     "fi": "Billie maailmojen välissä esittelee meille impulsiivisen ja omintakeisen teinitytön nimeltä Billie ja tämän ylisuojelevan äidin Alicen. Kun Billie saa yllättäen käyttöönsä salaisia taikavoimia, hän tempautuu saman tien kotoaan maagiseen Hexen valtakuntaan, missä häntä ovat vastaanottamassa Ms. Quill ja Elias Quire. Huikean matkansa edetessä Billie saa selville perhesalaisuuksia, jotka voivat mullistaa noitien taikamaailman ikiajoiksi. Puhuttu suomeksi!"
@@ -851,6 +860,7 @@
     "kotkanleffat",
     "leffabuumi",
     "levisummit",
+    "lieksankino",
     "savonkinot",
     "star",
     "studio123jarvenpaa"
@@ -3585,6 +3595,7 @@
    "kr": "K-12",
    "krs": [
     "bioforum",
+    "korjaamo",
     "levisummit"
    ],
    "r": 0,
@@ -3920,6 +3931,7 @@
     "kinotar",
     "kinotervakoski",
     "kinovirta",
+    "korjaamo",
     "kotkanleffat",
     "kulttuurimylly",
     "leffabuumi",
@@ -5355,6 +5367,7 @@
     "kinokonepaja",
     "kinomarilyn",
     "kirkkonummi",
+    "korjaamo",
     "kulttuurimylly",
     "kuvakukko",
     "niagara",
@@ -5486,6 +5499,7 @@
     "kotkanleffat",
     "leffabuumi",
     "levisummit",
+    "lieksankino",
     "navettakino",
     "niagara",
     "savonkinot",
@@ -5558,6 +5572,7 @@
     "kotkanleffat",
     "leffabuumi",
     "levisummit",
+    "lieksankino",
     "navettakino",
     "niagara",
     "savonkinot",
@@ -5878,25 +5893,13 @@
   },
   "lumikuningatar": {
    "id": 64022,
+   "img": "data/posters/399e87bc7bf8368b.jpg",
    "r": 0,
    "s": {
-    "en": "",
+    "en": "Finnish children’s cinema did not truly flourish until the 1980s. Among the decade’s most significant examples of the genre is Päivi Hartzell’s fantasy-tinged The Snow Queen, based on Hans Christian Andersen’s 1845 fairy tale of the same name. In one of her early leading film roles, Satu Silvo gives a chilling performance in the title role as a queen lusting after world domination. Jukka Linkola won a Jussi Award for his score.",
     "fi": "Neljäkymmenvuotisjuhlaansa tänä vuonna viettävä Lumikuningatar on visuaalisesti häikäisevä fantasiaseikkailu ja suomalaisen lastenelokuvan kiistaton suurteos. H.C. Andersenin satuun pohjautuvassa elokuvassa paha Lumikuningatar tavoittelee Pimeyden kruunua hallitakseen maailmaa. Saadakseen kruunun haltuunsa hän kidnappaa pienen Kai-pojan, jota tämän ystävä Kerttu lähtee etsimään."
    },
    "tr": ""
-  },
-  "lumiukko elokuvakonsertti": {
-   "id": 13396,
-   "img": "data/posters/65dae1a712773769.jpg",
-   "r": 7.6,
-   "s": {
-    "en": "",
-    "fi": "Elokuva kertoo tarinan James-nimisestä pojasta, joka kuluttaa koko joulukuisen päivän rakentaen lumiukkoa kotinsa pihamaalle. Käydessään illalla nukkumaan hän on edelleen niin innoissaan tekemästään lumiukosta, että hänellä on vaikeuksia saada unenpäästä kiinni. Niinpä hän yön aikana hiipii ulos ja löytää lumiukon elävänä – seikkailu on valmis alkamaan!"
-   },
-   "tr": "https://www.youtube.com/watch?v=HRLhxj0D59Y",
-   "ts": [
-    "fi"
-   ]
   },
   "lupin iii cagliostron linna": {
    "id": 15371,
@@ -6915,6 +6918,7 @@
     "isohannu",
     "kino123",
     "kinoelo",
+    "kinohirvi",
     "kinokulma",
     "kinolaika",
     "kinomania",
@@ -7309,7 +7313,6 @@
    "krs": [
     "kinolaika",
     "kuvakukko",
-    "lieksankino",
     "niagara",
     "star"
    ],
@@ -8324,12 +8327,16 @@
   },
   "på svenska lilla spöket laban busar vidare": {
    "id": 1781923,
+   "img": "data/posters/8a9129f55b1b3d43.jpg",
    "r": 0,
    "s": {
-    "en": "",
+    "en": "Laban the Little Ghost is back with a new collection of cozy and just-spooky-enough adventures at the Good Morning Sun Castle. Together with his little sister Labolina and his best friend, the Little Prince, their days are filled with everything from trick-or-treating, birthday celebrations, and lost Christmas presents to unexpected guests and many other fun experiences.",
     "fi": "Yhdessä Lapaniinan, Pikkuprinssin ja ystäviensä kanssa hän joutuu hauskoihin, jännittäviin ja välillä hieman pelottaviinkin tilanteisiin, joissa ystävyys, rohkeus ja mielikuvitus ovat aina keskiössä."
    },
-   "tr": ""
+   "tr": "",
+   "ts": [
+    "en"
+   ]
   },
   "på svenska vaiana liveaction": {
    "id": 1108427,
@@ -10400,7 +10407,7 @@
   },
   "the secret reading club of kabul": {
    "id": 1635591,
-   "img": "data/posters/8e47d51a8993f244.jpg",
+   "img": "data/posters/1c01c54d5feab913.jpg",
    "r": 0,
    "s": {
     "en": "In Taliban-controlled Afghanistan, where women are denied the right to study, work, and speak freely, a group of young women risk their lives to form a secret reading circle.",
@@ -11313,6 +11320,10 @@
   "werwulf": {
    "id": 1421903,
    "img": "data/posters/4e07dafe25b1039a.jpg",
+   "kr": "K-18",
+   "krs": [
+    "kinokilta"
+   ],
    "r": 0,
    "s": {
     "en": "A harrowing tale of devotion, damnation and the devil within.",
