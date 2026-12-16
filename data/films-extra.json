@@ -4610,7 +4610,6 @@
   },
   "knyckertz snutjakten": {
    "id": 1169102,
-   "img": "data/posters/d46d571a654d3536.jpg",
    "r": 0,
    "s": {
     "en": "Snuten the dog is Ture’s best friend. But it seems the Knyckertz family have nicked him. Ture must choose: should he be honest and return the dog, or keep him and thereby help the family carry out a life-threatening heist? The truth isn’t always what you think it is, and Ture’s decision will lead to a greater disaster than he could ever have imagined… “Knyckertz & snutjakten” brings the much-loved family of thieves from the books and the Christmas calendar to cinemas across the country in a thrilling adventure for the whole family.",
@@ -6222,17 +6221,13 @@
   },
   "meet the parents focker in law": {
    "id": 1597,
-   "img": "data/posters/fab7e1df6889997e.jpg",
-   "r": 6.7,
+   "r": 0,
    "s": {
     "en": "",
-    "fi": "Sairaanhoitajana työskentelevä Greg Focker aikoo kosia tyttöystävänsä Pamia viikonloppuvierailulla tämän vanhempien luona. Matkassa on kuitenkin yksi mutka: Gregin on ensiksi pyydettävä Pamin isältä lupa. Valitettavasti Pamin isä, entinen CIA-agentti Jack Brynes, inhoaa heti tyttärensä poikaystävää. Gregin epätoivoinen hyväksynnän tavoittelu kääntyy häntä vastaan ja Myrphyn lait ottavat vallan. Halvattomat kommellukset takaavat sen, että Gregistä tulee täydellinen katastrofi koko perheen silmässä - paitsi hänen järkyttyneen tyttöystävänsä, joka ei voi käsittää, miksi hän yhä rakastaa mahdotonta poikaystävänsä.",
+    "fi": "",
     "sv": "En efterlängtad komedi kommer upp på vår stora duk. The Fockers are back! I november återförenas komediikonen och Emmy-vinnaren Ben Stiller och tvåfaldigt Oscar®belönade Robert De Niro, tillsammans med Grammy-belönade och Oscar®nominerade Ariana Grande i Meet the Parents: Focker-In-Law, ett nytt kapitel i Meet the Parents-franchisen. Meet the parents: Focker-In-Law är skriven och regisserad av John Hamburg, som var med och skrev manusen till de tre föregående Meet the Parents-filmerna, och producerad av Oscar®nominerade Jane Rosenthal och Robert De Niro för Tribeca Productions samt av Ben Stiller och Oscar®belönade John Lesher för Red Hour Films."
    },
-   "tr": "https://www.youtube.com/watch?v=wQJvx9yvc1U",
-   "ts": [
-    "fi"
-   ]
+   "tr": ""
   },
   "memoria": {
    "id": 511819,
@@ -8172,7 +8167,6 @@
     "biosalo",
     "helios",
     "kino123",
-    "kinohirvi",
     "kinolaika",
     "kinopirtti",
     "kinotervakoski",
@@ -11450,8 +11444,7 @@
     "kinokonepaja",
     "kuvakukko",
     "niagara",
-    "savonkinot",
-    "tapiola"
+    "savonkinot"
    ],
    "r": 7.9,
    "s": {
