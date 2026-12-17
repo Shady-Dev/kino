@@ -1,7 +1,7 @@
-[haapamaki] Haapamäen Elokuvat: 14 showtimes, 10 dates
+[haapamaki] Haapamäen Elokuvat: 13 showtimes, 9 dates
 [haapamaki] synopses merged: 0
 [run] venuelists-local.json rewritten
 [run] http: 0 revalidated (304), 12 full, 12 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 1 attempted -- haapamaenelokuvat.fi
-[run] etiketti: 1 venues, 14 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
+[run] etiketti: 1 venues, 13 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
 exit=0
