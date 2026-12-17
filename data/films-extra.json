@@ -11,16 +11,12 @@
   },
   "12 dicembre": {
    "id": 48848,
-   "img": "data/posters/662a382d458dab28.jpg",
    "r": 0,
    "s": {
-    "en": "On December 12th, 1969 a bomb went off at the Piazza Fontana in Milan that killed 16 people and injured 84. Railway worker and anarchist activist Giuseppe Pinelli was picked up, along with other anarchists, for questioning regarding the attack. He was held and interrogated for three days, longer than Italian law specified that people could be held without seeing a judge. Just before midnight on December 15, 1969 Pinelli was seen to fall to his death from a fourth floor window of the Milan police station. Although officially deemed a suicide, the reporter who watched the fall from the street maintained that he was pushed. Three police officers interrogating Pinelli were put under investigation in 1971 for murder but charges were dropped because of lack of evidence.",
+    "en": "",
     "fi": "Pier Paolo Pasolinin ideoima ja osittain ohjaama Italian räjähdysherkkien ”lyijyvuosien” taltiointi tutkii Milanon Piazza Fontanalla 12.12.1969 tapahtuneen tuhoisan pommi-iskun poliittista jälkipyykkiä. Radikaalivasemmistolaisen Lotta Continua -järjestön tuottama dokumentti näyttää syvästi kahtiajakautuneen kaupungin ja maan, jossa luotto viranomaisiin on kateissa."
    },
-   "tr": "",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "70mm the odyssey": {
    "id": 1368337,
@@ -540,7 +536,7 @@
   "avengers doomsday 2d": {
    "id": 1003596,
    "img": "data/posters/b1eae52d6a765de3.jpg",
-   "r": 0,
+   "r": 7.1,
    "s": {
     "en": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
     "fi": "Marvel Studiosin Avengers: Doomsday -elokuvassa kolmen eri universumin rakastetut sankarit ajautuvat kohtalokkaalle törmäyskurssille ja kohtaavat koko olemassaoloaan uhkaavan vaaran, jollaista he eivät ole koskaan ennen kohdanneet."
@@ -727,7 +723,7 @@
   "behemoth": {
    "id": 1452168,
    "img": "data/posters/ea03f8f2597658d3.jpg",
-   "r": 7.2,
+   "r": 6.9,
    "s": {
     "en": "Gifted cellist Alex Serian returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
     "fi": ""
@@ -2812,7 +2808,7 @@
   "hexed": {
    "id": 1538497,
    "img": "data/posters/4634d78853ec8f0d.jpg",
-   "r": 6.4,
+   "r": 6.5,
    "s": {
     "en": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
     "fi": ""
@@ -11615,5 +11611,5 @@
    "tr": ""
   }
  },
- "generated": "2026-12-16"
+ "generated": "2026-12-17"
 }
