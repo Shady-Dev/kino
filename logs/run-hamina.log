@@ -1,10 +1,10 @@
-[kinohamina] 18 screening(s) over 4 film(s)
+[kinohamina] 15 screening(s) over 4 film(s)
 [kinohamina] 1 screening line(s) naming a date no row was read for, left out: Angry Birds 3- elokuva: Raittiustalossa elokuvatoiminta aloitettiin H.R.Y:n (Haminan
-[kinohamina] Kino Hamina: 18 showtimes, 9 dates
-[kinohamina] Kino Hamina: 18 showtimes, 9 dates
+[kinohamina] Kino Hamina: 15 showtimes, 6 dates
+[kinohamina] Kino Hamina: 15 showtimes, 6 dates
 [kinohamina] synopses merged: 0
 [run] http: 0 revalidated (304), 1 full, 0 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 1 attempted -- www.hamina.fi
-[run] hamina: 1 venues, 18 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 1 site(s), 2.1s of fetching added up across workers that overlap, longest site 2.1s, longest queue wait 105.0s, 2.1s wall from this module's first fetch starting to its last ending
+[run] hamina: 1 venues, 15 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
+[run] timing: 1 site(s), 2.0s of fetching added up across workers that overlap, longest site 2.0s, longest queue wait 120.6s, 2.0s wall from this module's first fetch starting to its last ending
 exit=0

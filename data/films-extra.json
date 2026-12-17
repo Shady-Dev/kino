@@ -398,6 +398,19 @@
     "fi"
    ]
   },
+  "athimanoharam": {
+   "id": 1504729,
+   "img": "data/posters/faa2712c33166411.jpg",
+   "r": 0,
+   "s": {
+    "en": "Sub-Inspector T. S. Lovelajan and his family navigate the grueling psychological toll of law enforcement as demanding professional duties directly clash with domestic life.",
+    "fi": ""
+   },
+   "tr": "",
+   "ts": [
+    "en"
+   ]
+  },
   "atlantic city": {
    "id": 23954,
    "r": 0,
@@ -1120,12 +1133,14 @@
    "img": "data/posters/88d3e7e5ff525ffe.jpg",
    "kr": "K-7",
    "krs": [
+    "kinolumo",
+    "kinopiispanristi",
     "levisummit"
    ],
    "r": 0,
    "s": {
     "en": "When the entire social media faces an unprecedented wave of \"cancel culture,\" Santtu and Weksi are recruited to uncover the story behind the events, leading the duo on a fast-paced adventure.",
-    "fi": ""
+    "fi": "Elokuvassa supersuositut Santtu ja Weksi joutuvat taas tilanteeseen, jossa cancelöinnin uhka ulottuu koskemaan jo koko somea. Kaksikko rekrytoidaan etsimään syyllistä. Erilaisia johtolankoja seuratessa kaverukset ajautuvat vauhdikkaaseen seikkailuun, josta ei yllätyksiä puutu. Onnistuuko kaksikko muuttamaan kaiken vielä voitoksi ja pelastamaan niin oman, kollegoiden kuin kaikkien somea käyttävien ihmisten tulevaisuuden?"
    },
    "tr": "https://www.youtube.com/watch?v=9QfSk-OHd4s",
    "ts": [
@@ -2870,19 +2885,6 @@
     "fi": "Florence ja hänen rakastajansa Julien suunnittelevat murhaavansa Florencen aviomiehen ja lavastavansa teon itsemurhaksi. Kaikki näyttää sujuvan suunnitelmien mukaan, kunnes Julien jää jumiin hissiin ja koko suunnitelma menee uusiksi. Hissi mestauslavalle on Oscar-ehdokas Louis Mallen tyylikäs trilleri, jonka pääosassa nähdään Jeanne Moreau ja jonka alkuperäismusiikista vastaa Miles Davis . Elokuvaa pidetään yhtenä eurooppalaisen elokuvataiteen ranskalaisen uuden aallon perustan luoneista teoksista."
    },
    "tr": ""
-  },
-  "hokum": {
-   "id": 1430077,
-   "img": "data/posters/91281d0c8e5a65a3.jpg",
-   "r": 6.8,
-   "s": {
-    "en": "",
-    "fi": "Ohm Baumania vetäytyy syrjäiseen majataloon sirottelemaan vanhempiensa tuhkat. Siellä hän uppoutuu tarinaan hääsviitissä kummittelevasta noidasta ja alkaa nähdä karmeita näkyjä, jotka pakottavat hänet kohtaamaan painajaismaisen menneisyytensä synkimmät kolkat."
-   },
-   "tr": "https://www.youtube.com/watch?v=qU_i5e48KzQ",
-   "ts": [
-    "fi"
-   ]
   },
   "home alone": {
    "id": 771,
@@ -5460,6 +5462,7 @@
    "krs": [
     "biogrand",
     "biograni",
+    "biomarilyn",
     "biorex",
     "biorexkokkola",
     "biosade",
@@ -5510,12 +5513,13 @@
   },
   "lapin sota 10": {
    "id": 1450460,
+   "img": "data/posters/c15d678a31ae397e.jpg",
    "r": 0,
    "s": {
     "en": "",
     "fi": "Elokuvan tapahtumat sijoittuvat Lappiin syksyllä 1944, Suomen ja Saksan väliseen konfliktiin toisen maailmansodan loppuvaiheessa. Nuori sotamies Heikki taistelee Karjalan kannaksella ystävänsä Paulin kanssa. Komppaniaan liittyy vankilasta vapautunut Arvo, jonka maailmankuva haastaa muiden käsitykset sodasta ja velvollisuudesta. Aselepo herättää toivon kotiinpaluusta, mutta pian selviää, että Suomen on käännyttävä entisiä saksalaisia liittolaisiaan vastaan Lapissa. Samaan aikaan Rovaniemellä saksalaisten tulkkina työskentelevä Saara joutuu valitsemaan tulevaisuutensa: jäädä Suomeen vai paeta Saksaan rakastettunsa, majuri Duisbergin, kanssa. Lapin sota on vahvasti hahmojensa inhimillisiin kokemuksiin nojaava kertomus ihmisistä, jotka ajautuvat historiallisten mullistusten keskelle. Sodan kauheuksien keskeltä he etsivät merkitystä, inhimillisyyttä ja anteeksiantoa – ja kysyvät, miten armottomassa ympäristössä voidaan löytää armollisuutta."
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=4WbyLHl3nQc"
   },
   "lapin sota englanninkielinen tekstitys": {
    "id": 1450460,
@@ -5528,52 +5532,6 @@
   },
   "lapin sota kahvi ja kino": {
    "id": 1450460,
-   "img": "data/posters/c15d678a31ae397e.jpg",
-   "kr": "K-16",
-   "krs": [
-    "biogrand",
-    "biograni",
-    "biorex",
-    "biorexkokkola",
-    "biosade",
-    "biosalo",
-    "biostara",
-    "cinemantsala",
-    "elokuviin",
-    "gilda",
-    "ihmekompleksi",
-    "isohannu",
-    "kino123",
-    "kinoaurora",
-    "kinoelo",
-    "kinohirvi",
-    "kinoiiris",
-    "kinojuha",
-    "kinokaustinen",
-    "kinolaika",
-    "kinolumo",
-    "kinomania",
-    "kinomarilyn",
-    "kinometso",
-    "kinomyyri",
-    "kinopiispanristi",
-    "kinopirtti",
-    "kinosampo",
-    "kinotar",
-    "kinotoijala",
-    "kkino",
-    "kotkanleffat",
-    "leffabuumi",
-    "levisummit",
-    "lieksankino",
-    "navettakino",
-    "niagara",
-    "savonkinot",
-    "star",
-    "studio123jarvenpaa",
-    "studio123kouvola",
-    "vaakuna"
-   ],
    "r": 0,
    "s": {
     "en": "",
@@ -10774,10 +10732,6 @@
   "two seasons two strangers": {
    "id": 1462735,
    "img": "data/posters/819e3e0324072544.jpg",
-   "kr": "S",
-   "krs": [
-    "engel"
-   ],
    "r": 0,
    "s": {
     "en": "In summer, Nagisa and Natsuo meet by the sea. Their vacant gazes reflect each other as they exchange awkward words and wade into the rain-drenched ocean. In winter, Li, a screenwriter, travels to a snow-covered village. There, she finds a guesthouse run by Benzo.",
