@@ -719,6 +719,10 @@
   "behemoth": {
    "id": 1452168,
    "img": "data/posters/ea03f8f2597658d3.jpg",
+   "kr": "K-12",
+   "krs": [
+    "kinokonepaja"
+   ],
    "r": 6.9,
    "s": {
     "en": "Gifted cellist Alex Serian returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
@@ -5358,7 +5362,6 @@
     "kinokonepaja",
     "kinomarilyn",
     "korjaamo",
-    "kulttuurimylly",
     "kuvakukko",
     "niagara",
     "orion",
@@ -5920,13 +5923,12 @@
   },
   "lyhyt elokuva rakkaudesta": {
    "id": 31056,
-   "img": "data/posters/8e7cf41c8fd1d1ce.jpg",
-   "r": 7.8,
+   "r": 0,
    "s": {
     "en": "",
     "fi": "Krzysztof Kieślowskin klassikko uusintaensi-illassa! Nuori, introvertti Tomek (Olaf Lubaszenko) työskentelee varsovalaisessa postitoimistossa ja tarkkailee iltaisin kaukoputkella kaunista naapuriaan Magdaa (Grażyna Szapołowska). Molemmat ovat yksinäisiä omalla tavallaan. Polut risteävät, ja nainen nöyryyttää herkkää väijyjäänsä. Hän ymmärtää sittemmin virheensä, ja alkuperäinen asetelma kääntyy päälaelleen."
    },
-   "tr": "https://www.youtube.com/watch?v=-iovDnkgGFI"
+   "tr": ""
   },
   "lyhyt rakkaustarina": {
    "id": 1299382,
@@ -6124,12 +6126,10 @@
    "img": "data/posters/e753668f77270e2f.jpg",
    "kr": "K-7",
    "krs": [
-    "bioforum",
     "biosalo",
     "biosavoy",
     "gilda",
     "kinoaurora",
-    "kinojuha",
     "kinolaika",
     "kulttuurimylly"
    ],
@@ -8519,16 +8519,12 @@
   },
   "resan till piemonte matka piemonteen": {
    "id": 1545391,
-   "img": "data/posters/e753668f77270e2f.jpg",
    "r": 0,
    "s": {
-    "en": "The film follows four newly retired people who travel to Italy to help Eva sell an olive farm she inherited. But during their sunny stay, new thoughts arise about life, freedom and the dreams they have yet to realize. The trip becomes a chance to reevaluate what really matters when you reach the second half of life.",
+    "en": "",
     "fi": "Neljä ystävää matkustaa yhdessä Italiaan, missä Eva on perinyt oliivitilan. Tarkoituksena on myydä tila, mutta perillä herää kysymys: mitä heillä oikeastaan on Ruotsissa, minkä vuoksi palata takaisin? Italiassa sen sijaan on aurinkoa, hyvää ruokaa ja hurmaavia kyläläisiä. Eikö juuri nyt olisi aika tarttua hetkeen ja toteuttaa kaikki unelmansa?"
    },
-   "tr": "https://www.youtube.com/watch?v=9U5Kwlm4KcQ",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "resident evil": {
    "id": 1423191,
@@ -10568,16 +10564,12 @@
   },
   "tiger on the beat": {
    "id": 65649,
-   "img": "data/posters/102446ae37368cfc.jpg",
-   "r": 6.5,
+   "r": 0,
    "s": {
-    "en": "A seasoned cop and his rookie partner try to solve the murder of a heroin trafficker.",
+    "en": "",
     "fi": "Jutun suola ovatkin akrobatiassaan päätähuimaavat toimintakohtaukset ja kikkeliskokkelis-tason pähkähuumori. Hongkongin toimintaelokuvista monet tuntevat John Woon väkivaltaoopperat, joissa sovitusta tehdään upottamalla kymmeniä luoteja yksi kerrallaan pahantekijöiden nahkaan. Tiger on the Beat puolestaan yhdistelee Jackie Chanin elokuvien virtaviivaista koheltamista Ringo Lamin verilöylyihin. Tiger on the Beatin toimintakohtausten järjettömyys yltyy ajoittain sellaisiin sfääreihin, että penkissä on kiinni pitelemistä."
    },
-   "tr": "https://www.youtube.com/watch?v=emYb22jwenE",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "tiikerin oma elokuva": {
    "id": 15655,
