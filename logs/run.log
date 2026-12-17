@@ -7,10 +7,8 @@
 [schedule] 2026-12-21: 382 showtimes
 [schedule] 2026-12-22: 379 showtimes
 [schedule] 2026-12-23: 384 showtimes
-[tmdb] weak match, no exact title (4): Arne lähtee avaruuteen -> Arne Goes to Space | Buddy -> Buddy | Fatherland -> Fatherland | Verikreivitär -> Die Blutgräfin
-[tmdb] rating held back, under 25 votes (2): Arne lähtee avaruuteen (5.0 / 4 votes) | Verikreivitär (4.0 / 2 votes)
-[tmdb] rating refresh: 1 scheduled, 1 re-read, 0 failed and still due, 0 deferred (budget 12)
-[tmdb] 4 new lookups, 8 re-checks, cache 255, 153 mergeable by id
+[tmdb] weak candidate kept, not searched until 2026-12-18 (4): Arne lähtee avaruuteen -> Arne Goes to Space | Buddy -> Buddy | Fatherland -> Fatherland | Verikreivitär -> Die Blutgräfin
+[tmdb] 0 new lookups, 0 re-checks, cache 255, 153 mergeable by id
 [films] 44 film entries
 [attrs] dropped, neither format nor language (8): IV | Maxim | OCAP | Pkseutu | SEVERAL | TKU & R | Tampere | Varaus20
 [schedule] 17 venue files written, 0 kept as-is
