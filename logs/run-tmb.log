@@ -1,17 +1,17 @@
-[tmb] kinotoijala: 11 showtimes, 6 films, 7 dates, 0 priced, 11 timed, 11 with a genre, 11 with a synopsis
-[kinotoijala] Kino-Toijala: 11 showtimes, 7 dates
+[tmb] kinotoijala: 10 showtimes, 6 films, 6 dates, 0 priced, 10 timed, 10 with a genre, 10 with a synopsis
+[kinotoijala] Kino-Toijala: 10 showtimes, 6 dates
 [kinotoijala] synopses merged: 0
-[tmb] kinosampo: 11 showtimes, 6 films, 7 dates, 0 priced, 11 timed, 11 with a genre, 11 with a synopsis
-[kinosampo] Kino-Sampo: 11 showtimes, 7 dates
+[tmb] kinosampo: 10 showtimes, 6 films, 6 dates, 0 priced, 10 timed, 10 with a genre, 10 with a synopsis
+[kinosampo] Kino-Sampo: 10 showtimes, 6 dates
 [kinosampo] synopses merged: 0
-[tmb] kinomania: 18 showtimes, 9 films, 7 dates, 0 priced, 18 timed, 18 with a genre, 18 with a synopsis
-[kinomania] KinoMania: 18 showtimes, 7 dates
+[tmb] kinomania: 16 showtimes, 9 films, 6 dates, 0 priced, 16 timed, 16 with a genre, 16 with a synopsis
+[kinomania] KinoMania: 16 showtimes, 6 dates
 [kinomania] synopses merged: 0
-[tmb] kinoelo: 18 showtimes, 8 films, 7 dates, 0 priced, 18 timed, 18 with a genre, 18 with a synopsis
-[kinoelo] Elokuvateatteri Elo: 18 showtimes, 7 dates
+[tmb] kinoelo: 16 showtimes, 8 films, 6 dates, 0 priced, 16 timed, 16 with a genre, 16 with a synopsis
+[kinoelo] Elokuvateatteri Elo: 16 showtimes, 6 dates
 [kinoelo] synopses merged: 0
 [run] http: 0 revalidated (304), 33 full, 33 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 4 attempted -- elokuvat-elo.info, kino-mania.info, kinosampo.info, toijalan-kino.info
-[run] tmb: 4 venues, 58 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 4 site(s), 49.7s of fetching added up across workers that overlap, longest site 15.4s, longest queue wait 29.7s, 21.0s wall from this module's first fetch starting to its last ending
+[run] tmb: 4 venues, 52 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
+[run] timing: 4 site(s), 54.4s of fetching added up across workers that overlap, longest site 16.9s, longest queue wait 30.0s, 28.0s wall from this module's first fetch starting to its last ending
 exit=0

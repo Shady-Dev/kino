@@ -813,7 +813,8 @@
     "lieksankino",
     "savonkinot",
     "star",
-    "studio123jarvenpaa"
+    "studio123jarvenpaa",
+    "vihdinkino"
    ],
    "r": 6.5,
    "s": {
@@ -870,7 +871,8 @@
     "lieksankino",
     "savonkinot",
     "star",
-    "studio123jarvenpaa"
+    "studio123jarvenpaa",
+    "vihdinkino"
    ],
    "r": 6.4,
    "s": {
@@ -2285,6 +2287,14 @@
    },
    "tr": ""
   },
+  "fleetwood mac rumours dolby atmos mix 50th anniversary": {
+   "r": 0,
+   "s": {
+    "en": "",
+    "fi": "Uppoudu yhteen kaikkien aikojen merkittävimmistä albumeista Pitchblack Playbackin pimeässä kuuntelusessiossa. Koe Rumours-albumin Dolby Atmos -miksaus – mukaan lukien aiemmin pois jätetty kappale ”Silver Springs” – järisyttävällä äänentoistojärjestelmällämme, pakkaamattomana ja kovalla äänenvoimakkuudella. Ei häiriötekijöitä – vain sinä ja musiikki."
+   },
+   "tr": ""
+  },
   "flush night visions": {
    "r": 0,
    "s": {
@@ -3107,7 +3117,8 @@
     "biopallas",
     "biorex",
     "kinokonepaja",
-    "kinolaika"
+    "kinolaika",
+    "kuvakukko"
    ],
    "r": 8.3,
    "s": {
@@ -3573,7 +3584,8 @@
    "krs": [
     "bioforum",
     "korjaamo",
-    "levisummit"
+    "levisummit",
+    "vihdinkino"
    ],
    "r": 0,
    "s": {
@@ -5438,52 +5450,6 @@
   "lapin sota": {
    "id": 1450460,
    "img": "data/posters/c15d678a31ae397e.jpg",
-   "kr": "K-16",
-   "krs": [
-    "biogrand",
-    "biograni",
-    "biomarilyn",
-    "biorex",
-    "biorexkokkola",
-    "biosade",
-    "biosalo",
-    "biostara",
-    "cinemantsala",
-    "elokuviin",
-    "gilda",
-    "ihmekompleksi",
-    "isohannu",
-    "kino123",
-    "kinoaurora",
-    "kinoelo",
-    "kinohirvi",
-    "kinoiiris",
-    "kinojuha",
-    "kinokaustinen",
-    "kinolaika",
-    "kinolumo",
-    "kinomania",
-    "kinomarilyn",
-    "kinometso",
-    "kinomyyri",
-    "kinopiispanristi",
-    "kinopirtti",
-    "kinosampo",
-    "kinotar",
-    "kinotoijala",
-    "kkino",
-    "kotkanleffat",
-    "leffabuumi",
-    "levisummit",
-    "lieksankino",
-    "navettakino",
-    "niagara",
-    "savonkinot",
-    "star",
-    "studio123jarvenpaa",
-    "studio123kouvola",
-    "vaakuna"
-   ],
    "r": 0,
    "s": {
     "en": "",
@@ -6069,7 +6035,8 @@
     "gilda",
     "kinoaurora",
     "kinolaika",
-    "kulttuurimylly"
+    "kulttuurimylly",
+    "vihdinkino"
    ],
    "r": 0,
    "s": {
@@ -11381,7 +11348,8 @@
     "kinokonepaja",
     "kuvakukko",
     "niagara",
-    "savonkinot"
+    "savonkinot",
+    "vihdinkino"
    ],
    "r": 7.9,
    "s": {
