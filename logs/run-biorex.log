@@ -1,31 +1,31 @@
-[biorex] BioRex Tripla: 137 showtimes
+[biorex] BioRex Tripla: 131 showtimes
 [biorex] BioRex Redi: 104 showtimes
-[biorex] BioRex Verkatehdas: 103 showtimes
+[biorex] BioRex Verkatehdas: 101 showtimes
 [biorex] BioRex Sveitsi: 97 showtimes
-[biorex] BioRex Kajaani: 70 showtimes
-[biorex] BioRex Pietarsaari: 45 showtimes
+[biorex] BioRex Kajaani: 68 showtimes
+[biorex] BioRex Pietarsaari: 44 showtimes
 [biorex] BioRex Porvoo: 86 showtimes
-[biorex] BioRex Riihimäki: 41 showtimes
-[biorex] BioRex Rovaniemi: 103 showtimes
-[biorex] BioRex Seinäjoki: 121 showtimes
-[biorex] BioRex Tornio: 87 showtimes
+[biorex] BioRex Riihimäki: 40 showtimes
+[biorex] BioRex Rovaniemi: 100 showtimes
+[biorex] BioRex Seinäjoki: 117 showtimes
+[biorex] BioRex Tornio: 84 showtimes
 [biorex] BioRex Vaasa: 118 showtimes
 [biorex] film pages: 37/37
-[biorex] BioRex Tripla: 137 showtimes, 17 dates
+[biorex] BioRex Tripla: 131 showtimes, 17 dates
 [biorex] BioRex Redi: 104 showtimes, 17 dates
-[biorex] BioRex Verkatehdas: 103 showtimes, 17 dates
+[biorex] BioRex Verkatehdas: 101 showtimes, 17 dates
 [biorex] BioRex Sveitsi: 97 showtimes, 17 dates
-[biorex] BioRex Kajaani: 70 showtimes, 17 dates
-[biorex] BioRex Pietarsaari: 45 showtimes, 14 dates
+[biorex] BioRex Kajaani: 68 showtimes, 17 dates
+[biorex] BioRex Pietarsaari: 44 showtimes, 14 dates
 [biorex] BioRex Porvoo: 86 showtimes, 17 dates
-[biorex] BioRex Riihimäki: 41 showtimes, 14 dates
-[biorex] BioRex Rovaniemi: 103 showtimes, 17 dates
-[biorex] BioRex Seinäjoki: 121 showtimes, 17 dates
-[biorex] BioRex Tornio: 87 showtimes, 17 dates
+[biorex] BioRex Riihimäki: 40 showtimes, 14 dates
+[biorex] BioRex Rovaniemi: 100 showtimes, 17 dates
+[biorex] BioRex Seinäjoki: 117 showtimes, 17 dates
+[biorex] BioRex Tornio: 84 showtimes, 17 dates
 [biorex] BioRex Vaasa: 118 showtimes, 17 dates
 [biorex] synopses merged: 0
 [run] http: 0 revalidated (304), 37 full, 0 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 1 attempted -- biorex.fi
-[run] biorex: 12 venues, 1112 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 1 site(s), 103.8s of fetching added up across workers that overlap, longest site 103.8s, longest queue wait 0.0s, 103.8s wall from this module's first fetch starting to its last ending
+[run] biorex: 12 venues, 1090 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
+[run] timing: 1 site(s), 89.3s of fetching added up across workers that overlap, longest site 89.3s, longest queue wait 0.0s, 89.3s wall from this module's first fetch starting to its last ending
 exit=0

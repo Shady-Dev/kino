@@ -1131,6 +1131,7 @@
    "img": "data/posters/88d3e7e5ff525ffe.jpg",
    "kr": "K-7",
    "krs": [
+    "kinokulma",
     "kinolumo",
     "kinopiispanristi",
     "levisummit"
@@ -3912,6 +3913,7 @@
     "kulttuurimylly",
     "leffabuumi",
     "marita",
+    "matintupa",
     "savonkinot",
     "star",
     "studio123jarvenpaa",
@@ -7608,6 +7610,19 @@
     "fi"
    ]
   },
+  "pikku naisia 2019": {
+   "id": 331482,
+   "img": "data/posters/7c5fc4bcc833aa45.jpg",
+   "r": 7.8,
+   "s": {
+    "en": "",
+    "fi": "Ohjaaja-käsikirjoittaja Greta Gerwig on tehnyt  Louisa May Alcottin Pikku naisia -romaanista oman tulkintansa. Klassiseksi muodostunut tarina sijoittuu 1860-luvun Yhdysvaltaoihin. Jo, Meg, Beth ja Amy March ovat nuoria naisia, jotka elävät yksinkertaista elämää Yhdysvaltojen sisällissodan aikaan. Pikku naisten äiti Marmee ohjaa tyttäriään vakaalla ja rakastavalla otteella. Vaikka sisaret ovat kaikki kovin erilaisia, heitä yhdistää rakkaus toisiaan kohtaan. Yhteistä kaikille Little Women -elokuville on tietysti se, että kirjailijan alter ego Jo March pohdiskelee elämäänsä kuten sekin, että kaikki Marchin sisarukset, neljä nuorta naista, ovat päättäneet elää elämäänsä omilla ehdoillaan.  Tutun tarinan ja sen esittämisen keskiössä ovat tietysti sisarusten luonteet ja keskinäiset suhteet, joita tarkastellaan päiväkirjaa ja eräänlaista dokumenttiromaania kirjoittavan, kirjailijaksi tähyävän Jo Marchin tarkkailevan katseen alla. Se tallentaa sekä sisarusten yhteiset ilonhetket että riidat."
+   },
+   "tr": "https://www.youtube.com/watch?v=AST2-4db4ic",
+   "ts": [
+    "fi"
+   ]
+  },
   "pikkuli ja tähtipeura": {
    "id": 1403476,
    "img": "data/posters/79b249e47f0870db.jpg",
@@ -7958,6 +7973,19 @@
     "sv": "Under de sista timmarna före D-dagen 1944 hänger den fria världens öde på en skör tråd. General Dwight D. Eisenhower (Brendan Fraser) och kapten James Stagg (Andrew Scott) står inför ett svårt, ödesdigert val - att inleda den massiva Operation Overlord, eller riskera att förlora kriget helt och hållet. Stagg är RAF:s chefsmeteorolog, som när han levererar en kritisk prognos om oroligt väder över engelska kanalen orsakar en spänd konflikt med de allierade ledarna - borde invasionen skjutas upp? Pressure är en gripande thriller om de 72 timmar som leder fram till D-dagen, när Stagg och Eisenhower tillsammans måste fatta det beslut som ska komma att förändra historiens gång."
    },
    "tr": ""
+  },
+  "pride prejudice 2005": {
+   "id": 4348,
+   "img": "data/posters/fea53a57900390a6.jpg",
+   "r": 8.0,
+   "s": {
+    "en": "",
+    "fi": "Bennetin perheen viiden tyttären elämä mullistuu, kun lähikartanoon saapuu varakas nuorimies ja tämän paras ystävä."
+   },
+   "tr": "https://www.youtube.com/watch?v=tbW-pmLT5UU",
+   "ts": [
+    "fi"
+   ]
   },
   "primavera": {
    "id": 1365683,

@@ -6,7 +6,7 @@
 [kinokilta] Kino Kilta: 54 showtimes, 23 dates
 [kinokilta] Kino Kilta: 54 showtimes, 23 dates
 [kinokilta] synopses merged: 0
-[kinolaika] 80 screening(s) listed, 34 film page(s) read
+[kinolaika] 78 screening(s) listed, 34 film page(s) read
 [kinolaika] omitted 0 confirmed non-film(s) by evidence-backed exclusion over 0 screening(s), and 14 unresolved over 23
 [kinolaika] unresolved: Antti Autio, Avengers: Doomsday, Eternal Erection, Hopeasiivet, Kino Iglu: Bellevillen kolmoset, Mary Ann Hawkins, Pekka Laine & The Enchanted, Red Nose Company: Klovni vailla menneisyyttä, Sami Yaffa, Topi Saha, Tuomari Nurmio, Vagabond Trio: CHARLIE CHAPLIN -mykkäelokuvasäestys
 [kinolaika] override a-fox-under-a-pink-moon: evidence-unavailable
@@ -15,17 +15,17 @@
 [kinolaika] override pikku-kummitus-lapanen-keppostelee: evidence-unavailable
 [kinolaika] override two-seasons-two-strangers: evidence-unavailable
 [kinolaika] 1 film(s) with a language name not read, that part left blank: Maan laulu (kurdi)
-[kinolaika] Kino Laika: 57 showtimes, 18 dates
-[kinolaika] Kino Laika: 57 showtimes, 18 dates
+[kinolaika] Kino Laika: 55 showtimes, 18 dates
+[kinolaika] Kino Laika: 55 showtimes, 18 dates
 [kinolaika] synopses merged: 0
-[kinomyyri] 19 screening(s) listed, 14 film page(s) read
+[kinomyyri] 21 screening(s) listed, 15 film page(s) read
 [kinomyyri] omitted 0 confirmed non-film(s) by evidence-backed exclusion over 0 screening(s), and 2 unresolved over 3
 [kinomyyri] unresolved: Avengers: Doomsday, Erikoisnäytös: Maan laulu
 [kinomyyri] override kojootti-vs-acme-dub: evidence-unavailable
 [kinomyyri] override must-pori-nakku: evidence-unavailable
 [kinomyyri] 3 film(s) with a language name not read, that part left blank: Athimanoharam (malajalam); Fatherland (saksan); Lapin sota (saksan)
-[kinomyyri] Kino Myyri: 16 showtimes, 7 dates
-[kinomyyri] Kino Myyri: 16 showtimes, 7 dates
+[kinomyyri] Kino Myyri: 18 showtimes, 9 dates
+[kinomyyri] Kino Myyri: 18 showtimes, 9 dates
 [kinomyyri] synopses merged: 0
 [kinokonepaja] 51 screening(s) listed, 17 film page(s) read
 [kinokonepaja] omitted 0 confirmed non-film(s) by evidence-backed exclusion over 0 screening(s), and 2 unresolved over 2
@@ -36,8 +36,8 @@
 [kinokonepaja] Kino Konepaja: 49 showtimes, 23 dates
 [kinokonepaja] Kino Konepaja: 49 showtimes, 23 dates
 [kinokonepaja] synopses merged: 0
-[run] http: 0 revalidated (304), 89 full, 16 not stored (origin said no-store), 21 cache entries written
+[run] http: 0 revalidated (304), 90 full, 17 not stored (origin said no-store), 21 cache entries written
 [run] hosts: 4 attempted -- kinokonepaja.fi, kinomyyri.fi, www.kinokilta.fi, www.kinolaika.fi
 [run] kinola: 4 venues, 176 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 4 site(s), 190.4s of fetching added up across workers that overlap, longest site 74.4s, longest queue wait 47.2s, 74.6s wall from this module's first fetch starting to its last ending
+[run] timing: 4 site(s), 176.5s of fetching added up across workers that overlap, longest site 68.4s, longest queue wait 43.5s, 71.2s wall from this module's first fetch starting to its last ending
 exit=0
