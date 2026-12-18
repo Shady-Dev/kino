@@ -127,7 +127,7 @@
   "alligator": {
    "id": 33518,
    "img": "data/posters/6ee55325769ac81c.jpg",
-   "r": 6.0,
+   "r": 6.1,
    "s": {
     "en": "",
     "fi": "Se on 12 metriä pitkä ja asuu kaupungin viemäriverkostossa, kunnes... Lomamatkaltaan Floridasta palaava perhe toteaa reissusta mukaan hankitun alligaattorin poikasen liian vaikeaksi hoidokiksi, joten lemmikki vedetään kotona vessanpöntöstä alas. Ongelma on tällä ratkaistu. Samaan aikaan toisaalla laboratorio suorittaa salaisia eläinkokeita ja dumppaa kasvuhormoneilla pumppaamansa koe-eläimet viemäriverkostoon. Hylätty alligaattori selviytyy viemäriverkostossa syömällä kuolleita eläimiä ja kasvaa valtaviin mittoihin. Nyt, kaksitoista vuotta myöhemmin ja useiden mystisten murhien jälkeen, David Madison (Robert Forster) alkaa tutkimaan tapausta selvittääkseen, kuka... tai mikä... ihmisiä surmaa. Tappajahain synnyttämän eläinkauhu buumin aallonharjalla valmistui yksi alagenren tehokkaimmista teoksista. Lajityypin konkareiden, John Saylesin (Piranha, The Howling) käsikirjoitus ja Lewis Teaguen (Cujo) ohjaus, käsissä on syntynyt täysin hervoton luonto kostaa -trilleri, jossa jännitys säilyy loppuun asti, vaikka ryppyotsaisuus hylätään jo lähtöviivalla. Syvällisen ympäristötietoisen ekotrillerin ja kieli poskella kuvatun hirviöseikkailun yhdistelmän kantava voima on Robert Forsterin (Vigilante, Delta Force) rikosetsivän huolestuneen vakava karisma, joka sai myöhemmin Tarantinon palkkaamaan kaverin näyttelemään täsmälleen samanlaista hahmoa Jackie Browniin."
@@ -799,7 +799,6 @@
     "cinemantsala",
     "ihmekompleksi",
     "isohannu",
-    "julia",
     "kino123",
     "kinohirvi",
     "kinolumo",
@@ -857,7 +856,6 @@
     "cinemantsala",
     "ihmekompleksi",
     "isohannu",
-    "julia",
     "kino123",
     "kinohirvi",
     "kinolumo",
@@ -1819,7 +1817,7 @@
     "vaakuna",
     "vihdinkino"
    ],
-   "r": 0,
+   "r": 7.2,
    "s": {
     "en": "Directed by Denis Villeneuve and co-written by Denis Villeneuve and Brian K. Vaughan, Dune: Part Three is based on Frank Herbert’s novel Dune Messiah and offers an epic conclusion to Villeneuve’s trilogy. The film stars Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankolé, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson and Javier Bardem, with newcomers Nakoa-Wolf Momoa and Ida Brooke.",
     "fi": "Denis Villeneuven ohjaama ja Villeneuven sekä Brian K. Vaughanin yhdessä käsikirjoittama Dyyni: Osa kolme perustuu Frank Herbertin romaaniin Dyynin messias ja tarjoaa eeppisen päätöksen Villeneuven trilogialle. Elokuvan pääosissa ovat Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankolé, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson ja Javier Bardem, ja uusina tulokkaina nähdään Nakoa-Wolf Momoa ja Ida Brooke."
@@ -1872,17 +1870,13 @@
   },
   "ebenezer": {
    "id": 1567605,
-   "img": "data/posters/445a6b495360d819.jpg",
-   "r": 7.5,
+   "r": 0,
    "s": {
-    "en": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
+    "en": "",
     "fi": "",
     "sv": "Charles Dickens En Spökhistoria Före Jul, som du aldrig har sett den tidigare. I november, är Johnny Depp Ebenezer Scrooge. Du känner igen namnet, men inte historien. I rollerna i EBENEZER, från Ti West, ser vi Rupert Grint, Andrea Riseborough, Sam Claflin, Daisy Ridley, Arthur Conti, Ellie Bamber, Henry Lloyd-Hughes, Charlie Murphy, med Tramell Tillman och Ian McKellen."
    },
-   "tr": "https://www.youtube.com/watch?v=D-n-lqKVr78",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "ebenezer saiturin joulu": {
    "id": 1567605,
@@ -1895,7 +1889,6 @@
     "biorexkokkola",
     "biosade",
     "biosalo",
-    "biosavoy",
     "biostara",
     "cinemantsala",
     "elokuviin",
@@ -1956,7 +1949,6 @@
     "biorexkokkola",
     "biosade",
     "biosalo",
-    "biosavoy",
     "biostara",
     "cinemantsala",
     "elokuviin",
@@ -2264,19 +2256,6 @@
     "fi": ""
    },
    "tr": ""
-  },
-  "filmihullu esittää seitsemäs sinetti": {
-   "id": 490,
-   "img": "data/posters/afd5a410a5a70c48.jpg",
-   "r": 8.1,
-   "s": {
-    "en": "",
-    "fi": "Ritari palaa ristiretkeltä Ruotsiin ja kohtaa kurjuutta, fanaattista uskonnollisuutta sekä Kuoleman.Ingmar Bergmanin mestariteos valmistui vuonna 1957.Kuoleman kanssa shakkia pelaavana ritarina nähdään Max von Sydow. Kuolemaa näyttelee Bengt Ekerot."
-   },
-   "tr": "https://www.youtube.com/watch?v=vZucwtdSvJ8",
-   "ts": [
-    "fi"
-   ]
   },
   "filminor": {
    "r": 0,
@@ -2981,13 +2960,12 @@
   },
   "how the grinch stole christmas": {
    "id": 8871,
-   "img": "data/posters/fd5dcbe16f2fd8bc.jpg",
-   "r": 6.8,
+   "r": 0,
    "s": {
     "en": "",
     "fi": "Grinch päättää varastaa joulun Whovillestä, mutta Cindy Lou Whon ja hänen perheensä suunnalta tuleva ystävällisyyden tuulahdus voi sulattaa Grinchin sydämen."
    },
-   "tr": "https://www.youtube.com/watch?v=UnyPPS1Z-Vs"
+   "tr": ""
   },
   "how to rob a bank": {
    "id": 1437511,
@@ -5509,7 +5487,7 @@
     "en": "",
     "fi": "Elokuvan tapahtumat sijoittuvat Lappiin syksyllä 1944, Suomen ja Saksan väliseen konfliktiin toisen maailmansodan loppuvaiheessa. Nuori sotamies Heikki taistelee Karjalan kannaksella ystävänsä Paulin kanssa. Komppaniaan liittyy vankilasta vapautunut Arvo, jonka maailmankuva haastaa muiden käsitykset sodasta ja velvollisuudesta. Aselepo herättää toivon kotiinpaluusta, mutta pian selviää, että Suomen on käännyttävä entisiä saksalaisia liittolaisiaan vastaan Lapissa. Samaan aikaan Rovaniemellä saksalaisten tulkkina työskentelevä Saara joutuu valitsemaan tulevaisuutensa: jäädä Suomeen vai paeta Saksaan rakastettunsa, majuri Duisbergin, kanssa. Lapin sota on vahvasti hahmojensa inhimillisiin kokemuksiin nojaava kertomus ihmisistä, jotka ajautuvat historiallisten mullistusten keskelle. Sodan kauheuksien keskeltä he etsivät merkitystä, inhimillisyyttä ja anteeksiantoa – ja kysyvät, miten armottomassa ympäristössä voidaan löytää armollisuutta."
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=4WbyLHl3nQc"
   },
   "lapin sota 10": {
    "id": 1450460,
@@ -6231,13 +6209,12 @@
   },
   "miekkailija": {
    "id": 322488,
-   "img": "data/posters/fb74c9427056a7d3.jpg",
-   "r": 7.0,
+   "r": 0,
    "s": {
     "en": "",
     "fi": "Golden Globe -ehdokkaaksikin yltäneessä, tositarinaan pohjaavassa epookissa Neuvostoliiton salaista poliisia pakoileva nuori mies ryhtyy liikunnanopettajaksi 1950-luvun alun Haapsalussa. Hänen lapsille pitämästään miekkailukerhosta muodostuu merkityksellinen itseilmaisun ja vapauden saareke tukahduttavan järjestelmän keskelle."
    },
-   "tr": "https://www.youtube.com/watch?v=c0jG3QWW4yE"
+   "tr": ""
   },
   "mikkelin aikamatka": {
    "id": 1841055,
@@ -8006,7 +7983,6 @@
    "kr": "K-16",
    "krs": [
     "biorex",
-    "gilda",
     "kinoiiris",
     "kinopirtti",
     "niagara",
@@ -8114,7 +8090,6 @@
     "biogrand",
     "biorex",
     "biosalo",
-    "helios",
     "kino123",
     "kinolaika",
     "kinopirtti",
@@ -11330,14 +11305,13 @@
   },
   "wicker": {
    "id": 1195803,
-   "img": "data/posters/aca6e1cdaad07a60.jpg",
-   "r": 7.5,
+   "r": 0,
    "s": {
     "en": "Wicker is a comedy starring Oscar-winner Olivia Colman and Alexander Skarsgård, exploring marriage and the absurdity of societal norms. An unmarried fisherwoman (Olivia Colman) has had enough of the villagers’ narrow-mindedness and decides to commission a husband for herself, made of wicker, from the local basket weaver (Peter Dinklage). The wicker-man (Alexander Skarsgård) turns out to be far more husband-material than the woman imagined. Her surprising spouse awakens new emotions in her and sets off a wave of infatuation, jealousy, and upheaval that threatens to shake the entire village community to its core. This sharp-tongued, humorous and boldly unconventional comedy takes on a completely new perspective on love and marriage. The film had its world premiere at the Sundance Film Festival in 2026.",
     "fi": "Omaperäinen ja sykähdyttävä elokuva Wicker – intohimosta punottu on Oscar-voittaja Olivia Colmanin ja Alexander Skarsgårdin tähdittämä komedia avioliitosta ja yhteiskunnan normien absurdiudesta. Naimaton kalastajanainen (Olivia Colman) saa tarpeekseen kyläläisten ahdasmielisyydestä ja päättää tilata paikalliselta korinpunojalta (Peter Dinklage) itselleen aviomiehen – pajusta. Pajusta punotussa miehessä (Alexander Skarsgård) on aviomiesainesta enemmän kuin nainen olisi osannut odottaa. Yllättävä puoliso herättää naisessa uudenlaisia tunteita ja käynnistää ihastuksen, kateuden, ja mullistusten aallon, joka uhkaa järkyttää koko kyläyhteisöä.",
     "sv": "The Wickerman is coming! När den utstötta fiskarkvinnan beställer en make av byns korgmakare flätar han en riktig drömman till henne, vilket skapar rejäl oreda i den lilla fiskebyn."
    },
-   "tr": "https://www.youtube.com/watch?v=kA9NfV4pM_Q"
+   "tr": ""
   },
   "wicker intohimosta punottu": {
    "id": 1195803,
@@ -11345,8 +11319,6 @@
    "kr": "K-12",
    "krs": [
     "biorex",
-    "biosavoy",
-    "helios",
     "kuvakukko",
     "niagara",
     "savonkinot",
@@ -11552,5 +11524,5 @@
    "tr": ""
   }
  },
- "generated": "2026-12-17"
+ "generated": "2026-12-18"
 }

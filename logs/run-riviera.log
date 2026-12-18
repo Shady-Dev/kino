@@ -1,9 +1,9 @@
-[riviera] prices: 109 screenings, 103 priced, 0 pages read, 109 reused, 6 without an ordinary ticket, 0 failed, 0 deferred, 105 with page fields
+[riviera] prices: 104 screenings, 98 priced, 27 pages read, 77 reused, 6 without an ordinary ticket, 0 failed, 0 deferred, 100 with page fields
 [riviera] strand prefix split off 8 showtimes
-[riviera] Riviera Kallio: 39 showtimes, 17 dates
-[riviera] Riviera Punavuori: 76 showtimes, 20 dates
+[riviera] Riviera Kallio: 37 showtimes, 16 dates
+[riviera] Riviera Punavuori: 73 showtimes, 19 dates
 [riviera] synopses merged: 0
-[run] hosts: 1 attempted -- www.rivieracinemas.fi
-[run] riviera: 2 venues, 115 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 1 site(s), 2.7s of fetching added up across workers that overlap, longest site 2.7s, longest queue wait 0.0s, 2.7s wall from this module's first fetch starting to its last ending
+[run] hosts: 2 attempted -- tickets.rivieracinemas.fi, www.rivieracinemas.fi
+[run] riviera: 2 venues, 110 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
+[run] timing: 1 site(s), 45.8s of fetching added up across workers that overlap, longest site 45.8s, longest queue wait 0.0s, 45.8s wall from this module's first fetch starting to its last ending
 exit=0

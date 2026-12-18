@@ -1,14 +1,14 @@
 [kinopiispanristi] film pages: 15 with a synopsis, 0 without, 15 films
-[kinopiispanristi] Kino Piispanristi: 96 showtimes, 9 dates
+[kinopiispanristi] Kino Piispanristi: 94 showtimes, 8 dates
 [kinopiispanristi] synopses merged: 0
 [kinolumo] film pages: 11 with a synopsis, 0 without, 11 films
-[kinolumo] Kino Lumo: 74 showtimes, 8 dates
+[kinolumo] Kino Lumo: 72 showtimes, 7 dates
 [kinolumo] synopses merged: 0
 [laitilankino] film pages: 2 with a synopsis, 1 without, 3 films
 [laitilankino] Laitilan Kino: 7 showtimes, 3 dates
 [laitilankino] synopses merged: 0
 [run] http: 0 revalidated (304), 32 full, 0 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 3 attempted -- www.kinolumo.fi, www.kinopiispanristi.fi, www.laitilankino.fi
-[run] cinemahouse: 3 venues, 177 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 3 site(s), 66.2s of fetching added up across workers that overlap, longest site 33.5s, longest queue wait 12.1s, 33.5s wall from this module's first fetch starting to its last ending
+[run] cinemahouse: 3 venues, 173 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
+[run] timing: 3 site(s), 64.7s of fetching added up across workers that overlap, longest site 34.5s, longest queue wait 22.3s, 34.5s wall from this module's first fetch starting to its last ending
 exit=0
