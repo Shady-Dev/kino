@@ -48,7 +48,7 @@
  },
  "kana": {
   "price": "",
-  "at": "2026-12-16T18:12:40+00:00",
+  "at": "2026-12-18T18:12:43+00:00",
   "fields": {
    "lang": "EL-A, FI-S",
    "len": "96",
@@ -72,14 +72,13 @@
  },
  "lumikuningatar": {
   "price": "",
-  "at": "2026-12-16T18:12:40+00:00",
+  "at": "2026-12-18T18:12:43+00:00",
   "fields": {
    "lang": "FI-A, EN-S",
    "len": "88",
    "rating": "K-7",
    "year": "1986",
-   "syn_fi": "Suomalainen lastenelokuva pääsi kukoistukseensa vasta 1980-luvun myötä. Vuosikymmenen merkittäviin lajityyppiä edustajiin kuuluu Päivi Hartzellin ohjaama fantasiasävytteinen Lumikuningatar. Sen pohjana on H.C. Andersenin samanniminen satu vuodelta 1845. Satu Silvo tulkitsee yhdessä varhaisista elokuvapäärooleistaan kylmäävän nimiosan maailmanvaltiudesta himoitsevasta kuningattaresta. Jukka Linkola voitti Jussin musiikista.",
-   "syn_en": "Finnish children’s cinema did not truly flourish until the 1980s. Among the decade’s most significant examples of the genre is Päivi Hartzell’s fantasy-tinged The Snow Queen, based on Hans Christian Andersen’s 1845 fairy tale of the same name. In one of her early leading film roles, Satu Silvo gives a chilling performance in the title role as a queen lusting after world domination. Jukka Linkola won a Jussi Award for his score."
+   "syn_en": "Finnish children’s cinema did not truly flourish until the 1980s. Among the decade’s most significant examples of the genre is Päivi Hartzell ’s fantasy-tinged The Snow Queen, based on Hans Christian Andersen ’s 1845 fairy tale of the same name. In one of her early leading film roles, Satu Silvo gives a chilling performance in the title role as a queen lusting after world domination. Reija Hirvikoski won a Jussi Award for Best Visual Design and Jukka Linkola for his score."
   }
  },
  "metsasota-ja-rauha": {
@@ -96,7 +95,7 @@
  },
  "minotaur": {
   "price": "",
-  "at": "2026-12-16T18:12:40+00:00",
+  "at": "2026-12-18T18:12:43+00:00",
   "fields": {
    "lang": "RU-A, FI-S, SV-S",
    "len": "141",
@@ -107,7 +106,7 @@
  },
  "vuono": {
   "price": "",
-  "at": "2026-12-16T18:12:40+00:00",
+  "at": "2026-12-18T18:12:43+00:00",
   "fields": {
    "lang": "NO-A, RO-A, EN-A, EN-S",
    "len": "146",

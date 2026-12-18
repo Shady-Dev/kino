@@ -2003,13 +2003,12 @@
   },
   "eka gei sokari": {
    "id": 1519552,
-   "img": "data/posters/f61615ff23f00bfc.jpg",
    "r": 0,
    "s": {
     "en": "Set against the breathtaking rural landscapes of Sri Lanka's Wellassa region in the 1930s, Eka Gei Sokari is a captivating historical romantic drama that explores love, family, tradition, and the complexities of human relationships. In the remote village of Akiriyankumbura, the beautiful Sedera Menike lives under the watchful protection of her two brothers, Dingira and Dungura. However, her life takes an unexpected turn when she secretly falls in love with Monara, a rebellious young man descended from the Monarawila lineage. Meanwhile, Baalaya, a charismatic Sokari dancer and folk singer, enters their lives, bringing romance, rivalry, and emotional complications as he pursues the affections of Sedera Menike and her cousin Dalumalee. Inspired by the ancient Sri Lankan marriage tradition of Eka Gei Kema and the vibrant cultural heritage of Sokari folk theatre, the film weaves a compelling story of forbidden love, personal desires, and the struggle between tradition and freedom. Written and directed by the legendary Jackson Anthony, Eka Gei Sokari brings a fascinating chapter of Sri Lankan history to life through powerful performances, traditional music, and visually stunning storytelling. A cinematic celebration of Sri Lanka's rich cultural heritage, where love challenges tradition and destiny shapes lives.",
     "fi": ""
    },
-   "tr": "https://www.youtube.com/watch?v=fX3FsMZ7Vdg"
+   "tr": ""
   },
   "ekakertaleffassa näytös pikku kummitus lapanen": {
    "id": 69381,
@@ -3583,6 +3582,7 @@
    "kr": "K-12",
    "krs": [
     "bioforum",
+    "elavienkuvien",
     "korjaamo",
     "levisummit",
     "vihdinkino"

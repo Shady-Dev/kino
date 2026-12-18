@@ -18,14 +18,14 @@
 [kinolaika] Kino Laika: 55 showtimes, 18 dates
 [kinolaika] Kino Laika: 55 showtimes, 18 dates
 [kinolaika] synopses merged: 0
-[kinomyyri] 20 screening(s) listed, 14 film page(s) read
+[kinomyyri] 19 screening(s) listed, 13 film page(s) read
 [kinomyyri] omitted 0 confirmed non-film(s) by evidence-backed exclusion over 0 screening(s), and 1 unresolved over 2
 [kinomyyri] unresolved: Avengers: Doomsday
 [kinomyyri] override kojootti-vs-acme-dub: evidence-unavailable
 [kinomyyri] override must-pori-nakku: evidence-unavailable
 [kinomyyri] 3 film(s) with a language name not read, that part left blank: Athimanoharam (malajalam); Fatherland (saksan); Lapin sota (saksan)
-[kinomyyri] Kino Myyri: 18 showtimes, 9 dates
-[kinomyyri] Kino Myyri: 18 showtimes, 9 dates
+[kinomyyri] Kino Myyri: 17 showtimes, 8 dates
+[kinomyyri] Kino Myyri: 17 showtimes, 8 dates
 [kinomyyri] synopses merged: 0
 [kinokonepaja] 50 screening(s) listed, 17 film page(s) read
 [kinokonepaja] omitted 0 confirmed non-film(s) by evidence-backed exclusion over 0 screening(s), and 2 unresolved over 2
@@ -36,8 +36,8 @@
 [kinokonepaja] Kino Konepaja: 48 showtimes, 23 dates
 [kinokonepaja] Kino Konepaja: 48 showtimes, 23 dates
 [kinokonepaja] synopses merged: 0
-[run] http: 0 revalidated (304), 89 full, 16 not stored (origin said no-store), 21 cache entries written
+[run] http: 0 revalidated (304), 88 full, 15 not stored (origin said no-store), 21 cache entries written
 [run] hosts: 4 attempted -- kinokonepaja.fi, kinomyyri.fi, www.kinokilta.fi, www.kinolaika.fi
-[run] kinola: 4 venues, 174 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 4 site(s), 187.6s of fetching added up across workers that overlap, longest site 75.2s, longest queue wait 45.0s, 75.6s wall from this module's first fetch starting to its last ending
+[run] kinola: 4 venues, 173 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
+[run] timing: 4 site(s), 198.2s of fetching added up across workers that overlap, longest site 80.1s, longest queue wait 55.2s, 83.3s wall from this module's first fetch starting to its last ending
 exit=0
