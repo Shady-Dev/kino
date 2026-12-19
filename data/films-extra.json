@@ -227,6 +227,26 @@
     "en"
    ]
   },
+  "angry birds 3 elokuva": {
+   "id": 1300926,
+   "img": "data/posters/ce7f0ed16106d59e.jpg",
+   "kr": "K-7",
+   "krs": [
+    "huvimylly",
+    "kinohamina",
+    "kisakino",
+    "kulttuurimylly"
+   ],
+   "r": 0,
+   "s": {
+    "en": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
+    "fi": ""
+   },
+   "tr": "https://www.youtube.com/watch?v=FjYzudbOzlY",
+   "ts": [
+    "en"
+   ]
+  },
   "angry birds elokuva 3": {
    "r": 0,
    "s": {
@@ -3005,13 +3025,22 @@
    ]
   },
   "hösten med göran svenskspråkig utan undertexter": {
+   "id": 1530151,
+   "img": "data/posters/0e7830083988960b.jpg",
+   "kr": "S",
+   "krs": [
+    "bioforum"
+   ],
    "r": 0,
    "s": {
-    "en": "",
+    "en": "The film follows the narcissist and divorced father Göran as he tries to balance his life between having children, an expensive ADHD diagnosis and the search for love. At the same time, his best friend Alex struggles with a failing marriage. Together, they try to find joy in life, hope and maybe even love.",
     "fi": "Elokuva esitetään ilman suomenkielistä tekstitystä.",
     "sv": "I Sommaren med Göran såg vi den förvirrade och evigt hoppfulle Göran till slut få sin Grynet. 17 år senare är de skilda och delar vårdnaden om sin dotter Ella. Göran, numera naprapat och mitt uppe i en svindyr ADHD-utredning, har dock inte gett upp på kärleken. Här är den efterlängtade uppföljaren till en av de mest framgångsrika svenska komedierna i modern tid. Vi återförenas med den evigt hoppfulle Göran hans lite mer uppstyrda kompis Alex. De dras båda in i en resa fylld av förvecklingar och osannolika möten."
    },
-   "tr": ""
+   "tr": "",
+   "ts": [
+    "en"
+   ]
   },
   "i am going to miss you": {
    "id": 1255582,
@@ -3356,12 +3385,17 @@
    ]
   },
   "joulupukin salainen paja 8": {
+   "id": 1578318,
+   "img": "data/posters/ce3885e6401a6f73.jpg",
    "r": 0,
    "s": {
-    "en": "",
+    "en": "Nine-year-old Mari is really looking forward to Christmas. Her journalist dad, Svein, on the other hand, loves his job so much, he barely notices the festive season. One night, Mari’s Christmas list vanishes – and in its place lies a mysterious mitten. The mitten sends Mari, Svein and her adventurous grandma on an exciting quest to find Santa Claus. Meanwhile, Stubby the Wishlist Elf is in a panic — he’s lost his mitten, which might just lead this curious family straight to the secret location of Santa’s workshop! He must stop them before it’s too late!",
     "fi": "Yhdeksänvuotias Mari herää keskellä yötä ja huomaa jonkun käyneen huoneessaan. Ainoa johtolanka öisestä vierailijasta on huoneeseen unohtunut tontun lapanen. Mari, isoäiti ja hyvin epäileväinen isä päätyvät yhdessä seikkailuntäyteiselle matkalle etsimään joulupukkia, mutta lapasen omistaja tekee kaikkensa pysäyttääkseen heidät. Joulupukin salainen paja ei saa paljastua – se olisi katastrofi!"
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=Th2oNpWPSxI",
+   "ts": [
+    "en"
+   ]
   },
   "joulupukin salainen paja dub": {
    "id": 1578318,

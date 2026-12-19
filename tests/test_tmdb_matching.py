@@ -1034,6 +1034,8 @@ class PublishedCoverageTest(unittest.TestCase):
         # minutes in English. A recording of Noel Coward's stage comedy, not Wong Kar-wai's
         # 1995 film the plain title matched at Cinema Sheryl. Finnkino's own poster draws.
         "Fallen Angels by No\u00ebl Coward": "Coward's play on stage, not the 1995 film",
+        # Kannusali, 9.4.2027, a `nonFilm` event row. The plain title is Finnkino's film KING.
+        "KING KING": "a non-film event at Kannusali, not the 2026 film",
     }
 
     @classmethod
