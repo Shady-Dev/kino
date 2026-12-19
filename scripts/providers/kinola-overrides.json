@@ -131,6 +131,22 @@
       "reason": "A film whose page has no labelled director or genre. The classifier leaves it unresolved.",
       "evidence": "kinomyyri.fi/film/must-pori-nakku/ gives Viro 2026-10-16, 80 min, Kieli viro, Tekstitys englanti and Ikäraja K-12, with a synopsis of an adventure comedy inspired by Mihkel Raud's novel. TMDB 1512967 is Musta pori näkku, released 2026-10-16.",
       "verified": "2026-10-18"
+    },
+    {
+      "provider": "sheryl",
+      "slug": "avengers-doomsday",
+      "action": "include",
+      "reason": "A feature film whose page has no labelled director or genre. The classifier leaves it unresolved.",
+      "evidence": "sheryl.fi/film/avengers-doomsday/ labels Rating K-12, Language English and Subtitles Finnish, Swedish, gives 150 min, and carries a synopsis of the film.",
+      "verified": "2026-12-19"
+    },
+    {
+      "provider": "sheryl",
+      "slug": "dune-part-three",
+      "action": "include",
+      "reason": "A feature film whose page has no labelled director or genre. The classifier leaves it unresolved.",
+      "evidence": "sheryl.fi/film/dune-part-three/ labels Rating K-12, Language English and Subtitles Finnish, Swedish, gives 145 min, and carries a synopsis of the film.",
+      "verified": "2026-12-19"
     }
   ]
 }
