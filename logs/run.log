@@ -6,18 +6,10 @@
 [schedule] 2026-12-22: 379 showtimes
 [schedule] 2026-12-23: 384 showtimes
 [schedule] 2026-12-24: 0 showtimes
-[poster] 75e4d9cc-44d9-4eca-baa2-e630ddcb57fc: no Pillow here, kept the CDN's bytes unresized
-[poster] b62c9e0c-49f0-435d-a551-462f27bdbd09: no Pillow here, kept the CDN's bytes unresized
-[poster] 529c52d9-60f5-4de8-a182-e4003e48b8cd: no Pillow here, kept the CDN's bytes unresized
-[poster] 4a2f89cd-ed46-430c-8561-5c80e06e86f6: no Pillow here, kept the CDN's bytes unresized
-[poster] e277c832-7067-4daf-a458-555f9fbc5930: no Pillow here, kept the CDN's bytes unresized
-[poster] 424e9da8-ba58-42d9-96cc-726122535e34: no Pillow here, kept the CDN's bytes unresized
 [schedule] 2026-12-25: 360 showtimes
 [tmdb] no TMDB match (1): Asterix: Nubian valtakunta
-[tmdb] weak match, no exact title (6): Angry Birds -elokuva 3 -> Angry Birds -elokuva | Arne lähtee avaruuteen -> Arne Goes to Space | Buddy -> Buddy | Fatherland -> Fatherland | Lahjakas murhaaja -> A Talent for Murder | Verikreivitär -> Die Blutgräfin
-[tmdb] rating held back, under 25 votes (4): Arne lähtee avaruuteen (5.0 / 4 votes) | Jumanji: Open World  (8.0 / 2 votes) | Punaista lunta (5.0 / 2 votes) | Verikreivitär (4.0 / 2 votes)
-[tmdb] rating refresh: 7 scheduled, 7 re-read, 0 failed and still due, 0 deferred (budget 12)
-[tmdb] 10 new lookups, 14 re-checks, cache 261, 157 mergeable by id
+[tmdb] weak candidate kept, not searched until 2026-12-20 (6): Angry Birds -elokuva 3 -> Angry Birds -elokuva | Arne lähtee avaruuteen -> Arne Goes to Space | Buddy -> Buddy | Fatherland -> Fatherland | Lahjakas murhaaja -> A Talent for Murder | Verikreivitär -> Die Blutgräfin
+[tmdb] 0 new lookups, 0 re-checks, cache 261, 157 mergeable by id
 [films] 49 film entries
 [attrs] dropped, neither format nor language (8): IV | Maxim | OCAP | Pkseutu | SEVERAL | TKU & R | Tampere | Varaus20
 [schedule] 17 venue files written, 0 kept as-is
