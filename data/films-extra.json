@@ -1743,13 +1743,12 @@
   },
   "dune part three preview screening": {
    "id": 1170608,
-   "img": "data/posters/e0d0640ca8bfc6cd.jpg",
-   "r": 7.3,
+   "r": 0,
    "s": {
     "en": "Emperor Paul Atreides faces the fallout from his ascent to power as political plots and a galaxy-wide holy war endanger the future only he can see.",
     "fi": ""
    },
-   "tr": "https://www.youtube.com/watch?v=uJqaGLmZpGo"
+   "tr": ""
   },
   "dyyni osa 3": {
    "id": 438631,
@@ -3578,6 +3577,7 @@
    "img": "data/posters/056008305739a764.jpg",
    "kr": "K-7",
    "krs": [
+    "gilda",
     "kinomyyri",
     "star"
    ],
@@ -7921,6 +7921,7 @@
    "kr": "K-16",
    "krs": [
     "biorex",
+    "gilda",
     "kinoiiris",
     "kinopirtti",
     "niagara",
@@ -10041,16 +10042,17 @@
   },
   "the odyssey": {
    "id": 1368337,
-   "img": "data/posters/6b7325a881b75227.jpg",
+   "img": "data/posters/aa906a73e4d935a0.jpg",
+   "kr": "K-16",
+   "krs": [
+    "gilda"
+   ],
    "r": 8.0,
    "s": {
-    "en": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
+    "en": "",
     "fi": "Tämä elokuva sisältää välkkyviä valoja, jotka voivat aiheuttaa oireita henkilöille, joilla on valoherkkä epilepsia tai muu valoherkkyys. Christopher Nolanin seuraava elokuva, The Odyssey, on myyttinen toimintaeepos, joka on kuvattu eri puolilla maailmaa käyttäen uutta IMAX®-filmiteknologiaa. Elokuva tuo Homeroksen legendaarisen saagan IMAX®-filmikankaille ensimmäistä kertaa ja saa ensi-iltansa elokuvateattereissa maailmanlaajuisesti 17. heinäkuuta 2026."
    },
-   "tr": "https://www.youtube.com/watch?v=AyIZ9tiiN8I",
-   "ts": [
-    "en"
-   ]
+   "tr": "https://www.youtube.com/watch?v=AyIZ9tiiN8I"
   },
   "the promised land": {
    "r": 0,

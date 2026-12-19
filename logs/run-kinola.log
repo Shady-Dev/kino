@@ -39,5 +39,5 @@
 [run] http: 0 revalidated (304), 88 full, 15 not stored (origin said no-store), 21 cache entries written
 [run] hosts: 4 attempted -- kinokonepaja.fi, kinomyyri.fi, www.kinokilta.fi, www.kinolaika.fi
 [run] kinola: 4 venues, 171 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 4 site(s), 200.6s of fetching added up across workers that overlap, longest site 76.5s, longest queue wait 64.3s, 81.6s wall from this module's first fetch starting to its last ending
+[run] timing: 4 site(s), 189.4s of fetching added up across workers that overlap, longest site 75.0s, longest queue wait 49.0s, 76.3s wall from this module's first fetch starting to its last ending
 exit=0

@@ -1,6 +1,5 @@
-[biomarlon] FAILED: https://biomarlon.fi/: the host served a bot-check page in place of the programme (12189 B served, titled "One moment, please...", Server: nginx)
-[run] http: 0 revalidated (304), 1 full, 1 not stored (origin said no-store), 0 cache entries written
+[biomarlon] FAILED: <urlopen error timed out>
 [run] hosts: 1 attempted -- biomarlon.fi
 [run] biomarlon: 0 venues, 0 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 1 failures
-[run] timing: 1 site(s), 0.9s of fetching added up across workers that overlap, longest site 0.9s, longest queue wait 141.0s, 0.9s wall from this module's first fetch starting to its last ending
+[run] timing: 1 site(s), 105.6s of fetching added up across workers that overlap, longest site 105.6s, longest queue wait 116.8s, 105.6s wall from this module's first fetch starting to its last ending
 exit=1
