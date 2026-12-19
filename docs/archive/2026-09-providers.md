@@ -4779,3 +4779,9 @@ recorded, and none reaches a parked provider's hosts.
 `"transport": "browser"`, `run.CHALLENGE_FRONTS` and `run.FRONT_GAP` stay, so unparking is one
 field per site. Evidence: finding 17 in
 [docs/research/browser-transport.md](../research/browser-transport.md).
+
+### K-Kino parked with them (2026-12-19)
+The maintainer's decision. `k-kino.fi` answered the runner `403` with `Server: cloudflare` in
+25 cloud runs in a row from `d753b1404b` (2026-12-14 17:51Z). One read through the browser
+route from a home connection on 2026-12-19 got the same challenge. Registry
+`parked="2026-12-14"`, same notice. The cloud half still reads Bio Vuoksi and Kino Juha.

@@ -112,12 +112,12 @@ Since 2026-11-29 in `logs/reach-trial.log`. **Next action:** after 40 cloud runs
 
 ## Blocked
 
-### eTiketti's Cloudflare front refuses the browser route; 19 sites parked
+### eTiketti's Cloudflare front refuses the browser route; 20 sites parked
 
 From 2026-12-06 the front answers the browser route's first request with a challenge, and
 Cinema Niagara and Bio Grani 403 the runner since 2026-12-09 and 12-11. The maintainer
-parked all 19 on 2026-12-12: venues and last programmes stay published with a theatre-page
-notice, and the browser route and its pacing stay declared, so unparking is one `parked`
+parked those 19 on 2026-12-12 and K-Kino on 12-19. Venues and last programmes stay published
+with a theatre-page notice, and the browser route and its pacing stay declared, so unparking is one `parked`
 field per site. Record: [docs/archive/2026-09-providers.md](docs/archive/2026-09-providers.md).
 **Blocked on:** eTiketti. **Next action:** the maintainer contacts eTiketti.
 

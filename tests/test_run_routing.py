@@ -35,10 +35,11 @@ def ids(sites):
 
 
 # Parked 2026-12-12: the 17 browser-route sites and the cloud half's Niagara and Bio Grani.
+# K-Kino was added on 2026-12-19, refused on the cloud half since 2026-12-14.
 PARKED = sorted(["kotkanleffat", "biorexkokkola", "savonkinot", "kinopirtti", "leffabuumi",
                  "studio123jarvenpaa", "studio123kouvola", "ihmekompleksi", "kino123",
                  "kinotar", "biogrand", "kinoiiris", "joutsankino", "cine", "star",
-                 "kinokaustinen", "kinomarilyn", "niagara", "biograni"])
+                 "kinokaustinen", "kinomarilyn", "niagara", "biograni", "kkino"])
 
 
 class SitesForTest(unittest.TestCase):
@@ -180,7 +181,7 @@ class LiveRegistryTest(unittest.TestCase):
                                  "a site in neither half and not parked is never fetched")
 
     def test_the_parked_providers_are_named(self):
-        """Since 2026-12-12 the 19 sites behind eTiketti's Cloudflare front, which refuses
+        """Since 2026-12-12 the sites behind eTiketti's Cloudflare front, which refuses
         the browser route too. Explicit, so parking or unparking one is a failing test and a
         decision."""
         self.assertEqual(sorted(p["id"] for p in registry.PROVIDERS if p.get("parked")),
