@@ -1,7 +1,7 @@
-[sheryl] 5 screening(s) listed, 2 film page(s) read
-[sheryl] omitted 0 confirmed non-film(s) by evidence-backed exclusion over 0 screening(s), and 2 unresolved over 5
+[sheryl] 4 screening(s) listed, 2 film page(s) read
+[sheryl] omitted 0 confirmed non-film(s) by evidence-backed exclusion over 0 screening(s), and 2 unresolved over 4
 [sheryl] unresolved: Avengers: Doomsday, Dune: Part Three
-[sheryl] FAILED: https://sheryl.fi/ lists 5 screening(s) and none published. The listing is not empty, so this is a template or classification failure rather than a cinema with nothing on
+[sheryl] FAILED: https://sheryl.fi/ lists 4 screening(s) and none published. The listing is not empty, so this is a template or classification failure rather than a cinema with nothing on
 [run] http: 0 revalidated (304), 3 full, 0 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 1 attempted -- sheryl.fi
 [run] kinola: 0 venues, 0 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 1 failures
