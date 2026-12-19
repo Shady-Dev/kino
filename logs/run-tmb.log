@@ -1,8 +1,8 @@
-[tmb] kinotoijala: 10 showtimes, 6 films, 6 dates, 0 priced, 10 timed, 10 with a genre, 10 with a synopsis
-[kinotoijala] Kino-Toijala: 10 showtimes, 6 dates
+[tmb] kinotoijala: 9 showtimes, 6 films, 6 dates, 0 priced, 9 timed, 9 with a genre, 9 with a synopsis
+[kinotoijala] Kino-Toijala: 9 showtimes, 6 dates
 [kinotoijala] synopses merged: 0
-[tmb] kinosampo: 10 showtimes, 6 films, 6 dates, 0 priced, 10 timed, 10 with a genre, 10 with a synopsis
-[kinosampo] Kino-Sampo: 10 showtimes, 6 dates
+[tmb] kinosampo: 9 showtimes, 6 films, 6 dates, 0 priced, 9 timed, 9 with a genre, 9 with a synopsis
+[kinosampo] Kino-Sampo: 9 showtimes, 6 dates
 [kinosampo] synopses merged: 0
 [tmb] kinomania: 16 showtimes, 9 films, 6 dates, 0 priced, 16 timed, 16 with a genre, 16 with a synopsis
 [kinomania] KinoMania: 16 showtimes, 6 dates
@@ -12,6 +12,6 @@
 [kinoelo] synopses merged: 0
 [run] http: 0 revalidated (304), 33 full, 33 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 4 attempted -- elokuvat-elo.info, kino-mania.info, kinosampo.info, toijalan-kino.info
-[run] tmb: 4 venues, 52 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 4 site(s), 60.5s of fetching added up across workers that overlap, longest site 19.0s, longest queue wait 30.7s, 31.4s wall from this module's first fetch starting to its last ending
+[run] tmb: 4 venues, 50 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
+[run] timing: 4 site(s), 61.0s of fetching added up across workers that overlap, longest site 19.1s, longest queue wait 35.7s, 29.4s wall from this module's first fetch starting to its last ending
 exit=0
