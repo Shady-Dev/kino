@@ -3,10 +3,10 @@
 [kinojuha] synopses merged: 0
 [biovuoksi] Bio Vuoksi: 11 showtimes, 4 dates
 [biovuoksi] synopses merged: 0
-[http] 403 from k-kino.fi, gave up after 3 attempt(s) -- Server: cloudflare; CF-Ray: a6c023a4585446c8-DFW
+[http] 403 from k-kino.fi, gave up after 3 attempt(s) -- Server: cloudflare; CF-Ray: a6c234284c95cb90-PDX
 [kkino] FAILED: HTTP Error 403: Forbidden
 [run] http: 0 revalidated (304), 14 full, 14 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 3 attempted -- biovuoksi.fi, k-kino.fi, kinojuha.fi
 [run] etiketti: 3 venues, 25 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 1 failures
-[run] timing: 3 site(s), 39.2s of fetching added up across workers that overlap, longest site 16.6s, longest queue wait 8.5s, 17.0s wall from this module's first fetch starting to its last ending
+[run] timing: 3 site(s), 36.5s of fetching added up across workers that overlap, longest site 15.2s, longest queue wait 13.3s, 23.5s wall from this module's first fetch starting to its last ending
 exit=1

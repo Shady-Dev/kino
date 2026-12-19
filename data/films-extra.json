@@ -571,7 +571,7 @@
   "avengers doomsday kostajat tuomiopäivä": {
    "id": 1003596,
    "img": "data/posters/b1eae52d6a765de3.jpg",
-   "r": 0,
+   "r": 6.7,
    "s": {
     "en": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
     "fi": ""
@@ -1305,7 +1305,7 @@
    "krs": [
     "kinokonepaja"
    ],
-   "r": 7.9,
+   "r": 8.0,
    "s": {
     "en": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
     "fi": ""
@@ -1724,7 +1724,7 @@
   "dune part three preview screening": {
    "id": 1170608,
    "img": "data/posters/e0d0640ca8bfc6cd.jpg",
-   "r": 0,
+   "r": 7.3,
    "s": {
     "en": "Emperor Paul Atreides faces the fallout from his ascent to power as political plots and a galaxy-wide holy war endanger the future only he can see.",
     "fi": ""
@@ -1843,7 +1843,7 @@
   "dyyni osa kolme ennakkonäytös": {
    "id": 1170608,
    "img": "data/posters/e0d0640ca8bfc6cd.jpg",
-   "r": 0,
+   "r": 7.3,
    "s": {
     "en": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
     "fi": "Denis Villeneuven ohjaama ja Villeneuven sekä Brian K. Vaughanin yhdessä käsikirjoittama Dyyni: Osa kolme perustuu Frank Herbertin romaaniin Dyynin messias ja tarjoaa eeppisen päätöksen Villeneuven trilogialle. Elokuvan pääosissa ovat Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankolé, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson ja Javier Bardem, ja uusina tulokkaina nähdään Nakoa-Wolf Momoa ja Ida Brooke."
@@ -1884,40 +1884,6 @@
   "ebenezer saiturin joulu": {
    "id": 1567605,
    "img": "data/posters/445a6b495360d819.jpg",
-   "kr": "K-12",
-   "krs": [
-    "biogrand",
-    "biomarlon",
-    "biorex",
-    "biorexkokkola",
-    "biosade",
-    "biosalo",
-    "biostara",
-    "cinemantsala",
-    "elokuviin",
-    "helios",
-    "isohannu",
-    "kino123",
-    "kinoelo",
-    "kinohirvi",
-    "kinojuha",
-    "kinolaika",
-    "kinolumo",
-    "kinomania",
-    "kinomarilyn",
-    "kinopiispanristi",
-    "kinopirtti",
-    "kinotar",
-    "kotkanleffat",
-    "kulttuurimylly",
-    "leffabuumi",
-    "savonkinot",
-    "star",
-    "studio123jarvenpaa",
-    "studio123kouvola",
-    "vaakuna",
-    "vihdinkino"
-   ],
    "r": 7.5,
    "s": {
     "en": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
@@ -1937,53 +1903,6 @@
     "fi": "Johnny Depp on Ebenezer Scrooge. Nimi on tuttu, tarina ei. Ti Westin ohjaamaa elokuvaa tähdittävät myös Rupert Grint, Andrea Riseborough, Sam Claflin, Daisy Ridley, Arthur Conti, Ellie Bamber, Henry Lloyd-Hughes, Charlie Murphy sekä Tramell Tillman ja Ian McKellen."
    },
    "tr": "",
-   "ts": [
-    "en"
-   ]
-  },
-  "ebenezer saiturin joulu elokuvanäytös": {
-   "id": 1567605,
-   "img": "data/posters/445a6b495360d819.jpg",
-   "kr": "K-12",
-   "krs": [
-    "biogrand",
-    "biomarlon",
-    "biorex",
-    "biorexkokkola",
-    "biosade",
-    "biosalo",
-    "biostara",
-    "cinemantsala",
-    "elokuviin",
-    "helios",
-    "isohannu",
-    "kino123",
-    "kinoelo",
-    "kinohirvi",
-    "kinojuha",
-    "kinolaika",
-    "kinolumo",
-    "kinomania",
-    "kinomarilyn",
-    "kinopiispanristi",
-    "kinopirtti",
-    "kinotar",
-    "kotkanleffat",
-    "kulttuurimylly",
-    "leffabuumi",
-    "savonkinot",
-    "star",
-    "studio123jarvenpaa",
-    "studio123kouvola",
-    "vaakuna",
-    "vihdinkino"
-   ],
-   "r": 7.5,
-   "s": {
-    "en": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
-    "fi": ""
-   },
-   "tr": "https://www.youtube.com/watch?v=D-n-lqKVr78",
    "ts": [
     "en"
    ]
@@ -2457,16 +2376,12 @@
   },
   "gothic": {
    "id": 33516,
-   "img": "data/posters/a73b24ab4cfcb9ed.jpg",
-   "r": 5.7,
+   "r": 0,
    "s": {
-    "en": "Living on an estate on the shores of Lake Geneva, Lord Byron is visited by Percy and Mary Shelley. Together with Byron's lover Claire Clairmont, and aided by hallucinogenic substances, they devise an evening of ghoulish tales. However, when confronted by horrors, ostensibly of their own creation, it becomes difficult to tell apparition from reality.",
+    "en": "",
     "fi": "Vuosia kestäneen Hollywood-vaiheen jälkeen Ken Russell teki umpibrittiläisen kauhudraaman. Lordi Byron, Mary Shelley, Percy Bysshe Shelley ja John Polidori viettävät kesää sveitsiläisessä huvilassa. Itse kunkin syvimmät pelot paljastava yhden yön tarina on Frankenstein-romaanin syntyvaiheiden mehukas kiteytys. ”Jos James Ivoryn elokuvat ovat karuselleja, Ken Russell tekee vuoristoratoja”, näyttelijä Julian Sands luonnehti."
    },
-   "tr": "https://www.youtube.com/watch?v=93SrqYZT4yM",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "gremlins": {
    "id": 927,
@@ -3583,6 +3498,7 @@
    "krs": [
     "bioforum",
     "elavienkuvien",
+    "isohannu",
     "korjaamo",
     "levisummit",
     "vihdinkino"
@@ -3715,17 +3631,12 @@
    "tr": ""
   },
   "kana": {
-   "id": 1200666,
-   "img": "data/posters/bce5d37074f8cd6c.jpg",
    "r": 0,
    "s": {
-    "en": "Director: Cesar S.B. Abella\r Writers: Humilde ‘Meek’ Roxas, Cesar S.B. Abella\r Stars: Janine Barredo, John Regala, Toby Alejar, Jorge Estregan, Bing Davao, Edwin Reyes, Ernie David, Banjo Romero, Miles Francisco, Mariel Salvador, Kristine Zablan, Tess Orias, Gary Israel, Vic Varrion, Joe Andrade, Remy Gutierrez, Jing Caparas, Eddie Gicoso",
+    "en": "",
     "fi": "Rohkea kana pakenee tehdasfarmin ahtaista oloista. Se päätyy kreikkalaiselle maaseudulle ja löytää yllättävän turvapaikan ränsistyneen ravintolan pihapiiristä. Rikkonaisten tuolien ja särkyneiden ihmissuhteiden keskellä kana löytää paitsi rakkautta, myös todellisen maailman kanalan armottoman nokkimisjärjestyksen."
    },
-   "tr": "",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "kansainvälinen animaatiopäivä 2026": {
    "r": 0,
@@ -4132,7 +4043,6 @@
    "kr": "K-12",
    "krs": [
     "biorex",
-    "gilda",
     "kinoaurora",
     "kinolaika",
     "kinomarilyn",
@@ -6032,7 +5942,6 @@
    "krs": [
     "biosalo",
     "biosavoy",
-    "gilda",
     "kinoaurora",
     "kinolaika",
     "kulttuurimylly",
@@ -9619,16 +9528,12 @@
   },
   "tabu": {
    "id": 977,
-   "img": "data/posters/05d1718af2345046.jpg",
-   "r": 7.1,
+   "r": 0,
    "s": {
-    "en": "On the South Pacific island of Bora Bora, a young couple's love is threatened when the tribal chief declares the girl a sacred virgin.",
+    "en": "",
     "fi": "Tabun oli tarkoitus olla ensimmäinen Murnaun ja Robert Flahertyn suunnittelemista itsenäisistä elokuvista vapaana Hollywoodin studiojärjestelmän kahleista. Murnau ohjasi kuitenkin lopulta yksin Bora Boran saarille sijoittuvan silmiähivelevän kuvauksen luonnontilaisesta paratiisista, josta rakastavaiset joutuvat lähtemään ”sivistyksen” pariin. Murnau menehtyi traagisesti auto-onnettomuudessa juuri ennen elokuvan ensi-iltaa. A film from the holdings of the Friedrich-Wilhelm-Murnau-Stiftung (www.murnau-stiftung.de) in Wiesbaden"
    },
-   "tr": "https://www.youtube.com/watch?v=BmHQjE_YCGw",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "taksikuski": {
    "id": 103,
@@ -11520,5 +11425,5 @@
    "tr": ""
   }
  },
- "generated": "2026-12-18"
+ "generated": "2026-12-19"
 }
