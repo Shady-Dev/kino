@@ -1,8 +1,8 @@
-[lieksankino] Lieksan Kino, Lieksa: 25 showtimes, 8 dates, 7 film(s)
-[lieksankino] Lieksan Kino: 25 showtimes, 8 dates
+[lieksankino] Lieksan Kino, Lieksa: 24 showtimes, 8 dates, 7 film(s)
+[lieksankino] Lieksan Kino: 24 showtimes, 8 dates
 [lieksankino] synopses merged: 0
 [run] http: 0 revalidated (304), 1 full, 0 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 1 attempted -- www.lieksanelokuvat.net
-[run] lieksa: 1 venues, 25 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 1 site(s), 1.3s of fetching added up across workers that overlap, longest site 1.3s, longest queue wait 124.6s, 1.3s wall from this module's first fetch starting to its last ending
+[run] lieksa: 1 venues, 24 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
+[run] timing: 1 site(s), 1.7s of fetching added up across workers that overlap, longest site 1.7s, longest queue wait 109.9s, 1.7s wall from this module's first fetch starting to its last ending
 exit=0
