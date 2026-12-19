@@ -588,19 +588,6 @@
     "en"
    ]
   },
-  "avengers doomsday kostajat tuomiopäivä": {
-   "id": 1003596,
-   "img": "data/posters/b1eae52d6a765de3.jpg",
-   "r": 6.7,
-   "s": {
-    "en": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-    "fi": ""
-   },
-   "tr": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
-   "ts": [
-    "en"
-   ]
-  },
   "avengers endgame encore": {
    "id": 299534,
    "r": 0,
@@ -1729,7 +1716,6 @@
     "sheryl",
     "star",
     "studio123jarvenpaa",
-    "tapiola",
     "vaakuna",
     "vihdinkino"
    ],
@@ -1835,7 +1821,6 @@
     "sheryl",
     "star",
     "studio123jarvenpaa",
-    "tapiola",
     "vaakuna",
     "vihdinkino"
    ],
@@ -6737,7 +6722,7 @@
   },
   "nälkäpeli elonkorjuun sarastus": {
    "id": 1300968,
-   "img": "data/posters/cad95ad93c0d2c85.jpg",
+   "img": "data/posters/67e28e84f7bc7e0d.jpg",
    "kr": "K-12",
    "krs": [
     "biorex",
@@ -6746,11 +6731,8 @@
     "gilda",
     "isohannu",
     "kino123",
-    "kinoelo",
     "kinohirvi",
-    "kinokulma",
     "kinolaika",
-    "kinomania",
     "kinomarilyn",
     "kinopiispanristi",
     "kinopirtti",
