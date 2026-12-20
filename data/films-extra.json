@@ -389,6 +389,14 @@
    },
    "tr": ""
   },
+  "asterix nubian valtakunta puhumme suomea": {
+   "r": 0,
+   "s": {
+    "en": "",
+    "fi": "Harvinaisen nuoruuseliksiirin päädyttyä vahingossa taikajuomaan lannistumattomat gallialaiset muuttuvat harmittomiksi lapsiksi. Löytääkseen vastalääkkeen Asterix ja Obelix lähtevät hullunkuriselle matkalle kaukaiseen Nubian valtakuntaan. Elokuva on saanut Euroopan unionin Luova Eurooppa -ohjelman tuen."
+   },
+   "tr": ""
+  },
   "asterix nubian valtakunta suomeksi puhuttu": {
    "r": 0,
    "s": {
@@ -550,6 +558,51 @@
   "avengers doomsday": {
    "id": 1003596,
    "img": "data/posters/b1eae52d6a765de3.jpg",
+   "kr": "K-12",
+   "krs": [
+    "bioforum",
+    "biokaari",
+    "biomarlon",
+    "biorex",
+    "biosade",
+    "biosalo",
+    "biosavoy",
+    "biostara",
+    "biovuoksi",
+    "cinemantsala",
+    "elokuviin",
+    "gilda",
+    "isohannu",
+    "kino123",
+    "kinoelo",
+    "kinohamina",
+    "kinohannikainen",
+    "kinohirvi",
+    "kinojuha",
+    "kinokuva",
+    "kinolumo",
+    "kinomania",
+    "kinomarilyn",
+    "kinopiispanristi",
+    "kinopirtti",
+    "kinosampo",
+    "kinoset",
+    "kinotervakoski",
+    "kinotoijala",
+    "kisakino",
+    "korjaamo",
+    "kotkanleffat",
+    "kurikankino",
+    "kuvatahti",
+    "levisummit",
+    "lieksankino",
+    "matintupa",
+    "star",
+    "tapiola",
+    "vaakuna",
+    "vihdinkino",
+    "virtainpirtti"
+   ],
    "r": 6.7,
    "s": {
     "en": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
@@ -561,6 +614,51 @@
   "avengers doomsday 2d": {
    "id": 1003596,
    "img": "data/posters/b1eae52d6a765de3.jpg",
+   "kr": "K-12",
+   "krs": [
+    "bioforum",
+    "biokaari",
+    "biomarlon",
+    "biorex",
+    "biosade",
+    "biosalo",
+    "biosavoy",
+    "biostara",
+    "biovuoksi",
+    "cinemantsala",
+    "elokuviin",
+    "gilda",
+    "isohannu",
+    "kino123",
+    "kinoelo",
+    "kinohamina",
+    "kinohannikainen",
+    "kinohirvi",
+    "kinojuha",
+    "kinokuva",
+    "kinolumo",
+    "kinomania",
+    "kinomarilyn",
+    "kinopiispanristi",
+    "kinopirtti",
+    "kinosampo",
+    "kinoset",
+    "kinotervakoski",
+    "kinotoijala",
+    "kisakino",
+    "korjaamo",
+    "kotkanleffat",
+    "kurikankino",
+    "kuvatahti",
+    "levisummit",
+    "lieksankino",
+    "matintupa",
+    "star",
+    "tapiola",
+    "vaakuna",
+    "vihdinkino",
+    "virtainpirtti"
+   ],
    "r": 7.1,
    "s": {
     "en": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
@@ -1660,7 +1758,6 @@
     "niagara",
     "orion",
     "savonkinot",
-    "sheryl",
     "star",
     "studio123jarvenpaa",
     "vaakuna",
@@ -1763,7 +1860,6 @@
     "niagara",
     "orion",
     "savonkinot",
-    "sheryl",
     "star",
     "studio123jarvenpaa",
     "vaakuna",
@@ -3210,17 +3306,13 @@
   },
   "jakten på jultomtens verkstad": {
    "id": 1578318,
-   "img": "data/posters/ce3885e6401a6f73.jpg",
    "r": 0,
    "s": {
-    "en": "Nine-year-old Mari is really looking forward to Christmas. Her journalist dad, Svein, on the other hand, loves his job so much, he barely notices the festive season. One night, Mari’s Christmas list vanishes – and in its place lies a mysterious mitten. The mitten sends Mari, Svein and her adventurous grandma on an exciting quest to find Santa Claus. Meanwhile, Stubby the Wishlist Elf is in a panic — he’s lost his mitten, which might just lead this curious family straight to the secret location of Santa’s workshop! He must stop them before it’s too late!",
+    "en": "",
     "fi": "",
     "sv": "Mari, hennes pappa och hennes farmor som har gett sig ut för att hitta jultomtens verkstad, så han skickar ut två nissar för att hindra dem så att de inte ska avslöja alla magiska hemligheter."
    },
-   "tr": "https://www.youtube.com/watch?v=Th2oNpWPSxI",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "jakten på jultomtens verkstad på svenska": {
    "r": 0,
@@ -3440,12 +3532,18 @@
    "kr": "K-12",
    "krs": [
     "bioforum",
+    "biomarlon",
     "cinemantsala",
     "elavienkuvien",
     "elokuviin",
     "isohannu",
+    "kinoelo",
     "kinokulma",
+    "kinomania",
+    "kinosampo",
+    "kinotoijala",
     "korjaamo",
+    "kurikankino",
     "levisummit",
     "vihdinkino"
    ],
@@ -10029,10 +10127,6 @@
   "the royal ballet pähkinänsärkijä": {
    "id": 1702761,
    "img": "data/posters/89927b25f064425c.jpg",
-   "kr": "S",
-   "krs": [
-    "gilda"
-   ],
    "r": 0,
    "s": {
     "en": "At a cosy Christmas party, young Clara meets the mysterious magician Drosselmeyer, who gives her a nutcracker doll. When the guests have departed and the house is asleep, Clara sneaks downstairs in search of her favourite gift. Instead, she finds Drosselmeyer, who whisks her away on a journey into a whole world of enchantment: fantastical landscapes of flurried snow and glittering confection where toys come alive and the magic never stops.",
