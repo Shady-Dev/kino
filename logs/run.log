@@ -1,6 +1,6 @@
 [token] using FINNKINO_TOKEN from the environment
 [sites] 17 cinemas
-[schedule] 2026-12-20: 423 showtimes
+[schedule] 2026-12-20: 258 showtimes
 [schedule] 2026-12-21: 382 showtimes
 [schedule] 2026-12-22: 379 showtimes
 [schedule] 2026-12-23: 384 showtimes
@@ -10,7 +10,7 @@
 [tmdb] no TMDB match (1): Asterix: Nubian valtakunta
 [tmdb] weak candidate kept, not searched until 2026-12-21 (6): Angry Birds -elokuva 3 -> Angry Birds -elokuva | Arne lähtee avaruuteen -> Arne Goes to Space | Buddy -> Buddy | Fatherland -> Fatherland | Lahjakas murhaaja -> A Talent for Murder | Verikreivitär -> Die Blutgräfin
 [tmdb] 0 new lookups, 0 re-checks, cache 261, 157 mergeable by id
-[films] 49 film entries
+[films] 48 film entries
 [attrs] dropped, neither format nor language (8): IV | Maxim | OCAP | Pkseutu | SEVERAL | TKU & R | Tampere | Varaus20
 [schedule] 17 venue files written, 0 kept as-is
 done
