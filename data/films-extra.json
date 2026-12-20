@@ -554,7 +554,7 @@
   "avengers doomsday": {
    "id": 1003596,
    "img": "data/posters/b1eae52d6a765de3.jpg",
-   "r": 0,
+   "r": 6.7,
    "s": {
     "en": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
     "fi": "Synopsis lisätään pian.",
@@ -799,7 +799,6 @@
     "biopallas",
     "biorex",
     "biorexkokkola",
-    "biosade",
     "biosalo",
     "biosavoy",
     "biostara",
@@ -807,7 +806,6 @@
     "ihmekompleksi",
     "isohannu",
     "kino123",
-    "kinohirvi",
     "kinolumo",
     "kinomarilyn",
     "kinopiispanristi",
@@ -840,51 +838,6 @@
    "s": {
     "en": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
     "fi": "BILLIE MAAILMOJEN VÄLISSÄ esittelee meille impulsiivisen ja omintakeisen teinitytön nimeltä Billie (äänenä Hailee Steinfeld) ja tämän ylisuojelevan äidin Alicen (äänenä Rashida Jones). Kun Billie saa yllättäen käyttöönsä salaisia taikavoimia, hän tempautuu saman tien kotoaan maagiseen Hexen valtakuntaan, missä häntä ovat vastaanottamassa Ms. Quill (äänenä Tracey Ullman) ja Elias Quire (äänenä Stephen Fry). Huikean matkansa edetessä Billie saa selville perhesalaisuuksia, jotka voivat mullistaa noitien taikamaailman ikiajoiksi."
-   },
-   "tr": "https://www.youtube.com/watch?v=9ke5KSOUl-U",
-   "ts": [
-    "en"
-   ]
-  },
-  "billie maailmojen välissä elokuvanäytös": {
-   "id": 1538497,
-   "img": "data/posters/4634d78853ec8f0d.jpg",
-   "kr": "K-7",
-   "krs": [
-    "biogrand",
-    "biograni",
-    "biomarlon",
-    "biopallas",
-    "biorex",
-    "biorexkokkola",
-    "biosade",
-    "biosalo",
-    "biosavoy",
-    "biostara",
-    "cinemantsala",
-    "ihmekompleksi",
-    "isohannu",
-    "kino123",
-    "kinohirvi",
-    "kinolumo",
-    "kinomarilyn",
-    "kinopiispanristi",
-    "kinopirtti",
-    "kinotar",
-    "kkino",
-    "kotkanleffat",
-    "leffabuumi",
-    "levisummit",
-    "lieksankino",
-    "savonkinot",
-    "star",
-    "studio123jarvenpaa",
-    "vihdinkino"
-   ],
-   "r": 6.4,
-   "s": {
-    "en": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
-    "fi": ""
    },
    "tr": "https://www.youtube.com/watch?v=9ke5KSOUl-U",
    "ts": [
@@ -1399,13 +1352,12 @@
   },
   "dances with wolves": {
    "id": 581,
-   "img": "data/posters/2c69bbfea81f9c66.jpg",
-   "r": 7.8,
+   "r": 0,
    "s": {
     "en": "",
     "fi": "Ensimmäistä kertaa arkistofilmikopiona Helsingissä: Kevin Costnerin maksilänkkäri entistä tuhdimmassa ja eeppisemmässä muodossa nelituntisena erikoisversiona! Western-genren näyttäviin testamenttiteoksiin lukeutuva ysärihumanismin virstanpylväs oli taiteellinen ja taloudellinen uhkapeli, josta tuli Oscar-jyrä ja lippuluukkujen suosikki."
    },
-   "tr": "https://www.youtube.com/watch?v=N4gr-uXUg1M"
+   "tr": ""
   },
   "das ziel quadruple trouble": {
    "r": 0,
@@ -2638,18 +2590,15 @@
   "her private hell": {
    "id": 1469342,
    "img": "data/posters/5726c93ee5938468.jpg",
-   "kr": "K-16",
-   "krs": [
-    "gilda",
-    "kinoaurora",
-    "niagara"
-   ],
    "r": 5.4,
    "s": {
     "en": "When a mysterious mist engulfs a futuristic metropolis, unleashing a deadly and elusive entity, a troubled young woman searches for her father. Her quest collides with an American GI on a harrowing odyssey to rescue his daughter from Hell.",
     "fi": "Huom: englanninkielinen, ei tekstitystä! Drive-elokuvan ohjaajan Nicolas Winding Refnin uusi elokuva Her Private Hell kohautti tämän vuoden Cannesin elokuvajuhlilla. Scifi-rikostarina sijoittuu dystooppiseen tulevaisuuteen, jonka tarinan näyttämönä toimii omalaatuinen pilvenpiirtäjähotelli. Nuoret näyttelijättäret joutuvat sarjamurhaajan uhreiksi, samalla kun kostoa janoava amerikkalaissotilas etsii kadonnutta tytärtään. Tanskalaisohjaajan hypnoottinen ja äärimmäisen väkivaltainen elokuva vie katsojan surrealistiseen, neonvaloissa kylpevään suurkaupunkiin. Her Private Hell on tyylittelyn taidonnäyte. Pääosissa nähdään Sophie Thatcher (Heretic) ja Charles Melton (May December, Warfare). Musiikin elokuvaan on säveltänyt useiden kulttiteosten säveltäjä Pino Donaggio, jonka tunnelmalliset sävellykset luovat tunteellisen pohjan kylmääville tapahtumille."
    },
-   "tr": "https://www.youtube.com/watch?v=C7E-0t1TfzM"
+   "tr": "https://www.youtube.com/watch?v=C7E-0t1TfzM",
+   "ts": [
+    "en"
+   ]
   },
   "her private hell night visions": {
    "r": 0,
@@ -3047,7 +2996,7 @@
     "kinolaika",
     "kuvakukko"
    ],
-   "r": 8.3,
+   "r": 8.1,
    "s": {
     "en": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
     "fi": "I Play Rocky on uskomaton tositarina ikonisen Rocky-elokuvan synnystä ja Sylvester Stallonen tähden syttymisestä. I Play Rocky kertoo vuoden 1976 suurimmaksi kassamenestykseksi nousseen Rockyn syntytarinan – elokuvan, joka sai kymmenen Oscar-ehdokkuutta ja voitti parhaan elokuvan palkinnon. Rahavaikeuksissa oleva tuntematon näyttelijä, jonka kasvot ovat osittain halvaantuneet ja puhetta haittaa puhevika, kirjoittaa käsikirjoituksen, jonka suuri elokuvastudio haluaa ostaa. Hän kieltäytyy kuitenkin myymästä sitä, ellei saa itse näytellä elokuvan pääosaa. Elämää mullistavan rahatarjouksen sijaan hän työskentelee minimipalkalla saadakseen elokuvan toteutettua – itse sen pääroolissa."
@@ -3358,6 +3307,39 @@
   "joulupukin salainen paja": {
    "id": 1578318,
    "img": "data/posters/ce3885e6401a6f73.jpg",
+   "kr": "S",
+   "krs": [
+    "biogrand",
+    "biomarilyn",
+    "biopallas",
+    "biorex",
+    "biorexkokkola",
+    "biosalo",
+    "biostara",
+    "cinemantsala",
+    "engel",
+    "haapamaki",
+    "helios",
+    "huvimylly",
+    "ihmekompleksi",
+    "isohannu",
+    "joutsankino",
+    "kino123",
+    "kinohirvi",
+    "kinokonepaja",
+    "kinolumo",
+    "kinomarilyn",
+    "kinopiispanristi",
+    "kinopirtti",
+    "kkino",
+    "kotkanleffat",
+    "kulttuurimylly",
+    "leffabuumi",
+    "pajakkakino",
+    "savonkinot",
+    "star",
+    "studio123jarvenpaa"
+   ],
    "r": 0,
    "s": {
     "en": "Nine-year-old Mari is really looking forward to Christmas. Her journalist dad, Svein, on the other hand, loves his job so much, he barely notices the festive season. One night, Mari’s Christmas list vanishes – and in its place lies a mysterious mitten. The mitten sends Mari, Svein and her adventurous grandma on an exciting quest to find Santa Claus. Meanwhile, Stubby the Wishlist Elf is in a panic — he’s lost his mitten, which might just lead this curious family straight to the secret location of Santa’s workshop! He must stop them before it’s too late!",
@@ -3394,22 +3376,42 @@
     "en"
    ]
   },
-  "joulupukin salainen paja elokuvanäytös": {
-   "id": 1578318,
-   "img": "data/posters/ce3885e6401a6f73.jpg",
-   "r": 0,
-   "s": {
-    "en": "Nine-year-old Mari is really looking forward to Christmas. Her journalist dad, Svein, on the other hand, loves his job so much, he barely notices the festive season. One night, Mari’s Christmas list vanishes – and in its place lies a mysterious mitten. The mitten sends Mari, Svein and her adventurous grandma on an exciting quest to find Santa Claus. Meanwhile, Stubby the Wishlist Elf is in a panic — he’s lost his mitten, which might just lead this curious family straight to the secret location of Santa’s workshop! He must stop them before it’s too late!",
-    "fi": ""
-   },
-   "tr": "https://www.youtube.com/watch?v=Th2oNpWPSxI",
-   "ts": [
-    "en"
-   ]
-  },
   "joulupukin salainen paja puhumme suomea": {
    "id": 1578318,
    "img": "data/posters/ce3885e6401a6f73.jpg",
+   "kr": "S",
+   "krs": [
+    "biogrand",
+    "biomarilyn",
+    "biopallas",
+    "biorex",
+    "biorexkokkola",
+    "biosalo",
+    "biostara",
+    "cinemantsala",
+    "engel",
+    "haapamaki",
+    "helios",
+    "huvimylly",
+    "ihmekompleksi",
+    "isohannu",
+    "joutsankino",
+    "kino123",
+    "kinohirvi",
+    "kinokonepaja",
+    "kinolumo",
+    "kinomarilyn",
+    "kinopiispanristi",
+    "kinopirtti",
+    "kkino",
+    "kotkanleffat",
+    "kulttuurimylly",
+    "leffabuumi",
+    "pajakkakino",
+    "savonkinot",
+    "star",
+    "studio123jarvenpaa"
+   ],
    "r": 0,
    "s": {
     "en": "Nine-year-old Mari is really looking forward to Christmas. Her journalist dad, Svein, on the other hand, loves his job so much, he barely notices the festive season. One night, Mari’s Christmas list vanishes – and in its place lies a mysterious mitten. The mitten sends Mari, Svein and her adventurous grandma on an exciting quest to find Santa Claus. Meanwhile, Stubby the Wishlist Elf is in a panic — he’s lost his mitten, which might just lead this curious family straight to the secret location of Santa’s workshop! He must stop them before it’s too late!",
@@ -3526,7 +3528,7 @@
     "en": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
     "fi": "Tänä jouluna Dwayne Johnson, Kevin Hart, Jack Black ja Karen Gillan palaavat yhteen elokuvassa Jumanji: Open World, joka on maailmanlaajuisesti rakastetun toimintaseikkailutrilogian hulvaton päätösosa. Sankarimme ovat aiemmin onnistuneet pakenemaan Jumanjin vaarallisista viidakoista, mutta tällä kertaa Jumanji pakenee ulos pelikonsolistaan ja päästää kaaoksensa valloilleen meidän maailmaamme."
    },
-   "tr": "https://www.youtube.com/watch?v=nIw1O3zvOfE",
+   "tr": "https://www.youtube.com/watch?v=SLiWA0DIMQw",
    "ts": [
     "en"
    ]
@@ -3834,7 +3836,6 @@
     "cinemantsala",
     "ihmekompleksi",
     "isohannu",
-    "jarvelankino",
     "kino123",
     "kinohirvi",
     "kinojuha",
@@ -5284,7 +5285,6 @@
     "korjaamo",
     "kuvakukko",
     "niagara",
-    "orion",
     "studio123kouvola",
     "vaakuna"
    ],
@@ -5477,7 +5477,7 @@
   "late lammas elokuva hämäräpuuhissa": {
    "id": 1477104,
    "img": "data/posters/93eda5fa30b7d70c.jpg",
-   "r": 7.2,
+   "r": 7.3,
    "s": {
     "en": "On Halloween Eve at Mossy Bottom Farm, excitement turns to dismay when the clumsy Farmer ruins the pumpkin patch. Shaun tries fixing it with science experiments, but things go awry when a wild beast appears in the woods.",
     "fi": "Rakastettu Late Lammas palaa valkokankaille uudessa, riemastuttavassa ja kutkuttavan hauskassa seikkailussa. Farmin asukkaat odottavat innolla Halloweenia, kunnes heidän rakkaudella kasvattamansa kurpitsaviljelmä tuhoutuu juhlan kynnyksellä. Late ei jää toimettomaksi, vaan päättää ryhtyä “hulluksi tiedemieheksi” korjatakseen tilanteen – ja pian tapahtumat karkaavatkin täysin käsistä. Kun tilan maajussi katoaa ja outo villi peto herättää kauhua kyläläisissä, ovat kaikki ainekset kasassa hirviömäisen hauskalle seikkailulle kaiken ikäisille."
@@ -7519,7 +7519,6 @@
     "biograni",
     "biorex",
     "biosalo",
-    "biostara",
     "haapamaki",
     "isohannu",
     "kinoakseli",
@@ -7528,7 +7527,6 @@
     "kinolumo",
     "kinopiispanristi",
     "kinopirtti",
-    "korjaamo",
     "kulttuurimylly",
     "savonkinot",
     "star",
@@ -7540,39 +7538,6 @@
     "fi": "Pikkuli on suomalainen animaatiosarja, joka perustuu Metsämarja Aittokosken luomiin hahmoihin ja maailmaan. Vuonna 2011 julkaistun kirjan jälkeen Pikkuli tuli tutuksi Pikku Kakkosen ja Buu-klubbenin animaatiosarjasta sekä lastenkirjoista, musiikista, peleistä ja laululeikkiesityksistä. Pikkuli-hahmon seikkailut tarjoavat samaistuttavia tarinoita kaikenikäisille. Pikkulin leikkisä tunnetaitokasvatus rohkaisee lapsia näkemään, että kaikki tunteet ovat sallittuja, vahvistaen lapsen uskoa positiiviseen ajatteluun. Elokuva on suomeksi puhuttu, ääninä mm. Krista Kosonen, Klaara Höglund, Elias Westerberg, Tommi Korpela ja Heikki Ranta."
    },
    "tr": ""
-  },
-  "pikkuli ja tähtipeura elokuvanäytös": {
-   "id": 1403476,
-   "img": "data/posters/79b249e47f0870db.jpg",
-   "kr": "S",
-   "krs": [
-    "biograni",
-    "biorex",
-    "biosalo",
-    "biostara",
-    "haapamaki",
-    "isohannu",
-    "kinoakseli",
-    "kinoaurora",
-    "kinokulma",
-    "kinolumo",
-    "kinopiispanristi",
-    "kinopirtti",
-    "korjaamo",
-    "kulttuurimylly",
-    "savonkinot",
-    "star",
-    "vaakuna"
-   ],
-   "r": 0,
-   "s": {
-    "en": "",
-    "fi": "Pikkuli sekä muu Aurinkonummen metsän väki on valmistautumassa jouluun, mutta aikuiset alkavat riidellä ja peruvat koko joulun. Pikkuli ystävineen päättää pelastaa tilanteen ja lähtee lumiseen metsään löytääkseen avuksi tarujen Tähtipeuran. Revontulien loimutessa sinnikäs retkue kohtaa monia seikkailuja, tavoitteenaan pelastaa kaikkien joulu."
-   },
-   "tr": "",
-   "ts": [
-    "fi"
-   ]
   },
   "pikkuli ja tähtipeura ennakkonäytös": {
    "id": 1403476,
@@ -11435,5 +11400,5 @@
    "tr": ""
   }
  },
- "generated": "2026-12-19"
+ "generated": "2026-12-20"
 }
