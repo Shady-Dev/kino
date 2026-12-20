@@ -532,16 +532,12 @@
   },
   "avangers doomsday": {
    "id": 1003596,
-   "img": "data/posters/b1eae52d6a765de3.jpg",
-   "r": 7.9,
+   "r": 0,
    "s": {
-    "en": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
+    "en": "",
     "fi": "Marvel Studiosin Avengers: Doomsday -elokuvan ohjaavat Anthony ja Joe Russo. Tuottajina toimivat Kevin Feige, Louis D’Esposito ja Jonathan Schwartz. Elokuvan näyttelijäkaartiin kuuluvat Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie, Florence Pugh, Vanessa Kirby, Ebon Moss-Bachrach, Wyatt Russell, Channing Tatum, Simu Liu, Ian McKellen, Hayley Atwell, Tom Hiddleston, James Marsden, Patrick Stewart, Joseph Quinn, Sebastian Stan, David Harbour, Letitia Wright, Lewis Pullman, Kelsey Grammer, Kathryn Newton, Danny Ramirez, Winston Duke, Alan Cumming, Hannah John-Kamen, Rebecca Romijn, Mabel Cadena ja Tenoch Huerta Mejia. Elokuvassa Avengers: Doomsday kolmen eri universumin rakastetut sankarit ajautuvat kohtalokkaalle törmäyskurssille ja kohtaavat koko olemassaoloaan uhkaavan vaaran, jollaista he eivät ole koskaan ennen kohdanneet. Avengers: Doomsday saa ensi-iltansa vain elokuvateattereissa 16. joulukuuta 2026."
    },
-   "tr": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "aveners doomsday": {
    "r": 0,
@@ -1260,15 +1256,16 @@
   },
   "club kid": {
    "id": 1585239,
-   "img": "data/posters/bb5160425752a512.jpg",
+   "img": "data/posters/7c39d16b0caa1bbd.jpg",
    "kr": "K-16",
    "krs": [
-    "kinokonepaja"
+    "kinokonepaja",
+    "kinokulma"
    ],
    "r": 8.0,
    "s": {
     "en": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
-    "fi": ""
+    "fi": "Juhlintaa rakastavan New Yorkin kuumimman klubipromoottorin, Peterin (Jordan Firstman), elämä on valojen, musiikin ja aamuun asti kestävien bileiden loputon pyörremyrsky – kunnes kaiken keskelle ilmestyy hänen 10-vuotias poikansa, jonka olemassaolosta Peter ei ole tiennyt. Yhtäkkiä isyyteen pakotettuna Peterin on kohdattava elämä, jota hän on paennut, ja selvitettävä, voiko aikuiseksi kasvaminen tarkoittaa aivan uudenlaisen perheen, tarkoituksen ja rakkauden löytämistä."
    },
    "tr": "https://www.youtube.com/watch?v=guKEdb_iRXw",
    "ts": [
@@ -1656,11 +1653,9 @@
     "korjaamo",
     "kotkanleffat",
     "kurikankino",
-    "kuvatahti",
     "leffabuumi",
     "levisummit",
     "lieksankino",
-    "marita",
     "matintupa",
     "niagara",
     "orion",
@@ -1761,11 +1756,9 @@
     "korjaamo",
     "kotkanleffat",
     "kurikankino",
-    "kuvatahti",
     "leffabuumi",
     "levisummit",
     "lieksankino",
-    "marita",
     "matintupa",
     "niagara",
     "orion",
@@ -3345,49 +3338,12 @@
   },
   "joulupukin salainen paja puhumme suomea": {
    "id": 1578318,
-   "img": "data/posters/ce3885e6401a6f73.jpg",
-   "kr": "S",
-   "krs": [
-    "biogrand",
-    "biomarilyn",
-    "biopallas",
-    "biorex",
-    "biorexkokkola",
-    "biosalo",
-    "biostara",
-    "cinemantsala",
-    "engel",
-    "haapamaki",
-    "helios",
-    "huvimylly",
-    "ihmekompleksi",
-    "isohannu",
-    "joutsankino",
-    "kino123",
-    "kinohirvi",
-    "kinokonepaja",
-    "kinolumo",
-    "kinomarilyn",
-    "kinopiispanristi",
-    "kinopirtti",
-    "kkino",
-    "kotkanleffat",
-    "kulttuurimylly",
-    "leffabuumi",
-    "pajakkakino",
-    "savonkinot",
-    "star",
-    "studio123jarvenpaa"
-   ],
    "r": 0,
    "s": {
-    "en": "Nine-year-old Mari is really looking forward to Christmas. Her journalist dad, Svein, on the other hand, loves his job so much, he barely notices the festive season. One night, Mari’s Christmas list vanishes – and in its place lies a mysterious mitten. The mitten sends Mari, Svein and her adventurous grandma on an exciting quest to find Santa Claus. Meanwhile, Stubby the Wishlist Elf is in a panic — he’s lost his mitten, which might just lead this curious family straight to the secret location of Santa’s workshop! He must stop them before it’s too late!",
+    "en": "",
     "fi": "Yhdeksänvuotias Mari herää keskellä yötä ja huomaa jonkun käyneen huoneessaan. Ainoa johtolanka öisestä vierailijasta on huoneeseen unohtunut tontun lapanen. Mari, isoäiti ja hyvin epäileväinen isä päätyvät yhdessä seikkailuntäyteiselle matkalle etsimään joulupukkia, mutta lapasen omistaja tekee kaikkensa pysäyttääkseen heidät. Joulupukin salainen paja ei saa paljastua – se olisi katastrofi! JOULUPUKIN SALAINEN PAJA elokuvateattereissa 13.11. kautta maan!"
    },
-   "tr": "https://www.youtube.com/watch?v=Th2oNpWPSxI",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "joulupukin salainen paja suomeksi": {
    "id": 1578318,
@@ -3484,8 +3440,11 @@
    "kr": "K-12",
    "krs": [
     "bioforum",
+    "cinemantsala",
     "elavienkuvien",
+    "elokuviin",
     "isohannu",
+    "kinokulma",
     "korjaamo",
     "levisummit",
     "vihdinkino"
@@ -3705,7 +3664,7 @@
   "katti hatussa": {
    "id": 1117898,
    "img": "data/posters/661a16f929041273.jpg",
-   "r": 7.3,
+   "r": 7.1,
    "s": {
     "en": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
     "fi": "Luvassa on aivan uudenlainen Katti Hatussa! Dr. Seussin vinkeiden perinteiden tyyliin temmeltävä Katti saapuu valkokankaalle ensi kertaa animaatioversiona uudessa huikeassa seikkailussa, jossa on sielukasta särmää, kun Katin koiruudet, taikuus ja vauhti pääsevät valloilleen. Hattukatti—alkuperäisäänenä Bill Hader—on mestari tuomaan iloa lapsille hilpeällä, omintakeisella ja anarkistisella meiningillään kiidättäen heidät ja yleisön mielikuvitukselliselle matkalle halki ennennäkemättömän maailman. I.I.I.I. (Imaginaation ja inspiraation instituution instituutti Oy) heittää sankarimme eteen toistaiseksi hankalimman haasteen: hän saa tehtäväkseen piristää sisaruksia nimeltä Gabby ja Sebastian, jotka eivät oikein tahdo sopeutua uuteen kotikaupunkiinsa. Katti, tuo ylilyönneistään tunnettu kaaoksen kätyri, saa puolestaan kenties viimeisen tilaisuuden näyttää kyntensä… tai hän on vaarassa menettää taikahattunsa! Haderin lisäksi näyttelijäkaartissa mukana ovat Xochitl Gomez, Matt Berry, Quinta Brunson ja Paula Pell sekä Tiago Martinez, Giancarlo Esposito, America Ferrera, Bowen Yang ja Tituss Burgess."
@@ -3752,16 +3711,12 @@
   },
   "katti hatussa puhumme suomea": {
    "id": 1117898,
-   "img": "data/posters/661a16f929041273.jpg",
-   "r": 7.3,
+   "r": 0,
    "s": {
-    "en": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
+    "en": "",
     "fi": "Tapaa vertaansa vailla oleva Hattukatti! Dr. Seussin vinkeään tyyliin temmeltävä Hattukatti saapuu valkokankaalle ensi kertaa animaatioversiona uudessa huikeassa seikkailussa, jossa Hattukatin koiruudet, taikuus ja vauhti pääsevät valloilleen. Katti on mestari tuomaan iloa lapsille hilpeällä, omintakeisella ja anarkistisella meiningillään, kiidättäen heidät ja yleisön ennen kokemattomalle mielikuvitukselliselle matkalle. Mielikuvituksen ja innoituksen instituutin instituutti heittää sankarimme eteen toistaiseksi hankalimman haasteen: hän saa tehtäväkseen piristää sisaruksia nimeltään Gabby ja Sebastian, jotka eivät tahdo sopeutua uuteen kotikaupunkiinsa. Katti, tuo ylilyönneistään tunnettu kaaoksen kätyri, saa kenties viimeisen tilaisuuden näyttää kyntensä... tai hän on vaarassa menettää taikahattunsa! Alessandro Carlonin ja Erica Rivinojan ohjaaman ja käsikirjoittaman elokuvan tarina on Caroline Williamsin käsialaa ja sen on tuottanut Daniela Mazzucato. Warner Bros. Pictures Animationin ensimmäinen pitkä animaatioelokuva"
    },
-   "tr": "https://www.youtube.com/watch?v=tkZpcypT8Z4",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "katti hatussa på svenska": {
    "id": 1117898,
@@ -3808,13 +3763,11 @@
     "kinojuha",
     "kinolaika",
     "kinolumo",
-    "kinomania",
     "kinomarilyn",
     "kinopiispanristi",
     "kinopirtti",
     "kinotar",
     "kinotervakoski",
-    "kinovirta",
     "korjaamo",
     "kotkanleffat",
     "kulttuurimylly",
@@ -7121,6 +7074,16 @@
    },
    "tr": ""
   },
+  "otsonkoulun ilmaisnäytös risto räppääjä ja kaksoisolento": {
+   "id": 1262762,
+   "img": "data/posters/3d4cafb237b89648.jpg",
+   "r": 0,
+   "s": {
+    "en": "",
+    "fi": "Onko kaupungissa Riston kaksoisolento? Risto näkee kaupungilla ihan samannäköisen pojan kuin hän itse – sillä on samanlainen tukka, samanlainen huppari ja samanlaiset housut. Risto ja Nelli päättävät selvittää onko poika kaksoisolento, varjominä, vai jopa huijari? Miksi Rauha-täti on ollut salaperäinen ja piilotellut valokuva-albumia? Entä miten Pakastaja-Elvi, hämähäkit sekä suvun kadonnut sormus liittyvät tähän kaikkeen? Risto ja Nelli löytävät johtolangan ja päättävät selvittää salaisuuden, joka vie heidät suureen yölliseen seikkailuun Kurjenkalliolle."
+   },
+   "tr": ""
+  },
   "outsider freud": {
    "id": 1398383,
    "r": 0,
@@ -8136,6 +8099,14 @@
    "s": {
     "en": "",
     "fi": "Othellon uudelleentulkinta neo noir -draamana sijoittuu yhteen iltaan ja yöhön 60-luvun Lontoossa tapahtuvissa jamisessioissa. Varakas jazz-entusiasti järjestää hääpäiväjuhlat, joita sotkee erään bändiläisen juoni saada nostetta omalle orkesterilleen. Brittijazzareiden kuten John Dankworthin ja Tubby Hayesin mukana musisoimassa käyvät muun muassa Dave Brubeck ja Charles Mingus ainoassa yhteisessä draamaelokuvassaan."
+   },
+   "tr": ""
+  },
+  "rakastettu": {
+   "r": 0,
+   "s": {
+    "en": "",
+    "fi": "Moninkertaisesti Goya-palkitun Rodrigo Sorogoyenin RAKASTETTU on pistävän piinallinen ja karhean koskettava kuvaus isän ja tyttären suhteesta. Juhlittu, mutta ristiriitainen elokuvaohjaaja Esteban Martinez (Javier Bardem) tarjoaa aikuiselle tyttärelleen Emilialle (Victoria Luengo) suuren mahdollisuuden. Taiteilijaisä lähti Emilian elämästä kauan sitten, mutta nyt hän tarjoaa näyttelijäksi kasvaneelle tyttärelleen merkittävää roolia seuraavassa projektissaan. Onko tämä yritys hyvittää mennyttä aikaa?"
    },
    "tr": ""
   },
@@ -11072,7 +11043,7 @@
    ],
    "r": 0,
    "s": {
-    "en": "A harrowing tale of devotion, damnation and the devil within.",
+    "en": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
     "fi": "Rober Eggersin WERWULF on hänen tähänastisista teoksistaan intensiivisin ja hyytävin. Se on armoton tarina uskollisuudesta, kadotuksesta ja sisällämme piilevästä pahuudesta."
    },
    "tr": "https://www.youtube.com/watch?v=CL1EFACsWag",
