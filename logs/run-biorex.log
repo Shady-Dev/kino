@@ -1,31 +1,31 @@
-[biorex] BioRex Tripla: 96 showtimes
-[biorex] BioRex Redi: 72 showtimes
-[biorex] BioRex Verkatehdas: 72 showtimes
-[biorex] BioRex Sveitsi: 69 showtimes
-[biorex] BioRex Kajaani: 51 showtimes
-[biorex] BioRex Pietarsaari: 34 showtimes
-[biorex] BioRex Porvoo: 61 showtimes
-[biorex] BioRex Riihimäki: 30 showtimes
-[biorex] BioRex Rovaniemi: 73 showtimes
-[biorex] BioRex Seinäjoki: 85 showtimes
-[biorex] BioRex Tornio: 61 showtimes
-[biorex] BioRex Vaasa: 82 showtimes
+[biorex] BioRex Tripla: 90 showtimes
+[biorex] BioRex Redi: 67 showtimes
+[biorex] BioRex Verkatehdas: 68 showtimes
+[biorex] BioRex Sveitsi: 65 showtimes
+[biorex] BioRex Kajaani: 48 showtimes
+[biorex] BioRex Pietarsaari: 32 showtimes
+[biorex] BioRex Porvoo: 57 showtimes
+[biorex] BioRex Riihimäki: 29 showtimes
+[biorex] BioRex Rovaniemi: 68 showtimes
+[biorex] BioRex Seinäjoki: 81 showtimes
+[biorex] BioRex Tornio: 58 showtimes
+[biorex] BioRex Vaasa: 79 showtimes
 [biorex] film pages: 37/37
-[biorex] BioRex Tripla: 96 showtimes, 15 dates
-[biorex] BioRex Redi: 72 showtimes, 15 dates
-[biorex] BioRex Verkatehdas: 72 showtimes, 15 dates
-[biorex] BioRex Sveitsi: 69 showtimes, 15 dates
-[biorex] BioRex Kajaani: 51 showtimes, 15 dates
-[biorex] BioRex Pietarsaari: 34 showtimes, 12 dates
-[biorex] BioRex Porvoo: 61 showtimes, 15 dates
-[biorex] BioRex Riihimäki: 30 showtimes, 12 dates
-[biorex] BioRex Rovaniemi: 73 showtimes, 15 dates
-[biorex] BioRex Seinäjoki: 85 showtimes, 15 dates
-[biorex] BioRex Tornio: 61 showtimes, 15 dates
-[biorex] BioRex Vaasa: 82 showtimes, 15 dates
+[biorex] BioRex Tripla: 90 showtimes, 15 dates
+[biorex] BioRex Redi: 67 showtimes, 15 dates
+[biorex] BioRex Verkatehdas: 68 showtimes, 15 dates
+[biorex] BioRex Sveitsi: 65 showtimes, 15 dates
+[biorex] BioRex Kajaani: 48 showtimes, 15 dates
+[biorex] BioRex Pietarsaari: 32 showtimes, 12 dates
+[biorex] BioRex Porvoo: 57 showtimes, 15 dates
+[biorex] BioRex Riihimäki: 29 showtimes, 12 dates
+[biorex] BioRex Rovaniemi: 68 showtimes, 15 dates
+[biorex] BioRex Seinäjoki: 81 showtimes, 15 dates
+[biorex] BioRex Tornio: 58 showtimes, 15 dates
+[biorex] BioRex Vaasa: 79 showtimes, 15 dates
 [biorex] synopses merged: 0
 [run] http: 0 revalidated (304), 37 full, 0 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 1 attempted -- biorex.fi
-[run] biorex: 12 venues, 786 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 1 site(s), 133.6s of fetching added up across workers that overlap, longest site 133.6s, longest queue wait 0.0s, 133.6s wall from this module's first fetch starting to its last ending
+[run] biorex: 12 venues, 742 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
+[run] timing: 1 site(s), 85.7s of fetching added up across workers that overlap, longest site 85.7s, longest queue wait 0.0s, 85.7s wall from this module's first fetch starting to its last ending
 exit=0

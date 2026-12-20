@@ -1,9 +1,17 @@
-[kinotoijala] FAILED: https://toijalan-kino.info/?lista=1: the host served a bot-check page in place of the programme (11940 B served, titled "One moment, please...", Server: Apache)
-[kinosampo] FAILED: https://kinosampo.info/?lista=1: the host served a bot-check page in place of the programme (11936 B served, titled "One moment, please...", Server: Apache)
-[kinomania] FAILED: https://kino-mania.info/?lista=1: the host served a bot-check page in place of the programme (11937 B served, titled "One moment, please...", Server: Apache)
-[kinoelo] FAILED: https://elokuvat-elo.info/?lista=1: the host served a bot-check page in place of the programme (11845 B served, titled "One moment, please...", Server: Apache)
-[run] http: 0 revalidated (304), 4 full, 4 not stored (origin said no-store), 0 cache entries written
+[tmb] kinotoijala: 6 showtimes, 5 films, 5 dates, 0 priced, 6 timed, 6 with a genre, 6 with a synopsis
+[kinotoijala] Kino-Toijala: 6 showtimes, 5 dates
+[kinotoijala] synopses merged: 0
+[tmb] kinosampo: 6 showtimes, 5 films, 5 dates, 0 priced, 6 timed, 6 with a genre, 6 with a synopsis
+[kinosampo] Kino-Sampo: 6 showtimes, 5 dates
+[kinosampo] synopses merged: 0
+[tmb] kinomania: 11 showtimes, 8 films, 5 dates, 0 priced, 11 timed, 11 with a genre, 11 with a synopsis
+[kinomania] KinoMania: 11 showtimes, 5 dates
+[kinomania] synopses merged: 0
+[tmb] kinoelo: 11 showtimes, 7 films, 5 dates, 0 priced, 11 timed, 11 with a genre, 11 with a synopsis
+[kinoelo] Elokuvateatteri Elo: 11 showtimes, 5 dates
+[kinoelo] synopses merged: 0
+[run] http: 0 revalidated (304), 29 full, 29 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 4 attempted -- elokuvat-elo.info, kino-mania.info, kinosampo.info, toijalan-kino.info
-[run] tmb: 0 venues, 0 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 4 failures
-[run] timing: 4 site(s), 3.0s of fetching added up across workers that overlap, longest site 0.8s, longest queue wait 24.5s, 3.0s wall from this module's first fetch starting to its last ending
-exit=1
+[run] tmb: 4 venues, 34 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
+[run] timing: 4 site(s), 44.3s of fetching added up across workers that overlap, longest site 14.3s, longest queue wait 22.3s, 21.3s wall from this module's first fetch starting to its last ending
+exit=0

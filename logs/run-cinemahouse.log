@@ -1,8 +1,14 @@
-[kinopiispanristi] FAILED: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>
-[kinolumo] FAILED: https://www.kinolumo.fi/: the host served a bot-check page in place of the programme (11915 B served, titled "One moment, please...", Server: nginx/1.31.9)
-[laitilankino] FAILED: https://www.laitilankino.fi/: the host served a bot-check page in place of the programme (11916 B served, titled "One moment, please...", Server: nginx/1.31.9)
-[run] http: 0 revalidated (304), 2 full, 2 not stored (origin said no-store), 0 cache entries written
+[kinopiispanristi] film pages: 15 with a synopsis, 0 without, 15 films
+[kinopiispanristi] Kino Piispanristi: 61 showtimes, 6 dates
+[kinopiispanristi] synopses merged: 0
+[kinolumo] film pages: 11 with a synopsis, 0 without, 11 films
+[kinolumo] Kino Lumo: 43 showtimes, 5 dates
+[kinolumo] synopses merged: 0
+[laitilankino] film pages: 1 with a synopsis, 1 without, 2 films
+[laitilankino] Laitilan Kino: 2 showtimes, 1 dates
+[laitilankino] synopses merged: 0
+[run] http: 0 revalidated (304), 31 full, 0 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 3 attempted -- www.kinolumo.fi, www.kinopiispanristi.fi, www.laitilankino.fi
-[run] cinemahouse: 0 venues, 0 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 3 failures
-[run] timing: 3 site(s), 18.4s of fetching added up across workers that overlap, longest site 16.5s, longest queue wait 15.4s, 16.5s wall from this module's first fetch starting to its last ending
-exit=1
+[run] cinemahouse: 3 venues, 106 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
+[run] timing: 3 site(s), 52.1s of fetching added up across workers that overlap, longest site 27.8s, longest queue wait 10.0s, 27.8s wall from this module's first fetch starting to its last ending
+exit=0
