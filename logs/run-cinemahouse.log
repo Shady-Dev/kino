@@ -1,12 +1,12 @@
-[kinopiispanristi] film pages: 15 with a synopsis, 0 without, 15 films
-[kinopiispanristi] Kino Piispanristi: 50 showtimes, 5 dates
-[kinopiispanristi] synopses merged: 0
-[kinolumo] film pages: 11 with a synopsis, 0 without, 11 films
-[kinolumo] Kino Lumo: 36 showtimes, 4 dates
-[kinolumo] synopses merged: 0
+[kinopiispanristi] film pages: 17 with a synopsis, 0 without, 17 films
+[kinopiispanristi] Kino Piispanristi: 200 showtimes, 11 dates
+[kinopiispanristi] synopses merged: 1
+[kinolumo] film pages: 18 with a synopsis, 0 without, 18 films
+[kinolumo] Kino Lumo: 159 showtimes, 14 dates
+[kinolumo] synopses merged: 2
 [laitilankino] FAILED: no screening row parsed while the page offers 2 day(s) and 0 film(s) (37916 B served, titled "Laitilan Kino – Kino", Server: nginx): a page that lists films and yields no screening is the broken case, whatever produced it
-[run] http: 0 revalidated (304), 29 full, 0 not stored (origin said no-store), 0 cache entries written
+[run] http: 0 revalidated (304), 38 full, 0 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 3 attempted -- www.kinolumo.fi, www.kinopiispanristi.fi, www.laitilankino.fi
-[run] cinemahouse: 2 venues, 86 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 1 failures
-[run] timing: 3 site(s), 52.6s of fetching added up across workers that overlap, longest site 29.5s, longest queue wait 19.0s, 29.5s wall from this module's first fetch starting to its last ending
+[run] cinemahouse: 2 venues, 359 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 1 failures
+[run] timing: 3 site(s), 71.7s of fetching added up across workers that overlap, longest site 35.5s, longest queue wait 10.8s, 37.3s wall from this module's first fetch starting to its last ending
 exit=1
