@@ -1,8 +1,8 @@
-[ritzvaasa] 7 event(s) in category kino, 1 page(s) read
-[ritzvaasa] 6 screening(s) priced as a band, published without a price
-[ritzvaasa] 7 of 7 screening(s) carry a portrait poster
-[ritzvaasa] Ritz Vaasa: 7 showtimes, 3 dates
-[ritzvaasa] Ritz Vaasa: 7 showtimes, 3 dates
+[ritzvaasa] 4 event(s) in category kino, 1 page(s) read
+[ritzvaasa] 3 screening(s) priced as a band, published without a price
+[ritzvaasa] 4 of 4 screening(s) carry a portrait poster
+[ritzvaasa] Ritz Vaasa: 4 showtimes, 2 dates
+[ritzvaasa] Ritz Vaasa: 4 showtimes, 2 dates
 [ritzvaasa] synopses merged: 0
 [tahtikino] 7 event(s) in category elokuvat, 1 page(s) read
 [tahtikino] 0 of 7 screening(s) carry a portrait poster
@@ -12,6 +12,6 @@
 [tahtikino] synopses skipped as screening notes: 6
 [run] http: 0 revalidated (304), 2 full, 0 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 2 attempted -- muhos.fi, ritz.fi
-[run] tribe: 2 venues, 14 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 2 site(s), 5.9s of fetching added up across workers that overlap, longest site 4.2s, longest queue wait 116.6s, 4.2s wall from this module's first fetch starting to its last ending
+[run] tribe: 2 venues, 11 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
+[run] timing: 2 site(s), 6.7s of fetching added up across workers that overlap, longest site 5.4s, longest queue wait 94.7s, 5.5s wall from this module's first fetch starting to its last ending
 exit=0

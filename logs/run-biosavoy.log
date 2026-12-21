@@ -1,8 +1,8 @@
-[biosavoy] 18 showtimes, 9 films, 4 dates, halls ['Sal 1', 'Sal 2'], 16 priced, 18 timed, 14 rated, 18 with a Swedish synopsis
-[biosavoy] Bio Savoy: 18 showtimes, 4 dates
+[biosavoy] 12 showtimes, 7 films, 3 dates, halls ['Sal 1', 'Sal 2'], 12 priced, 12 timed, 9 rated, 12 with a Swedish synopsis
+[biosavoy] Bio Savoy: 12 showtimes, 3 dates
 [biosavoy] synopses merged: 0
-[run] http: 0 revalidated (304), 10 full, 10 not stored (origin said no-store), 0 cache entries written
+[run] http: 0 revalidated (304), 8 full, 8 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 1 attempted -- www.biosavoy.ax
-[run] biosavoy: 1 venues, 18 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 1 site(s), 20.8s of fetching added up across workers that overlap, longest site 20.8s, longest queue wait 45.9s, 20.8s wall from this module's first fetch starting to its last ending
+[run] biosavoy: 1 venues, 12 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
+[run] timing: 1 site(s), 14.4s of fetching added up across workers that overlap, longest site 14.4s, longest queue wait 36.1s, 14.4s wall from this module's first fetch starting to its last ending
 exit=0

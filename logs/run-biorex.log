@@ -1,31 +1,31 @@
-[biorex] BioRex Tripla: 80 showtimes
+[biorex] BioRex Tripla: 76 showtimes
 [biorex] BioRex Redi: 57 showtimes
-[biorex] BioRex Verkatehdas: 58 showtimes
-[biorex] BioRex Sveitsi: 55 showtimes
+[biorex] BioRex Verkatehdas: 57 showtimes
+[biorex] BioRex Sveitsi: 54 showtimes
 [biorex] BioRex Kajaani: 42 showtimes
 [biorex] BioRex Pietarsaari: 28 showtimes
 [biorex] BioRex Porvoo: 49 showtimes
 [biorex] BioRex Riihimäki: 25 showtimes
-[biorex] BioRex Rovaniemi: 59 showtimes
+[biorex] BioRex Rovaniemi: 58 showtimes
 [biorex] BioRex Seinäjoki: 67 showtimes
 [biorex] BioRex Tornio: 49 showtimes
-[biorex] BioRex Vaasa: 66 showtimes
+[biorex] BioRex Vaasa: 65 showtimes
 [biorex] film pages: 37/37
-[biorex] BioRex Tripla: 80 showtimes, 15 dates
+[biorex] BioRex Tripla: 76 showtimes, 14 dates
 [biorex] BioRex Redi: 57 showtimes, 14 dates
-[biorex] BioRex Verkatehdas: 58 showtimes, 15 dates
-[biorex] BioRex Sveitsi: 55 showtimes, 15 dates
+[biorex] BioRex Verkatehdas: 57 showtimes, 14 dates
+[biorex] BioRex Sveitsi: 54 showtimes, 14 dates
 [biorex] BioRex Kajaani: 42 showtimes, 14 dates
 [biorex] BioRex Pietarsaari: 28 showtimes, 11 dates
 [biorex] BioRex Porvoo: 49 showtimes, 14 dates
 [biorex] BioRex Riihimäki: 25 showtimes, 11 dates
-[biorex] BioRex Rovaniemi: 59 showtimes, 15 dates
+[biorex] BioRex Rovaniemi: 58 showtimes, 14 dates
 [biorex] BioRex Seinäjoki: 67 showtimes, 14 dates
 [biorex] BioRex Tornio: 49 showtimes, 14 dates
-[biorex] BioRex Vaasa: 66 showtimes, 15 dates
+[biorex] BioRex Vaasa: 65 showtimes, 14 dates
 [biorex] synopses merged: 0
 [run] http: 0 revalidated (304), 37 full, 0 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 1 attempted -- biorex.fi
-[run] biorex: 12 venues, 635 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 1 site(s), 118.4s of fetching added up across workers that overlap, longest site 118.4s, longest queue wait 0.0s, 118.4s wall from this module's first fetch starting to its last ending
+[run] biorex: 12 venues, 627 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
+[run] timing: 1 site(s), 103.8s of fetching added up across workers that overlap, longest site 103.8s, longest queue wait 0.0s, 103.8s wall from this module's first fetch starting to its last ending
 exit=0

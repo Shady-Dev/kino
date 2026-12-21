@@ -3,5 +3,5 @@
 [run] hosts: 2 attempted -- kaupunginosat.fi, www.ses.fi
 [run] no screenings: 1 site(s), previous files kept or emptied: k13
 [run] k13: 0 venues, 0 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 1 site(s), 4.1s of fetching added up across workers that overlap, longest site 4.1s, longest queue wait 124.9s, 4.1s wall from this module's first fetch starting to its last ending
+[run] timing: 1 site(s), 4.4s of fetching added up across workers that overlap, longest site 4.4s, longest queue wait 104.1s, 4.4s wall from this module's first fetch starting to its last ending
 exit=0
