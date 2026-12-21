@@ -257,7 +257,23 @@
    },
    "tr": ""
   },
+  "angry birds elokuva 3 dub": {
+   "r": 0,
+   "s": {
+    "en": "",
+    "fi": "Tänä jouluna yksi vihainen lintu kohtaa suurimman haasteensa koskaan. Vanhemmuudesta selviäminen… samalla kun pelastaa koko maailman!"
+   },
+   "tr": ""
+  },
   "angry birds elokuva 3 englanniksi": {
+   "r": 0,
+   "s": {
+    "en": "",
+    "fi": "Tänä jouluna yksi vihainen lintu kohtaa suurimman haasteensa koskaan. Vanhemmuudesta selviäminen… samalla kun pelastaa koko maailman!"
+   },
+   "tr": ""
+  },
+  "angry birds elokuva 3 orig": {
    "r": 0,
    "s": {
     "en": "",
@@ -277,7 +293,7 @@
    "r": 0,
    "s": {
     "en": "",
-    "fi": "",
+    "fi": "Tänä jouluna yksi vihainen lintu kohtaa suurimman haasteensa koskaan. Vanhemmuudesta selviäminen… samalla kun pelastaa koko maailman!",
     "sv": "Den här julen ställs en arg fågel inför sin största utmaning hittills - att överleva faderskapet… och samtidigt rädda världen!"
    },
    "tr": ""
@@ -344,8 +360,7 @@
    "krs": [
     "bioforum",
     "biorex",
-    "biosavoy",
-    "gilda"
+    "biosavoy"
    ],
    "r": 0,
    "s": {
@@ -608,6 +623,7 @@
     "elokuviin",
     "gilda",
     "isohannu",
+    "jarvelankino",
     "kino123",
     "kinoelo",
     "kinohamina",
@@ -631,7 +647,7 @@
     "kuvatahti",
     "levisummit",
     "lieksankino",
-    "matintupa",
+    "marita",
     "star",
     "tapiola",
     "vaakuna",
@@ -665,6 +681,7 @@
     "elokuviin",
     "gilda",
     "isohannu",
+    "jarvelankino",
     "kino123",
     "kinoelo",
     "kinohamina",
@@ -688,7 +705,7 @@
     "kuvatahti",
     "levisummit",
     "lieksankino",
-    "matintupa",
+    "marita",
     "star",
     "tapiola",
     "vaakuna",
@@ -1796,6 +1813,7 @@
     "leffabuumi",
     "levisummit",
     "lieksankino",
+    "marita",
     "matintupa",
     "niagara",
     "orion",
@@ -1897,6 +1915,7 @@
     "leffabuumi",
     "levisummit",
     "lieksankino",
+    "marita",
     "matintupa",
     "niagara",
     "orion",
@@ -3443,6 +3462,35 @@
   "joulupukin salainen paja": {
    "id": 1578318,
    "img": "data/posters/ce3885e6401a6f73.jpg",
+   "kr": "S",
+   "krs": [
+    "biogrand",
+    "biomarilyn",
+    "biorex",
+    "biorexkokkola",
+    "biosalo",
+    "cinemantsala",
+    "helios",
+    "huvimylly",
+    "ihmekompleksi",
+    "isohannu",
+    "joutsankino",
+    "kino123",
+    "kinokonepaja",
+    "kinolumo",
+    "kinomarilyn",
+    "kinopiispanristi",
+    "kinopirtti",
+    "kkino",
+    "kotkanleffat",
+    "kulttuurimylly",
+    "kuvatahti",
+    "leffabuumi",
+    "pajakkakino",
+    "savonkinot",
+    "star",
+    "studio123jarvenpaa"
+   ],
    "r": 0,
    "s": {
     "en": "Nine-year-old Mari is really looking forward to Christmas. Her journalist dad, Svein, on the other hand, loves his job so much, he barely notices the festive season. One night, Mari’s Christmas list vanishes – and in its place lies a mysterious mitten. The mitten sends Mari, Svein and her adventurous grandma on an exciting quest to find Santa Claus. Meanwhile, Stubby the Wishlist Elf is in a panic — he’s lost his mitten, which might just lead this curious family straight to the secret location of Santa’s workshop! He must stop them before it’s too late!",
@@ -3593,9 +3641,11 @@
     "elokuviin",
     "isohannu",
     "kinoelo",
+    "kinojuha",
     "kinokulma",
     "kinolumo",
     "kinomania",
+    "kinomyyri",
     "kinopiispanristi",
     "kinosampo",
     "kinoset",
@@ -3604,6 +3654,7 @@
     "kurikankino",
     "kuvatahti",
     "levisummit",
+    "vaakuna",
     "vihdinkino"
    ],
    "r": 0,
@@ -3704,13 +3755,18 @@
    "tr": ""
   },
   "jönssonligan och wall enberg": {
+   "id": 1502173,
+   "img": "data/posters/b9584e4ddb97f79f.jpg",
    "r": 0,
    "s": {
-    "en": "",
+    "en": "After being deceived by Wall Enberg, the Jönsson Gang decides to strike back with their most daring heist yet: to snatch Walls beloved artwork 'Pluto's Throne'—worth 400 million kronor, locked away in his private Franz Jäger vault. To succeed, they must outsmart a vain police chief, a desperate small-time gangster known as the 'The Shrimp', and Wall Enberg himself—who will stop at nothing to get his revenge.",
     "fi": "",
     "sv": "Efter att ha blivit lurade av Wall Enberg bestämmer sig Jönssonligan för att stjäla dennes mest kära ägodel: Ett konstverk i hans privata Franz Jäger-valv, värd 400 miljoner kronor. Innan allt är över kommer de att behöva konfrontera en fåfäng polischef, en misslyckad smågangster, och en mäktig Wall Enberg som inte skyr några medel för att få sin hämnd."
    },
-   "tr": ""
+   "tr": "",
+   "ts": [
+    "en"
+   ]
   },
   "jönssonligan wall enberg": {
    "id": 1502173,
@@ -3942,11 +3998,11 @@
     "kulttuurimylly",
     "kuvatahti",
     "leffabuumi",
+    "marita",
     "matintupa",
     "savonkinot",
     "star",
-    "studio123jarvenpaa",
-    "vaakuna"
+    "studio123jarvenpaa"
    ],
    "r": 7.3,
    "s": {
@@ -4147,7 +4203,6 @@
    "img": "data/posters/133d5c0758982817.jpg",
    "kr": "K-12",
    "krs": [
-    "biorex",
     "kinoaurora",
     "kinolaika",
     "kinomarilyn",
@@ -5371,6 +5426,7 @@
     "kinokonepaja",
     "kinomarilyn",
     "korjaamo",
+    "kuvakukko",
     "niagara",
     "orion",
     "studio123kouvola",
@@ -5473,13 +5529,12 @@
   },
   "lapin sota 10": {
    "id": 1450460,
-   "img": "data/posters/c15d678a31ae397e.jpg",
    "r": 0,
    "s": {
     "en": "",
     "fi": "Elokuvan tapahtumat sijoittuvat Lappiin syksyllä 1944, Suomen ja Saksan väliseen konfliktiin toisen maailmansodan loppuvaiheessa. Nuori sotamies Heikki taistelee Karjalan kannaksella ystävänsä Paulin kanssa. Komppaniaan liittyy vankilasta vapautunut Arvo, jonka maailmankuva haastaa muiden käsitykset sodasta ja velvollisuudesta. Aselepo herättää toivon kotiinpaluusta, mutta pian selviää, että Suomen on käännyttävä entisiä saksalaisia liittolaisiaan vastaan Lapissa. Samaan aikaan Rovaniemellä saksalaisten tulkkina työskentelevä Saara joutuu valitsemaan tulevaisuutensa: jäädä Suomeen vai paeta Saksaan rakastettunsa, majuri Duisbergin, kanssa. Lapin sota on vahvasti hahmojensa inhimillisiin kokemuksiin nojaava kertomus ihmisistä, jotka ajautuvat historiallisten mullistusten keskelle. Sodan kauheuksien keskeltä he etsivät merkitystä, inhimillisyyttä ja anteeksiantoa – ja kysyvät, miten armottomassa ympäristössä voidaan löytää armollisuutta."
    },
-   "tr": "https://www.youtube.com/watch?v=4WbyLHl3nQc"
+   "tr": ""
   },
   "lapin sota englanninkielinen tekstitys": {
    "id": 1450460,
@@ -7612,6 +7667,7 @@
     "kinoaurora",
     "kinokulma",
     "kinolumo",
+    "kinomyyri",
     "kinopiispanristi",
     "kinopirtti",
     "kulttuurimylly",
@@ -11272,6 +11328,7 @@
    "kr": "K-12",
    "krs": [
     "biorex",
+    "kuvakukko",
     "niagara",
     "orion",
     "savonkinot",
@@ -11300,6 +11357,7 @@
    "kr": "K-16",
    "krs": [
     "biograni",
+    "engel",
     "gilda",
     "kinoaurora",
     "kinokilta",
