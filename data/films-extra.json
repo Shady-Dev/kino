@@ -900,9 +900,10 @@
    "img": "data/posters/ea03f8f2597658d3.jpg",
    "kr": "K-12",
    "krs": [
+    "engel",
     "kinokonepaja"
    ],
-   "r": 6.9,
+   "r": 7.0,
    "s": {
     "en": "Gifted cellist Alex Serian returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
     "fi": "Ennakkonäytökset 6.1. ja 7.1. Lahjakas sellisti Alex Serian (Pedro Pascal) palaa kotiin Los Angelesiin vietettyään 20 vuotta tien päällä. Musiikki on ollut hänen elämänsä jatkuva ja kaiken ylittävä joki, ja se alkaa kuljettaa Alexia seikkailuun, joka muuttaa häntä pysyvästi. BEHEMOTH! -elokuvan on ohjannut ja käsikirjoittanut Tony Gilroy, joka muistetaan mm. elokuvasta Michael Clayton (2018)."
@@ -971,7 +972,6 @@
     "biosalo",
     "cinemantsala",
     "ihmekompleksi",
-    "isohannu",
     "kino123",
     "kinolumo",
     "kinomarilyn",
@@ -1430,6 +1430,7 @@
    "img": "data/posters/7c39d16b0caa1bbd.jpg",
    "kr": "K-16",
    "krs": [
+    "engel",
     "kinokonepaja",
     "kinokulma",
     "orion",
@@ -3136,7 +3137,8 @@
    "img": "data/posters/0e7830083988960b.jpg",
    "kr": "S",
    "krs": [
-    "bioforum"
+    "bioforum",
+    "biorex"
    ],
    "r": 0,
    "s": {
@@ -3661,6 +3663,7 @@
     "biomarilyn",
     "biomarlon",
     "biopallas",
+    "biorex",
     "biosalo",
     "biostara",
     "biovuoksi",
@@ -7696,7 +7699,6 @@
     "kinoakseli",
     "kinoaurora",
     "kinokulma",
-    "kinolumo",
     "kinomyyri",
     "kinopiispanristi",
     "kinopirtti",

@@ -6,7 +6,7 @@
 [kinokilta] Kino Kilta: 41 showtimes, 19 dates
 [kinokilta] Kino Kilta: 41 showtimes, 19 dates
 [kinokilta] synopses merged: 0
-[kinolaika] 66 screening(s) listed, 32 film page(s) read
+[kinolaika] 65 screening(s) listed, 32 film page(s) read
 [kinolaika] omitted 0 confirmed non-film(s) by evidence-backed exclusion over 0 screening(s), and 13 unresolved over 19
 [kinolaika] unresolved: Antti Autio: 10 vuotta sateita - juhlakiertue, Avengers: Doomsday, Eternal Erection, Hopeasiivet, Mary Ann Hawkins, Pekka Laine & The Enchanted, Red Nose Company: Klovni vailla menneisyyttä, Sami Yaffa, Topi Saha, Tuomari Nurmio, Vagabond Trio: CHARLIE CHAPLIN -mykkäelokuvasäestys, Vesta
 [kinolaika] override a-fox-under-a-pink-moon: evidence-unavailable
@@ -15,8 +15,8 @@
 [kinolaika] override pikku-kummitus-lapanen-keppostelee: evidence-unavailable
 [kinolaika] override two-seasons-two-strangers: evidence-unavailable
 [kinolaika] 1 film(s) with a language name not read, that part left blank: Maan laulu (kurdi)
-[kinolaika] Kino Laika: 47 showtimes, 14 dates
-[kinolaika] Kino Laika: 47 showtimes, 14 dates
+[kinolaika] Kino Laika: 46 showtimes, 14 dates
+[kinolaika] Kino Laika: 46 showtimes, 14 dates
 [kinolaika] synopses merged: 0
 [kinomyyri] 29 screening(s) listed, 15 film page(s) read
 [kinomyyri] omitted 0 confirmed non-film(s) by evidence-backed exclusion over 0 screening(s), and 1 unresolved over 2
@@ -38,6 +38,6 @@
 [kinokonepaja] synopses merged: 0
 [run] http: 19 revalidated (304), 67 full, 17 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 4 attempted -- kinokonepaja.fi, kinomyyri.fi, www.kinokilta.fi, www.kinolaika.fi
-[run] kinola: 4 venues, 158 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 4 site(s), 190.7s of fetching added up across workers that overlap, longest site 73.8s, longest queue wait 63.4s, 76.3s wall from this module's first fetch starting to its last ending
+[run] kinola: 4 venues, 157 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
+[run] timing: 4 site(s), 197.5s of fetching added up across workers that overlap, longest site 85.3s, longest queue wait 54.3s, 85.9s wall from this module's first fetch starting to its last ending
 exit=0
