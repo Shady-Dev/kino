@@ -249,6 +249,14 @@
     "en"
    ]
   },
+  "angry birds 3 suomi dub": {
+   "r": 0,
+   "s": {
+    "en": "",
+    "fi": "Angry Birds -elokuva 2 liidättää lentotaidottomien lintujen ja kujeilevien possujen seikkailut täysin uusiin korkeuksiin! Uusi uhka asettaa sekä Lintusaaren että Possusaaren vaaraan. Red, Sakke, Pommi ja Mahti Kotka värväävät apuun Saken sisaren Silverin ja vanhat kahinat unohtaen he yhdistävät voimansa possujen Leonardin, tämän apulaisen Oonan sekä keksijäpossu Karin kanssa. Yhdessä kiistakaverit muodostavat yllättävän supertiimin pelastaakseen kotinsa."
+   },
+   "tr": ""
+  },
   "angry birds elokuva 3": {
    "r": 0,
    "s": {
@@ -589,12 +597,16 @@
   },
   "avangers doomsday": {
    "id": 1003596,
-   "r": 0,
+   "img": "data/posters/b1eae52d6a765de3.jpg",
+   "r": 6.6,
    "s": {
-    "en": "",
+    "en": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
     "fi": "Marvel Studiosin Avengers: Doomsday -elokuvan ohjaavat Anthony ja Joe Russo. Tuottajina toimivat Kevin Feige, Louis D’Esposito ja Jonathan Schwartz. Elokuvan näyttelijäkaartiin kuuluvat Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie, Florence Pugh, Vanessa Kirby, Ebon Moss-Bachrach, Wyatt Russell, Channing Tatum, Simu Liu, Ian McKellen, Hayley Atwell, Tom Hiddleston, James Marsden, Patrick Stewart, Joseph Quinn, Sebastian Stan, David Harbour, Letitia Wright, Lewis Pullman, Kelsey Grammer, Kathryn Newton, Danny Ramirez, Winston Duke, Alan Cumming, Hannah John-Kamen, Rebecca Romijn, Mabel Cadena ja Tenoch Huerta Mejia. Elokuvassa Avengers: Doomsday kolmen eri universumin rakastetut sankarit ajautuvat kohtalokkaalle törmäyskurssille ja kohtaavat koko olemassaoloaan uhkaavan vaaran, jollaista he eivät ole koskaan ennen kohdanneet. Avengers: Doomsday saa ensi-iltansa vain elokuvateattereissa 16. joulukuuta 2026."
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
+   "ts": [
+    "en"
+   ]
   },
   "aveners doomsday": {
    "r": 0,
@@ -614,7 +626,6 @@
     "biomarlon",
     "biopallas",
     "biorex",
-    "biosade",
     "biosalo",
     "biosavoy",
     "biostara",
@@ -640,6 +651,7 @@
     "kinoset",
     "kinotervakoski",
     "kinotoijala",
+    "kinovirta",
     "kisakino",
     "korjaamo",
     "kotkanleffat",
@@ -672,7 +684,6 @@
     "biomarlon",
     "biopallas",
     "biorex",
-    "biosade",
     "biosalo",
     "biosavoy",
     "biostara",
@@ -698,6 +709,7 @@
     "kinoset",
     "kinotervakoski",
     "kinotoijala",
+    "kinovirta",
     "kisakino",
     "korjaamo",
     "kotkanleffat",
@@ -957,7 +969,6 @@
     "biorex",
     "biorexkokkola",
     "biosalo",
-    "biostara",
     "cinemantsala",
     "ihmekompleksi",
     "isohannu",
@@ -1016,7 +1027,7 @@
   "billie maailmojen välissä orig": {
    "id": 1538497,
    "img": "data/posters/4634d78853ec8f0d.jpg",
-   "r": 6.4,
+   "r": 6.5,
    "s": {
     "en": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
     "fi": "BILLIE MAAILMOJEN VÄLISSÄ esittelee meille impulsiivisen ja omintakeisen teinitytön nimeltä Billie ja tämän ylisuojelevan äidin Alicen. Kun Billie saa yllättäen käyttöönsä salaisia taikavoimia, hän tempautuu saman tien kotoaan maagiseen Hexen valtakuntaan, missä häntä ovat vastaanottamassa Ms. Quill ja Elias Quire. Huikean matkansa edetessä Billie saa selville perhesalaisuuksia, jotka voivat mullistaa noitien taikamaailman ikiajoiksi. Elokuvan edessä nähdään Malcon Piercen ja Fawn Veerasunthornin ohjaama lyhytelokuva \"Lilo & Scratch\", kesto: 00:06:10. Elokuvan \"Billie maailmojen välissä\" kesto on 01:43:17."
@@ -1051,7 +1062,7 @@
   "billie maailmojen välissä suomeksi": {
    "id": 1538497,
    "img": "data/posters/4634d78853ec8f0d.jpg",
-   "r": 6.4,
+   "r": 6.5,
    "s": {
     "en": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
     "fi": "BILLIE MAAILMOJEN VÄLISSÄ esittelee meille impulsiivisen ja omintakeisen teinitytön nimeltä Billie (äänenä Hailee Steinfeld) ja tämän ylisuojelevan äidin Alicen (äänenä Rashida Jones). Kun Billie saa yllättäen käyttöönsä salaisia taikavoimia, hän tempautuu saman tien kotoaan maagiseen Hexen valtakuntaan, missä häntä ovat vastaanottamassa Ms. Quill (äänenä Tracey Ullman) ja Elias Quire (äänenä Stephen Fry). Huikean matkansa edetessä Billie saa selville perhesalaisuuksia, jotka voivat mullistaa noitien taikamaailman ikiajoiksi. Elokuvan edessä nähdään Malcon Piercen ja Fawn Veerasunthornin ohjaama lyhytelokuva \"Lilo & Scratch\", kesto: 00:06:10. Elokuvan \"Billie maailmojen välissä\" kesto on 01:43:17."
@@ -1806,6 +1817,7 @@
     "kinotar",
     "kinotervakoski",
     "kinotoijala",
+    "kinovirta",
     "korjaamo",
     "kotkanleffat",
     "kurikankino",
@@ -1908,6 +1920,7 @@
     "kinotar",
     "kinotervakoski",
     "kinotoijala",
+    "kinovirta",
     "korjaamo",
     "kotkanleffat",
     "kurikankino",
@@ -1936,7 +1949,7 @@
   "dyyni osa kolme dune part three": {
    "id": 1170608,
    "img": "data/posters/eaaeb3210dce7766.jpg",
-   "r": 5.5,
+   "r": 7.4,
    "s": {
     "en": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
     "fi": "Denis Villeneuven ohjaama ja Villeneuven sekä Brian K. Vaughanin yhdessä käsikirjoittama Dyyni: Osa kolme perustuu Frank Herbertin romaaniin Dyynin messias ja tarjoaa eeppisen päätöksen Villeneuven trilogialle. Elokuvan pääosissa ovat Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankolé, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson ja Javier Bardem, ja uusina tulokkaina nähdään Nakoa-Wolf Momoa ja Ida Brooke."
@@ -2826,7 +2839,7 @@
   "hexe den magiska världen": {
    "id": 1538497,
    "img": "data/posters/4634d78853ec8f0d.jpg",
-   "r": 6.4,
+   "r": 6.5,
    "s": {
     "en": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
     "fi": "",
@@ -3476,6 +3489,7 @@
     "isohannu",
     "joutsankino",
     "kino123",
+    "kinohirvi",
     "kinokonepaja",
     "kinolumo",
     "kinomarilyn",
@@ -3641,6 +3655,7 @@
     "elokuviin",
     "isohannu",
     "kinoelo",
+    "kinohirvi",
     "kinojuha",
     "kinokulma",
     "kinolumo",
@@ -3650,6 +3665,7 @@
     "kinosampo",
     "kinoset",
     "kinotoijala",
+    "kinovirta",
     "korjaamo",
     "kurikankino",
     "kuvatahti",
@@ -3961,7 +3977,7 @@
   "katti hatussa suomeksi": {
    "id": 1117898,
    "img": "data/posters/661a16f929041273.jpg",
-   "r": 7.3,
+   "r": 7.1,
    "s": {
     "en": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
     "fi": "Tapaa vertaansa vailla oleva Hattukatti! Dr. Seussin vinkeään tyyliin temmeltävä Hattukatti saapuu valkokankaalle ensi kertaa animaatioversiona uudessa huikeassa seikkailussa, jossa Hattukatin koiruudet, taikuus ja vauhti pääsevät valloilleen. Katti on mestari tuomaan iloa lapsille hilpeällä, omintakeisella ja anarkistisella meiningillään, kiidättäen heidät ja yleisön ennen kokemattomalle mielikuvitukselliselle matkalle. Mielikuvituksen ja innoituksen instituutin instituutti heittää sankarimme eteen toistaiseksi hankalimman haasteen: hän saa tehtäväkseen piristää sisaruksia nimeltään Gabby ja Sebastian, jotka eivät tahdo sopeutua uuteen kotikaupunkiinsa. Katti, tuo ylilyönneistään tunnettu kaaoksen kätyri, saa kenties viimeisen tilaisuuden näyttää kyntensä... tai hän on vaarassa menettää taikahattunsa! Alessandro Carlonin ja Erica Rivinojan ohjaaman ja käsikirjoittaman elokuvan tarina on Caroline Williamsin käsialaa ja sen on tuottanut Daniela Mazzucato. Warner Bros. Pictures Animationin ensimmäinen pitkä animaatioelokuva Katti hatussa saa ensi-iltansa 4. joulukuuta. Elokuvan levittää maailmanlaajuisesti Warner Bros. Pictures."
@@ -3985,6 +4001,7 @@
     "ihmekompleksi",
     "isohannu",
     "kino123",
+    "kinohirvi",
     "kinojuha",
     "kinolaika",
     "kinolumo",
@@ -6863,7 +6880,6 @@
     "gilda",
     "isohannu",
     "kino123",
-    "kinohirvi",
     "kinolaika",
     "kinomarilyn",
     "kinopiispanristi",
@@ -11455,6 +11471,35 @@
   "you can see everything": {
    "id": 1765072,
    "img": "data/posters/650c789b1581e9b9.jpg",
+   "kr": "S",
+   "krs": [
+    "biogrand",
+    "biograni",
+    "biorex",
+    "biorexkokkola",
+    "biosalo",
+    "engel",
+    "gilda",
+    "ihmekompleksi",
+    "kinoaurora",
+    "kinoiiris",
+    "kinokilta",
+    "kinokonepaja",
+    "kinomarilyn",
+    "kinopiispanristi",
+    "kinopirtti",
+    "korjaamo",
+    "kotkanleffat",
+    "leffabuumi",
+    "niagara",
+    "orion",
+    "savonkinot",
+    "star",
+    "studio123jarvenpaa",
+    "studio123kouvola",
+    "tapiola",
+    "vihdinkino"
+   ],
    "r": 8.3,
    "s": {
     "en": "Thirty-four days before she’s sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss. From boundary-pushing directors Nathan Fielder and Lance Oppenheim comes You Can See Everything.",
@@ -11537,5 +11582,5 @@
    "tr": ""
   }
  },
- "generated": "2026-12-21"
+ "generated": "2026-12-22"
 }

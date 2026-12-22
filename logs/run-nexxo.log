@@ -1,18 +1,18 @@
-[kinoset] Kino 1-2 (Huittinen): 25 showtimes
-[kinoset] Kinema (Loimaa): 17 showtimes
-[kinoset] Bio (Sastamala): 17 showtimes
-[kinoset] Kino 1-2: 25 showtimes, 6 dates
-[kinoset] Kinema: 17 showtimes, 7 dates
-[kinoset] Bio: 17 showtimes, 7 dates
+[kinoset] Kino 1-2 (Huittinen): 23 showtimes
+[kinoset] Kinema (Loimaa): 16 showtimes
+[kinoset] Bio (Sastamala): 16 showtimes
+[kinoset] Kino 1-2: 23 showtimes, 5 dates
+[kinoset] Kinema: 16 showtimes, 6 dates
+[kinoset] Bio: 16 showtimes, 6 dates
 [kinoset] synopses merged: 0
 [kinoaurora] Kino Aurora (Jyväskylä): 19 showtimes
 [kinoaurora] Kino Aurora: 19 showtimes, 4 dates
 [kinoaurora] synopses merged: 0
-[kinohirvi] Kino Hirvi (Äänekoski): 6 showtimes
-[kinohirvi] Kino Hirvi: 6 showtimes, 2 dates
+[kinohirvi] Kino Hirvi (Äänekoski): 11 showtimes
+[kinohirvi] Kino Hirvi: 11 showtimes, 2 dates
 [kinohirvi] synopses merged: 0
-[biosade] Bio Säde (Mänttä): 4 showtimes
-[biosade] Bio Säde: 4 showtimes, 2 dates
+[biosade] Bio Säde (Mänttä): 2 showtimes
+[biosade] Bio Säde: 2 showtimes, 1 dates
 [biosade] synopses merged: 0
 [kinoolympia] Kino Olympia (Hanko): 0 showtimes
 [kinoolympia] Kino Olympia: no programme at the moment (adapter confirmed the venue empty); publishing an empty file
@@ -38,15 +38,15 @@
 [kinometso] Toivakka: no programme at the moment (adapter confirmed the venue empty); publishing an empty file
 [kinometso] Hankasalmi: no programme at the moment (adapter confirmed the venue empty); publishing an empty file
 [kinometso] synopses merged: 0
-[biosalo] Bio-Salo (Salo): 75 showtimes
-[biosalo] Bio-Salo: 75 showtimes, 9 dates
+[biosalo] Bio-Salo (Salo): 69 showtimes
+[biosalo] Bio-Salo: 69 showtimes, 8 dates
 [biosalo] synopses merged: 0
-[biostara] Bio Stara (Paimio): 28 showtimes
-[biostara] Bio Stara: 28 showtimes, 7 dates
+[biostara] Bio Stara (Paimio): 27 showtimes
+[biostara] Bio Stara: 27 showtimes, 6 dates
 [biostara] synopses merged: 0
 [run] http: 0 revalidated (304), 11 full, 11 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 6 attempted -- biosalo.fi, jarvelankino.fi, kino-olympia.fi, kinoaurora.fi, kinohirvi.fi, kinoset.fi
 [run] pending: kinometso has 5 venue(s) with no programme yet: km-tikkakoski, km-vaajakoski, km-laukaa, km-toivakka, km-hankasalmi
-[run] nexxo: 12 venues, 209 showtimes, 0 stale, 0 unverified, 5 pending, 1 with no programme, 0 failures
-[run] timing: 9 site(s), 40.7s of fetching added up across workers that overlap, longest site 11.3s, longest queue wait 0.0s, 11.3s wall from this module's first fetch starting to its last ending
+[run] nexxo: 12 venues, 201 showtimes, 0 stale, 0 unverified, 5 pending, 1 with no programme, 0 failures
+[run] timing: 9 site(s), 38.8s of fetching added up across workers that overlap, longest site 10.5s, longest queue wait 0.0s, 10.5s wall from this module's first fetch starting to its last ending
 exit=0
