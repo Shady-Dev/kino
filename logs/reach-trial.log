@@ -1,9 +1,9 @@
 # reach trial since 2026-11-29: one request per candidate per cloud run. Tally: python3 scripts/providers/reach_trial.py --tally
-2026-12-22T06:14:29+00:00 elavienkuvien ok
-2026-12-22T06:14:30+00:00 engel ok
-2026-12-22T06:14:30+00:00 haapamaki ok
-2026-12-22T06:14:30+00:00 heureka ok
-2026-12-22T06:14:31+00:00 huvimylly ok
-2026-12-22T06:14:31+00:00 kinoakseli ok
-2026-12-22T06:14:31+00:00 kinohuovi ok
-2026-12-22T06:14:32+00:00 regina ok
+2026-12-22T09:21:01+00:00 elavienkuvien ok
+2026-12-22T09:21:02+00:00 engel ok
+2026-12-22T09:21:03+00:00 haapamaki ok
+2026-12-22T09:21:03+00:00 heureka ok
+2026-12-22T09:21:33+00:00 huvimylly error URLError(TimeoutError)
+2026-12-22T09:21:04+00:00 kinoakseli ok
+2026-12-22T09:21:05+00:00 kinohuovi ok
+2026-12-22T09:21:06+00:00 regina ok

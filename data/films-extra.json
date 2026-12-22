@@ -1432,7 +1432,8 @@
    "krs": [
     "kinokonepaja",
     "kinokulma",
-    "orion"
+    "orion",
+    "tapiola"
    ],
    "r": 8.0,
    "s": {
@@ -1440,6 +1441,19 @@
     "fi": "Juhlintaa rakastavan New Yorkin kuumimman klubipromoottorin, Peterin (Jordan Firstman), elämä on valojen, musiikin ja aamuun asti kestävien bileiden loputon pyörremyrsky – kunnes kaiken keskelle ilmestyy hänen 10-vuotias poikansa, jonka olemassaolosta Peter ei ole tiennyt. Yhtäkkiä isyyteen pakotettuna Peterin on kohdattava elämä, jota hän on paennut, ja selvitettävä, voiko aikuiseksi kasvaminen tarkoittaa aivan uudenlaisen perheen, tarkoituksen ja rakkauden löytämistä."
    },
    "tr": "https://www.youtube.com/watch?v=guKEdb_iRXw"
+  },
+  "club kid ennakkonäytös": {
+   "id": 1585239,
+   "img": "data/posters/7c39d16b0caa1bbd.jpg",
+   "r": 8.0,
+   "s": {
+    "en": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
+    "fi": "Aloita vuotesi mitä parhaassa seurassa! Cannesissa kaikki syystäkin hurmannut ilmiöleffa Club kid sekä särkee että korjaa sydämesi! Juhlintaa rakastavan New Yorkin kuumimman klubipromoottorin, Peterin (Jordan Firstman), elämä on valojen, musiikin ja aamuun asti kestävien bileiden loputon pyörremyrsky – kunnes kaiken keskelle ilmestyy hänen 10-vuotias poikansa, jonka olemassaolosta Peter ei ole tiennyt. Yhtäkkiä isyyteen pakotettuna Peterin on kohdattava elämä, jota hän on paennut, ja selvitettävä, voiko aikuiseksi kasvaminen tarkoittaa aivan uudenlaisen perheen, tarkoituksen ja rakkauden löytämistä."
+   },
+   "tr": "https://www.youtube.com/watch?v=guKEdb_iRXw",
+   "ts": [
+    "en"
+   ]
   },
   "colony": {
    "id": 1375646,
