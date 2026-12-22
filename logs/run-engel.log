@@ -2,7 +2,7 @@
 [engel] film pages: 17 parsed, 0 with nothing usable, 109/109 showtimes rated
 [engel] strand prefix split off 5 showtimes
 [engel] Kino Engel: 109 showtimes, 16 dates
-[engel] synopses merged: 1
+[engel] synopses merged: 0
 [run] venuelists-local.json rewritten
 [run] http: 0 revalidated (304), 18 full, 0 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 1 attempted -- kinoengel.fi
