@@ -63,6 +63,20 @@
    },
    "tr": ""
   },
+  "a talent for murder": {
+   "id": 1084409,
+   "img": "data/posters/8542dff9033f9c75.jpg",
+   "r": 7.1,
+   "s": {
+    "en": "A young man travels from New York to Switzerland to try to persuade acclaimed thriller writer Patricia Highsmith to write one final installment of her Tom Ripley series, with his efforts gradually turning more sinister.",
+    "fi": "",
+    "sv": "Vi har alla en mörk sida. Den unge författaragenten Edward sänds till de schweiziska alperna av sitt förlag i New York. Uppdraget är att övertala den tillbakadragna, kedjerökande och vasstungade deckardrottningen Patricia Highsmith att skriva en sista del i sin berömda bokserie om Tom Ripley. Det som börjar som ett enkelt affärsförslag utvecklas snabbt till en farlig katt-och-råtta-lek. Highsmith avvisar erbjudandet, om inte Edward bevisar vad han går för genom att komma på det perfekta mordet."
+   },
+   "tr": "https://www.youtube.com/watch?v=2AMYg6UmmjM",
+   "ts": [
+    "en"
+   ]
+  },
   "aamiainen tiffanylla": {
    "id": 164,
    "r": 0,
@@ -234,6 +248,7 @@
    "img": "data/posters/ce7f0ed16106d59e.jpg",
    "kr": "K-7",
    "krs": [
+    "biosavoy",
     "huvimylly",
     "kinohamina",
     "kisakino",
@@ -366,7 +381,6 @@
    "img": "data/posters/947b4d6d31cc8f04.jpg",
    "kr": "K-7",
    "krs": [
-    "bioforum",
     "biorex",
     "biosavoy"
    ],
@@ -380,16 +394,12 @@
   },
   "arne goes to space arne lähtee avaruuteen": {
    "id": 1472679,
-   "img": "data/posters/2169eb1a0d3f098e.jpg",
    "r": 0,
    "s": {
-    "en": "Two small-town brothers are visited by an alien. Having crash-landed in the forests of Norrbotten, the visitor is named Roland. The brothers, Arne and Stefan, teach him everything important about life on Earth, including moonshine, hunting, and the mystery of love.",
+    "en": "",
     "fi": "Veljekset Arne ja Stefan elelevät pohjoisruotsalaisessa Brobyn kylässä halkojen hakkuun ja metsästysporukan nokittelun merkeissä. Kun eriskummallinen avaruusolento tekee puuliiterin taakse pakkolaskun, arki kääntyy päälaelleen – Stefan ei halua kattonsa alle yhtäkään siivellä elävää avaruusukkoa, kun taas Arne toivottaa metrinmittaisen otuksen tervetulleeksi ja nimeää tämän Rolandiksi."
    },
-   "tr": "",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "arne goes to spece arne lähtee avaruuteen": {
    "id": 1472679,
@@ -661,7 +671,6 @@
     "lieksankino",
     "marita",
     "star",
-    "tapiola",
     "vaakuna",
     "vihdinkino",
     "virtainpirtti"
@@ -719,7 +728,6 @@
     "lieksankino",
     "marita",
     "star",
-    "tapiola",
     "vaakuna",
     "vihdinkino",
     "virtainpirtti"
@@ -901,7 +909,8 @@
    "kr": "K-12",
    "krs": [
     "engel",
-    "kinokonepaja"
+    "kinokonepaja",
+    "kinotervakoski"
    ],
    "r": 7.0,
    "s": {
@@ -1841,7 +1850,6 @@
     "levisummit",
     "lieksankino",
     "marita",
-    "matintupa",
     "niagara",
     "orion",
     "savonkinot",
@@ -1944,7 +1952,6 @@
     "levisummit",
     "lieksankino",
     "marita",
-    "matintupa",
     "niagara",
     "orion",
     "savonkinot",
@@ -2598,19 +2605,6 @@
     "fi": "18:00-19:25 Meeri Koutaniemi & Otso Tiainen, Jori Tapio Kalliola – Ongelmajätettä vai museokelpoista taidetta? (28 min) + Jesper Jargil Per Kirkeby – Vinterbillede (48 min) 20:00-22:00 Lasse Hallström, Hilma (119 min) 11:00-12:30 Andrii Lysetskyi, Ivan’s Land (70 min) 13:00-14:00 Kanerva Cederström, Kolmannen valtakunnan unia (elokuvaluonnos, n. 30 min) Paikalla ohjaaja Kanerva Cederström kertomassa keskeneräisestä elokuvaprojektistaan."
    },
    "tr": ""
-  },
-  "hannah ja sisaret": {
-   "id": 5143,
-   "img": "data/posters/ae9d2f4b6c4a4fbf.jpg",
-   "r": 7.5,
-   "s": {
-    "en": "",
-    "fi": "Hannah ja sisaret (Hannah and Her Sisters) on vuoden 1986 romanttinen komedia, jonka on ohjannut Woody Allen. Elokuva kertoo yhden suurperheen yhteenkietoutuneista tarinoista vuoden ajalta kahden kiitospäiväaterian välissä. Elokuvan pääosia esittävät Mia Farrow Hannahina ja Barbara Hershey sekä Dianne Wiest tämän siskoina.Hannah ja sisaret on lipputuloissa mitattuna Allenin parhaiten menestynyt elokuva. Pohjois-Amerikassa se on tuottanut yhteensä 41 miljoonaa dollaria, tosin otettaessa inflaatio huomioon Annie Hall ja Manhattan ovat olleet tuottoisampia.Hannah ja sisaret oli ehdolla seitsemässä Oscar-palkintokategoriassa. Se voitti niistä kolme, kun Michael Caine palkittiin parhaasta miessivuosasta, Dianne Wiest naissivuosasta ja Woody Allen alkuperäisestä käsikirjoituksesta. Oscarien lisäksi elokuva on saanut kaksi BAFTA-palkintoa ja parhaan draamaelokuvan Golden Globen."
-   },
-   "tr": "https://www.youtube.com/watch?v=rUJ4xRHBxJ0",
-   "ts": [
-    "fi"
-   ]
   },
   "hanuman ansh": {
    "id": 1709391,
@@ -3665,6 +3659,7 @@
     "biopallas",
     "biorex",
     "biosalo",
+    "biosavoy",
     "biostara",
     "biovuoksi",
     "cinemantsala",
@@ -3693,7 +3688,8 @@
    "r": 0,
    "s": {
     "en": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
-    "fi": "Tänä jouluna Dwayne Johnson, Kevin Hart, Jack Black ja Karen Gillan palaavat yhteen elokuvassa Jumanji: Open World, joka on maailmanlaajuisesti rakastetun toimintaseikkailutrilogian hulvaton päätösosa. Sankarimme ovat aiemmin onnistuneet pakenemaan Jumanjin vaarallisista viidakoista, mutta tällä kertaa Jumanji pakenee ulos pelikonsolistaan ja päästää kaaoksensa valloilleen meidän maailmaamme."
+    "fi": "Tänä jouluna Dwayne Johnson, Kevin Hart, Jack Black ja Karen Gillan palaavat yhteen elokuvassa Jumanji: Open World, joka on maailmanlaajuisesti rakastetun toimintaseikkailutrilogian hulvaton päätösosa. Sankarimme ovat aiemmin onnistuneet pakenemaan Jumanjin vaarallisista viidakoista, mutta tällä kertaa Jumanji pakenee ulos pelikonsolistaan ja päästää kaaoksensa valloilleen meidän maailmaamme.",
+    "sv": "Två världar kolliderar. Ett sista spel. På juldagen återförenas Dwayne Johnson, Kevin Hart, Jack Black och Karen Gillan i \"Jumanji: Open World\" - det sista kapitlet i trilogin. Våra hjältar har lyckats ta sig levande ur Jumanjis föränderliga djungelvärld. Men den här gången kommer spelet till oss - när Jumanji bryter sig loss från konsolen och släpper lös sitt kaos i vår värld."
    },
    "tr": "https://www.youtube.com/watch?v=SLiWA0DIMQw",
    "ts": [
@@ -5755,6 +5751,19 @@
    },
    "tr": ""
   },
+  "lex julia": {
+   "id": 1450457,
+   "img": "data/posters/c7eca1af3b9c6236.jpg",
+   "r": 0,
+   "s": {
+    "en": "Julia travels to her new friend Anna's private island and meets Anna's husband JP, whom she recognises from a past traumatic encounter.",
+    "fi": "Musiikkituottaja Julia matkustaa uuden ystävänsä Annan syrjäiselle ja idylliselle saaristohuvilalle viettämään yhteistä viikonloppua. Viikonlopun tarkoitus on syventää uutta ystävyyssuhdetta ja nauttia modernin luksuksen ja koskemattoman luonnon täydellisestä yhdistelmästä. Tunnelma kuitenkin muuttuu, kun Anna esittelee aviomiehensä JP:n, ja Julia tunnistaa miehen menneisyydestään. Aluksi Julia ja JP … pitävät yhteisen menneisyytensä salassa Annalta. Tunnelma kiristyy, kun sanojen väliin jää jotakin selittämätöntä. Viikonlopun edetessä saaren rauha saa vähitellen säröjä. Elokuvan ytimeen nousevat ihmissuhteiden voimasuhteet sekä kysymys siitä, kuinka pitkälle luottamus kantaa salaisuuksien keskellä. Tarina nostaa esiin, kuinka tärkeää on löytää rinnalleen ihminen, johon voi turvautua silloin, kun sitä eniten tarvitsee. Elokuvan tähdittävät Jessica Grabowsky, Christian Hillborg ja Rea Lest."
+   },
+   "tr": "",
+   "ts": [
+    "en"
+   ]
+  },
   "liekki ja nuoli": {
    "id": 32563,
    "r": 0,
@@ -7695,6 +7704,7 @@
     "biograni",
     "biorex",
     "biosalo",
+    "cinemantsala",
     "haapamaki",
     "kinoakseli",
     "kinoaurora",
@@ -9869,6 +9879,20 @@
    },
    "tr": ""
   },
+  "the angry birds movie 3": {
+   "id": 1300926,
+   "img": "data/posters/ce7f0ed16106d59e.jpg",
+   "r": 0,
+   "s": {
+    "en": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
+    "fi": "",
+    "sv": "Världens argaste fåglar är tillbaka! Den här julen ställs en arg fågel inför sin största utmaning hittills - att överleva faderskapet… och samtidigt rädda världen!"
+   },
+   "tr": "https://www.youtube.com/watch?v=FjYzudbOzlY",
+   "ts": [
+    "en"
+   ]
+  },
   "the babadook": {
    "id": 242224,
    "r": 0,
@@ -11267,10 +11291,6 @@
   "werwulf": {
    "id": 1421903,
    "img": "data/posters/4e07dafe25b1039a.jpg",
-   "kr": "K-18",
-   "krs": [
-    "kinokilta"
-   ],
    "r": 0,
    "s": {
     "en": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
@@ -11502,7 +11522,6 @@
     "kinokilta",
     "kinokonepaja",
     "kinomarilyn",
-    "kinopiispanristi",
     "kinopirtti",
     "korjaamo",
     "kotkanleffat",

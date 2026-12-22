@@ -1,10 +1,10 @@
-[kinojuha] Kino Juha: 14 showtimes, 8 dates
-[kinojuha] VIP-Sali: 15 showtimes, 9 dates
+[kinojuha] Kino Juha: 13 showtimes, 7 dates
+[kinojuha] VIP-Sali: 14 showtimes, 8 dates
 [kinojuha] synopses merged: 0
-[biovuoksi] Bio Vuoksi: 28 showtimes, 8 dates
+[biovuoksi] Bio Vuoksi: 27 showtimes, 8 dates
 [biovuoksi] synopses merged: 0
 [run] http: 0 revalidated (304), 23 full, 23 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 2 attempted -- biovuoksi.fi, kinojuha.fi
-[run] etiketti: 3 venues, 57 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 2 site(s), 42.8s of fetching added up across workers that overlap, longest site 29.8s, longest queue wait 6.9s, 29.8s wall from this module's first fetch starting to its last ending
+[run] etiketti: 3 venues, 54 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
+[run] timing: 2 site(s), 38.0s of fetching added up across workers that overlap, longest site 26.6s, longest queue wait 6.6s, 26.6s wall from this module's first fetch starting to its last ending
 exit=0
