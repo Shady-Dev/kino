@@ -86,6 +86,19 @@
    },
    "tr": ""
   },
+  "aarne lähtee avaruuteen": {
+   "id": 1472679,
+   "img": "data/posters/947b4d6d31cc8f04.jpg",
+   "r": 0,
+   "s": {
+    "en": "Two small-town brothers are visited by an alien. Having crash-landed in the forests of Norrbotten, the visitor is named Roland. The brothers, Arne and Stefan, teach him everything important about life on Earth, including moonshine, hunting, and the mystery of love.",
+    "fi": ""
+   },
+   "tr": "",
+   "ts": [
+    "en"
+   ]
+  },
   "affection": {
    "id": 1339210,
    "r": 0,
@@ -248,11 +261,56 @@
    "img": "data/posters/ce7f0ed16106d59e.jpg",
    "kr": "K-7",
    "krs": [
+    "alatalo",
+    "bioforum",
+    "biokaari",
+    "biomarilyn",
+    "biomarlon",
+    "biorex",
+    "biosade",
+    "biosalo",
     "biosavoy",
+    "biostara",
+    "biovuoksi",
+    "cinemantsala",
+    "elavienkuvien",
+    "elokuviin",
+    "engel",
     "huvimylly",
+    "isohannu",
+    "jarvelankino",
+    "julia",
+    "kinoakseli",
+    "kinoelo",
     "kinohamina",
+    "kinohannikainen",
+    "kinohirvi",
+    "kinojuha",
+    "kinokulma",
+    "kinokuva",
+    "kinolaika",
+    "kinolumo",
+    "kinomania",
+    "kinopiispanristi",
+    "kinosampo",
+    "kinoset",
+    "kinotervakoski",
+    "kinotoijala",
+    "kinovirta",
+    "kirkkonummi",
     "kisakino",
-    "kulttuurimylly"
+    "korjaamo",
+    "kulttuurimylly",
+    "kurikankino",
+    "kuvatahti",
+    "levisummit",
+    "lieksankino",
+    "marita",
+    "navettakino",
+    "pajakkakino",
+    "tapiola",
+    "vaakuna",
+    "vihdinkino"
    ],
    "r": 0,
    "s": {
@@ -265,61 +323,387 @@
    ]
   },
   "angry birds 3 suomi dub": {
+   "id": 1300926,
+   "img": "data/posters/ce7f0ed16106d59e.jpg",
    "r": 0,
    "s": {
-    "en": "",
+    "en": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
     "fi": "Angry Birds -elokuva 2 liidättää lentotaidottomien lintujen ja kujeilevien possujen seikkailut täysin uusiin korkeuksiin! Uusi uhka asettaa sekä Lintusaaren että Possusaaren vaaraan. Red, Sakke, Pommi ja Mahti Kotka värväävät apuun Saken sisaren Silverin ja vanhat kahinat unohtaen he yhdistävät voimansa possujen Leonardin, tämän apulaisen Oonan sekä keksijäpossu Karin kanssa. Yhdessä kiistakaverit muodostavat yllättävän supertiimin pelastaakseen kotinsa."
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=FjYzudbOzlY",
+   "ts": [
+    "en"
+   ]
   },
   "angry birds elokuva 3": {
+   "id": 1300926,
+   "img": "data/posters/ce7f0ed16106d59e.jpg",
+   "kr": "K-7",
+   "krs": [
+    "alatalo",
+    "bioforum",
+    "biokaari",
+    "biomarilyn",
+    "biomarlon",
+    "biorex",
+    "biosade",
+    "biosalo",
+    "biosavoy",
+    "biostara",
+    "biovuoksi",
+    "cinemantsala",
+    "elavienkuvien",
+    "elokuviin",
+    "engel",
+    "huvimylly",
+    "isohannu",
+    "jarvelankino",
+    "julia",
+    "kinoakseli",
+    "kinoelo",
+    "kinohamina",
+    "kinohannikainen",
+    "kinohirvi",
+    "kinojuha",
+    "kinokulma",
+    "kinokuva",
+    "kinolaika",
+    "kinolumo",
+    "kinomania",
+    "kinopiispanristi",
+    "kinosampo",
+    "kinoset",
+    "kinotervakoski",
+    "kinotoijala",
+    "kinovirta",
+    "kirkkonummi",
+    "kisakino",
+    "korjaamo",
+    "kulttuurimylly",
+    "kurikankino",
+    "kuvatahti",
+    "levisummit",
+    "lieksankino",
+    "marita",
+    "navettakino",
+    "pajakkakino",
+    "tapiola",
+    "vaakuna",
+    "vihdinkino"
+   ],
    "r": 0,
    "s": {
-    "en": "",
+    "en": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
     "fi": "Tänä jouluna yksi vihainen lintu kohtaa suurimman haasteensa koskaan. Vanhemmuudesta selviäminen… samalla kun pelastaa koko maailman!"
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=FjYzudbOzlY",
+   "ts": [
+    "en"
+   ]
   },
   "angry birds elokuva 3 dub": {
+   "id": 1300926,
+   "img": "data/posters/ce7f0ed16106d59e.jpg",
+   "kr": "K-7",
+   "krs": [
+    "alatalo",
+    "bioforum",
+    "biokaari",
+    "biomarilyn",
+    "biomarlon",
+    "biorex",
+    "biosade",
+    "biosalo",
+    "biosavoy",
+    "biostara",
+    "biovuoksi",
+    "cinemantsala",
+    "elavienkuvien",
+    "elokuviin",
+    "engel",
+    "huvimylly",
+    "isohannu",
+    "jarvelankino",
+    "julia",
+    "kinoakseli",
+    "kinoelo",
+    "kinohamina",
+    "kinohannikainen",
+    "kinohirvi",
+    "kinojuha",
+    "kinokulma",
+    "kinokuva",
+    "kinolaika",
+    "kinolumo",
+    "kinomania",
+    "kinopiispanristi",
+    "kinosampo",
+    "kinoset",
+    "kinotervakoski",
+    "kinotoijala",
+    "kinovirta",
+    "kirkkonummi",
+    "kisakino",
+    "korjaamo",
+    "kulttuurimylly",
+    "kurikankino",
+    "kuvatahti",
+    "levisummit",
+    "lieksankino",
+    "marita",
+    "navettakino",
+    "pajakkakino",
+    "tapiola",
+    "vaakuna",
+    "vihdinkino"
+   ],
    "r": 0,
    "s": {
-    "en": "",
+    "en": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
     "fi": "Tänä jouluna yksi vihainen lintu kohtaa suurimman haasteensa koskaan. Vanhemmuudesta selviäminen… samalla kun pelastaa koko maailman!"
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=FjYzudbOzlY",
+   "ts": [
+    "en"
+   ]
   },
   "angry birds elokuva 3 englanniksi": {
+   "id": 1300926,
+   "img": "data/posters/ce7f0ed16106d59e.jpg",
    "r": 0,
    "s": {
-    "en": "",
+    "en": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
     "fi": "Tänä jouluna yksi vihainen lintu kohtaa suurimman haasteensa koskaan. Vanhemmuudesta selviäminen… samalla kun pelastaa koko maailman!"
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=FjYzudbOzlY",
+   "ts": [
+    "en"
+   ]
   },
   "angry birds elokuva 3 orig": {
+   "id": 1300926,
+   "img": "data/posters/ce7f0ed16106d59e.jpg",
    "r": 0,
    "s": {
-    "en": "",
+    "en": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
     "fi": "Tänä jouluna yksi vihainen lintu kohtaa suurimman haasteensa koskaan. Vanhemmuudesta selviäminen… samalla kun pelastaa koko maailman!"
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=FjYzudbOzlY",
+   "ts": [
+    "en"
+   ]
+  },
+  "angry birds elokuva 3 på svenska": {
+   "id": 1300926,
+   "img": "data/posters/ce7f0ed16106d59e.jpg",
+   "kr": "K-7",
+   "krs": [
+    "alatalo",
+    "bioforum",
+    "biokaari",
+    "biomarilyn",
+    "biomarlon",
+    "biorex",
+    "biosade",
+    "biosalo",
+    "biosavoy",
+    "biostara",
+    "biovuoksi",
+    "cinemantsala",
+    "elavienkuvien",
+    "elokuviin",
+    "engel",
+    "huvimylly",
+    "isohannu",
+    "jarvelankino",
+    "julia",
+    "kinoakseli",
+    "kinoelo",
+    "kinohamina",
+    "kinohannikainen",
+    "kinohirvi",
+    "kinojuha",
+    "kinokulma",
+    "kinokuva",
+    "kinolaika",
+    "kinolumo",
+    "kinomania",
+    "kinopiispanristi",
+    "kinosampo",
+    "kinoset",
+    "kinotervakoski",
+    "kinotoijala",
+    "kinovirta",
+    "kirkkonummi",
+    "kisakino",
+    "korjaamo",
+    "kulttuurimylly",
+    "kurikankino",
+    "kuvatahti",
+    "levisummit",
+    "lieksankino",
+    "marita",
+    "navettakino",
+    "pajakkakino",
+    "tapiola",
+    "vaakuna",
+    "vihdinkino"
+   ],
+   "r": 0,
+   "s": {
+    "en": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
+    "fi": ""
+   },
+   "tr": "https://www.youtube.com/watch?v=FjYzudbOzlY",
+   "ts": [
+    "en"
+   ]
   },
   "angry birds elokuva 3 suomeksi": {
+   "id": 1300926,
+   "img": "data/posters/ce7f0ed16106d59e.jpg",
+   "kr": "K-7",
+   "krs": [
+    "alatalo",
+    "bioforum",
+    "biokaari",
+    "biomarilyn",
+    "biomarlon",
+    "biorex",
+    "biosade",
+    "biosalo",
+    "biosavoy",
+    "biostara",
+    "biovuoksi",
+    "cinemantsala",
+    "elavienkuvien",
+    "elokuviin",
+    "engel",
+    "huvimylly",
+    "isohannu",
+    "jarvelankino",
+    "julia",
+    "kinoakseli",
+    "kinoelo",
+    "kinohamina",
+    "kinohannikainen",
+    "kinohirvi",
+    "kinojuha",
+    "kinokulma",
+    "kinokuva",
+    "kinolaika",
+    "kinolumo",
+    "kinomania",
+    "kinopiispanristi",
+    "kinosampo",
+    "kinoset",
+    "kinotervakoski",
+    "kinotoijala",
+    "kinovirta",
+    "kirkkonummi",
+    "kisakino",
+    "korjaamo",
+    "kulttuurimylly",
+    "kurikankino",
+    "kuvatahti",
+    "levisummit",
+    "lieksankino",
+    "marita",
+    "navettakino",
+    "pajakkakino",
+    "tapiola",
+    "vaakuna",
+    "vihdinkino"
+   ],
    "r": 0,
    "s": {
-    "en": "",
+    "en": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
     "fi": "Tänä jouluna yksi vihainen lintu kohtaa suurimman haasteensa koskaan. Vanhemmuudesta selviäminen… samalla kun pelastaa koko maailman!"
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=FjYzudbOzlY",
+   "ts": [
+    "en"
+   ]
   },
-  "angry birds movie 3": {
+  "angry birds elokuva 3 suomeksi puhuttu": {
+   "id": 1300926,
+   "img": "data/posters/ce7f0ed16106d59e.jpg",
+   "kr": "K-7",
+   "krs": [
+    "alatalo",
+    "bioforum",
+    "biokaari",
+    "biomarilyn",
+    "biomarlon",
+    "biorex",
+    "biosade",
+    "biosalo",
+    "biosavoy",
+    "biostara",
+    "biovuoksi",
+    "cinemantsala",
+    "elavienkuvien",
+    "elokuviin",
+    "engel",
+    "huvimylly",
+    "isohannu",
+    "jarvelankino",
+    "julia",
+    "kinoakseli",
+    "kinoelo",
+    "kinohamina",
+    "kinohannikainen",
+    "kinohirvi",
+    "kinojuha",
+    "kinokulma",
+    "kinokuva",
+    "kinolaika",
+    "kinolumo",
+    "kinomania",
+    "kinopiispanristi",
+    "kinosampo",
+    "kinoset",
+    "kinotervakoski",
+    "kinotoijala",
+    "kinovirta",
+    "kirkkonummi",
+    "kisakino",
+    "korjaamo",
+    "kulttuurimylly",
+    "kurikankino",
+    "kuvatahti",
+    "levisummit",
+    "lieksankino",
+    "marita",
+    "navettakino",
+    "pajakkakino",
+    "tapiola",
+    "vaakuna",
+    "vihdinkino"
+   ],
    "r": 0,
    "s": {
-    "en": "",
+    "en": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
+    "fi": ""
+   },
+   "tr": "https://www.youtube.com/watch?v=FjYzudbOzlY",
+   "ts": [
+    "en"
+   ]
+  },
+  "angry birds movie 3": {
+   "id": 1300926,
+   "img": "data/posters/ce7f0ed16106d59e.jpg",
+   "r": 0,
+   "s": {
+    "en": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
     "fi": "Tänä jouluna yksi vihainen lintu kohtaa suurimman haasteensa koskaan. Vanhemmuudesta selviäminen… samalla kun pelastaa koko maailman!",
     "sv": "Den här julen ställs en arg fågel inför sin största utmaning hittills - att överleva faderskapet… och samtidigt rädda världen!"
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=FjYzudbOzlY",
+   "ts": [
+    "en"
+   ]
   },
   "anni tahtoo äidin ja kala": {
    "id": 599152,
@@ -381,8 +765,20 @@
    "img": "data/posters/947b4d6d31cc8f04.jpg",
    "kr": "K-7",
    "krs": [
+    "biopallas",
     "biorex",
-    "biosavoy"
+    "biosavoy",
+    "cinemantsala",
+    "elavienkuvien",
+    "engel",
+    "gilda",
+    "kinoaurora",
+    "kinometso",
+    "kinomyyri",
+    "kirkkonummi",
+    "kurikankino",
+    "kuvakukko",
+    "tapiola"
    ],
    "r": 0,
    "s": {
@@ -411,12 +807,90 @@
    "tr": ""
   },
   "arne lähtee avaruuteen": {
+   "id": 1472679,
+   "img": "data/posters/947b4d6d31cc8f04.jpg",
+   "kr": "K-7",
+   "krs": [
+    "biopallas",
+    "biorex",
+    "biosavoy",
+    "cinemantsala",
+    "elavienkuvien",
+    "engel",
+    "gilda",
+    "kinoaurora",
+    "kinometso",
+    "kinomyyri",
+    "kirkkonummi",
+    "kurikankino",
+    "kuvakukko",
+    "tapiola"
+   ],
    "r": 0,
    "s": {
-    "en": "",
+    "en": "Two small-town brothers are visited by an alien. Having crash-landed in the forests of Norrbotten, the visitor is named Roland. The brothers, Arne and Stefan, teach him everything important about life on Earth, including moonshine, hunting, and the mystery of love.",
     "fi": "Veljekset Arne ja Stefan elelevät pohjoisruotsalaisessa Brobyn kylässä halkojen hakkuun ja metsästysporukan nokittelun merkeissä. Kun eriskummallinen avaruusolento tekee puuliiterin taakse pakkolaskun, arki kääntyy päälaelleen – Stefan ei halua kattonsa alle yhtäkään siivellä elävää avaruusukkoa, kun taas Arne toivottaa metrinmittaisen otuksen tervetulleeksi ja nimeää tämän Rolandiksi."
    },
-   "tr": ""
+   "tr": "",
+   "ts": [
+    "en"
+   ]
+  },
+  "arne lähtee avaruuteen arne goes to space": {
+   "id": 1472679,
+   "img": "data/posters/947b4d6d31cc8f04.jpg",
+   "r": 0,
+   "s": {
+    "en": "Two small-town brothers are visited by an alien. Having crash-landed in the forests of Norrbotten, the visitor is named Roland. The brothers, Arne and Stefan, teach him everything important about life on Earth, including moonshine, hunting, and the mystery of love.",
+    "fi": ""
+   },
+   "tr": "",
+   "ts": [
+    "en"
+   ]
+  },
+  "asterix ja nubian valtakunta": {
+   "id": 1084728,
+   "img": "data/posters/ceae08b9495901db.jpg",
+   "kr": "K-7",
+   "krs": [
+    "biorex",
+    "biosade",
+    "biosalo",
+    "biosavoy",
+    "biostara",
+    "cinemantsala",
+    "engel",
+    "isohannu",
+    "kinoelo",
+    "kinohannikainen",
+    "kinohirvi",
+    "kinojuha",
+    "kinokulma",
+    "kinolumo",
+    "kinomania",
+    "kinomyyri",
+    "kinopiispanristi",
+    "kinosampo",
+    "kinoset",
+    "kinotervakoski",
+    "kinotoijala",
+    "kkino",
+    "kuvatahti",
+    "levisummit",
+    "lieksankino",
+    "tapiola",
+    "vaakuna"
+   ],
+   "r": 6.2,
+   "s": {
+    "en": "The irreductible Gauls are turned into harmless children after a rare youth elixir accidentally ends up into the magic potion. To find the antidote and save the village from the Romans attack, Asterix and Obelix embark on a crazy journey to the far away Kingdom of Nubia.",
+    "fi": ""
+   },
+   "tr": "https://www.youtube.com/watch?v=JaRX_L9nlaQ",
+   "ts": [
+    "en"
+   ]
   },
   "asterix kungariket nubien": {
    "id": 1084728,
@@ -433,44 +907,99 @@
    ]
   },
   "asterix nubian valtakunta": {
-   "r": 0,
+   "id": 1084728,
+   "img": "data/posters/ceae08b9495901db.jpg",
+   "r": 6.2,
    "s": {
-    "en": "",
+    "en": "The irreductible Gauls are turned into harmless children after a rare youth elixir accidentally ends up into the magic potion. To find the antidote and save the village from the Romans attack, Asterix and Obelix embark on a crazy journey to the far away Kingdom of Nubia.",
     "fi": "Harvinaisen nuoruuseliksiirin päädyttyä vahingossa taikajuomaan lannistumattomat gallialaiset muuttuvat harmittomiksi lapsiksi. Löytääkseen vastalääkkeen Asterix ja Obelix lähtevät hullunkuriselle matkalle kaukaiseen Nubian valtakuntaan."
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=JaRX_L9nlaQ",
+   "ts": [
+    "en"
+   ]
   },
   "asterix nubian valtakunta dub": {
-   "r": 0,
+   "id": 1084728,
+   "img": "data/posters/ceae08b9495901db.jpg",
+   "r": 6.2,
    "s": {
-    "en": "",
+    "en": "The irreductible Gauls are turned into harmless children after a rare youth elixir accidentally ends up into the magic potion. To find the antidote and save the village from the Romans attack, Asterix and Obelix embark on a crazy journey to the far away Kingdom of Nubia.",
     "fi": "Harvinaisen nuoruuseliksiirin päädyttyä vahingossa taikajuomaan lannistumattomat gallialaiset muuttuvat harmittomiksi lapsiksi. Löytääkseen vastalääkkeen Asterix ja Obelix lähtevät hullunkuriselle matkalle kaukaiseen Nubian valtakuntaan. Elokuva on saanut Euroopan unionin Luova Eurooppa -ohjelman tuen."
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=JaRX_L9nlaQ",
+   "ts": [
+    "en"
+   ]
   },
   "asterix nubian valtakunta puhumme suomea": {
-   "r": 0,
+   "id": 1084728,
+   "img": "data/posters/ceae08b9495901db.jpg",
+   "r": 6.2,
    "s": {
-    "en": "",
+    "en": "The irreductible Gauls are turned into harmless children after a rare youth elixir accidentally ends up into the magic potion. To find the antidote and save the village from the Romans attack, Asterix and Obelix embark on a crazy journey to the far away Kingdom of Nubia.",
     "fi": "Harvinaisen nuoruuseliksiirin päädyttyä vahingossa taikajuomaan lannistumattomat gallialaiset muuttuvat harmittomiksi lapsiksi. Löytääkseen vastalääkkeen Asterix ja Obelix lähtevät hullunkuriselle matkalle kaukaiseen Nubian valtakuntaan. Elokuva on saanut Euroopan unionin Luova Eurooppa -ohjelman tuen."
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=JaRX_L9nlaQ",
+   "ts": [
+    "en"
+   ]
   },
   "asterix nubian valtakunta suomeksi": {
-   "r": 0,
+   "id": 1084728,
+   "img": "data/posters/ceae08b9495901db.jpg",
+   "r": 6.2,
    "s": {
-    "en": "",
+    "en": "The irreductible Gauls are turned into harmless children after a rare youth elixir accidentally ends up into the magic potion. To find the antidote and save the village from the Romans attack, Asterix and Obelix embark on a crazy journey to the far away Kingdom of Nubia.",
     "fi": "Harvinaisen nuoruuseliksiirin päädyttyä vahingossa taikajuomaan lannistumattomat gallialaiset muuttuvat harmittomiksi lapsiksi. Löytääkseen vastalääkkeen Asterix ja Obelix lähtevät hullunkuriselle matkalle kaukaiseen Nubian valtakuntaan. Elokuva on saanut Euroopan unionin Luova Eurooppa -ohjelman tuen."
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=JaRX_L9nlaQ",
+   "ts": [
+    "en"
+   ]
   },
   "asterix nubian valtakunta suomeksi puhuttu": {
-   "r": 0,
+   "id": 1084728,
+   "img": "data/posters/ceae08b9495901db.jpg",
+   "kr": "K-7",
+   "krs": [
+    "biorex",
+    "biosade",
+    "biosalo",
+    "biosavoy",
+    "biostara",
+    "cinemantsala",
+    "engel",
+    "isohannu",
+    "kinoelo",
+    "kinohannikainen",
+    "kinohirvi",
+    "kinojuha",
+    "kinokulma",
+    "kinolumo",
+    "kinomania",
+    "kinomyyri",
+    "kinopiispanristi",
+    "kinosampo",
+    "kinoset",
+    "kinotervakoski",
+    "kinotoijala",
+    "kkino",
+    "kuvatahti",
+    "levisummit",
+    "lieksankino",
+    "tapiola",
+    "vaakuna"
+   ],
+   "r": 6.2,
    "s": {
-    "en": "",
+    "en": "The irreductible Gauls are turned into harmless children after a rare youth elixir accidentally ends up into the magic potion. To find the antidote and save the village from the Romans attack, Asterix and Obelix embark on a crazy journey to the far away Kingdom of Nubia.",
     "fi": "Harvinaisen nuoruuseliksiirin päädyttyä vahingossa taikajuomaan lannistumattomat gallialaiset muuttuvat harmittomiksi lapsiksi."
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=JaRX_L9nlaQ",
+   "ts": [
+    "en"
+   ]
   },
   "asteroid quest": {
    "r": 0,
@@ -2273,13 +2802,14 @@
    "tr": ""
   },
   "fatherland": {
-   "id": 1802918,
-   "r": 0,
+   "id": 1437696,
+   "img": "data/posters/57c9bb739407c934.jpg",
+   "r": 7.0,
    "s": {
     "en": "This masterful film by Paweł Pawlikowski (Ida, Cold War), winner of the Best Director award at Cannes, delves into the relationship between the writer Thomas Mann and his daughter Erika, an actress, writer, journalist and rally driver, as they embark on a road trip through a Germany in ruins, from US-controlled Frankfurt to Weimar, which is under Soviet control. The lead roles are played by Oscar nominee Sandra Hüller and Hanns Zischler.",
     "fi": "Cannesissa parhaan ohjauksen palkinnon voittaneen Paweł Pawlikowskin (Ida, Cold War) mestarillinen elokuva syventyy kirjailija Thomas Mannin ja hänen tyttärensä Erikan – näyttelijän, kirjailijan, toimittajan ja rallikuskin – väliseen suhteeseen, kun he lähtevät road tripille raunioituneen Saksan halki, Yhdysvaltojen hallitsemasta Frankfurtista Neuvostoliiton määräysvallan olevaan Weimariin. Päärooleissa ovat Oscar-ehdokas Sandra Hüller sekä Hanns Zischler."
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=52zHLYf25M0"
   },
   "fatherland ennakkonäytös": {
    "id": 1437696,
@@ -2931,12 +3461,14 @@
    "tr": ""
   },
   "hope": {
-   "r": 0,
+   "id": 1058424,
+   "img": "data/posters/b36143b30c97b05c.jpg",
+   "r": 7.1,
    "s": {
     "en": "A mysterious discovery is made on the outskirts of the remote harbor town. The residents find themselves in a desperate fight for survival against something they have never encountered before.",
     "fi": "Syrjäisen satamakaupungin laitamilta tehdään salaperäinen löytö. Asukkaat joutuvat epätoivoiseen taisteluun selviytymisestään jotakin sellaista vastaan, mitä he eivät ole koskaan aiemmin kohdanneet."
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=OFaJzL83y0Q"
   },
   "hopeatähti hetki ennen valoa": {
    "r": 0,
@@ -3405,13 +3937,18 @@
    "tr": ""
   },
   "jakten på jultomtens verkstad på svenska": {
+   "id": 1578318,
+   "img": "data/posters/ce3885e6401a6f73.jpg",
    "r": 0,
    "s": {
-    "en": "",
+    "en": "Nine-year-old Mari is really looking forward to Christmas. Her journalist dad, Svein, on the other hand, loves his job so much, he barely notices the festive season. One night, Mari’s Christmas list vanishes – and in its place lies a mysterious mitten. The mitten sends Mari, Svein and her adventurous grandma on an exciting quest to find Santa Claus. Meanwhile, Stubby the Wishlist Elf is in a panic — he’s lost his mitten, which might just lead this curious family straight to the secret location of Santa’s workshop! He must stop them before it’s too late!",
     "fi": "Yhdeksänvuotias Mari herää keskellä yötä ja huomaa jonkun käyneen huoneessaan. Ainoa johtolanka öisestä vierailijasta on huoneeseen unohtunut tontun lapanen. Mari, isoäiti ja hyvin epäileväinen isä päätyvät yhdessä seikkailuntäyteiselle matkalle etsimään joulupukkia, mutta lapasen omistaja tekee kaikkensa pysäyttääkseen heidät. Joulupukin salainen paja ei saa paljastua – se olisi katastrofi!",
     "sv": "Mari är övertygad om att jultomten finns och ger sig av, tillsammans med sin motvilliga pappa och sin äventyrslystna farmor, för att hitta honom. Men en panikslagen tomtenisse är fast besluten att stoppa dem innan de hittar jultomtens hemliga verkstad och gör kaos med hela julen."
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=Th2oNpWPSxI",
+   "ts": [
+    "en"
+   ]
   },
   "jazz suomi 100 vuotta lyhytelokuvanäytös": {
    "r": 0,
@@ -5529,12 +6066,14 @@
    "tr": ""
   },
   "lahjakas murhaaja": {
-   "r": 0,
+   "id": 1084409,
+   "img": "data/posters/8542dff9033f9c75.jpg",
+   "r": 7.1,
    "s": {
     "en": "Oscar-winning Helen Mirren stars in A Talent for Murder, a gripping and witty crime thriller directed by Anton Corbijn (Control). The film depicts an unusual encounter between a young literary agent and Patricia Highsmith, the author of The Talented Mr. Ripley. American novelist Highsmith (Helen Mirren) has retreated to the Swiss Alps, where she spends most of her time in her study, surrounded by her books, cats and collection of antique firearms. Edward Ridgeway (Alden Ehrenreich), a representative of a New York publishing house, arrives with the task of persuading Highsmith to write one more instalment in her successful series featuring Tom Ripley, a murderous antihero. The young and overly enthusiastic visitor quickly gets on Highsmith’s nerves. Initially refusing the offer, she begins to manipulate the literary agent instead.",
     "fi": "Oscar-voittaja Helen Mirrenin tähdittämä Lahjakas murhaaja on Anton Corbijnin (Control) ohjaama jännittävä ja nokkela rikostrilleri. Elokuva kuvaa erikoista yhteenottoa nuoren kirjallisuusagentin ja Lahjakas herra Ripley -teoksen kirjoittaneen Patricia Highsmithin välillä. Yhdysvaltalaiskirjailija Highsmith (Helen Mirren) on vetäytynyt Sveitsin Alpeille, missä hän viettää aikansa pääasiassa työhuoneessaan kirjojensa, kissojensa ja antiikkiaseista koostuvan kokoelmansa ympäröimänä. Paikalle saapuu Edward Ridgeway (Alden Ehrenreich), newyorkilaisen kustantamon lähettiläs, jonka tehtävänä on taivutella Highsmith kirjoittamaan vielä yksi osa menestyssarjaan, jonka päähenkilönä on murhaava antisankari Tom Ripley. Nuori ja turhankin innokas vieras ärsyttää Highsmithia, joka aluksi kieltäytyy tarjouksesta ja alkaa manipuloimaan kirjallisuusagenttia."
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=2AMYg6UmmjM"
   },
   "lakko": {
    "id": 44967,
@@ -5983,12 +6522,14 @@
    "tr": ""
   },
   "maan laulu": {
+   "id": 1204010,
+   "img": "data/posters/db282952105130bb.jpg",
    "r": 0,
    "s": {
     "en": "",
     "fi": "SYNOPSIS Kurdilais-suomalainen lääkäri Rojin (Dilan Gwyn) on omistanut elämänsä humanitaariselle työlle, usein perheensä kustannuksella. Jatkuva poissaolo koettelee avioliittoa Ferhatin (Feyyaz Duman) kanssa, ja suhde teini-ikäiseen tyttäreen Azadiin (Zenan Tünc) kaipaa läheisyyttä. Tytär ei vielä tiedä olevansa adoptoitu, ja Rojin pohtii, kuinka kertoa tyttärelleen totuus. Kun Rojinin isä Nizam (Ali Seçkiner Alıcı) saapuu Ruotsista tapaamaan tytärtään, hän paljastaa vuosikymmeniä kantamansa salaisuuden. Rojin päättää lähteä yhdessä Azadin kanssa matkalle Kurdistaniin, selvittääkseen omaa menneisyyttä ja löytääkseen jälleen yhteyden tyttäreensä. Matka avaa oven suvun muistoihin, vaiettuihin salaisuuksiin ja mahdollisuuden uuteen yhteyteen."
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=35lPEGowSGs"
   },
   "mad max night visions": {
    "r": 0,
@@ -6172,12 +6713,17 @@
    "tr": ""
   },
   "me olemme pariisin orkesteri": {
+   "id": 1459622,
+   "img": "data/posters/989498931736b6b9.jpg",
    "r": 0,
    "s": {
-    "en": "",
+    "en": "How can people play together as one? How can one contribute to something greater than oneself? How can a group cohabitate for decades without falling apart? And what role does the conductor really play? For the first time, cameras and microphones slip among the 80 musicians of the Orchestre de Paris, under the baton of their young prodigy conductor, Klaus Mäkelä. A total immersion to share their experiences, emotion and beauty, at the heart of music in the making.",
     "fi": "Ohjaaja Philippe Beziat on loihtinut elokuvallisen sukelluksen musiikin luomisen ytimeen. Elokuva vie yleisön orkesterin sisään, kokemaan musiikin 90 mikrofonin avulla eri kulmista, eri muusikoiden kokemana. 120 muusikon yhteinen soittamisen tahto kannattelee elämystä. Orkesterin häikäisevä kotisali Grande Salle Pierre Boulez on Pritzker-palkitun Jean Nouvelin suunnittelema. Elokuva vie katsojat mukaansa myös Pariisin orkesterin kiertueelle. Stravinskyn ja Mahlerin klassikoita soitetaan kuin hurmiossa."
    },
-   "tr": ""
+   "tr": "",
+   "ts": [
+    "en"
+   ]
   },
   "me olemme pariisin orkesteri matinea": {
    "r": 0,
@@ -6345,12 +6891,35 @@
    "tr": ""
   },
   "minotaur": {
-   "r": 0,
+   "id": 848700,
+   "img": "data/posters/0b29dd4a9aa21110.jpg",
+   "kr": "K-12",
+   "krs": [
+    "biograni",
+    "biorex",
+    "engel",
+    "gilda",
+    "kinoiiris",
+    "kinokilta",
+    "kinokonepaja",
+    "kinolaika",
+    "kinomarilyn",
+    "kinopirtti",
+    "korjaamo",
+    "kuvakukko",
+    "niagara",
+    "orion",
+    "tapiola"
+   ],
+   "r": 7.3,
    "s": {
-    "en": "",
+    "en": "When Gleb, a successful company director, finds himself under siege from mounting corporate pressures, an increasingly unstable world, and the discovery of his wife's affair, the collapse of his carefully ordered life accelerates toward violence.",
     "fi": "Minotaur on venäläisohjaaja Andrei Zvjagintsevin odotettu uusi elokuva – sen valmistumista odotettiin yhdeksän vuotta! Se kertoo menestyneestä venäläisestä liikemiehestä Glebistä. Ammatillisten paineiden kasautuessa ja avioliiton rakoillessa Glebin huolellisessa järjestyksessä oleva elämä alkaa romahtaa väkivaltaisesti kiihtyen. Elokuvan tapahtumat sijoittuvat sijoittuvat syksyyn 2022. Rikosdraaman pääosissa nähdään Dmitri Mazuro v ja Iris Lebedeva. Elokuvatutkija Mia Öhman alustaa ennakkonäytöksen TI 24.11. KLO 19:30."
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=wdFIMrC4oW8",
+   "ts": [
+    "en"
+   ]
   },
   "minotaur alustus": {
    "id": 848700,
@@ -8258,6 +8827,19 @@
    },
    "tr": ""
   },
+  "på svenska angry birds 3": {
+   "id": 1300926,
+   "img": "data/posters/ce7f0ed16106d59e.jpg",
+   "r": 0,
+   "s": {
+    "en": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
+    "fi": ""
+   },
+   "tr": "https://www.youtube.com/watch?v=FjYzudbOzlY",
+   "ts": [
+    "en"
+   ]
+  },
   "på svenska bamse och havets hemlighet": {
    "id": 1275785,
    "r": 0,
@@ -8347,12 +8929,21 @@
    "tr": ""
   },
   "rakastettu": {
-   "r": 0,
+   "id": 1074074,
+   "img": "data/posters/71146446f948c8c4.jpg",
+   "kr": "K-7",
+   "krs": [
+    "engel"
+   ],
+   "r": 7.1,
    "s": {
-    "en": "",
+    "en": "Acclaimed film director Esteban Martínez is a legend both for his films and for his past marked by violence and excess. For his latest project, he offers his daughter Emilia a role under the pretext of helping her with her stalled acting career. Living together on set will foster a closeness they haven’t shared for years, but it will also reopen old wounds that never healed.",
     "fi": "Moninkertaisesti Goya-palkitun Rodrigo Sorogoyenin RAKASTETTU on pistävän piinallinen ja karhean koskettava kuvaus isän ja tyttären suhteesta. Juhlittu, mutta ristiriitainen elokuvaohjaaja Esteban Martinez (Javier Bardem) tarjoaa aikuiselle tyttärelleen Emilialle (Victoria Luengo) suuren mahdollisuuden. Taiteilijaisä lähti Emilian elämästä kauan sitten, mutta nyt hän tarjoaa näyttelijäksi kasvaneelle tyttärelleen merkittävää roolia seuraavassa projektissaan. Onko tämä yritys hyvittää mennyttä aikaa?"
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=2I5LLG2XBco",
+   "ts": [
+    "en"
+   ]
   },
   "rakkaani merikapteeni": {
    "id": 511424,
@@ -9277,12 +9868,17 @@
    "tr": ""
   },
   "siinä hetkessä": {
-   "r": 0,
+   "id": 1476614,
+   "img": "data/posters/21dfa6fbbcdda5af.jpg",
+   "r": 7.8,
    "s": {
-    "en": "",
+    "en": "Director of a care facility for the elderly, Marie-Lou strives to introduce an innovative care philosophy based on listening and respecting residents’ dignity, despite resistance from part of her staff. Her encounter with Mari, a Japanese theater director battling cancer, will profoundly reshape her path. By forming a deep, supportive friendship, the two women join forces in a shared struggle to make the impossible possible.",
     "fi": "Nykyelokuvan suurnimiin lukeutuvan japanilaisohjaaja Ryūsuke Hamaguchin ( Drive My Car , Evil Does Not Exist ) uusi elokuva Siinä hetkessä on draama elämän äkkikäänteistä, kohtaamisesta, joka on yhtä aikaa odotettu ja odottamaton, sekä itsepintaisesta halusta tehdä mahdottomasta mahdollista. Marie-Lou johtaa Pariisin laitamilla sijaitsevaa iäkkäiden ihmisten hoivakotia ja pyrkii muutosvastarinnasta ja vallitsevista rakenteista huolimatta ottamaan käyttöön metodin, joka perustuu asukkaiden kohtaamiseen heidän ehdoillaan. Sattumanvarainen tapaaminen ja keskustelut vakavasti sairaan japanilaisen teatteriohjaajan Marin kanssa auttavat molempia syventämään ajatuksiaan ja ymmärtämään, miksi elämme. Pääosien esittäjät Virginie Efira ja Tao Okamoto voittivat yhdessä parhaan naispääosan esittäjän palkinnon Cannesissa 2026. Filosofi Maho Isonon ja lääketieteellisen antropologin Makiko Miyanon yhteydenpitoon perustuva Siinä hetkessä on myös Japanin Oscar-ehdokas. Luova Eurooppa -ohjelman - MEDIA -tuella."
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=2AxtdPvDojA",
+   "ts": [
+    "en"
+   ]
   },
   "siirtyy teijo lindström milana misic syysillan syleilyssä": {
    "r": 0,
@@ -11155,12 +11751,17 @@
    "tr": ""
   },
   "vettä kukille": {
-   "r": 0,
+   "id": 1421967,
+   "img": "data/posters/0fe1e65fd131de5b.jpg",
+   "r": 7.1,
    "s": {
-    "en": "",
+    "en": "Violette Toussaint, a cemetery caretaker in a small town in Burgundy, is a unique observer and a compassionate listener. Her peaceful life is filled by conversations with quirky cemetery workers and the many visitors who share their stories of love, loss, and life. However, her routine is disrupted when a local police chief arrives at her door with an unusual request. As they grow closer, Violette comes to understand that the truth behind long-buried mysteries in her past must be uncovered if she wants to take another chance on life and, against all odds, love.",
     "fi": "Menestyselokuva Amélien ohjaajan Jean-Pierre Jeunetin kaunis ja sydämeenkäyvä Vettä kukille (Changer l’eau des fleurs) perustuu Valérie Perrinin samannimiseen menestysromaaniin. Elokuva kertoo naisesta, joka ei lakkaa uskomasta huomiseen. Violette on hoitanut pienen ranskalaiskylän hautausmaata jo kahdenkymmenen vuoden ajan. Hän tuntee kaikki haudoilla kävijät, ja usein nämä poikkeavat Violetten luo jakamaan elämän iloja ja suruja. Eräänä päivänä Violette saa vieraan, joka mullistaa hänen tutun ja turvallisen arkensa. Paikallinen poliisi haluaa laskea edesmenneen äitinsä tuhkat täysin tuntemattoman ihmisen haudalle. Pian selviää, että hautaan liittyy salainen rakkaustarina. Tarina on osa myös Violetten omaan menneisyyttä ja kipeää salaisuutta, joka liittyy hänen tyttäreensä. Pääparina nähdään Leïla Bekhti ja Matthias Schoenaerts."
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=ibCmP-OqBdQ",
+   "ts": [
+    "en"
+   ]
   },
   "vi är bäst": {
    "id": 191294,
