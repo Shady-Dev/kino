@@ -167,6 +167,12 @@ NOT_READ = {
     "halvjus på": "the hall lighting at the knitting screening",
     "martat tarjoavat glögiä": "a serving at the knitting screening",
     "marttorna bjuder på glög": "a serving at the knitting screening",
+    # Avengers: Doomsday late screenings, 18.12 and 22.12 at 22.00, read 2026-12-23.
+    "extranäytös": "marks an added screening, the row is read as any other",
+    "lisänäytös": "marks an added screening, the row is read as any other",
+    "extraföreställning": "marks an added screening, the row is read as any other",
+    "hyvin paikkoja": "seat availability, volatile",
+    "gott om platser": "seat availability, volatile",
 }
 
 MEDIA = "https://static.wixstatic.com/media/"
