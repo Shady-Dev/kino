@@ -979,6 +979,7 @@
     "cinemantsala",
     "ihmekompleksi",
     "kino123",
+    "kinohirvi",
     "kinolumo",
     "kinomarilyn",
     "kinopiispanristi",
@@ -1665,14 +1666,13 @@
   },
   "digger": {
    "id": 1248832,
-   "img": "data/posters/faa2e1edf2dd940e.jpg",
-   "r": 7.5,
+   "r": 0,
    "s": {
     "en": "Oscar-winning visionary Alejandro González Iñárritu’s Digger is one of the most anticipated films of the year. The world’s most powerful man launches a frantic mission to prove that he is humanity’s savior before the catastrophe he himself has unleashed destroys everything. The film stars the dazzlingly transformative Tom Cruise.",
     "fi": "Maailman vaikutusvaltaisin mies ryhtyy kuumeiseen operaatioon todistaakseen olevansa ihmiskunnan pelastaja - ennen kuin hänen valloilleen päästämänsä katastrofi tuhoaa kaiken.",
     "sv": "Digger är en svart katastrofkomedi och satir i regi av den tvåfaldigt Oscarsbelönade regissören Alejandro G. Iñárritu, med Tom Cruise i huvudrollen som världens mäktigaste man. Filmen kretsar kring Digger Rockwell (Tom Cruise), en excentrisk oljemiljardär som av många anses vara världens mäktigaste man. Genom sitt teknik- och industribolag råkar han utlösa en enorm miljökatastrof på Grönland, vilket i sin tur riskerar att starta ett globalt kärnvapenkrig. I stället för att gömma sig inleder Digger ett desperat och febrilt uppdrag med en spade i högsta hugg för att övertyga mänskligheten om att han är dess stora räddare – innan den katastrof han själv har släppt lös förintar allt. Handlingen leker med den absurda paradoxen att mannen som påstår sig kunna lösa krisen också är den som orsakade den från första början."
    },
-   "tr": "https://www.youtube.com/watch?v=job8V254NAE"
+   "tr": ""
   },
   "digger poistuu ohjelmistosta": {
    "id": 1248832,
@@ -3494,10 +3494,10 @@
     "helios",
     "huvimylly",
     "ihmekompleksi",
+    "isohannu",
     "joutsankino",
     "kino123",
     "kinohirvi",
-    "kinokonepaja",
     "kinolumo",
     "kinomarilyn",
     "kinopiispanristi",
@@ -6906,6 +6906,7 @@
     "gilda",
     "isohannu",
     "kino123",
+    "kinohirvi",
     "kinolaika",
     "kinomarilyn",
     "kinopiispanristi",
@@ -9120,6 +9121,19 @@
     "fi": "Vuonna 1981 valmistunut elokuva kertoo suomirockin legendojen Juice Leskinen Slam -yhtyeen, Hassisen koneen ja Eppu Normaalin kesäisestä kiertueesta Heinävesi-laivalla. Lukuisia konserttitaltiointeja täydentävät hetket öisellä järvellä, musisointi ja henkilöhaastattelut, joissa Juice Leskinen, Ismo Alanko sekä Martti ja Pantse Syrjä kertovat elämää pienempiä viisauksia. Kaiken kaikkiaan meininki on hulvatonta ja eletään aikaa, jolloin hauskanpito oli rockissa bisnestä tärkeämpää. Elokuvassa kuullaan tuon aikakauden hittejä kuten Syksyn Sävel, Viidestoista Yö, Rappiolla, Puhtoinen lähiöni sekä monia muita kotimaisiksi rockklassikoiksi muodostuneita kappaleita. Saimaa-ilmiö kiertue päättyy komeasti Maamme-laulun yhteisesitykseen kesäisellä festivaalilavalla, jossa mukana on aimo annos tunnetta ja isänmaallisuutta. Nuoria ollaan vain kerran."
    },
    "tr": ""
+  },
+  "saiturin joulu": {
+   "id": 17979,
+   "img": "data/posters/353278a9630dd7d4.jpg",
+   "r": 6.9,
+   "s": {
+    "en": "",
+    "fi": "Ebenezer Scrooge (Jim Carrey) aloittaa joululoman tavanomaisen saidasti ja halveksuen, haukkuen uskollista alaistaan (Gary Oldman) ja iloista sukulaispoikaa (Colin Firth). Kun Menneiden joulujen henki, Nykyisen joulun henki ja Tulevien joulujen henki vievät hänet silmiä avaavalle matkalle ja paljastavat totuuksia, joita vanha Scrooge on haluton kohtaamaan, hänen täytyy avata sydämensä kumotakseen vuosien pahantahtoisuuden ennen kuin on liian myöhäistä."
+   },
+   "tr": "https://www.youtube.com/watch?v=HqK7ETwEE94",
+   "ts": [
+    "fi"
+   ]
   },
   "salaisuuksia ja valheita": {
    "r": 0,
@@ -11558,13 +11572,12 @@
   },
   "yön lapsi": {
    "id": 964849,
-   "img": "data/posters/d0630be5ff40e993.jpg",
-   "r": 5.9,
+   "r": 0,
    "s": {
     "en": "In Finnish forest, Saga (Seidi Haarla) and her husband Jon (Rupert Grint) embark on a new chapter as parents. But Saga’s joy is overshadowed by a chilling suspicion about their newborn, unbeknownst to Jon, causing a rift as she alone grapples with the disturbing truth.",
     "fi": "Yön lapsi on Hanna Bergholmin ja Ilja Rautsin yhdessä käsikirjoittama psykologinen trilleri, joka pureutuu vanhemmuuteen ja parisuhteeseen liittyviin tunteisiin ennennäkemättömällä tavalla. Lapsista haaveilevat suomalainen Saga (Seidi Haarla) ja britti Jon (Rupert Grint) muuttavat suomalaisen metsän keskelle taloon, jossa Saga on viettänyt lapsuuden kesät. Pian he saavat terveen pojan, mutta pikkuhiljaa Sagan valtaa pelottava tunne, että vaativassa vauvassa on jotain outoa. Tuoreiden vanhempien kokemukset saavat modernin kansantarun mittasuhteet."
    },
-   "tr": "https://www.youtube.com/watch?v=dWePsu_Kd9c"
+   "tr": ""
   },
   "yön lapsi night visions": {
    "id": 964849,
