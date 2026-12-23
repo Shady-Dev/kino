@@ -1,9 +1,9 @@
-[helios] Kino Helios, Helsinki: 0 showtimes, 0 dates, 0 with a language, 0 of 77 event(s) are this house's cinema
+[helios] Kino Helios, Helsinki: 0 showtimes, 0 dates, 0 with a language, 0 of 78 event(s) are this house's cinema
 [helios] Vuotalo, Helsinki: 0 showtimes, 0 dates, 0 with a language, 0 of 40 event(s) are this house's cinema
 [helios] Kanneltalo, Helsinki: 0 showtimes, 0 dates, 0 with a language, 0 of 34 event(s) are this house's cinema
-[helios] no screenings: https://api.hel.fi/linkedevents/v1/event/: no cinema row among 151 event(s) at 3 houses. The API answers the whole house, so an empty result is as consistent with a renamed strand as with a dark fortnight and the previous files stand
+[helios] no screenings: https://api.hel.fi/linkedevents/v1/event/: no cinema row among 152 event(s) at 3 houses. The API answers the whole house, so an empty result is as consistent with a renamed strand as with a dark fortnight and the previous files stand
 [run] hosts: 1 attempted -- api.hel.fi
 [run] no screenings: 1 site(s), previous files kept or emptied: helios
 [run] helios: 0 venues, 0 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 1 site(s), 6.7s of fetching added up across workers that overlap, longest site 6.7s, longest queue wait 127.2s, 6.7s wall from this module's first fetch starting to its last ending
+[run] timing: 1 site(s), 7.1s of fetching added up across workers that overlap, longest site 7.1s, longest queue wait 170.4s, 7.1s wall from this module's first fetch starting to its last ending
 exit=0

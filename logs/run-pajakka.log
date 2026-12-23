@@ -1,11 +1,11 @@
-[pajakkakino] Pajakkakino, Kuhmo: 27 showtimes, 17 dates, 10 film post(s) of 11
+[pajakkakino] Pajakkakino, Kuhmo: 26 showtimes, 16 dates, 10 film post(s) of 11
 [pajakkakino] 1 post(s) with no screening list or no runtime, not read
 [pajakkakino] 1 row(s) whose note is not the film starting, left out
-[pajakkakino] 1 row(s) whose date no candidate year holds, left out
-[pajakkakino] Pajakkakino: 27 showtimes, 17 dates
+[pajakkakino] 2 row(s) whose date no candidate year holds, left out
+[pajakkakino] Pajakkakino: 26 showtimes, 16 dates
 [pajakkakino] synopses merged: 0
 [run] http: 0 revalidated (304), 1 full, 0 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 1 attempted -- www.pajakkakino.fi
-[run] pajakka: 1 venues, 27 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 1 site(s), 1.3s of fetching added up across workers that overlap, longest site 1.3s, longest queue wait 121.5s, 1.3s wall from this module's first fetch starting to its last ending
+[run] pajakka: 1 venues, 26 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
+[run] timing: 1 site(s), 2.2s of fetching added up across workers that overlap, longest site 2.2s, longest queue wait 164.5s, 2.2s wall from this module's first fetch starting to its last ending
 exit=0

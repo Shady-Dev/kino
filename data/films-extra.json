@@ -651,7 +651,6 @@
     "kinohannikainen",
     "kinohirvi",
     "kinojuha",
-    "kinokuva",
     "kinolumo",
     "kinomania",
     "kinomarilyn",
@@ -662,7 +661,6 @@
     "kinotervakoski",
     "kinotoijala",
     "kinovirta",
-    "kisakino",
     "korjaamo",
     "kotkanleffat",
     "kurikankino",
@@ -708,7 +706,6 @@
     "kinohannikainen",
     "kinohirvi",
     "kinojuha",
-    "kinokuva",
     "kinolumo",
     "kinomania",
     "kinomarilyn",
@@ -719,7 +716,6 @@
     "kinotervakoski",
     "kinotoijala",
     "kinovirta",
-    "kisakino",
     "korjaamo",
     "kotkanleffat",
     "kurikankino",
@@ -6251,6 +6247,8 @@
    "tr": ""
   },
   "metsäsota ja rauha": {
+   "id": 1787721,
+   "img": "data/posters/1e467ccd5634db5b.jpg",
    "r": 0,
    "s": {
     "en": "Metsäsota ja rauha follows emeritus professor Erkki Lähde’s more than five-decade struggle for forests and for their ecologically and economically sustainable use. When Lähde, then a young forest scientist, was sent to Finnish Lapland in 1970 to investigate the repeated failure of plantations on vast clear-cut areas, he quickly concluded that the clear-cutting-based model of forestry made little sense – not for nature, nor for forest owners. In the 1970s, he began challenging Finland’s prevailing forestry policy and, in the 1980s, developed the method known as continuous-cover forestry as an alternative to clear-cutting, seeking to bring ecology and economics together. Through Lähde’s story, the film also traces the history of Finnish forest policy from the post-war era to the present, exploring how a forestry model once imposed across Finland has contributed to declining carbon sinks and biodiversity. Although a 2014 reform finally gave forest owners the freedom to choose their method of forest management, the forestry sector remains largely built around clear-cutting, even as interest in continuous-cover forestry continues to grow. As Lähde puts it, a real forest is more than trees: it is also fungi, berries, birds and countless other forms of life and clear-cutting destroys this wider ecosystem. The guests will include director Jari Kokko, producer Pertti Veijalainen, and Liisa Toopakka, a forest specialist from the Finnish Association for Nature Conservation. The discussion will be held in Finnish and moderated by Suomen Luonto journalist Mari Pihlajaniemi.",
@@ -7674,7 +7672,7 @@
   "pikku naisia": {
    "id": 331482,
    "img": "data/posters/7c5fc4bcc833aa45.jpg",
-   "r": 7.9,
+   "r": 7.8,
    "s": {
     "en": "",
     "fi": "Ohjaaja-käsikirjoittaja Greta Gerwig on tehnyt  Louisa May Alcottin Pikku naisia -romaanista oman tulkintansa. Klassiseksi muodostunut tarina sijoittuu 1860-luvun Yhdysvaltaoihin. Jo, Meg, Beth ja Amy March ovat nuoria naisia, jotka elävät yksinkertaista elämää Yhdysvaltojen sisällissodan aikaan. Pikku naisten äiti Marmee ohjaa tyttäriään vakaalla ja rakastavalla otteella. Vaikka sisaret ovat kaikki kovin erilaisia, heitä yhdistää rakkaus toisiaan kohtaan. Yhteistä kaikille Little Women -elokuville on tietysti se, että kirjailijan alter ego Jo March pohdiskelee elämäänsä kuten sekin, että kaikki Marchin sisarukset, neljä nuorta naista, ovat päättäneet elää elämäänsä omilla ehdoillaan.  Tutun tarinan ja sen esittämisen keskiössä ovat tietysti sisarusten luonteet ja keskinäiset suhteet, joita tarkastellaan päiväkirjaa ja eräänlaista dokumenttiromaania kirjoittavan, kirjailijaksi tähyävän Jo Marchin tarkkailevan katseen alla. Se tallentaa sekä sisarusten yhteiset ilonhetket että riidat."
@@ -8476,19 +8474,6 @@
     "fi": ""
    },
    "tr": ""
-  },
-  "rental family": {
-   "id": 1208348,
-   "img": "data/posters/723f088c29806ee4.jpg",
-   "r": 7.7,
-   "s": {
-    "en": "",
-    "fi": "Tokiossa asuva yksinäinen, huonosti toimeentuleva amerikkalainen näyttelijä ryhtyy työskentelemään japanilaiselle \"vuokraperhe\"-yhtiölle ja näyttelemään erilaisia sijaisrooleja muiden ihmisten elämässä. Matkan varrella hän löytää odottamattomia iloja luodun perheensä sisältä."
-   },
-   "tr": "https://www.youtube.com/watch?v=dWSSjaIGdDI",
-   "ts": [
-    "fi"
-   ]
   },
   "resan till piemonte": {
    "id": 1545391,
@@ -10286,16 +10271,12 @@
   },
   "the royal ballet pähkinänsärkijä": {
    "id": 1702761,
-   "img": "data/posters/89927b25f064425c.jpg",
    "r": 0,
    "s": {
-    "en": "At a cosy Christmas party, young Clara meets the mysterious magician Drosselmeyer, who gives her a nutcracker doll. When the guests have departed and the house is asleep, Clara sneaks downstairs in search of her favourite gift. Instead, she finds Drosselmeyer, who whisks her away on a journey into a whole world of enchantment: fantastical landscapes of flurried snow and glittering confection where toys come alive and the magic never stops.",
+    "en": "",
     "fi": "The Royal Opera: Pähkinänsärkijä Kesto: 2h 20min / 140min, yksi väliaika Tallennettu live-esityksessä joulukuussa 2025 Rooleissa: The Sugar Plum Fairy MAYARA MAGRI The Prince REECE CLARKE Herr Drosselmeyer JAMES HAY Clara MARIANNA TSEMBENHOI Hans-Peter/The Nutcracker TAISUKE NAKAO Työryhmä: Choreography PETER WRIGHT after LEV IVANOV Music PYOTR IL’YICH TCHAIKOVSKY Conductor CHARLOTTE POLITI Original Scenario MARIUS PETIPA after E.T.A. HOFFMANN Production and Scenario PETER WRIGHT Designer JULIA TREVELYAN OMAN Lighting Designer MARK HENDERSON Production Consultant ROLAND JOHN WILEY Taikuri Herra Drosselmeyerin on pelastettava veljenpoikansa. Hans-Peter on muuttunut pähkinänsärkijäksi, ja ainoa tapa pelastaa hänet on, että pähkinänsärkijä voittaa Hiirikuninkaan ja löytää tytön, joka rakastaa ja huolehtii hänestä. Toivoa herättää nuori Clara, jonka Drosselmeyer tapaa joulujuhlissa. Taikuuden avulla kodikas joulujuhla muuttuu upeaksi seikkailuksi. Peter Wrightin Pähkinänsärkijä on lumonnut yleisön jo vuodesta 1984, jolloin se sai ensi-iltansa balettiseurueen esittämänä. Pähkinänsärkijä, jossa kuullaan Tšaikovskin tunnetuimpia melodioita ja joka herää eloon Julia Trevelyan Omanin upeiden lavastusten ansiosta, on taatusti juhlava ilotulitus kaikenikäisille. SWEDISH Trollkarlen Herr Drosselmeyer måste rädda sin brorson. Hans-Peter har förvandlats till en nötknäppare, och det enda sättet att rädda honom är att nötknäpparen besegrar Muskung och hittar en flicka som älskar och tar hand om honom. Ett glimt av hopp kommer i form av den unga Clara, som Drosselmeyer träffar på en julfest. Med lite magi förvandlas en mysig julfest till ett fantastiskt äventyr. Peter Wrights Nötknäpparen har förtrollat publiken sedan premiären 1984. Med Tjajkovskijs mest kända melodier och Julia Trevelyan Omans utsökta scenografi är Nötknäpparen garanterat en festlig höjdpunkt för alla åldrar. ENGLISH At a cosy Christmas party, young Clara meets the mysterious magician Drosselmeyer, who gives her a nutcracker doll. When the guests have departed and the house is asleep, Clara sneaks downstairs in search of the doll. Instead, she finds Drosselmeyer, who whisks her away on a journey into a whole world of enchantment: fantastical landscapes of flurried snow and glittering confection where toys come alive and the magic never stops. Peter Wright’s production of this festive family favourite sparkles to the wondrous swell of Tchaikovsky’s orchestral score, alongside the glow and grandeur of Julia Trevelyan Oman’s period designs."
    },
-   "tr": "",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "the royal ballet romeo and juliet": {
    "id": 1451897,
@@ -11280,17 +11261,21 @@
   },
   "wanda": {
    "id": 80560,
-   "img": "data/posters/a578945a2e4943bb.jpg",
-   "r": 6.8,
+   "r": 0,
    "s": {
     "en": "",
     "fi": "Ohjaaja-käsikirjoittaja-näyttelijä Barbara Lodenin uraauurtava Wanda sai Suomen valkokangasensi-iltansa Cinema Orionissa heinäkuussa 2021. Wandan (Loden) elämä kotiäidinä hiilitehtaiden varjostamassa pikkukaupungissa ei ollut hänen tarkoituksensa. Hän haluaa jotain enemmän ja ehkä ennen kaikkea jotain omaa. Wanda jättää kaiken taakseen, mutta ei ole helppoa luoda jotain tyhjästä. Wanda purkaa amerikkalaisen unelman. Tarina tien päällä on kuin Bonnie and Clyde ilman romanssia. Lodenin ainoaksi täyspitkäksi ohjaustyöksi jäänyt elokuva tuntee hahmonsa ja kuvaa tämän ahdistusta häikäilemättömällä tarkkuudella ja tunteiluun sortumatta. Aikanaan sivuutettu, vuosia lähes kadoksissa ollut indie-klassikko on yhden naisen voimannäyte, joka on vuosien saatossa vain kasvattanut teräänsä yleisön sekä kriitikoiden silmissä ja inspiroinut elokuvantekijöitä puolen vuosisadan ajan. ” I think that there is a miracle in Wanda ” – Marguerite Duras"
    },
-   "tr": "https://www.youtube.com/watch?v=KF32MBvdy70"
+   "tr": ""
   },
   "werwulf": {
    "id": 1421903,
    "img": "data/posters/4e07dafe25b1039a.jpg",
+   "kr": "K-16",
+   "krs": [
+    "kinokilta",
+    "kinokulma"
+   ],
    "r": 0,
    "s": {
     "en": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
@@ -11513,7 +11498,6 @@
     "biograni",
     "biorex",
     "biorexkokkola",
-    "biosalo",
     "engel",
     "gilda",
     "ihmekompleksi",
@@ -11617,5 +11601,5 @@
    "tr": ""
   }
  },
- "generated": "2026-12-22"
+ "generated": "2026-12-23"
 }
