@@ -1,17 +1,17 @@
-[tmb] kinotoijala: 21 showtimes, 8 films, 7 dates, 0 priced, 21 timed, 21 with a genre, 21 with a synopsis
-[kinotoijala] Kino-Toijala: 21 showtimes, 7 dates
+[tmb] kinotoijala: 24 showtimes, 9 films, 10 dates, 0 priced, 21 timed, 24 with a genre, 21 with a synopsis
+[kinotoijala] Kino-Toijala: 24 showtimes, 10 dates
 [kinotoijala] synopses merged: 0
-[tmb] kinosampo: 22 showtimes, 8 films, 7 dates, 0 priced, 22 timed, 22 with a genre, 22 with a synopsis
-[kinosampo] Kino-Sampo: 22 showtimes, 7 dates
+[tmb] kinosampo: 25 showtimes, 9 films, 10 dates, 0 priced, 22 timed, 25 with a genre, 22 with a synopsis
+[kinosampo] Kino-Sampo: 25 showtimes, 10 dates
 [kinosampo] synopses merged: 0
-[tmb] kinomania: 32 showtimes, 8 films, 7 dates, 0 priced, 32 timed, 32 with a genre, 32 with a synopsis
-[kinomania] KinoMania: 32 showtimes, 7 dates
+[tmb] kinomania: 35 showtimes, 9 films, 10 dates, 0 priced, 32 timed, 35 with a genre, 32 with a synopsis
+[kinomania] KinoMania: 35 showtimes, 10 dates
 [kinomania] synopses merged: 0
-[tmb] kinoelo: 32 showtimes, 8 films, 7 dates, 0 priced, 32 timed, 32 with a genre, 32 with a synopsis
-[kinoelo] Elokuvateatteri Elo: 32 showtimes, 7 dates
+[tmb] kinoelo: 35 showtimes, 9 films, 10 dates, 0 priced, 32 timed, 35 with a genre, 32 with a synopsis
+[kinoelo] Elokuvateatteri Elo: 35 showtimes, 10 dates
 [kinoelo] synopses merged: 0
-[run] http: 0 revalidated (304), 36 full, 36 not stored (origin said no-store), 0 cache entries written
+[run] http: 0 revalidated (304), 40 full, 40 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 4 attempted -- elokuvat-elo.info, kino-mania.info, kinosampo.info, toijalan-kino.info
-[run] tmb: 4 venues, 107 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 4 site(s), 57.3s of fetching added up across workers that overlap, longest site 14.6s, longest queue wait 41.0s, 24.6s wall from this module's first fetch starting to its last ending
+[run] tmb: 4 venues, 119 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
+[run] timing: 4 site(s), 68.5s of fetching added up across workers that overlap, longest site 17.3s, longest queue wait 34.7s, 32.6s wall from this module's first fetch starting to its last ending
 exit=0

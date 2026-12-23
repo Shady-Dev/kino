@@ -6,8 +6,8 @@
 [kinokilta] Kino Kilta: 38 showtimes, 17 dates
 [kinokilta] Kino Kilta: 38 showtimes, 17 dates
 [kinokilta] synopses merged: 0
-[kinolaika] 63 screening(s) listed, 32 film page(s) read
-[kinolaika] omitted 0 confirmed non-film(s) by evidence-backed exclusion over 0 screening(s), and 13 unresolved over 19
+[kinolaika] 62 screening(s) listed, 32 film page(s) read
+[kinolaika] omitted 0 confirmed non-film(s) by evidence-backed exclusion over 0 screening(s), and 13 unresolved over 18
 [kinolaika] unresolved: Antti Autio: 10 vuotta sateita - juhlakiertue, Avengers: Doomsday, Eternal Erection, Hopeasiivet, Mary Ann Hawkins, Pekka Laine & The Enchanted, Red Nose Company: Klovni vailla menneisyyttä, Sami Yaffa, Topi Saha, Tuomari Nurmio, Vagabond Trio: CHARLIE CHAPLIN -mykkäelokuvasäestys, Vesta
 [kinolaika] override a-fox-under-a-pink-moon: evidence-unavailable
 [kinolaika] override mina-ja-riikka-purra-2: evidence-unavailable
@@ -18,26 +18,26 @@
 [kinolaika] Kino Laika: 44 showtimes, 12 dates
 [kinolaika] Kino Laika: 44 showtimes, 12 dates
 [kinolaika] synopses merged: 0
-[kinomyyri] 26 screening(s) listed, 15 film page(s) read
-[kinomyyri] omitted 0 confirmed non-film(s) by evidence-backed exclusion over 0 screening(s), and 1 unresolved over 2
+[kinomyyri] 23 screening(s) listed, 14 film page(s) read
+[kinomyyri] omitted 0 confirmed non-film(s) by evidence-backed exclusion over 0 screening(s), and 1 unresolved over 1
 [kinomyyri] unresolved: Avengers: Doomsday
 [kinomyyri] override kojootti-vs-acme-dub: evidence-unavailable
 [kinomyyri] override must-pori-nakku: evidence-unavailable
 [kinomyyri] 3 film(s) with a language name not read, that part left blank: Athimanoharam (malajalam); Fatherland (saksan); Lapin sota (saksan)
-[kinomyyri] Kino Myyri: 24 showtimes, 9 dates
-[kinomyyri] Kino Myyri: 24 showtimes, 9 dates
+[kinomyyri] Kino Myyri: 22 showtimes, 8 dates
+[kinomyyri] Kino Myyri: 22 showtimes, 8 dates
 [kinomyyri] synopses merged: 0
-[kinokonepaja] 42 screening(s) listed, 15 film page(s) read
+[kinokonepaja] 40 screening(s) listed, 15 film page(s) read
 [kinokonepaja] omitted 0 confirmed non-film(s) by evidence-backed exclusion over 0 screening(s), and 2 unresolved over 2
 [kinokonepaja] unresolved: Everest: The Other Side, High Ground
 [kinokonepaja] override edward-scissorhands: evidence-unavailable
 [kinokonepaja] override gremlins: evidence-unavailable
 [kinokonepaja] override nightmare-on-elm-street: evidence-unavailable
-[kinokonepaja] Kino Konepaja: 40 showtimes, 18 dates
-[kinokonepaja] Kino Konepaja: 40 showtimes, 18 dates
+[kinokonepaja] Kino Konepaja: 38 showtimes, 17 dates
+[kinokonepaja] Kino Konepaja: 38 showtimes, 17 dates
 [kinokonepaja] synopses merged: 0
-[run] http: 19 revalidated (304), 65 full, 17 not stored (origin said no-store), 0 cache entries written
+[run] http: 19 revalidated (304), 64 full, 16 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 4 attempted -- kinokonepaja.fi, kinomyyri.fi, www.kinokilta.fi, www.kinolaika.fi
-[run] kinola: 4 venues, 146 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 4 site(s), 159.2s of fetching added up across workers that overlap, longest site 64.4s, longest queue wait 55.2s, 65.8s wall from this module's first fetch starting to its last ending
+[run] kinola: 4 venues, 142 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
+[run] timing: 4 site(s), 169.9s of fetching added up across workers that overlap, longest site 70.0s, longest queue wait 51.9s, 70.3s wall from this module's first fetch starting to its last ending
 exit=0

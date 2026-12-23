@@ -776,7 +776,6 @@
     "kinometso",
     "kinomyyri",
     "kirkkonummi",
-    "kurikankino",
     "kuvakukko",
     "tapiola"
    ],
@@ -822,7 +821,6 @@
     "kinometso",
     "kinomyyri",
     "kirkkonummi",
-    "kurikankino",
     "kuvakukko",
     "tapiola"
    ],
@@ -2563,16 +2561,12 @@
   },
   "ebenezer saiturin joulu 8": {
    "id": 1749825,
-   "img": "data/posters/430df0e1777bdc72.jpg",
    "r": 0,
    "s": {
-    "en": "A horror take on the classic tale. When cruel businessman Ebenezer Scrooge is visited by ghosts on Christmas Eve, he will have to decide whether to heed their warning to change for the better or remain cold-hearted and merciless.",
+    "en": "",
     "fi": "Johnny Depp on Ebenezer Scrooge. Nimi on tuttu, tarina ei. Ti Westin ohjaamaa elokuvaa tähdittävät myös Rupert Grint, Andrea Riseborough, Sam Claflin, Daisy Ridley, Arthur Conti, Ellie Bamber, Henry Lloyd-Hughes, Charlie Murphy sekä Tramell Tillman ja Ian McKellen."
    },
-   "tr": "",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "ei koskaan yksin": {
    "id": 563470,
@@ -4022,7 +4016,6 @@
    "kr": "S",
    "krs": [
     "biogrand",
-    "biomarilyn",
     "biorex",
     "biorexkokkola",
     "biosade",
@@ -4061,16 +4054,12 @@
   },
   "joulupukin salainen paja 8": {
    "id": 1578318,
-   "img": "data/posters/ce3885e6401a6f73.jpg",
    "r": 0,
    "s": {
-    "en": "Nine-year-old Mari is really looking forward to Christmas. Her journalist dad, Svein, on the other hand, loves his job so much, he barely notices the festive season. One night, Mari’s Christmas list vanishes – and in its place lies a mysterious mitten. The mitten sends Mari, Svein and her adventurous grandma on an exciting quest to find Santa Claus. Meanwhile, Stubby the Wishlist Elf is in a panic — he’s lost his mitten, which might just lead this curious family straight to the secret location of Santa’s workshop! He must stop them before it’s too late!",
+    "en": "",
     "fi": "Yhdeksänvuotias Mari herää keskellä yötä ja huomaa jonkun käyneen huoneessaan. Ainoa johtolanka öisestä vierailijasta on huoneeseen unohtunut tontun lapanen. Mari, isoäiti ja hyvin epäileväinen isä päätyvät yhdessä seikkailuntäyteiselle matkalle etsimään joulupukkia, mutta lapasen omistaja tekee kaikkensa pysäyttääkseen heidät. Joulupukin salainen paja ei saa paljastua – se olisi katastrofi!"
    },
-   "tr": "https://www.youtube.com/watch?v=Th2oNpWPSxI",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "joulupukin salainen paja dub": {
    "id": 1578318,
@@ -4263,7 +4252,6 @@
    "kr": "K-7",
    "krs": [
     "gilda",
-    "kinomyyri",
     "star"
    ],
    "r": 7.2,
@@ -4772,7 +4760,6 @@
     "kinoaurora",
     "kinolaika",
     "kinomarilyn",
-    "kinopiispanristi",
     "leffabuumi",
     "regina",
     "savonkinot",
@@ -7223,16 +7210,12 @@
   },
   "nelly rapp porten till underjorden nelli rapp portti varjomaailmaan": {
    "id": 1749531,
-   "img": "data/posters/de9fb7507a1aa79e.jpg",
    "r": 0,
    "s": {
-    "en": "When Nelly reunites with her mother, she learns that an ancient vampire intends to open the gateway to the underworld—where a slumbering evil waits to be unleashed. Together with Valle and London, they must stop the vampire before disaster strikes.",
+    "en": "",
     "fi": "Kun Nelli tapaa jälleen äitinsä, hän saa tietää, että ikivanha vampyyri aikoo avata portin varjomaailmaan, jossa uinuva pahuus odottaa vapautumistaan. Yhdessä Vallen ja Londonin kanssa heidän on pysäytettävä vampyyri ennen kuin on liian myöhäistä."
    },
-   "tr": "",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "neulekino järki ja tunteet": {
    "r": 0,
@@ -7960,7 +7943,6 @@
    "img": "data/posters/bbda87a41c61eb80.jpg",
    "kr": "K-16",
    "krs": [
-    "biorex",
     "kinolaika",
     "savonkinot",
     "tapiola"
@@ -8280,7 +8262,6 @@
     "kinoaurora",
     "kinokulma",
     "kinomyyri",
-    "kinopiispanristi",
     "kinopirtti",
     "kulttuurimylly",
     "savonkinot",
