@@ -8,9 +8,8 @@
 [schedule] 2026-12-29: 551 showtimes
 [schedule] 2026-12-30: 556 showtimes
 [tmdb] no TMDB match (1): BTS WORLD TOUR 'ARIRANG' IN JAKARTA: LIVE VIEWING
-[tmdb] weak match, no exact title (1): Buddy -> Buddy
-[tmdb] rating refresh: 2 scheduled, 2 re-read, 0 failed and still due, 0 deferred (budget 12)
-[tmdb] 1 new lookups, 10 re-checks, cache 262, 163 mergeable by id
+[tmdb] weak candidate kept, not searched until 2026-12-25 (1): Buddy -> Buddy
+[tmdb] 0 new lookups, 0 re-checks, cache 262, 163 mergeable by id
 [films] 42 film entries
 [attrs] dropped, neither format nor language (8): IV | Maxim | OCAP | Pkseutu | SEVERAL | TKU & R | Tampere | Varaus20
 [schedule] 17 venue files written, 0 kept as-is
