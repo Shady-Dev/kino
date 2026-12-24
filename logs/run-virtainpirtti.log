@@ -1,9 +1,9 @@
-[virtainpirtti] Virtain Pirtti, Virrat: 2 showtimes, 2 dates, 1 film(s)
+[virtainpirtti] Virtain Pirtti, Virrat: 18 showtimes, 6 dates, 4 film(s)
 [virtainpirtti] 1 screening line(s) in a shape this parser does not read, or under a heading with no rating, left out
-[virtainpirtti] Virtain Pirtti: 2 showtimes, 2 dates
+[virtainpirtti] Virtain Pirtti: 18 showtimes, 6 dates
 [virtainpirtti] synopses merged: 0
 [run] http: 0 revalidated (304), 1 full, 1 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 1 attempted -- www.virtainpirtti.fi
-[run] virtainpirtti: 1 venues, 2 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 1 site(s), 0.6s of fetching added up across workers that overlap, longest site 0.6s, longest queue wait 112.5s, 0.6s wall from this module's first fetch starting to its last ending
+[run] virtainpirtti: 1 venues, 18 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
+[run] timing: 1 site(s), 0.5s of fetching added up across workers that overlap, longest site 0.5s, longest queue wait 103.1s, 0.5s wall from this module's first fetch starting to its last ending
 exit=0

@@ -310,7 +310,8 @@
     "pajakkakino",
     "tapiola",
     "vaakuna",
-    "vihdinkino"
+    "vihdinkino",
+    "virtainpirtti"
    ],
    "r": 0,
    "s": {
@@ -389,7 +390,8 @@
     "pajakkakino",
     "tapiola",
     "vaakuna",
-    "vihdinkino"
+    "vihdinkino",
+    "virtainpirtti"
    ],
    "r": 0,
    "s": {
@@ -455,7 +457,8 @@
     "pajakkakino",
     "tapiola",
     "vaakuna",
-    "vihdinkino"
+    "vihdinkino",
+    "virtainpirtti"
    ],
    "r": 0,
    "s": {
@@ -547,7 +550,8 @@
     "pajakkakino",
     "tapiola",
     "vaakuna",
-    "vihdinkino"
+    "vihdinkino",
+    "virtainpirtti"
    ],
    "r": 0,
    "s": {
@@ -613,7 +617,8 @@
     "pajakkakino",
     "tapiola",
     "vaakuna",
-    "vihdinkino"
+    "vihdinkino",
+    "virtainpirtti"
    ],
    "r": 0,
    "s": {
@@ -679,7 +684,8 @@
     "pajakkakino",
     "tapiola",
     "vaakuna",
-    "vihdinkino"
+    "vihdinkino",
+    "virtainpirtti"
    ],
    "r": 0,
    "s": {
@@ -781,7 +787,6 @@
     "biopallas",
     "biorex",
     "biosavoy",
-    "cinemantsala",
     "elavienkuvien",
     "engel",
     "gilda",
@@ -826,7 +831,6 @@
     "biopallas",
     "biorex",
     "biosavoy",
-    "cinemantsala",
     "elavienkuvien",
     "engel",
     "gilda",
@@ -4534,7 +4538,6 @@
     "biosade",
     "biosalo",
     "biostara",
-    "cinemantsala",
     "ihmekompleksi",
     "isohannu",
     "kino123",
