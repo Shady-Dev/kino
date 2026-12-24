@@ -1,18 +1,17 @@
 [token] using FINNKINO_TOKEN from the environment
 [sites] 17 cinemas
-[schedule] 2026-12-23: 72 showtimes
 [schedule] 2026-12-24: 0 showtimes
 [schedule] 2026-12-25: 360 showtimes
 [schedule] 2026-12-26: 555 showtimes
 [schedule] 2026-12-27: 556 showtimes
 [schedule] 2026-12-28: 557 showtimes
 [schedule] 2026-12-29: 551 showtimes
-[tmdb] dropped 7 entries an alias replaces
+[schedule] 2026-12-30: 556 showtimes
 [tmdb] no TMDB match (1): BTS WORLD TOUR 'ARIRANG' IN JAKARTA: LIVE VIEWING
-[tmdb] weak candidate kept, not searched until 2026-12-24 (1): Buddy -> Buddy
-[tmdb] rating held back, under 25 votes (3): Angry Birds -elokuva 3 (6.4 / 5 votes) | Arne lähtee avaruuteen (5.0 / 4 votes) | Verikreivitär (4.0 / 2 votes)
-[tmdb] 7 new lookups, 0 re-checks, cache 262, 163 mergeable by id
-[films] 43 film entries
+[tmdb] weak match, no exact title (1): Buddy -> Buddy
+[tmdb] rating refresh: 2 scheduled, 2 re-read, 0 failed and still due, 0 deferred (budget 12)
+[tmdb] 1 new lookups, 10 re-checks, cache 262, 163 mergeable by id
+[films] 42 film entries
 [attrs] dropped, neither format nor language (8): IV | Maxim | OCAP | Pkseutu | SEVERAL | TKU & R | Tampere | Varaus20
 [schedule] 17 venue files written, 0 kept as-is
 done

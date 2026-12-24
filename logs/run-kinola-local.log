@@ -1,8 +1,13 @@
-[sheryl] Cinema Sheryl: no programme at the moment (adapter confirmed the venue empty); publishing an empty file
-[sheryl] synopses merged: 0
-[sheryl] no programme published: https://sheryl.fi/ renders the listing's empty state and no screening
+[sheryl] 5 screening(s) listed, 2 film page(s) read
+[sheryl] omitted 0 confirmed non-film(s) by evidence-backed exclusion over 0 screening(s), and 0 unresolved over 0
+[sheryl] override avengers-doomsday: evidence-unavailable
+[sheryl] override dune-part-three: active
+[sheryl] Cinema Sheryl: 5 showtimes, 5 dates
+[sheryl] Cinema Sheryl: 5 showtimes, 5 dates
+[sheryl] synopses merged: 1
+[sheryl] synopses by language: en 1
 [run] venuelists-local.json rewritten
-[run] http: 0 revalidated (304), 1 full, 0 not stored (origin said no-store), 0 cache entries written
+[run] http: 0 revalidated (304), 3 full, 0 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 1 attempted -- sheryl.fi
-[run] kinola: 0 venues, 0 showtimes, 0 stale, 0 unverified, 0 pending, 1 with no programme, 0 failures
+[run] kinola: 1 venues, 5 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
 exit=0
