@@ -1,12 +1,8 @@
-[kinopiispanristi] film pages: 13 with a synopsis, 0 without, 13 films
-[kinopiispanristi] Kino Piispanristi: 200 showtimes, 9 dates
-[kinopiispanristi] synopses merged: 0
-[kinolumo] film pages: 15 with a synopsis, 0 without, 15 films
-[kinolumo] Kino Lumo: 126 showtimes, 12 dates
-[kinolumo] synopses merged: 0
-[laitilankino] FAILED: no screening row parsed while the page offers 2 day(s) and 0 film(s) (37916 B served, titled "Laitilan Kino – Kino", Server: nginx): a page that lists films and yields no screening is the broken case, whatever produced it
-[run] http: 0 revalidated (304), 31 full, 0 not stored (origin said no-store), 0 cache entries written
+[kinopiispanristi] FAILED: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>
+[kinolumo] FAILED: https://www.kinolumo.fi/: the host served a bot-check page in place of the programme (12013 B served, titled "One moment, please...", Server: nginx/1.31.9)
+[laitilankino] FAILED: https://www.laitilankino.fi/: the host served a bot-check page in place of the programme (11980 B served, titled "One moment, please...", Server: nginx/1.31.9)
+[run] http: 0 revalidated (304), 2 full, 2 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 3 attempted -- www.kinolumo.fi, www.kinopiispanristi.fi, www.laitilankino.fi
-[run] cinemahouse: 2 venues, 326 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 1 failures
-[run] timing: 3 site(s), 54.0s of fetching added up across workers that overlap, longest site 28.0s, longest queue wait 14.9s, 29.5s wall from this module's first fetch starting to its last ending
+[run] cinemahouse: 0 venues, 0 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 3 failures
+[run] timing: 3 site(s), 17.0s of fetching added up across workers that overlap, longest site 15.9s, longest queue wait 32.5s, 15.9s wall from this module's first fetch starting to its last ending
 exit=1

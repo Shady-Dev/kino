@@ -6,5 +6,5 @@
 [run] http: 0 revalidated (304), 23 full, 23 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 2 attempted -- biovuoksi.fi, kinojuha.fi
 [run] etiketti: 3 venues, 48 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 2 site(s), 36.8s of fetching added up across workers that overlap, longest site 25.6s, longest queue wait 5.7s, 25.6s wall from this module's first fetch starting to its last ending
+[run] timing: 2 site(s), 32.5s of fetching added up across workers that overlap, longest site 22.8s, longest queue wait 21.6s, 23.9s wall from this module's first fetch starting to its last ending
 exit=0
