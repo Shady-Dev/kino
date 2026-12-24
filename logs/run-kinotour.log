@@ -1,5 +1,5 @@
 [kinotour] FAILED: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>
 [run] hosts: 1 attempted -- www.kinotour.fi
 [run] kinotour: 0 venues, 0 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 1 failures
-[run] timing: 1 site(s), 15.8s of fetching added up across workers that overlap, longest site 15.8s, longest queue wait 115.7s, 15.8s wall from this module's first fetch starting to its last ending
+[run] timing: 1 site(s), 16.5s of fetching added up across workers that overlap, longest site 16.5s, longest queue wait 137.8s, 16.5s wall from this module's first fetch starting to its last ending
 exit=1

@@ -1,5 +1,5 @@
 [kurikankino] FAILED: <urlopen error timed out>
 [run] hosts: 1 attempted -- www.kurikankino.com
 [run] kurikankino: 0 venues, 0 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 1 failures
-[run] timing: 1 site(s), 105.2s of fetching added up across workers that overlap, longest site 105.2s, longest queue wait 121.0s, 105.2s wall from this module's first fetch starting to its last ending
+[run] timing: 1 site(s), 105.3s of fetching added up across workers that overlap, longest site 105.3s, longest queue wait 142.3s, 105.3s wall from this module's first fetch starting to its last ending
 exit=1

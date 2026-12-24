@@ -1,9 +1,9 @@
-[kinotoijala] FAILED: https://toijalan-kino.info/?lista=1: the host served a bot-check page in place of the programme (12046 B served, titled "One moment, please...", Server: Apache)
-[kinosampo] FAILED: https://kinosampo.info/?lista=1: the host served a bot-check page in place of the programme (12042 B served, titled "One moment, please...", Server: Apache)
-[kinomania] FAILED: https://kino-mania.info/?lista=1: the host served a bot-check page in place of the programme (12126 B served, titled "One moment, please...", Server: Apache)
-[kinoelo] FAILED: https://elokuvat-elo.info/?lista=1: the host served a bot-check page in place of the programme (12128 B served, titled "One moment, please...", Server: Apache)
+[kinotoijala] FAILED: https://toijalan-kino.info/?lista=1: the host served a bot-check page in place of the programme (12086 B served, titled "One moment, please...", Server: Apache)
+[kinosampo] FAILED: https://kinosampo.info/?lista=1: the host served a bot-check page in place of the programme (12022 B served, titled "One moment, please...", Server: Apache)
+[kinomania] FAILED: https://kino-mania.info/?lista=1: the host served a bot-check page in place of the programme (12028 B served, titled "One moment, please...", Server: Apache)
+[kinoelo] FAILED: https://elokuvat-elo.info/?lista=1: the host served a bot-check page in place of the programme (11992 B served, titled "One moment, please...", Server: Apache)
 [run] http: 0 revalidated (304), 4 full, 4 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 4 attempted -- elokuvat-elo.info, kino-mania.info, kinosampo.info, toijalan-kino.info
 [run] tmb: 0 venues, 0 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 4 failures
-[run] timing: 4 site(s), 1.7s of fetching added up across workers that overlap, longest site 0.5s, longest queue wait 44.6s, 1.7s wall from this module's first fetch starting to its last ending
+[run] timing: 4 site(s), 3.0s of fetching added up across workers that overlap, longest site 0.8s, longest queue wait 46.9s, 3.0s wall from this module's first fetch starting to its last ending
 exit=1
