@@ -736,12 +736,17 @@
    "tr": ""
   },
   "apocalypse now final cut": {
-   "r": 0,
+   "id": 28,
+   "img": "data/posters/fdb7e7cb7d2cf7e2.jpg",
+   "r": 8.3,
    "s": {
     "en": "Francis Ford Coppola’s Apocalypse Now Final Cut is a restored directors cut of the classic film remastered in stunning 4K.",
-    "fi": ""
+    "fi": "Saigon, Vietnam. Yksinäisessä hotellihuoneessa nuori kapteeni Willard käy yhden miehen sotaansa, joka ei pääty koskaan. Willardin harhaisen illanvieton keskeyttää kuitenkin ovelta kuuluva koputus. Kapteenille tarjotaan erittäin vaarallista tehtävää suoraan pimeyden sydämeen. Hänen tulee etsiä käsiinsä amerikkalainen eversti Kurtz, jonka olinpaikasta ei ole varmaa tietoa. Kurtz on todellinen legenda erikoisjoukkojen keskuudessa, rohkea ja päättäväinen sotilasjohtaja. Mutta nyt on aihetta epäillä, että eversti on mennyt liian pitkälle. Viidakossa hulluus on aina vain yhden askeleen päässä..."
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=9l-ViOOFH-s",
+   "ts": [
+    "fi"
+   ]
   },
   "apteekkari melchior kummitus": {
    "r": 0,
@@ -1265,7 +1270,7 @@
     "vihdinkino",
     "virtainpirtti"
    ],
-   "r": 7.1,
+   "r": 6.6,
    "s": {
     "en": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
     "fi": "Marvel Studiosin Avengers: Doomsday -elokuvassa kolmen eri universumin rakastetut sankarit ajautuvat kohtalokkaalle törmäyskurssille ja kohtaavat koko olemassaoloaan uhkaavan vaaran, jollaista he eivät ole koskaan ennen kohdanneet."
@@ -1958,14 +1963,13 @@
   },
   "clayface": {
    "id": 1400940,
-   "img": "data/posters/ea1d6efb7cdae5e2.jpg",
-   "r": 7.4,
+   "r": 0,
    "s": {
     "en": "DC Studios’ first-ever foray into the genre, “Clayface” is a horror thriller from director James Watkins, starring Tom Rhys Harries in the title role of the Gotham City villain. Written by Mike Flanagan (The Haunting of Hill house)",
     "fi": "Katso kauhua päin naamaa. DC Studiosin Clayface on ohjaaja James Watkinsin kauhutrilleri, jonka nimiosassa Gotham Cityn vihollisgallerian suosikkiroistona nähdään Tom Rhys Harries. Matt Hagenin huima nousu Gothamin kaduilta Hollywoodin johtavaksi tähdeksi päättyy traagisesti, kun paikallisen rikollispomon kosto jättää hänet pahoin epämuodostuneeksi. Tiiminsä hylkäämänä ja kaiken menettäneenä Matt hakeutuu uraauurtavaan hoitoon, joka ihmeenomaisesti palauttaa hänet entiselleen. Hoidolla on kuitenkin odottamattomia vaikutuksia hänen todellisuudentajuunsa, ja hän ajautuu tuhoisalle polulle, jota hallitsee kaiken nielevä kostonhimo. Elokuvassa nähdään myös Naomi Ackie, David Dencik, Max Minghella ja Eddie Marsan sekä Nancy Carroll ja Joshua James. Elokuvan ohjaa James Watkins käsikirjoituksesta, jonka ovat kirjoittaneet Mike Flanagan ja Hossein Amini. Tarinan on luonut Flanagan, ja se perustuu DC:n hahmoihin. Tuottajina toimivat Matt Reeves, Lynn Harris, James Gunn ja Peter Safran. Vastaavina tuottajina ovat Michael E. Uslan, Chantal Nong Vo, Lars P. Winther, Paul Ritchie, Rafi Crohn ja Trevor Macy. Watkinsin luovaan työryhmään kuuluvat kuvaaja Rob Hardy, lavastussuunnittelija James Price, leikkaaja Jon Harris ja pukusuunnittelija Keith Madden. Musiikista vastaa Volker Bertelmann. DC Studios esittää: 6th & Idaho Productionin tuotanto, James Watkinsin elokuva \"Clayface\". Elokuvan levittää Warner Bros. Pictures, ja se saa ensi-iltansa elokuvateattereissa 23. lokakuuta 2026.",
     "sv": "DCU släpper sin första skräckfilm med ett manus skrivet av Mike Flanagan. Clayface handlar om den uppåtgående stjärnan Matt Hagen som reser sig från att ha varit ett gatubarn i Gotham till att bli en ledande Hollywood-skådespelare. Hans karriär stoppas brutalt när en lokal brottschef skär och vanställer hans ansikte svårt. Övergiven och desperat tackar Hagen ja till en experimentell behandling som leds av forskaren Dr. Caitlyn Corr (eller Caitlin Bates) för att få tillbaka sitt utseende. Ingreppet orsakar okontrollerbara mutationer som förvandlar hans kropp till levande lera. Samtidigt börjar han förlora sitt förstånd, sin mänskliga identitet och sin verklighetsuppfattning och förvandlas till ett skrämmande hämndlystet monster."
    },
-   "tr": "https://www.youtube.com/watch?v=f7jlCqdtwdM"
+   "tr": ""
   },
   "club kid": {
    "id": 1585239,
@@ -2176,19 +2180,6 @@
    },
    "tr": ""
   },
-  "die hard 1988": {
-   "id": 562,
-   "img": "data/posters/76321f149b809fca.jpg",
-   "r": 7.8,
-   "s": {
-    "en": "",
-    "fi": "Korkealla, Los Angelesin kattojen yläpuolella, terroristiryhmä on vallannut pilvenpiirtäjän, ottanut sen työntekijöitä panttivangiksi ja julistaneet sodan. Mutta heiltä on jäänyt yksi ihminen huomaamatta... vapaata viettävä poliisi. Yksin... väsynyt... ja kaikkien ainoa toivo. Hän on New York Cityn etsivä John McClane, joka on hiljattain saapunut kaupunkiin viettämään joulua hänestä etääntyneen vaimonsa kanssa. Mutta McClanen odottaessa vaimon toimistojuhlien päättymistä, terroristit iskevät ja valtaavat rakennuksen. Terroristijohtaja Hans Gruberin ja tämän raa'an kätyrin kootessa panttivankeja McClane onnistuu poistumaan huomaamatta. Aseistettuna ainoastaan virka-aseellaan ja oveluudellaan, McClane alkaa yksinäisen sotansa."
-   },
-   "tr": "https://www.youtube.com/watch?v=4Wi28Vsi_ZU",
-   "ts": [
-    "fi"
-   ]
-  },
   "die hard 2 die harder": {
    "id": 1573,
    "img": "data/posters/d67d87cc68bd6d2d.jpg",
@@ -2385,6 +2376,7 @@
     "niagara",
     "orion",
     "savonkinot",
+    "sheryl",
     "star",
     "studio123jarvenpaa",
     "tapiola",
@@ -2487,6 +2479,7 @@
     "niagara",
     "orion",
     "savonkinot",
+    "sheryl",
     "star",
     "studio123jarvenpaa",
     "tapiola",
@@ -4032,7 +4025,6 @@
     "helios",
     "huvimylly",
     "ihmekompleksi",
-    "isohannu",
     "joutsankino",
     "kino123",
     "kinohirvi",
@@ -4508,7 +4500,7 @@
   "katti hatussa på svenska": {
    "id": 1117898,
    "img": "data/posters/661a16f929041273.jpg",
-   "r": 7.3,
+   "r": 7.0,
    "s": {
     "en": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
     "fi": "Tapaa vertaansa vailla oleva Hattukatti! Dr. Seussin vinkeään tyyliin temmeltävä Hattukatti saapuu valkokankaalle ensi kertaa animaatioversiona uudessa huikeassa seikkailussa, jossa Hattukatin koiruudet, taikuus ja vauhti pääsevät valloilleen. Katti on mestari tuomaan iloa lapsille hilpeällä, omintakeisella ja anarkistisella meiningillään, kiidättäen heidät ja yleisön ennen kokemattomalle mielikuvitukselliselle matkalle. Mielikuvituksen ja innoituksen instituutin instituutti heittää sankarimme eteen toistaiseksi hankalimman haasteen: hän saa tehtäväkseen piristää sisaruksia nimeltään Gabby ja Sebastian, jotka eivät tahdo sopeutua uuteen kotikaupunkiinsa. Katti, tuo ylilyönneistään tunnettu kaaoksen kätyri, saa kenties viimeisen tilaisuuden näyttää kyntensä... tai hän on vaarassa menettää taikahattunsa! Alessandro Carlonin ja Erica Rivinojan ohjaaman ja käsikirjoittaman elokuvan tarina on Caroline Williamsin käsialaa ja sen on tuottanut Daniela Mazzucato. Warner Bros. Pictures Animationin ensimmäinen pitkä animaatioelokuva Katti hatussa saa ensi-iltansa 4. joulukuuta. Elokuvan levittää maailmanlaajuisesti Warner Bros. Pictures."
@@ -4566,7 +4558,7 @@
     "star",
     "studio123jarvenpaa"
    ],
-   "r": 7.3,
+   "r": 7.0,
    "s": {
     "en": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
     "fi": ""
@@ -7466,7 +7458,6 @@
     "gilda",
     "isohannu",
     "kino123",
-    "kinohirvi",
     "kinolaika",
     "kinomarilyn",
     "kinopiispanristi",
@@ -10744,19 +10735,6 @@
    },
    "tr": ""
   },
-  "the nightmare before christmas 1993": {
-   "id": 9479,
-   "img": "data/posters/668dac472165ce3b.jpg",
-   "r": 7.9,
-   "s": {
-    "en": "",
-    "fi": "Painajainen ennen joulua (suomeksi myös Tim Burtonin painajainen ennen joulua, Tim Burton's The Nightmare Before Christmas) on vuonna 1993 julkaistu yhdysvaltalainen stop motion-animaatio- sekä fantasiaelokuva. Elokuvan hahmot, tarinan ja maailman on luonut Tim Burton, joka myös toimi toisena tuottajana. Ohjauksesta vastasi Henry Selick."
-   },
-   "tr": "https://www.youtube.com/watch?v=IoYahD_xNR0",
-   "ts": [
-    "fi"
-   ]
-  },
   "the odyssey": {
    "id": 1368337,
    "img": "data/posters/aa906a73e4d935a0.jpg",
@@ -11302,13 +11280,12 @@
   },
   "tuntematon mestari": {
    "id": 478502,
-   "img": "data/posters/d4c8684c014c9d87.jpg",
-   "r": 6.7,
+   "r": 0,
    "s": {
     "en": "",
     "fi": "Elämänsä taidekaupalle omistanut, eläköitymistä suunnitteleva Olavi hankkii huutokaupasta nimettömän teoksen, jonka uskoo olevan merkittävä löytö. Sellainen paitsi paketoisi työuran tyylikkäästi ja tuottoisasti, voisi myös hyvittää intohimotyöhön kuluneet vuodet, jotka etäännyttivät Olavin perheestään."
    },
-   "tr": "https://www.youtube.com/watch?v=SMrJzEtjV8Y"
+   "tr": ""
   },
   "tuulen laakson nausicaä": {
    "id": 81,
@@ -11806,7 +11783,7 @@
   "violent night 2": {
    "id": 1078446,
    "img": "data/posters/4add0a7e08c657bd.jpg",
-   "r": 6.9,
+   "r": 7.1,
    "s": {
     "en": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
     "fi": "Jos olet kiltti, Pukki tuo lahjoja. Jos olet tuhma, saat ansiosi mukaan. David Harbour nähdään jälleen Joulupukkina vauhdikkaan jouluisessa jatko-osassa. Elokuvan ovat tuottaneet 87Northin tekijät, joiden aiempiin menestyksiin kuuluvat Bullet Train, John Wick, The Fall Guy, Atomic Blonde ja Nobody. Ohjauksesta vastaa jälleen Tommy Wirkola. Vuoden 2022 kiihkeätempoisessa jouluhitissä Violent Night katkeroitunut Joulupukki käyttää tappavia taistelutaitojaan pelastaakseen pienen tytön ja tämän perheen palkkasotureiden kynsistä. Nyt entistä äkäisempi Pukki tarttuu jälleen aseisiin kohdatakseen armottoman gangsterin (Emmy- ja Golden Globe -ehdokas Jared Harris), joka pitää Silver Bell Mallin kauppiaita otteessaan. Unohdettuaan joulun todellisen merkityksen, Joulupukki löytää itsensä keskeltä eläväistä ostoskeskusyhteisöä, joka tarvitsee kipeästi hänen apuaan. Taikavoimiensa heikennyttyä hänen on löydettävä uusi tapa pysäyttää ostoskeskusta uhkaavat roistot, eikä aikaa ole hukattavaksi. Joulupukin on palautettava uskonsa hyvyyteen ja kutsuttava apuun ainoa henkilö, jota jokainen pahis pelkää: rouva Joulupukki (Emmy- ja Golden Globe -ehdokas Kristen Bell). David Harbourin, Jared Harrisin ja Kristen Bellin lisäksi näyttelijäkaartiin kuuluvat Emmy-palkittu veteraaninäyttelijä Joe Pantoliano (The Last of Us, The Sopranos), Daniela Melchior (Fast X, Guardians of the Galaxy Vol. 3), Andrew Bachelor (Greenland, The Walking Dead) sekä AEW:n showpainitähti Maxwell Friedman (The Iron Claw, Happy Gilmore 2). Violent Night 2: elokuvan ohjaa Tommy Wirkola, ja tuottajina toimivat 87Northin perustajat Kelly McCormick ja David Leitch. Elokuvan käsikirjoituksesta vastaavat Pat Casey ja Josh Miller. Elokuvan levittää Universal Pictures."
@@ -12205,5 +12182,5 @@
    "tr": ""
   }
  },
- "generated": "2026-12-23"
+ "generated": "2026-12-24"
 }
