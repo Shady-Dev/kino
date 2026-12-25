@@ -1,8 +1,5 @@
-[biosavoy] 24 showtimes, 10 films, 5 dates, halls ['Sal 1', 'Sal 2'], 18 priced, 24 timed, 22 rated, 24 with a Swedish synopsis
-[biosavoy] Bio Savoy: 24 showtimes, 5 dates
-[biosavoy] synopses merged: 0
-[run] http: 0 revalidated (304), 11 full, 11 not stored (origin said no-store), 0 cache entries written
+[biosavoy] FAILED: <urlopen error timed out>
 [run] hosts: 1 attempted -- www.biosavoy.ax
-[run] biosavoy: 1 venues, 24 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 1 site(s), 22.4s of fetching added up across workers that overlap, longest site 22.4s, longest queue wait 46.2s, 22.4s wall from this module's first fetch starting to its last ending
-exit=0
+[run] biosavoy: 0 venues, 0 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 1 failures
+[run] timing: 1 site(s), 105.4s of fetching added up across workers that overlap, longest site 105.4s, longest queue wait 40.3s, 105.4s wall from this module's first fetch starting to its last ending
+exit=1
