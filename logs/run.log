@@ -6,13 +6,10 @@
 [schedule] 2026-12-28: 557 showtimes
 [schedule] 2026-12-29: 551 showtimes
 [schedule] 2026-12-30: 556 showtimes
-[poster] 1f0e6c24-6ad2-4297-9601-370896abcf97: no Pillow here, kept the CDN's bytes unresized
 [schedule] 2026-12-31: 445 showtimes
 [tmdb] no TMDB match (2): BTS WORLD TOUR 'ARIRANG' IN JAKARTA: LIVE VIEWING | Uudenvuodenaaton konsertti 2026
-[tmdb] weak match, no exact title (1): Buddy -> Buddy
-[tmdb] rating held back, under 25 votes (1): Lapin sota (5.0 / 2 votes)
-[tmdb] rating refresh: 1 scheduled, 1 re-read, 0 failed and still due, 0 deferred (budget 12)
-[tmdb] 2 new lookups, 10 re-checks, cache 263, 163 mergeable by id
+[tmdb] weak candidate kept, not searched until 2026-12-26 (1): Buddy -> Buddy
+[tmdb] 0 new lookups, 0 re-checks, cache 263, 163 mergeable by id
 [films] 44 film entries
 [attrs] dropped, neither format nor language (8): IV | Maxim | OCAP | Pkseutu | SEVERAL | TKU & R | Tampere | Varaus20
 [schedule] 17 venue files written, 0 kept as-is
