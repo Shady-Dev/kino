@@ -4559,7 +4559,8 @@
     "matintupa",
     "savonkinot",
     "star",
-    "studio123jarvenpaa"
+    "studio123jarvenpaa",
+    "vihdinkino"
    ],
    "r": 7.0,
    "s": {
@@ -6280,7 +6281,11 @@
   },
   "lex julia": {
    "id": 1450457,
-   "img": "data/posters/c7eca1af3b9c6236.jpg",
+   "img": "data/posters/0e324543625be046.jpg",
+   "kr": "K-12",
+   "krs": [
+    "kinolumo"
+   ],
    "r": 0,
    "s": {
     "en": "Julia travels to her new friend Anna's private island and meets Anna's husband JP, whom she recognises from a past traumatic encounter.",
