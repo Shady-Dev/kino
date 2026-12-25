@@ -36,8 +36,8 @@
 [kinokonepaja] Kino Konepaja: 38 showtimes, 17 dates
 [kinokonepaja] Kino Konepaja: 38 showtimes, 17 dates
 [kinokonepaja] synopses merged: 0
-[run] http: 4 revalidated (304), 79 full, 16 not stored (origin said no-store), 15 cache entries written
+[run] http: 3 revalidated (304), 80 full, 16 not stored (origin said no-store), 16 cache entries written
 [run] hosts: 4 attempted -- kinokonepaja.fi, kinomyyri.fi, www.kinokilta.fi, www.kinolaika.fi
 [run] kinola: 4 venues, 142 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 4 site(s), 181.6s of fetching added up across workers that overlap, longest site 73.6s, longest queue wait 56.1s, 73.7s wall from this module's first fetch starting to its last ending
+[run] timing: 4 site(s), 167.5s of fetching added up across workers that overlap, longest site 68.8s, longest queue wait 50.0s, 69.4s wall from this module's first fetch starting to its last ending
 exit=0
