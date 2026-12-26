@@ -243,6 +243,19 @@
    },
    "tr": ""
   },
+  "angry birds": {
+   "id": 1300926,
+   "img": "data/posters/ce7f0ed16106d59e.jpg",
+   "r": 0,
+   "s": {
+    "en": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
+    "fi": ""
+   },
+   "tr": "https://www.youtube.com/watch?v=FjYzudbOzlY",
+   "ts": [
+    "en"
+   ]
+  },
   "angry birds 3": {
    "id": 1300926,
    "img": "data/posters/ce7f0ed16106d59e.jpg",
@@ -1183,11 +1196,25 @@
    },
    "tr": ""
   },
+  "avengers": {
+   "id": 1003596,
+   "img": "data/posters/b1eae52d6a765de3.jpg",
+   "r": 6.6,
+   "s": {
+    "en": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
+    "fi": ""
+   },
+   "tr": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
+   "ts": [
+    "en"
+   ]
+  },
   "avengers doomsday": {
    "id": 1003596,
    "img": "data/posters/b1eae52d6a765de3.jpg",
    "kr": "K-12",
    "krs": [
+    "alatalo",
     "bioforum",
     "biokaari",
     "biomarlon",
@@ -1201,6 +1228,7 @@
     "cinemantsala",
     "elokuviin",
     "gilda",
+    "huvimylly",
     "isohannu",
     "jarvelankino",
     "kino123",
@@ -1242,6 +1270,7 @@
    "img": "data/posters/b1eae52d6a765de3.jpg",
    "kr": "K-12",
    "krs": [
+    "alatalo",
     "bioforum",
     "biokaari",
     "biomarlon",
@@ -1255,6 +1284,7 @@
     "cinemantsala",
     "elokuviin",
     "gilda",
+    "huvimylly",
     "isohannu",
     "jarvelankino",
     "kino123",
@@ -1394,19 +1424,34 @@
    "tr": ""
   },
   "baletti pähkinänsärkijä": {
+   "id": 1670821,
+   "img": "data/posters/22e038deabae14e8.jpg",
+   "kr": "S",
+   "krs": [
+    "joutsankino",
+    "julia",
+    "kinoiiris",
+    "studio123jarvenpaa"
+   ],
    "r": 0,
    "s": {
-    "en": "",
+    "en": "Created in 1971, John Neumeier's ballet set to Tchaikovsky's music is now a classic performed all over the world. In his reinterpretation of The Nutcracker, the American choreographer transposes young Marie's initiation into the world of dance under the tutelage of ballet master Drosselmeier.",
     "fi": "John Neumeierin Pähkinänsärkijä kutsuu katsojan unelmien ja tanssin maailmaan. Baletti kertoo 12-vuotiaasta Mariesta, joka saa syntymäpäivälahjakseen pähkinänsärkijän ja vaaleanpunaiset kärkitossut. Unessaan hän kohtaa omalaatuisen balettimestari Drosselmeierin, joka johdattaa hänet teatterin ja klassisen baletin taianomaiseen maailmaan. Marie seuraa harjoituksia ja esityksiä, oppii itse tanssimaan sekä löytää vähitellen oman paikkansa näyttämöllä. Samalla Marie kasvaa lapsesta nuoreksi naiseksi, kokee ensirakkautensa ja oivaltaa taiteen voiman. Neumeierin tulkinta on sekä lämmin kasvutarina että kunnianosoitus 1800-luvun suurelle balettimestarille Marius Petipalle, jonka klassiset koreografiat elävät teoksessa uusina viittauksina. Peter Tšaikovskin rakastettu musiikki – kuten Kukkien valssi ja Sokerikeijun tanssi – yhdistyy Jürgen Rosen näyttäviin lavasteisiin ja värikkäisiin pukuihin luoden koko perheelle elämyksen, joka juhlistaa klassisen baletin kauneutta."
    },
-   "tr": ""
+   "tr": "",
+   "ts": [
+    "en"
+   ]
   },
   "baletti pähkinänsärkijä hamburg ballett tshaikovski": {
    "id": 1670821,
    "img": "data/posters/22e038deabae14e8.jpg",
    "kr": "S",
    "krs": [
-    "kinoiiris"
+    "joutsankino",
+    "julia",
+    "kinoiiris",
+    "studio123jarvenpaa"
    ],
    "r": 0,
    "s": {
@@ -1722,12 +1767,17 @@
    ]
   },
   "bts world tour arirang in kaohsiung jakarta live viewing": {
+   "id": 1820088,
+   "img": "data/posters/02e40f3cfd3f9707.jpg",
    "r": 0,
    "s": {
-    "en": "",
+    "en": "End the year with a spectacular finale: BTS LIVE in cinemas. The record-breaking journey continues as BTS’s history-making tour across Asia makes its way to the big screen. Join BTS for the grand year-end finale in Jakarta in December and experience the breathtaking performances and electrifying energy of BTS’s stadium tour. Don't miss your chance to witness BTS WORLD TOUR 'ARIRANG' in all its glory in cinemas worldwide.",
     "fi": "BTS WORLD TOUR ’ARIRANG’ IN KAOHSIUNG: LIVE-STRIIMAUS 21.11. klo 12:45. ja encore tallenne klo 17:00 BTS WORLD TOUR ’ARIRANG’ IN JAKARTA: LIVE STRIIMAUS 29.12. klo 13:45 Ennätyksiä rikkonut matka jatkuu, kun BTS:n historiaa tehnyt Aasian-kiertue saapuu valkokankaalle. Koe BTS:n stadionkiertueen henkeäsalpaavat esitykset ja sähköistävä energia 21. marraskuuta Kaohsiungissa kuultujen yleisön hurrausten ääniin ja 29. joulukuuta Jakartassa järjestettyyn upeaan vuodenpäätösfinaaliin asti. Älä missaa tilaisuutta nähdä BTS WORLD TOUR ‘ARIRANG’ koko loistossaan elokuvateattereissa ympäri maailmaa."
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=xzTFYPnoum8",
+   "ts": [
+    "en"
+   ]
   },
   "buddy": {
    "id": 1514026,
@@ -2776,12 +2826,17 @@
    "tr": ""
   },
   "falstaff salzburg verdi": {
+   "id": 1049887,
+   "img": "data/posters/4d5b1a51f970f1ba.jpg",
    "r": 0,
    "s": {
-    "en": "",
+    "en": "This 2013 Salzburg Festival performance of Falstaff, Giuseppe Verdis late masterwork and crowning achievement, features conductor Zubin Mehta and the Vienna Philharmonic. The staging thought up by Italian director Damiano Michieletto moves the action from a fictitious London to that special care home, the Casa Verdi, a place rich in memories of great days past and impressions of a real-time present. Ambrogio Maestri seems a tailor-made Falstaff. His physique is just right for the part, as are his powerful voice, flair for drama and feeling for the Verdi style. (New York Times)",
     "fi": "Giuseppe Verdin viimeinen ooppera Falstaff saa tässä Damiano Michieletton kekseliäässä ohjauksessa uuden, koskettavan kehyksen. Tapahtumat sijoittuvat Milanon Casa Verdiin – Giuseppe Verdin perustamaan eläköityneiden laulajien ja muusikoiden hoitokotiin. Sen iäkkäät mutta elämäniloiset asukkaat löytävät musiikin voimasta takaisin nuoruutensa loistoon. Yksi talon entisistä oopperatähdistä nukahtaa sohvalle ja näkee unta uransa kuuluisimmasta roolista, Sir John Falstaffista. Menneisyyden hahmot heräävät eloon, ja todellisuus alkaa sulautua uneen, kun Verdin mestarillinen komedia avautuu muistojen, mielikuvituksen ja nykyhetken kiehtovana yhdistelmänä. Alun perin kuvitteelliseen Windsoriin sijoittuva tarina saa Casa Verdissä uuden ulottuvuuden: siitä tulee kertomus vanhuudesta, muistista, rakkaudesta ja teatterin ajattomasta lumosta. Nimiroolissa loistaa aikamme merkittävimpiin Falstaff-tulkitsijoihin kuuluva Ambrogio Maestri, jonka vaikuttava ääni ja vahva näyttämökarisma tekevät hänestä ihanteellisen Sir Johnin. Hänen rinnallaan esiintyvät Fiorenza Cedolins Alicena ja Elisabeth Kulman rouva Quicklyna. Wienin filharmonikkoja johtaa Zubin Mehta, jonka vivahteikas tulkinta tuo Verdin viimeiseen oopperaan sen koko elämänilon, huumorin ja inhimillisen lämmön."
    },
-   "tr": ""
+   "tr": "",
+   "ts": [
+    "en"
+   ]
   },
   "famine 33": {
    "id": 204022,
@@ -3488,12 +3543,14 @@
    "tr": ""
   },
   "hopeatähti kerro kaikille": {
+   "id": 1304530,
+   "img": "data/posters/133d5c0758982817.jpg",
    "r": 0,
    "s": {
     "en": "",
     "fi": "Kerro kaikille on voimaelokuva Amanda Aaltosesta, joka kieltäytyy alistumasta hänelle varattuun köyhän naisen ankeaan kohtaloon ja etsii huimapäisesti onneaan maailmalta. Rangaistukseksi sääntöjen rikkomisesta yhteiskunta anastaa häneltä kaikkein tärkeimmän, vapauden, ja sulkee hänet Seilin saarelle."
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=iUpszeSB7k4"
   },
   "hopeatähti la grazia": {
    "r": 0,
@@ -3520,6 +3577,8 @@
    "tr": ""
   },
   "hopeatähti pirjo i sverige": {
+   "id": 1729175,
+   "img": "data/posters/a8cdd21dca604433.jpg",
    "r": 0,
    "s": {
     "en": "",
@@ -4541,6 +4600,7 @@
    "img": "data/posters/0a4381fbfe4b427a.jpg",
    "kr": "K-7",
    "krs": [
+    "bioforum",
     "biogrand",
     "biorex",
     "biorexkokkola",
@@ -4642,6 +4702,8 @@
    "tr": ""
   },
   "ke kino berliinin sankari": {
+   "id": 1248217,
+   "img": "data/posters/dd69f81e2218dd55.jpg",
    "r": 0,
    "s": {
     "en": "",
@@ -4690,12 +4752,17 @@
    "tr": ""
   },
   "ke kino paper tiger": {
-   "r": 0,
+   "id": 1381273,
+   "img": "data/posters/bbda87a41c61eb80.jpg",
+   "r": 7.1,
    "s": {
-    "en": "",
+    "en": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
     "fi": "Cannesin elokuvajuhlien kilpasarjassa ensi-iltansa saanut Paper Tiger on intensiivinen ja koskettava rikosdraama kahdesta veljeksestä, jotka tavoittelevat amerikkalaista unelmaa, mutta ajautuvat vaaralliseen juoneen. Kun veljekset yrittävät selviytyä venäläismafian vaarallisessa maailmassa, perhesiteet alkavat rakoilla kohtalokkain seurauksin. Tapahtumat uhkaavat heidän perhettään ja koettelevat veljesten välistä luottamusta. Pääosissa ovat Adam Driver, Miles Teller ja Scarlett Johansson. ELokuvan on ohjannut James Gray, joka muistetaan muun muassa elokuvista Ad Astra, Pikku Odessa ja Maahanmuuttaja."
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=dUxQ3ltEEwU",
+   "ts": [
+    "en"
+   ]
   },
   "ke kino romería toivon jäljillä": {
    "r": 0,
@@ -4777,7 +4844,8 @@
     "leffabuumi",
     "regina",
     "savonkinot",
-    "star"
+    "star",
+    "studio123kouvola"
    ],
    "r": 0,
    "s": {
@@ -5081,12 +5149,14 @@
    "tr": ""
   },
   "kirjastokino disclosure day": {
-   "r": 0,
+   "id": 1275779,
+   "img": "data/posters/c1b2e76aa8043a48.jpg",
+   "r": 7.4,
    "s": {
     "en": "",
     "fi": "Lämpimästi tervetuloa KirjastoKinon kolmannelle katselukerralle! Aika : ke 13.1. klo 17 Paikka: kirjaston kotiseutuhuone Elokuva: Disclosure Day (K-12), 2026 Ohjaaja: Steven Spielberg Pääosissa: Emily Blunt, Josh O’Connor, Colin Firth, Eve Hewson ja Colman Domingo. Kesto: 2 h ja 25 min Disclosure Day on Steven Spielbergin tieteiselokuva meteorologista ja kyberturvallisuusanalyytikosta, jotka päätyvät sattumalta salaliiton keskiöön ja vaaralliseen tehtävään, johon liittyy myös maapallon ulkopuolisen elämän salaisuus. KirjastoKino on ilmainen tapahtuma, joka yhdistää elokuvan, mahdollisuuden lainata teemaan sopivia kirjoja ja keskustella. Kirjasto tarjoaa katselunaposteltavaa! Tapahtuma on osa Pakkopullasta polttoaineeksi – Voimaa ja virtaa lukemisesta -hanketta, jonka on rahoittanut Lupa- ja valvontavirasto. Tilaisuus on maksuton!"
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=icDuEHSxE-w"
   },
   "kirjastokino into the wild": {
    "id": 5915,
@@ -5803,16 +5873,30 @@
    },
    "tr": ""
   },
-  "kuvi kanal kirottujen tie": {
-   "id": 1405469,
-   "r": 0,
+  "kuvi die hard vain kuolleen ruumiini yli": {
+   "id": 562,
+   "img": "data/posters/76321f149b809fca.jpg",
+   "r": 7.8,
    "s": {
-    "en": "A boy searches for his lost dog in a forest. His suspicions of a tiger’s presence reveal an illegal hunter’s activities.",
-    "fi": ""
+    "en": "",
+    "fi": "Korkealla, Los Angelesin kattojen yläpuolella, terroristiryhmä on vallannut pilvenpiirtäjän, ottanut sen työntekijöitä panttivangiksi ja julistaneet sodan. Mutta heiltä on jäänyt yksi ihminen huomaamatta... vapaata viettävä poliisi. Yksin... väsynyt... ja kaikkien ainoa toivo. Hän on New York Cityn etsivä John McClane, joka on hiljattain saapunut kaupunkiin viettämään joulua hänestä etääntyneen vaimonsa kanssa. Mutta McClanen odottaessa vaimon toimistojuhlien päättymistä, terroristit iskevät ja valtaavat rakennuksen. Terroristijohtaja Hans Gruberin ja tämän raa'an kätyrin kootessa panttivankeja McClane onnistuu poistumaan huomaamatta. Aseistettuna ainoastaan virka-aseellaan ja oveluudellaan, McClane alkaa yksinäisen sotansa."
+   },
+   "tr": "https://www.youtube.com/watch?v=4Wi28Vsi_ZU",
+   "ts": [
+    "fi"
+   ]
+  },
+  "kuvi kanal kirottujen tie": {
+   "id": 29933,
+   "img": "data/posters/f74c31049e687afa.jpg",
+   "r": 7.7,
+   "s": {
+    "en": "",
+    "fi": "Kanal – kirottujen tie (puol. Kanał) on Andrzej Wajdan ohjaama elokuva vuodelta 1957. Se on toinen osa sotatrilogiasta, jonka ensimmäinen osa on Sukupolvi (1954) ja kolmas osa Tuhkaa ja timanttia (1958). Elokuvan aiheena on toisen maailmansodan aika, syyskuu 1944 ja vastikään puhjennut Varsovan kansannousu."
    },
    "tr": "",
    "ts": [
-    "en"
+    "fi"
    ]
   },
   "kuzma": {
@@ -5880,6 +5964,19 @@
     "fi": "PAIKALLA ELOKUVAA ALUSTAMASSA NÄYTTELIJÄ VILPPU ELEINEN JA OHJAAJA LAURI NURKSE! Alustus alkaa 17:30 ja elokuva n. 18:00. Perheen vastustuksesta huolimatta isä päättää toteuttaa unelmansa eläkepäivistä Espanjassa. Mutta miten Suomen tunnetuin perhe pärjää Espanjan auringon alla torakoiden, salsan ensiaskeleiden ja rantatuolien lomassa? Entä solmiiko isä kiinteistökaupoilla … elämänsä diilin - vai menettääkö hän kaiken?"
    },
    "tr": ""
+  },
+  "kyllä miehet ovat roistoja": {
+   "id": 63182,
+   "img": "data/posters/e9253351e9b32082.jpg",
+   "r": 7.0,
+   "s": {
+    "en": "Bruno, a chauffeur having some problem in keeping a job, meets one morning Mariuccia, a taxi driver’s daughter working as a perfumery’s shop assistant, and trying to impress her, pretending to be rich, uses his employer’s car to took her on a trip to the lakes, but things don’t work as planned and to conquer Mariuccia’s hearth won’t be so easy…",
+    "fi": ""
+   },
+   "tr": "",
+   "ts": [
+    "en"
+   ]
   },
   "käpy selän alla": {
    "id": 195204,
@@ -6818,12 +6915,17 @@
    "tr": ""
   },
   "miehenpuolet": {
+   "id": 1481789,
+   "img": "data/posters/3387dca3b41ca836.jpg",
    "r": 0,
    "s": {
-    "en": "",
+    "en": "In 1980s Sweden, we follow a boy’s love for a mother who tries her best, all the bloody men who come and go, and about not becoming one yourself.",
     "fi": "Joulu 1983. Jälleen yhden rajun riidan jälkeen seitsemänvuotiaan Andrevin äiti paljastaa hänelle salaisuuden: hänen isänsä ei todellisuudessa olekaan hänen isänsä. Sen sijaan että Andrev järkyttyisi, hän innostuu paljastuksen avaamista mahdollisuuksista. Lapsen sitkeydellä hän luovii läpi elämän ja äitinsä enemmän tai vähemmän tuhoisien miessuhteiden. Andrevin äiti vetää miehiä puoleensa vastustamattomalla voimalla, mutta edes hän ei pysty hallitsemaan heidän käytöstään. Miehet ovat kuin taikureita tai taiteilijoita, murhaajia tai varkaita, ja aivan kuten kasvukivut, he ilmaantuvat pyytämättä ja katoavat varoittamatta. ' Elokuva perustuu Andrev Waldenin romaaniin Jävla Karlar."
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=tJLobkre14Y",
+   "ts": [
+    "en"
+   ]
   },
   "miekkailija": {
    "id": 322488,
@@ -7205,12 +7307,17 @@
    "tr": ""
   },
   "nelli rapp portti varjomaailmaan": {
+   "id": 1749531,
+   "img": "data/posters/5929d004eb08464d.jpg",
    "r": 0,
    "s": {
-    "en": "",
+    "en": "When Nelly reunites with her mother, she learns that an ancient vampire intends to open the gateway to the underworld—where a slumbering evil waits to be unleashed. Together with Valle and London, they must stop the vampire before disaster strikes.",
     "fi": "Kun Nelli tapaa jälleen äitinsä, hän saa tietää, että ikivanha vampyyri aikoo avata portin varjomaailmaan, jossa uinuva pahuus odottaa vapautumistaan. Yhdessä Vallen ja Londonin kanssa heidän on pysäytettävä vampyyri ennen kuin on liian myöhäistä. Elokuva on saanut Euroopan unionin Luova Eurooppa -ohjelman tuen."
    },
-   "tr": ""
+   "tr": "",
+   "ts": [
+    "en"
+   ]
   },
   "nelly rapp porten till underjorden": {
    "id": 1749531,
@@ -7348,6 +7455,19 @@
     "fi": "Alfred Hitchcockin psykologinen trilleri sukeltaa alitajunnan maisemiin ja pimeisiin labyrintteihin. Ingrid Bergman esittää psykoanalyytikkoa, joka yrittää paljastaa muistinsa menettäneen miehen salaisuuden. Matka alitajuntaan vie unien, symbolien ja epäilyksen läpi. Kuuluisaa surrealistista unijaksoa värvättiin kuvittamaan Salvador Dalí."
    },
    "tr": ""
+  },
+  "nokkelat pankkirosvot": {
+   "id": 62036,
+   "img": "data/posters/1cd805c1cec577aa.jpg",
+   "r": 6.8,
+   "s": {
+    "en": "The usual gang of robbers are hired by a thief from Milan to steal a suitcase full of money, but troubles will hinder the success of the operation.",
+    "fi": ""
+   },
+   "tr": "",
+   "ts": [
+    "en"
+   ]
   },
   "norma rae": {
    "id": 40842,
@@ -7734,20 +7854,34 @@
    "tr": ""
   },
   "ooppera falstaff": {
+   "id": 1049887,
+   "img": "data/posters/4d5b1a51f970f1ba.jpg",
    "r": 0,
    "s": {
-    "en": "",
+    "en": "This 2013 Salzburg Festival performance of Falstaff, Giuseppe Verdis late masterwork and crowning achievement, features conductor Zubin Mehta and the Vienna Philharmonic. The staging thought up by Italian director Damiano Michieletto moves the action from a fictitious London to that special care home, the Casa Verdi, a place rich in memories of great days past and impressions of a real-time present. Ambrogio Maestri seems a tailor-made Falstaff. His physique is just right for the part, as are his powerful voice, flair for drama and feeling for the Verdi style. (New York Times)",
     "fi": "Giuseppe Verdin viimeinen ooppera Falstaff saa tässä Damiano Michieletton kekseliäässä ohjauksessa uuden, koskettavan kehyksen. Tapahtumat sijoittuvat Milanon Casa Verdiin – Giuseppe Verdin perustamaan eläköityneiden laulajien ja muusikoiden hoitokotiin. Sen iäkkäät mutta elämäniloiset asukkaat löytävät musiikin voimasta takaisin nuoruutensa loistoon. Yksi talon entisistä oopperatähdistä nukahtaa sohvalle ja näkee unta uransa kuuluisimmasta roolista, Sir John Falstaffista. Menneisyyden hahmot heräävät eloon, ja todellisuus alkaa sulautua uneen, kun Verdin mestarillinen komedia avautuu muistojen, mielikuvituksen ja nykyhetken kiehtovana yhdistelmänä. Alun perin kuvitteelliseen Windsoriin sijoittuva tarina saa Casa Verdissä uuden ulottuvuuden: siitä tulee kertomus vanhuudesta, muistista, rakkaudesta ja teatterin ajattomasta lumosta. Nimiroolissa loistaa aikamme merkittävimpiin Falstaff-tulkitsijoihin kuuluva Ambrogio Maestri, jonka vaikuttava ääni ja vahva näyttämökarisma tekevät hänestä ihanteellisen Sir Johnin. Hänen rinnallaan esiintyvät Fiorenza Cedolins Alicena ja Elisabeth Kulman rouva Quicklyna. Wienin filharmonikkoja johtaa Zubin Mehta, jonka vivahteikas tulkinta tuo Verdin viimeiseen oopperaan sen koko elämänilon, huumorin ja inhimillisen lämmön."
    },
-   "tr": ""
+   "tr": "",
+   "ts": [
+    "en"
+   ]
   },
   "ooppera falstaff salzburg verdi": {
+   "id": 1049887,
+   "img": "data/posters/4d5b1a51f970f1ba.jpg",
+   "kr": "S",
+   "krs": [
+    "kinoiiris"
+   ],
    "r": 0,
    "s": {
-    "en": "",
+    "en": "This 2013 Salzburg Festival performance of Falstaff, Giuseppe Verdis late masterwork and crowning achievement, features conductor Zubin Mehta and the Vienna Philharmonic. The staging thought up by Italian director Damiano Michieletto moves the action from a fictitious London to that special care home, the Casa Verdi, a place rich in memories of great days past and impressions of a real-time present. Ambrogio Maestri seems a tailor-made Falstaff. His physique is just right for the part, as are his powerful voice, flair for drama and feeling for the Verdi style. (New York Times)",
     "fi": "Hintaan sisältyy lisäksi paperinen käsiohjelma (mikäli saatavilla) ja väliaikatarjoilu. Varaathan lipun edelliseen iltaan klo 18 mennessä verkossa tai puhelimitse. Tilaamme väliaikatarjoilun siihen mennessä lipun varanneille. Esitys kuuluu erikoisnäytäntöihin – alennuksia tai etuja. Kesä-, sarja-, joulu- ja vapaalippuja ei voi hyödyntää lipun hinnassa."
    },
-   "tr": ""
+   "tr": "",
+   "ts": [
+    "en"
+   ]
   },
   "ooppera madama butterfly": {
    "r": 0,
@@ -7782,6 +7916,10 @@
    "tr": ""
   },
   "ooppera un ballo in maschera arena di verona verdi": {
+   "kr": "S",
+   "krs": [
+    "kinoiiris"
+   ],
    "r": 0,
    "s": {
     "en": "",
@@ -7963,6 +8101,7 @@
    "krs": [
     "kinolaika",
     "savonkinot",
+    "studio123jarvenpaa",
     "tapiola"
    ],
    "r": 7.1,
@@ -8132,6 +8271,19 @@
    },
    "tr": ""
   },
+  "picture postcards with wild flowers": {
+   "id": 453776,
+   "img": "data/posters/4e9ca4772948b92d.jpg",
+   "r": 0,
+   "s": {
+    "en": "In 1970s Romania, Laura, a young architect, becomes pregnant by her married lover, Titel. Desperate and alone, she travels to a remote town for an illegal abortion. There, she meets Irina, a local girl who tries to change her mind.",
+    "fi": ""
+   },
+   "tr": "https://www.youtube.com/watch?v=JN5Z89ySe90",
+   "ts": [
+    "en"
+   ]
+  },
   "pieni amélie": {
    "r": 0,
    "s": {
@@ -8180,12 +8332,17 @@
    ]
   },
   "piirtäjän sopimus": {
-   "r": 0,
+   "id": 10831,
+   "img": "data/posters/c0b86962a5ae85e2.jpg",
+   "r": 7.1,
    "s": {
-    "en": "",
+    "en": "R. Neville, a brash young draftsman, is hired to make a dozen landscape illustrations at the estate of Mr Herbert and his wife Virginia. Aside from monetary compensation, the arrangement includes a sexual liaison offered to Neville by Virginia while her estranged husband is away. But when the murdered body of Mr Herbert is discovered at the estate, mysterious clues found in Neville's drawings point to the identity of the killer.",
     "fi": "Varakkaan maanomistajan vaimo ( Janet Suzman ) palkkaa nuoren taiteilijan ( Anthony Higgins ) piirtämään sarjan piirroksia hänen prameasta maatilastaan miehensä poissaollessa. Yllättäen miehen ruumis löytyy pihamaalta ja tuoreet piirrokset osoittautuvat oleelliseksi murhamysteerin ratkaisussa."
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=CmCMumlxfX0",
+   "ts": [
+    "en"
+   ]
   },
   "pikku kummitus lapanen": {
    "id": 1781923,
@@ -8764,20 +8921,37 @@
    "tr": ""
   },
   "pähkinänsärkijä": {
+   "id": 1670821,
+   "img": "data/posters/22e038deabae14e8.jpg",
    "r": 0,
    "s": {
-    "en": "",
+    "en": "Created in 1971, John Neumeier's ballet set to Tchaikovsky's music is now a classic performed all over the world. In his reinterpretation of The Nutcracker, the American choreographer transposes young Marie's initiation into the world of dance under the tutelage of ballet master Drosselmeier.",
     "fi": "John Neumeierin Pähkinänsärkijä kutsuu katsojan unelmien ja tanssin maailmaan. Baletti kertoo 12-vuotiaasta Mariesta, joka saa syntymäpäivälahjakseen pähkinänsärkijän ja vaaleanpunaiset kärkitossut. Unessaan hän kohtaa omalaatuisen balettimestari Drosselmeierin, joka johdattaa hänet teatterin ja klassisen baletin taianomaiseen maailmaan. Marie seuraa harjoituksia ja esityksiä, oppii itse tanssimaan sekä löytää vähitellen oman paikkansa näyttämöllä. Samalla Marie kasvaa lapsesta nuoreksi naiseksi, kokee ensirakkautensa ja oivaltaa taiteen voiman. Neumeierin tulkinta on sekä lämmin kasvutarina että kunnianosoitus 1800-luvun suurelle balettimestarille Marius Petipalle, jonka klassiset koreografiat elävät teoksessa uusina viittauksina. Peter Tšaikovskin rakastettu musiikki – kuten Kukkien valssi ja Sokerikeijun tanssi – yhdistyy Jürgen Rosen näyttäviin lavasteisiin ja värikkäisiin pukuihin luoden koko perheelle elämyksen, joka juhlistaa klassisen baletin kauneutta."
    },
-   "tr": ""
+   "tr": "",
+   "ts": [
+    "en"
+   ]
   },
   "pähkinänsärkijä hamburg ballett tshaikovski": {
+   "id": 1670821,
+   "img": "data/posters/22e038deabae14e8.jpg",
+   "kr": "S",
+   "krs": [
+    "joutsankino",
+    "julia",
+    "kinoiiris",
+    "studio123jarvenpaa"
+   ],
    "r": 0,
    "s": {
-    "en": "",
+    "en": "Created in 1971, John Neumeier's ballet set to Tchaikovsky's music is now a classic performed all over the world. In his reinterpretation of The Nutcracker, the American choreographer transposes young Marie's initiation into the world of dance under the tutelage of ballet master Drosselmeier.",
     "fi": "John Neumeierin Pähkinänsärkijä kutsuu katsojan unelmien ja tanssin maailmaan. Baletti kertoo 12-vuotiaasta Mariesta, joka saa syntymäpäivälahjakseen pähkinänsärkijän ja vaaleanpunaiset kärkitossut. Unessaan hän kohtaa omalaatuisen balettimestari Drosselmeierin, joka johdattaa hänet teatterin ja klassisen baletin taianomaiseen maailmaan. Marie seuraa harjoituksia ja esityksiä, oppii itse tanssimaan sekä löytää vähitellen oman paikkansa näyttämöllä. Samalla Marie kasvaa lapsesta nuoreksi naiseksi, kokee ensirakkautensa ja oivaltaa taiteen voiman. Neumeierin tulkinta on sekä lämmin kasvutarina että kunnianosoitus 1800-luvun suurelle balettimestarille Marius Petipalle, jonka klassiset koreografiat elävät teoksessa uusina viittauksina. Peter Tšaikovskin rakastettu musiikki – kuten Kukkien valssi ja Sokerikeijun tanssi – yhdistyy Jürgen Rosen näyttäviin lavasteisiin ja värikkäisiin pukuihin luoden koko perheelle elämyksen, joka juhlistaa klassisen baletin kauneutta."
    },
-   "tr": ""
+   "tr": "",
+   "ts": [
+    "en"
+   ]
   },
   "päivien lumo": {
    "id": 1563565,
@@ -8865,12 +9039,17 @@
    "tr": ""
   },
   "på svenska katten i hatten": {
-   "r": 0,
+   "id": 1117898,
+   "img": "data/posters/661a16f929041273.jpg",
+   "r": 7.0,
    "s": {
-    "en": "",
+    "en": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
     "fi": "Tapaa vertaansa vailla oleva Hattukatti! Dr. Seussin vinkeään tyyliin temmeltävä Hattukatti saapuu valkokankaalle ensi kertaa animaatioversiona uudessa huikeassa seikkailussa, jossa Hattukatin koiruudet, taikuus ja vauhti pääsevät valloilleen. Katti on mestari tuomaan iloa lapsille hilpeällä, omintakeisella ja anarkistisella meiningillään, kiidättäen heidät ja yleisön ennen kokemattomalle mielikuvitukselliselle matkalle. Mielikuvituksen ja innoituksen instituutin instituutti heittää sankarimme eteen toistaiseksi hankalimman haasteen: hän saa tehtäväkseen piristää sisaruksia nimeltään Gabby ja Sebastian, jotka eivät tahdo sopeutua uuteen kotikaupunkiinsa. Katti, tuo ylilyönneistään tunnettu kaaoksen kätyri, saa kenties viimeisen tilaisuuden näyttää kyntensä... tai hän on vaarassa menettää taikahattunsa!"
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=tkZpcypT8Z4",
+   "ts": [
+    "en"
+   ]
   },
   "på svenska lilla spöket laban busar vidare": {
    "id": 1781923,
@@ -9724,12 +9903,17 @@
    ]
   },
   "salaisuuksia ja valheita": {
-   "r": 0,
+   "id": 11159,
+   "img": "data/posters/8a5c67a6b521c9b7.jpg",
+   "r": 7.6,
    "s": {
-    "en": "",
+    "en": "After her adoptive mother dies, Hortense, a successful black optometrist, seeks out her birth mother. She's shocked when her research leads her to Cynthia, a working class white woman.",
     "fi": "Salaisuuksia ja valheita on yksi Mike Leighin menestyneimmistä elokuvista. Se voitti Golden Globe -palkinnon, kolme BAFTA-palkintoa, Cannesin elokuvafestivaalien Kultaisen Palmun sekä oli ehdolla viidelle Oscar-palkinnolle. Lontoossa asuva Hortense Cumberbatch ( Marianne Jean-Baptiste ) työskentelee optikkona. Hän on menestynyt ja kuuluu keskiluokkaan. Adoptioäitinsä kuoltua Hortense päättää selvittää juurensa. Hortensen ollessa itse tummaihoinen hämmästyy hän, kun saa tietää äitinsä olevan työväenluokkaan kuuluva valkoihoinen nainen. Hortensian liittyminen kadonneeseen perheeseensä muuttaa sekä häntä että muita perheenjäseiä."
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=V1e9ovKQViw",
+   "ts": [
+    "en"
+   ]
   },
   "savage dawn": {
    "id": 58398,
@@ -10802,6 +10986,19 @@
    },
    "tr": ""
   },
+  "the reenactment": {
+   "id": 35166,
+   "img": "data/posters/8a83cae9489430d7.jpg",
+   "r": 6.7,
+   "s": {
+    "en": "A prosecutor, policemen and teacher take the students Vuica and Nicu to a restaurant to re-enact their drunken brawl there, and have it filmed to show the effects of alcoholism.",
+    "fi": ""
+   },
+   "tr": "",
+   "ts": [
+    "en"
+   ]
+  },
   "the return of the living dead night visions": {
    "r": 0,
    "s": {
@@ -11026,6 +11223,19 @@
     "fi": "Tähtijengin ikimuistoinen avaruusmatka päättyy pakkolaskeutumiseen tuntemattomalle planeetalle: meille kaikille tuttuun Maahan. Laskeutumisen yhteydessä tähtijengin elintärkeän Yumi-Plumi-metsän elämää ylläpitävä järjestelmä tuhoutuu. Tähtijengi tarvitsee sinun apuasi metsän pelastamisessa. Otatko haasteen vastaan? The Stellars - Tähtijengi -planetaarioelokuvassa yhdistyvät avaruusseikkailu, huumori ja ympäristönsuojelun sanoma. Huom! Elokuva on ajoittain vauhdikas, jolloin kuva pyörii kuvulla nopeatempoisesti. Tämä kannattaa ottaa huomioon, jos on taipumusta pahoinvointiin."
    },
    "tr": ""
+  },
+  "the stone wedding": {
+   "id": 244560,
+   "img": "data/posters/d4bbc49d372e033a.jpg",
+   "r": 6.9,
+   "s": {
+    "en": "Two bleak stories about absent love. In the first, a widow is working hard in a desperate attempt to save her dying daughter. The second tells the story of two wandering singers who kidnap a bride from her wedding.",
+    "fi": ""
+   },
+   "tr": "https://www.youtube.com/watch?v=RH2lN6zppaM",
+   "ts": [
+    "en"
+   ]
   },
   "the stranger": {
    "id": 848791,

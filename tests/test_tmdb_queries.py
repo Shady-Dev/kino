@@ -674,7 +674,12 @@ class StandingSeriesStrandTest(unittest.TestCase):
     CASES = (("Kinokopla: Se oli pelkkä sattuma", "Se oli pelkkä sattuma", "Kinokopla"),
              ("Hyvät Kuvat-kerho: No Other Choice", "No Other Choice", "Hyvät Kuvat-kerho"),
              ("Ennakkoensi-ilta: Late Lammas -elokuva: Hämäräpuuhissa",
-              "Late Lammas -elokuva: Hämäräpuuhissa", "Ennakkoensi-ilta"))
+              "Late Lammas -elokuva: Hämäräpuuhissa", "Ennakkoensi-ilta"),
+             # 2026-12-26. "Kuvi: Kanal" had matched a 2024 film called Kuvi.
+             ("Kuvi: Kanal - Kirottujen tie", "Kanal - Kirottujen tie", "Kuvi"),
+             ("Ke-Kino: Paper Tiger", "Paper Tiger", "Ke-Kino"),
+             ("HOPEATÄHTI: Pirjo i Sverige", "Pirjo i Sverige", "HOPEATÄHTI"),
+             ("KirjastoKino: Disclosure Day", "Disclosure Day", "KirjastoKino"))
 
     def test_the_prefix_comes_off_the_search_string_and_the_title(self):
         for published, film, strand in self.CASES:

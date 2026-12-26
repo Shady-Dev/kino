@@ -112,6 +112,9 @@ EVENT_PREFIXES = (
     # 2026-10-30. Riviera's "Afternoon Tea:" is a screening with a tea menu, listed on its
     # event page under the film's own credits.
     "afternoon tea",
+    # 2026-12-26, standing series at Studio 123 Järvenpää, Studio 123 Kouvola, Tähtikino
+    # and Kino Tapio. No other published title begins with one of them and a colon.
+    "ke-kino", "hopeatähti", "kirjastokino", "kuvi",
 )
 
 
