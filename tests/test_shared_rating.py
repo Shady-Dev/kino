@@ -33,6 +33,26 @@ def show(**kw):
     return s
 
 
+class SharedGenresTest(unittest.TestCase):
+    """Kyllä isä osaa Espanjassa has no TMDB genre and eight cinemas print none, 2026-12-26."""
+
+    NAMES = {"35": "Komedia", "18": "Draama"}
+
+    def test_a_genre_two_cinemas_publish_is_shared(self):
+        rows = [show(provider="kinoset", genres="Komedia"),
+                show(provider="finnkino", genres="komedia , Kotimainen"),
+                show(provider="kinolumo", genres="Draama")]
+        self.assertEqual(et.shared_genres(rows, self.NAMES), {1: [35]})
+
+    def test_one_cinema_twice_is_one_source(self):
+        rows = [show(genres="Komedia"), show(genres="Komedia")]
+        self.assertEqual(et.shared_genres(rows, self.NAMES), {})
+
+    def test_an_unknown_word_shares_nothing(self):
+        rows = [show(provider=p, genres="Kotimainen") for p in ("a", "b")]
+        self.assertEqual(et.shared_genres(rows, self.NAMES), {})
+
+
 class SharedRatingTableTest(unittest.TestCase):
     """What `shared_ratings` publishes, and what it refuses to."""
 
@@ -225,6 +245,16 @@ class RunTest(unittest.TestCase):
         self.assertEqual(got["rsrc"], "shared", "no provenance on the borrowed value")
         self.assertEqual(self.area("donor")[0].get("rsrc"), None,
                          "the cinema's own rating was marked as borrowed")
+
+    def test_a_shared_genre_fills_a_blank_and_leaves_a_cinema_s_own(self):
+        self.write(self.cache(), {
+            "a": [dict(title="Yhteinen", provider="kinoset", genres="Komedia", len="95")],
+            "b": [dict(title="Yhteinen", provider="kinolumo", genres="komedia", len="95")],
+            "blank": [dict(title="Yhteinen", provider="riviera", genres="", len="95")],
+        })
+        self.run_pass()
+        self.assertEqual(self.area("blank")[0]["gids"], [35])
+        self.assertNotIn("gids", self.area("a")[0])
 
     def test_films_extra_records_the_value_and_its_sources(self):
         self.write(self.cache(), {

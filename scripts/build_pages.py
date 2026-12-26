@@ -186,6 +186,8 @@ L = {
                    "Henkil\u00f6kohtainen harrastusprojekti, ei sidoksissa teattereihin.",
         "credit_tmdb": "Arvosanat ja kuvaukset: TMDB.",
         "credit_cinema": "Arvosanat: TMDB. Kuvaukset: elokuvateatterit.",
+        "syn_in": {"fi": "Kuvaus on suomeksi.", "sv": "Kuvaus on ruotsiksi.",
+                   "en": "Kuvaus on englanniksi."},
         "credit_both": "Arvosanat: TMDB. Kuvaukset: elokuvateatterit ja TMDB.",
         "contact": "Elokuvateattereille: yhteydenotot ja poistopyynn\u00f6t",
         "source": "L\u00e4hdekoodi",
@@ -254,6 +256,8 @@ L = {
                    "hobbyprojekt, utan koppling till biograferna.",
         "credit_tmdb": "Betyg och beskrivningar: TMDB.",
         "credit_cinema": "Betyg: TMDB. Beskrivningar: biograferna.",
+        "syn_in": {"fi": "Beskrivningen är på finska.", "sv": "Beskrivningen är på svenska.",
+                   "en": "Beskrivningen är på engelska."},
         "credit_both": "Betyg: TMDB. Beskrivningar: biograferna och TMDB.",
         "contact": "F\u00f6r biografer: kontakt och beg\u00e4ran om borttagning",
         "source": "K\u00e4llkod",
@@ -318,6 +322,8 @@ L = {
                    "project, unaffiliated with the cinemas.",
         "credit_tmdb": "Ratings and descriptions: TMDB.",
         "credit_cinema": "Ratings: TMDB. Descriptions: the cinemas.",
+        "syn_in": {"fi": "Description in Finnish.", "sv": "Description in Swedish.",
+                   "en": "Description in English."},
         "credit_both": "Ratings: TMDB. Descriptions: the cinemas and TMDB.",
         "contact": "For cinemas: enquiries and removal requests",
         "source": "Source",
@@ -666,6 +672,8 @@ h3{font-size:1.15rem;font-weight:800;line-height:1.25;letter-spacing:-.01em}
 .votes{color:var(--muted);font-size:.7rem;font-weight:600}
 .meta2{margin-top:5px;color:var(--muted);font-size:.8rem;display:flex;flex-wrap:wrap;gap:4px 14px}
 .syn{color:var(--muted);font-size:.88rem;line-height:1.45;margin-top:6px}
+.synlang{color:var(--muted);font-size:.78rem;margin-top:6px}
+.synlang+.syn{margin-top:2px}
 .times{list-style:none;margin-top:12px;display:flex;flex-wrap:wrap;gap:8px}
 .times.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(240px,100%),1fr))}
 .times.grid>li{display:flex}.times.grid>li>.stub{flex:1 1 auto}
@@ -706,7 +714,7 @@ footer a{color:inherit}
 footer .statuslink a{color:var(--accent-text);font-weight:700;text-decoration:none;display:inline-block;padding:6px 0;min-height:34px}
 footer .statuslink a:hover{text-decoration:underline}
 @media(min-width:561px){.cta{width:fit-content;padding:0 18px}}
-@media(max-width:560px){.wrap{padding:0 14px 28px}.logo{font-size:.82rem;letter-spacing:.08em}.langseg a,.langseg span{min-width:0;padding:0 8px;font-size:.72rem;letter-spacing:.03em}#ghost{--gw:40px;margin-left:-6px}#ghost::after{content:"";position:absolute;left:calc(var(--gw) - 42px);right:-2px;top:calc(var(--gw)*.35 - 22px);bottom:calc(var(--gw)*.35 - 22px)}h1{font-size:1.3rem}.film{display:block}.poster{float:left;margin-right:18px;width:72px;height:104px}.evimg{width:100%;margin:0 0 12px}.times{clear:both}.times>li{flex:1 0 100%}.times.grid{grid-template-columns:1fr}.stub .price{margin-left:auto}h3{font-size:1.02rem}.syn{clear:both;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;line-clamp:3;overflow:hidden}}
+@media(max-width:560px){.wrap{padding:0 14px 28px}.logo{font-size:.82rem;letter-spacing:.08em}.langseg a,.langseg span{min-width:0;padding:0 8px;font-size:.72rem;letter-spacing:.03em}#ghost{--gw:40px;margin-left:-6px}#ghost::after{content:"";position:absolute;left:calc(var(--gw) - 42px);right:-2px;top:calc(var(--gw)*.35 - 22px);bottom:calc(var(--gw)*.35 - 22px)}h1{font-size:1.3rem}.film{display:block}.poster{float:left;margin-right:18px;width:72px;height:104px}.evimg{width:100%;margin:0 0 12px}.times{clear:both}.times>li{flex:1 0 100%}.times.grid{grid-template-columns:1fr}.stub .price{margin-left:auto}h3{font-size:1.02rem}.synlang{clear:both}.syn{clear:both;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;line-clamp:3;overflow:hidden}}
 @media(max-width:360px){.bar{gap:8px}.logo{font-size:.6rem;letter-spacing:.02em}#ghost{margin:0 -8px 0 -2px}}
 @media(max-width:340px),(min-width:361px) and (max-width:370px){#ghost{--gw:30px}}
 @media(max-width:329px){#ghost{--gw:20px}}
@@ -1320,6 +1328,10 @@ def native_synopses():
     return films, by_tmdb
 
 
+# The app's `synPick` order: a text in another language is shown and named as such.
+SYN_ORDER = {"fi": ("fi", "en"), "sv": ("sv", "fi", "en"), "en": ("en", "fi")}
+
+
 def native_syn(shows, lang, native):
     """The card's synopsis from films.json when films-extra has none in `lang`: a Finnkino
     show's own film first, then a Finnkino film with the card's TMDB id. The app sheet
@@ -1410,12 +1422,16 @@ def film_block(title, shows, extra, gmap, lang, t, with_venue, syn_seen, current
     nonfilm = any(s.get("nonFilm") for s in shows)
     fx = {} if nonfilm else extra.get(norm(title)) or {}
     syn = ""
+    syn_lang = lang
     if (title, nonfilm) not in syn_seen:
-        own = (fx.get("s") or {}).get(lang) or ""
-        syn = clip(own or ("" if nonfilm else native_syn(shows, lang, native)))
+        for syn_lang in SYN_ORDER[lang]:
+            own = (fx.get("s") or {}).get(syn_lang) or ""
+            syn = clip(own or ("" if nonfilm else native_syn(shows, syn_lang, native)))
+            if syn:
+                break
         # films-extra lists in `ts` the slots TMDB filled; any other text is a cinema's.
         if syn and syn_src is not None:
-            syn_src.add("tmdb" if own and lang in (fx.get("ts") or ()) else "cinema")
+            syn_src.add("tmdb" if own and syn_lang in (fx.get("ts") or ()) else "cinema")
         syn_seen.add((title, nonfilm))
     # Only same-origin posters: a hot-linked CDN poster would leak the visitor's IP. A
     # film with none keeps its column with a blank tile, so the text does not jump left.
@@ -1460,7 +1476,9 @@ def film_block(title, shows, extra, gmap, lang, t, with_venue, syn_seen, current
             f'<h3>{heading}</h3>'
             + (f'<div class="meta1">{"".join(meta1)}</div>' if meta1 else "")
             + (f'<div class="meta2">{"".join(meta2)}</div>' if meta2 else "")
-            + (f'<p class="syn">{esc(syn)}</p>' if syn else "")
+            + (f'<p class="synlang">{esc(t["syn_in"][syn_lang])}</p>'
+               f'<p class="syn" lang="{syn_lang}">{esc(syn)}</p>' if syn and syn_lang != lang
+               else f'<p class="syn">{esc(syn)}</p>' if syn else "")
             + f'<ul class="times{grid}">{"".join(times)}</ul></div></article>')
 
 

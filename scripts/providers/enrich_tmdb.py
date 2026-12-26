@@ -1072,6 +1072,25 @@ def borrowed_rating(show, table, tol=RUNTIME_TOL_MIN):
         if min(abs(mine - d) for d in e["runtimes"]) > tol:
             return None                   # an alternate cut, not this film
     return e["rating"]
+
+
+def shared_genres(rows, names):
+    """{tmdbId: [genre id]} from the cinemas' own genre texts, for a film TMDB files under
+    no genre. `names` is TMDB's Finnish id -> name map; a genre needs two providers."""
+    ids = {n.casefold(): int(i) for i, n in names.items()}
+    seen = {}
+    for s in rows:
+        for word in re.split(r"[,/]", s.get("genres") or ""):
+            gid = ids.get(word.strip().casefold())
+            if gid:
+                seen.setdefault(s["tmdbId"], {}).setdefault(gid, set()).add(
+                    s.get("provider") or "finnkino")
+    out = {}
+    for fid, genres in seen.items():
+        agreed = sorted(g for g, providers in genres.items() if len(providers) > 1)
+        if agreed:
+            out[fid] = agreed
+    return out
 # --- end shared KAVI classification ----------------------------------------------------
 
 
@@ -1629,6 +1648,10 @@ def main() -> int:
         values = " ".join(f"{r}={'/'.join(ps)}" for r, ps in d["values"].items())
         print(f"[enrich] rating disagreement, nothing shared: {d['title']} "
               f"(tmdb {d['tmdbId']}) {values}")
+    try:
+        genre_table = shared_genres(donors, json.loads(GENRES.read_text())["fi"])
+    except (OSError, ValueError, KeyError):
+        genre_table = {}
     shared_by_key = {}          # films-extra key -> the entry it publishes
     filled = 0
 
@@ -1657,7 +1680,8 @@ def main() -> int:
                 continue
             # Every field is this entry's or absent, so a changed id or an emptied value
             # replaces what run.py carried from the previous file. See publish_fields.
-            if publish_fields(s, c):
+            lent = not (c.get("g") or (s.get("genres") or "").strip())
+            if publish_fields(s, {**c, "g": genre_table.get(c["i"])} if lent else c):
                 changed = True
             if publish_poster(s, c):
                 changed = True

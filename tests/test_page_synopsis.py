@@ -69,6 +69,43 @@ class NativeSynopsisTest(unittest.TestCase):
         self.assertEqual(syn([finnkino()], native=None), "")
 
 
+class OtherLanguageTest(unittest.TestCase):
+    """A text in another language is shown and named, in the app's order (2026-12-26)."""
+
+    def card(self, slots, lang):
+        extra = {"mysteerinäytös": {"s": slots, "ts": ["en"]}}
+        used = set()
+        html = bp.film_block("Mysteerinäytös", [finnkino()], extra, {lang: {}}, lang,
+                             bp.L[lang], False, set(), current_year=2026, syn_src=used)
+        return html, used
+
+    def test_each_page_language_names_the_text_it_borrowed(self):
+        for lang, slots, note, src_lang in (
+                ("fi", {"fi": "", "en": "A quiet film."}, "Kuvaus on englanniksi.", "en"),
+                ("sv", {"fi": "Hiljainen.", "en": "Quiet."}, "Beskrivningen är på finska.", "fi"),
+                ("en", {"fi": "Hiljainen.", "sv": "Tyst."}, "Description in Finnish.", "fi")):
+            with self.subTest(lang=lang):
+                html, _ = self.card(slots, lang)
+                self.assertIn(f'<p class="synlang">{note}</p><p class="syn" lang="{src_lang}">'
+                              f'{slots[src_lang]}</p>', html)
+
+    def test_the_page_s_own_language_carries_no_note(self):
+        html, _ = self.card({"fi": "Hiljainen.", "en": "Quiet."}, "fi")
+        self.assertIn('<p class="syn">Hiljainen.</p>', html)
+        self.assertNotIn("synlang", html)
+
+    def test_the_credit_follows_the_slot_that_was_printed(self):
+        self.assertEqual(self.card({"en": "Quiet."}, "fi")[1], {"tmdb"})
+        self.assertEqual(self.card({"fi": "Hiljainen."}, "en")[1], {"cinema"})
+
+    def test_the_order_is_the_app_s(self):
+        app = (bp.ROOT / "index.html").read_text(encoding="utf-8")
+        self.assertIn("const order = lang === 'en' ? ['en','fi']", app)
+        self.assertIn(": lang === 'sv' ? ['sv','fi','en']", app)
+        self.assertEqual(bp.SYN_ORDER, {"fi": ("fi", "en"), "sv": ("sv", "fi", "en"),
+                                        "en": ("en", "fi")})
+
+
 class NativeIndexTest(unittest.TestCase):
     """Only an id Finnkino's pass trusted maps a TMDB id to a Finnkino film."""
 
