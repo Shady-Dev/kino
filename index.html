@@ -8,7 +8,7 @@
 <html lang="fi">
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-A6TR8zZzqz1bQJXjHoNNe4jctLOZRIRkyBIcvvLHKx8=' 'sha256-rdkYs2oBjOxEOzulJRrOEKxqqIyKNtkzjlC0WUkTe9o=' 'sha256-eHhYmaYsPw5EJMM63VUnyu4VgwkQM1NNSxb5+Awsgdg=' https://eu-assets.i.posthog.com; connect-src 'self' https://eu.i.posthog.com; img-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; worker-src 'self'; manifest-src 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-A6TR8zZzqz1bQJXjHoNNe4jctLOZRIRkyBIcvvLHKx8=' 'sha256-rdkYs2oBjOxEOzulJRrOEKxqqIyKNtkzjlC0WUkTe9o=' 'sha256-kdXmPIDJZdJdYc9T2Cuotl0ObPcWDndrJimcy3AJD1s=' https://eu-assets.i.posthog.com; connect-src 'self' https://eu.i.posthog.com; img-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; worker-src 'self'; manifest-src 'self'">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Leffavuoro – elokuvat ja näytösajat</title>
 <meta name="theme-color" content="#111318">
@@ -4853,9 +4853,8 @@
   // every provider synopsis was Finnish by assumption.
   //
   // sv falls back to fi and then en, which is exactly what a Swedish reader saw while no
-  // Swedish text existed, so nothing changes for a film that has none. fi and en are
-  // untouched: TMDB has a Finnish overview for only some films, so each falls back to the
-  // other rather than showing nothing.
+  // Swedish text existed, so nothing changes for a film that has none. fi and en fall back
+  // to each other and then to sv, so a text in any language is shown (2026-12-26).
   //
   // A fallback used to be silent: the Swedish sheet drew Swedish controls around a Finnish
   // synopsis with nothing saying so (docs/research/flow-review.md, 2026-09-22). This answers with the
@@ -4864,9 +4863,9 @@
   // fallback list is how the text and the label would come to disagree.
   function synPick(s, lang){
     if(!s) return { text: '', from: '' };
-    const order = lang === 'en' ? ['en','fi']
+    const order = lang === 'en' ? ['en','fi','sv']
                 : lang === 'sv' ? ['sv','fi','en']
-                : ['fi','en'];
+                : ['fi','en','sv'];
     for(const k of order){ if(s[k]) return { text: s[k], from: k }; }
     return { text: '', from: '' };
   }

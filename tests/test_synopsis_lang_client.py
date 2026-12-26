@@ -2,8 +2,8 @@
 
 `index.html` is frozen; the maintainer authorised this one exception on 2026-09-16, for the
 Swedish selection and nothing else. So what the change may and may not do is worth pinning:
-Swedish gains a slot of its own and falls back the way it always did, and Finnish and
-English are unchanged.
+Swedish gains a slot of its own and falls back the way it always did. Since 2026-12-26
+Finnish and English readers get the Swedish text when it is the only one.
 
 From 2026-09-22 the same block also answers *which* slot the text came from, so the sheet
 can label a synopsis that is not in the reader's language; `tests/test_synopsis_note.py`
@@ -96,19 +96,31 @@ class SelectionTest(unittest.TestCase):
         self.assertEqual(self.case("fi_only")["sv"], FI)
         self.assertEqual(self.case("en_only")["sv"], EN)
 
-    def test_finnish_is_unchanged_by_the_swedish_slot(self):
+    def test_every_combination_of_languages(self):
+        """The maintainer's order, 2026-12-26: a text in any language is shown."""
+        for name, fi, sv, en in (
+                ("all", "fi", "sv", "en"), ("fi_en", "fi", "fi", "en"),
+                ("fi_sv", "fi", "sv", "fi"), ("sv_and_en", "en", "sv", "en"),
+                ("fi_only", "fi", "fi", "fi"), ("sv_only", "sv", "sv", "sv"),
+                ("en_only", "en", "en", "en"), ("empty", "", "", ""),
+                ("none", "", "", ""), ("undef", "", "", "")):
+            for lang, want in (("fi", fi), ("sv", sv), ("en", en)):
+                with self.subTest(case=name, lang=lang):
+                    self.assertEqual(self.got["__from"][name][lang], want)
+                    self.assertEqual(self.case(name)[lang],
+                                     {"fi": FI, "sv": SV, "en": EN, "": ""}[want])
+
+    def test_finnish_takes_swedish_last(self):
         self.assertEqual(self.case("all")["fi"], FI)
         self.assertEqual(self.case("fi_en")["fi"], FI)
         self.assertEqual(self.case("en_only")["fi"], EN)
-        self.assertEqual(self.case("sv_only")["fi"], "",
-                         "a Finnish reader is never shown the Swedish text")
+        self.assertEqual(self.case("sv_only")["fi"], SV)
         self.assertEqual(self.case("sv_and_en")["fi"], EN)
 
-    def test_english_is_unchanged_by_the_swedish_slot(self):
+    def test_english_takes_swedish_last(self):
         self.assertEqual(self.case("all")["en"], EN)
         self.assertEqual(self.case("fi_only")["en"], FI)
-        self.assertEqual(self.case("sv_only")["en"], "",
-                         "an English reader is never shown the Swedish text")
+        self.assertEqual(self.case("sv_only")["en"], SV)
 
     def test_nothing_to_show_is_an_empty_string_in_every_language(self):
         for name in ("empty", "none", "undef"):

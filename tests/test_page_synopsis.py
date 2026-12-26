@@ -89,6 +89,29 @@ class OtherLanguageTest(unittest.TestCase):
                 self.assertIn(f'<p class="synlang">{note}</p><p class="syn" lang="{src_lang}">'
                               f'{slots[src_lang]}</p>', html)
 
+    def test_every_combination_of_languages(self):
+        text = {"fi": "Hiljainen.", "sv": "Tyst.", "en": "Quiet."}
+        notes = {"fi": {"en": "Kuvaus on englanniksi.", "sv": "Kuvaus on ruotsiksi."},
+                 "sv": {"fi": "Beskrivningen är på finska.",
+                        "en": "Beskrivningen är på engelska."},
+                 "en": {"fi": "Description in Finnish.", "sv": "Description in Swedish."}}
+        for have, fi, sv, en in (
+                (("fi", "sv", "en"), "fi", "sv", "en"), (("fi", "en"), "fi", "fi", "en"),
+                (("fi", "sv"), "fi", "sv", "fi"), (("sv", "en"), "en", "sv", "en"),
+                (("fi",), "fi", "fi", "fi"), (("sv",), "sv", "sv", "sv"),
+                (("en",), "en", "en", "en"), ((), None, None, None)):
+            for lang, want in (("fi", fi), ("sv", sv), ("en", en)):
+                with self.subTest(have=have, lang=lang):
+                    html, used = self.card({k: text[k] for k in have}, lang)
+                    drawn = "".join(re.findall(r'<p class="syn(?:lang)?".*?</p>', html))
+                    if want is None:
+                        self.assertEqual((drawn, used), ("", set()))
+                    elif want == lang:
+                        self.assertEqual(drawn, f'<p class="syn">{text[want]}</p>')
+                    else:
+                        self.assertEqual(drawn, f'<p class="synlang">{notes[lang][want]}</p>'
+                                                f'<p class="syn" lang="{want}">{text[want]}</p>')
+
     def test_the_page_s_own_language_carries_no_note(self):
         html, _ = self.card({"fi": "Hiljainen.", "en": "Quiet."}, "fi")
         self.assertIn('<p class="syn">Hiljainen.</p>', html)
@@ -100,10 +123,11 @@ class OtherLanguageTest(unittest.TestCase):
 
     def test_the_order_is_the_app_s(self):
         app = (bp.ROOT / "index.html").read_text(encoding="utf-8")
-        self.assertIn("const order = lang === 'en' ? ['en','fi']", app)
+        self.assertIn("const order = lang === 'en' ? ['en','fi','sv']", app)
         self.assertIn(": lang === 'sv' ? ['sv','fi','en']", app)
-        self.assertEqual(bp.SYN_ORDER, {"fi": ("fi", "en"), "sv": ("sv", "fi", "en"),
-                                        "en": ("en", "fi")})
+        self.assertIn(": ['fi','en','sv'];", app)
+        self.assertEqual(bp.SYN_ORDER, {"fi": ("fi", "en", "sv"), "sv": ("sv", "fi", "en"),
+                                        "en": ("en", "fi", "sv")})
 
 
 class NativeIndexTest(unittest.TestCase):

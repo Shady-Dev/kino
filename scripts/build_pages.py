@@ -1329,7 +1329,7 @@ def native_synopses():
 
 
 # The app's `synPick` order: a text in another language is shown and named as such.
-SYN_ORDER = {"fi": ("fi", "en"), "sv": ("sv", "fi", "en"), "en": ("en", "fi")}
+SYN_ORDER = {"fi": ("fi", "en", "sv"), "sv": ("sv", "fi", "en"), "en": ("en", "fi", "sv")}
 
 
 def native_syn(shows, lang, native):

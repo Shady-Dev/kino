@@ -42,6 +42,7 @@ const EN = 'In English.';
 const CASES = {
   all:        { fi: FI, sv: SV, en: EN },
   fi_en:      { fi: FI, en: EN },          // what every entry looks like today
+  fi_sv:      { fi: FI, en: '', sv: SV },
   fi_only:    { fi: FI, en: '' },
   en_only:    { fi: '', en: EN },
   sv_only:    { fi: '', en: '', sv: SV },
