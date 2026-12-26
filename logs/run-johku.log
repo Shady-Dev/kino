@@ -1,73 +1,82 @@
-[biomarilyn] 16 screening(s) in 2 schedule block(s), 5 film page(s) read
-[biomarilyn] prices for 16 of 16 screening(s); 3 of 3 price scheme(s) read establish an ordinary ticket, from 2 shows.json read(s)
-[biomarilyn] 9 coming-soon entry/entries with no time, left out: Asterix: Nubian valtakunta, Cancel 2, Cocomelon -elokuva, Hyviä Vuosia, I Play Rocky, Ice Age 6-Kiehumispiste, Narnia : Taikurin Sisarenpoika, Risto Räppääjä ja Viimeinen Tötterö
+[biomarilyn] 13 screening(s) in 2 schedule block(s), 5 film page(s) read
+[biomarilyn] prices for 13 of 13 screening(s); 3 of 3 price scheme(s) read establish an ordinary ticket, from 2 shows.json read(s)
+[biomarilyn] 10 coming-soon entry/entries with no time, left out: Asterix: Nubian valtakunta, Beekeeper 2, Cancel 2, Cocomelon -elokuva, Hyviä Vuosia, I Play Rocky, Ice Age 6-Kiehumispiste, Narnia : Taikurin Sisarenpoika
+[biomarilyn] left out as the page does: 3 already started, 0 not in the catalogue
 [biomarilyn] 1 synopsis/synopses withheld, no language settled: Angry Birds-elokuva 3
-[biomarilyn] Bio Marilyn: 16 showtimes, 5 dates
-[biomarilyn] Bio Marilyn: 16 showtimes, 5 dates
+[biomarilyn] Bio Marilyn: 13 showtimes, 4 dates
+[biomarilyn] Bio Marilyn: 13 showtimes, 4 dates
 [biomarilyn] synopses merged: 0
-[vihdinkino] 44 screening(s) in 1 schedule block(s), 13 film page(s) read
-[vihdinkino] prices for 43 of 44 screening(s); 3 of 3 price scheme(s) read establish an ordinary ticket, from 3 shows.json read(s)
+[vihdinkino] 40 screening(s) in 1 schedule block(s), 12 film page(s) read
+[vihdinkino] prices for 39 of 40 screening(s); 3 of 3 price scheme(s) read establish an ordinary ticket, from 3 shows.json read(s)
+[vihdinkino] left out as the page does: 4 already started, 0 not in the catalogue
 [vihdinkino] 3 synopsis/synopses withheld, no language settled: Angry Birds -elokuva 3, Lapin sota, Wild Horse Nine
-[vihdinkino] Vihdin Kino: 44 showtimes, 12 dates
-[vihdinkino] Vihdin Kino: 44 showtimes, 12 dates
+[vihdinkino] Vihdin Kino: 40 showtimes, 11 dates
+[vihdinkino] Vihdin Kino: 40 showtimes, 11 dates
 [vihdinkino] synopses merged: 0
-[bioforum] 19 screening(s) in 1 schedule block(s), 10 film page(s) read
-[bioforum] prices for 19 of 19 screening(s); 4 of 4 price scheme(s) read establish an ordinary ticket, from 4 shows.json read(s)
+[bioforum] 17 screening(s) in 1 schedule block(s), 10 film page(s) read
+[bioforum] prices for 17 of 17 screening(s); 4 of 4 price scheme(s) read establish an ordinary ticket, from 4 shows.json read(s)
+[bioforum] left out as the page does: 2 already started, 0 not in the catalogue
 [bioforum] 2 synopsis/synopses withheld, no language settled: Jumanji: Open World, På svenska: Angry Birds 3
-[bioforum] Bio Forum: 19 showtimes, 7 dates
-[bioforum] Bio Forum: 19 showtimes, 7 dates
+[bioforum] Bio Forum: 17 showtimes, 7 dates
+[bioforum] Bio Forum: 17 showtimes, 7 dates
 [bioforum] synopses merged: 0
 [kinokulma] 43 screening(s) in 1 schedule block(s), 10 film page(s) read
-[kinokulma] prices for 37 of 37 screening(s); 4 of 4 price scheme(s) read establish an ordinary ticket, from 3 shows.json read(s)
+[kinokulma] prices for 38 of 38 screening(s); 4 of 4 price scheme(s) read establish an ordinary ticket, from 2 shows.json read(s)
+[kinokulma] left out as the page does: 1 already started, 0 not in the catalogue
 [kinokulma] 1 hall-hire title(s) over 1 row(s) left out: Salivaraus
-[kinokulma] 2 product(s) the site lists as not a film over 5 row(s) left out: Olemme vapaalla, Oulaisten Valovoima ry
+[kinokulma] 2 product(s) the site lists as not a film over 4 row(s) left out: Olemme vapaalla, Oulaisten Valovoima ry
 [kinokulma] 2 synopsis/synopses withheld, no language settled: Angry Birds -elokuva 3, Dyyni: Osa kolme
-[kinokulma] Kinokulma: 37 showtimes, 20 dates
-[kinokulma] Kinokulma: 37 showtimes, 20 dates
+[kinokulma] Kinokulma: 38 showtimes, 20 dates
+[kinokulma] Kinokulma: 38 showtimes, 20 dates
 [kinokulma] synopses merged: 0
-[kinohannikainen] 16 screening(s) in 1 schedule block(s), 5 film page(s) read
-[kinohannikainen] prices for 16 of 16 screening(s); 3 of 3 price scheme(s) read establish an ordinary ticket, from 3 shows.json read(s)
+[kinohannikainen] 14 screening(s) in 1 schedule block(s), 5 film page(s) read
+[kinohannikainen] prices for 14 of 14 screening(s); 3 of 3 price scheme(s) read establish an ordinary ticket, from 3 shows.json read(s)
+[kinohannikainen] left out as the page does: 2 already started, 0 not in the catalogue
 [kinohannikainen] 1 synopsis/synopses withheld, no language settled: ANGRY BIRDS - ELOKUVA 3
-[kinohannikainen] Kino Hannikainen: 16 showtimes, 5 dates
-[kinohannikainen] Kino Hannikainen: 16 showtimes, 5 dates
+[kinohannikainen] Kino Hannikainen: 14 showtimes, 5 dates
+[kinohannikainen] Kino Hannikainen: 14 showtimes, 5 dates
 [kinohannikainen] synopses merged: 0
-[kinovirta] 16 screening(s) in 1 schedule block(s), 5 film page(s) read
-[kinovirta] prices for 16 of 16 screening(s); 2 of 2 price scheme(s) read establish an ordinary ticket, from 2 shows.json read(s)
+[kinovirta] 13 screening(s) in 1 schedule block(s), 5 film page(s) read
+[kinovirta] prices for 13 of 13 screening(s); 2 of 2 price scheme(s) read establish an ordinary ticket, from 2 shows.json read(s)
+[kinovirta] left out as the page does: 3 already started, 0 not in the catalogue
 [kinovirta] 1 synopsis/synopses withheld, no language settled: Dyyni: Osa Kolme
-[kinovirta] Kino Virta: 16 showtimes, 5 dates
-[kinovirta] Kino Virta: 16 showtimes, 5 dates
+[kinovirta] Kino Virta: 13 showtimes, 5 dates
+[kinovirta] Kino Virta: 13 showtimes, 5 dates
 [kinovirta] synopses merged: 0
 [kulttuurimylly] 13 screening(s) in 1 schedule block(s), 7 film page(s) read
 [kulttuurimylly] prices for 13 of 13 screening(s); 2 of 2 price scheme(s) read establish an ordinary ticket, from 2 shows.json read(s)
-[kulttuurimylly] 2 synopsis/synopses withheld, no language settled: Perhekino: Angry Birds 3, Perhekino: Astrid Lindgrenin Joulutarinoita FI dub.
+[kulttuurimylly] left out as the page does: 2 already started, 0 not in the catalogue
+[kulttuurimylly] 2 synopsis/synopses withheld, no language settled: Perhekino: Angry Birds 3 FI dub., Perhekino: Astrid Lindgrenin Joulutarinoita FI dub.
 [kulttuurimylly] Kino Kulttuurimylly: 13 showtimes, 5 dates
-[kulttuurimylly] strand prefix split off 10 showtimes
+[kulttuurimylly] strand prefix split off 9 showtimes
 [kulttuurimylly] Kino Kulttuurimylly: 13 showtimes, 5 dates
 [kulttuurimylly] synopses merged: 0
-[elokuviin] 50 screening(s) in 4 schedule block(s), 7 film page(s) read
-[elokuviin] prices for 50 of 50 screening(s); 4 of 4 price scheme(s) read establish an ordinary ticket, from 4 shows.json read(s)
+[elokuviin] 39 screening(s) in 4 schedule block(s), 7 film page(s) read
+[elokuviin] prices for 39 of 39 screening(s); 4 of 4 price scheme(s) read establish an ordinary ticket, from 4 shows.json read(s)
 [elokuviin] 32 coming-soon entry/entries with no time, left out: Cancel 2, Gatto, Hyviä vuosia, I Play Rocky, Ice Age 6: Kiehumispiste, K-Pop: The Debut, Narnia: Taikurin sisarenpoika, Risto Räppääjä ja viimeinen tötterö
 [elokuviin] 2 private screening(s) (YKSITYISNÄYTÖS!) left out
+[elokuviin] left out as the page does: 11 already started, 0 not in the catalogue
 [elokuviin] 1 synopsis/synopses withheld, no language settled: Angry Birds -elokuva 3
-[elokuviin] Sun Kino: 13 showtimes, 5 dates
-[elokuviin] Kino Kyntäjä: 17 showtimes, 6 dates
-[elokuviin] Y-Kino: 13 showtimes, 6 dates
-[elokuviin] Alareksi: 7 showtimes, 4 dates
-[elokuviin] Sun Kino: 13 showtimes, 5 dates
-[elokuviin] Kino Kyntäjä: 17 showtimes, 6 dates
-[elokuviin] Y-Kino: 13 showtimes, 6 dates
-[elokuviin] Alareksi: 7 showtimes, 4 dates
+[elokuviin] Sun Kino: 10 showtimes, 4 dates
+[elokuviin] Kino Kyntäjä: 13 showtimes, 5 dates
+[elokuviin] Y-Kino: 11 showtimes, 6 dates
+[elokuviin] Alareksi: 5 showtimes, 3 dates
+[elokuviin] Sun Kino: 10 showtimes, 4 dates
+[elokuviin] Kino Kyntäjä: 13 showtimes, 5 dates
+[elokuviin] Y-Kino: 11 showtimes, 6 dates
+[elokuviin] Alareksi: 5 showtimes, 3 dates
 [elokuviin] synopses merged: 0
-[kuvatahti] 49 screening(s) in 2 schedule block(s), 10 film page(s) read
-[kuvatahti] prices for 49 of 49 screening(s); 2 of 2 price scheme(s) read establish an ordinary ticket, from 2 shows.json read(s)
+[kuvatahti] 40 screening(s) in 2 schedule block(s), 10 film page(s) read
+[kuvatahti] prices for 40 of 40 screening(s); 2 of 2 price scheme(s) read establish an ordinary ticket, from 2 shows.json read(s)
+[kuvatahti] left out as the page does: 9 already started, 0 not in the catalogue
 [kuvatahti] 3 synopsis/synopses withheld, no language settled: Angry Birds -elokuva 3, Dyyni: Osa kolme, Lapin sota
-[kuvatahti] Kuvala: 19 showtimes, 5 dates
-[kuvatahti] Kauttuan Kuva: 30 showtimes, 5 dates
-[kuvatahti] Kuvala: 19 showtimes, 5 dates
-[kuvatahti] Kauttuan Kuva: 30 showtimes, 5 dates
+[kuvatahti] Kuvala: 16 showtimes, 4 dates
+[kuvatahti] Kauttuan Kuva: 24 showtimes, 4 dates
+[kuvatahti] Kuvala: 16 showtimes, 4 dates
+[kuvatahti] Kauttuan Kuva: 24 showtimes, 4 dates
 [kuvatahti] synopses merged: 0
-[run] http: 0 revalidated (304), 110 full, 31 not stored (origin said no-store), 0 cache entries written
+[run] http: 0 revalidated (304), 108 full, 30 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 11 attempted -- bioforum.fi, biomarilyn.johku.com, elokuviin.info, kinokulma.fi, kinovirta.johku.com, kulttuurimylly.johku.com, kuvatahti.johku.com, vihdinkino.fi, www.biomarilyn.com, www.kinohannikainen.net, www.kuvatahti.fi
-[run] johku: 13 venues, 260 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 9 site(s), 230.6s of fetching added up across workers that overlap, longest site 38.1s, longest queue wait 87.2s, 72.5s wall from this module's first fetch starting to its last ending
+[run] johku: 13 venues, 227 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
+[run] timing: 9 site(s), 258.6s of fetching added up across workers that overlap, longest site 39.8s, longest queue wait 97.1s, 79.7s wall from this module's first fetch starting to its last ending
 exit=0

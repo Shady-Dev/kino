@@ -323,6 +323,19 @@
     "en"
    ]
   },
+  "angry birds 3 fi dub": {
+   "id": 1300926,
+   "img": "data/posters/ce7f0ed16106d59e.jpg",
+   "r": 0,
+   "s": {
+    "en": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
+    "fi": ""
+   },
+   "tr": "https://www.youtube.com/watch?v=FjYzudbOzlY",
+   "ts": [
+    "en"
+   ]
+  },
   "angry birds 3 suomi dub": {
    "id": 1300926,
    "img": "data/posters/ce7f0ed16106d59e.jpg",
@@ -1811,8 +1824,10 @@
    "img": "data/posters/88d3e7e5ff525ffe.jpg",
    "kr": "K-7",
    "krs": [
+    "alatalo",
     "kinokulma",
     "kinolumo",
+    "kinopiispanristi",
     "kinotervakoski",
     "levisummit"
    ],
