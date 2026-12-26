@@ -8,16 +8,18 @@ It has showtimes for 160 venues in 116 cities across 99 providers. The full list
 
 ## What it does
 
-- Each showtime shows the film's poster, TMDB rating, age limit, runtime, genres and
-  language. Ticket prices and sold-out marks are shown when the cinema publishes them.
+- You see the film's poster, TMDB rating, age limit, runtime, genres and language. Prices
+  and sold-out notices appear when the cinema provides them.
+- Cancelled screenings stay in the list with the time crossed out and a "cancelled" label.
+  The price and ticket link are removed.
 - Tapping a showtime opens the cinema's own booking page. Cinemas that only take
   reservations open their programme page instead. Heureka's planetarium opens its ticket
   shop because the screening is included in a general admission ticket.
 - Cities with more than one venue get a combined view that shows the same film from
   different chains as one card. The same goes for 15 regions, and the picker switches between
   its 116 cities and those regions. Pääkaupunkiseutu, for example, is one row in the picker
-  instead of four cities. A region groups towns that are close enough for a cinema in one
-  to replace a cinema in another.
+  instead of four cities. The towns in a region are close enough that you could go to the
+  cinema in any of them.
 - The picker search ignores diacritics. "jarvela" finds Järvelä and "capital region"
   finds Pääkaupunkiseutu.
 - The app can be installed as a PWA and shows the last loaded schedule when offline.
@@ -49,8 +51,8 @@ the cinema does not provide them. It never overwrites the cinema's own text. The
 `mirror_posters.py` copies the posters to this site, `build_pages.py` builds the static
 pages and the run commits everything.
 
-Each fetcher writes its exit code to its own log in `logs/`. A failing cinema does not stop
-the others. The committed logs are the authoritative record of each run.
+Each fetcher writes its exit code to its own log in `logs/`. If one cinema fails,
+the others still run. The committed logs show how each run went.
 
 [docs/architecture.md](docs/architecture.md) explains how the pieces fit together.
 [IDEAS.md](IDEAS.md) lists open work. [docs/archive/](docs/archive/) holds dated decision
@@ -142,9 +144,10 @@ A showtime has `eventId, title, original, start (ISO, Europe/Helsinki), theatre,
 img, len, rating, genres, lang, method, soldOut`. Every provider except Finnkino also adds
 `price, provider, venue`. The enrichment step adds `tmdbId, gids, tmdb, votes, tr, oyear`,
 which are TMDB's id, genre ids, score, vote count, trailer and the film's first release
-year. Optional fields are `age`, `year` (the release year as the cinema publishes it) and,
-for Finnkino, `rd`, the premiere date while it is still in the future. The TMDB search uses
-`original` and `year` when they exist and the title alone otherwise.
+year. The optional fields are `age`, `year` (the release year given by the cinema) and
+`cancelled` (`true` if the cinema has cancelled the screening). Finnkino also includes `rd`
+for films that have yet to premiere. It gives the premiere date. The TMDB search uses
+`original` and `year` when available and the title alone otherwise.
 
 `rating` is the **film's** age classification. `age` is an extra limit set by the
 **screening**. A licensed auditorium can be 18+ whatever the film's rating, and Heureka's
@@ -152,9 +155,15 @@ planetarium admits children from five. TMDB fields (`tmdbId`, `tmdb`, `votes`, `
 `tr`, `oyear` and a TMDB poster in `img`) are only written for a trusted match, which means
 an exact title or a hand-written alias id. A weak match could merge two different films into
 one card. A TMDB poster is marked with `isrc: "tmdb"`, and a cinema's own poster has no
-mark. When a cinema leaves `rating` blank, it can be borrowed from another chain showing the
-same trusted match, and it is then marked `rsrc: "shared"`. In `films-extra.json` an entry
-filled by TMDB records its `id`, and `ts` lists the synopsis languages that came from TMDB.
+mark.
+
+If a cinema leaves `rating` blank, the rating is copied from other cinemas showing the same
+film and marked `rsrc: "shared"`. All cinemas that give a rating must agree. If neither TMDB
+nor the cinema lists any genres, `gids` gets the genres that at least two other providers
+list for the film. Finnkino's own showtimes are left as they are.
+
+In `films-extra.json` an entry filled by TMDB records its `id`, and `ts` lists the synopsis
+languages that came from TMDB.
 TMDB fields stay in the area files only while some venue shows the film, and
 `tmdb-titles.json` keeps all of them.
 
@@ -226,11 +235,10 @@ YouTube. GitHub Pages hosts the site and logs requests like any host.
 
 Analytics use **PostHog EU Cloud**. The browser makes two requests. One loads the bundle
 from `eu-assets.i.posthog.com`, pinned to version 1.434.2 and its sha-384 hash with
-`integrity`. The other sends events to `eu.i.posthog.com`. Cookieless does not mean
-anonymous. PostHog receives the IP address and the request headers and derives an
-identifier from them on its server. An IP address counts as personal data under the GDPR,
-and this project does not claim otherwise. There are no cookies, browser storage
-identifiers, person profiles or session recordings.
+`integrity`. The other sends events to `eu.i.posthog.com`. PostHog receives your IP
+address and request headers and uses them to generate an identifier on its server. This means
+the analytics are not anonymous. An IP address is personal data under the GDPR. The site uses
+no cookies, browser storage identifiers, person profiles or session recordings.
 
 `analyticsScrub()` in `index.html` drops every event that is not in the table below and
 every property that is not listed for that event. This includes the 43 properties the
@@ -349,9 +357,12 @@ read in parallel, but each cinema gets one request at a time, at the pace its ad
 The app has no code that contacts a cinema.
 
 Normally the local providers are read four times a day. The cloud providers are read after
-each local run and on GitHub's schedule, which sometimes runs late or not at all. This is
-the usual cadence and nothing enforces it. A manual run adds one more. Booking, payment and
-admin endpoints are never called.
+each local run and on GitHub's schedule, which sometimes runs late or not at all. Nothing
+enforces these times. You can also start a run by hand. Booking, payment and admin endpoints
+are never called.
+
+Some cinemas on eTiketti are paused because the platform started showing bot checks. They are
+marked `parked` in the registry, and nothing is fetched from them.
 
 This is a personal, non-commercial project and is not affiliated with any cinema. A cinema
 that does not want to be included can be removed by deleting one registry entry. See

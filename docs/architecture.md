@@ -86,7 +86,9 @@ list is in [README.md](../README.md) under "Data shape"; the structural points a
   `data/films-extra.json`, keyed by normalised title, rather than repeated on every show. A
   synopsis is keyed by language inside that: `fi` and `en`, plus `sv` where a cinema
   publishes a native Swedish one. An adapter declares the language on its `_syn`; a bare
-  string means Finnish, which is what every adapter published before 2026-09-16. TMDB's
+  string means Finnish, which is what every adapter published before 2026-09-16. If a
+  description isn't available in the reader's language, the app and the generated pages show
+  it in another language and tell the reader which one (`synPick`, `SYN_ORDER`). TMDB's
   fields there are a projection of `data/tmdb-titles.json` for films some area file shows;
   an entry for a film none shows keeps only its text (E10, 2026-09-26).
 - `data/providers.json` and the client's offline fallback list are **generated** from the
@@ -98,7 +100,7 @@ list is in [README.md](../README.md) under "Data shape"; the structural points a
 ## The order of a run
 
     fetch (per site, paced per host; on the cloud half one pool across every module)
-      -> one show shape, checked at the boundary
+      -> one show shape, checked at the boundary; a title ending in PERUTTU sets `cancelled`
       -> enrich_tmdb.py      ratings, trailers, synopses, posters a provider lacks
       -> mirror_posters.py   every remote poster copied under data/posters/
       -> build_pages.py      the indexable pages and sitemap.xml
