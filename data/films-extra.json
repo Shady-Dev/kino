@@ -1984,6 +1984,7 @@
     "kinokonepaja",
     "kinokulma",
     "orion",
+    "sheryl",
     "tapiola"
    ],
    "r": 8.0,
@@ -2513,7 +2514,7 @@
   "dyyni osa kolme ennakkonäytös": {
    "id": 1170608,
    "img": "data/posters/e0d0640ca8bfc6cd.jpg",
-   "r": 7.3,
+   "r": 7.4,
    "s": {
     "en": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
     "fi": "Denis Villeneuven ohjaama ja Villeneuven sekä Brian K. Vaughanin yhdessä käsikirjoittama Dyyni: Osa kolme perustuu Frank Herbertin romaaniin Dyynin messias ja tarjoaa eeppisen päätöksen Villeneuven trilogialle. Elokuvan pääosissa ovat Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankolé, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson ja Javier Bardem, ja uusina tulokkaina nähdään Nakoa-Wolf Momoa ja Ida Brooke."
@@ -4257,7 +4258,7 @@
     "gilda",
     "star"
    ],
-   "r": 7.2,
+   "r": 7.1,
    "s": {
     "en": "After the death of their father leaves their family facing financial uncertainty, sisters Elinor and Marianne Dashwood are forced to leave their home and start anew in the countryside. As they navigate the rigid expectations of Regency society, the sisters find themselves caught between love, heartbreak and social convention – Elinor guided by restraint, Marianne by passion. Georgia Oakley’s fresh adaptation of Jane Austen’s classic explores the enduring tensions between reason and feeling, and the complicated paths women must take to find love and independence. An irresistible new take on Jane Austen’s iconic Sense and Sensibility: a charming, witty, and deeply relatable story of love and sisterhood starring Daisy Edgar-Jones and Esmé Creed-Miles.",
     "fi": "Uusi, vastustamaton tulkinta Jane Austenin ikonisesta Järki ja tunteet -teoksesta: hurmaava, nokkela ja syvästi samaistuttava tarina rakkaudesta ja sisaruudesta. Pääosissa loistavat Daisy Edgar-Jones ja Esmé Creed-Miles"
@@ -11865,7 +11866,8 @@
    "krs": [
     "kinokilta",
     "kinokonepaja",
-    "kinokulma"
+    "kinokulma",
+    "sheryl"
    ],
    "r": 0,
    "s": {
@@ -12188,5 +12190,5 @@
    "tr": ""
   }
  },
- "generated": "2026-12-25"
+ "generated": "2026-12-26"
 }
