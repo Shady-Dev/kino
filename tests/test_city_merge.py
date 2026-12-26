@@ -235,6 +235,15 @@ class WhatTheScreeningKeeps(unittest.TestCase):
         self.assertNotIn("2D", h)
         self.assertNotIn("class=f>LUXE", h)
 
+    def test_a_cancelled_screening_says_so_and_links_nowhere(self):
+        for with_venue in (True, False):
+            with self.subTest(with_venue=with_venue):
+                h = self.render([show("F", aud="Sali 1") | {"cancelled": True}],
+                                with_venue=with_venue)
+                self.assertIn("<span class=f>peruttu<", h)
+                self.assertRegex(h, r'<span class="?stub[^>]* cancelled')
+                self.assertNotIn("<a class", h)
+
     def test_a_tag_that_states_how_the_booking_stands_is_not_drawn(self):
         """A page carries no sold-out state. Cinema Niagara and Kino Pirtti publish one in
         `method` (2026-10-18)."""

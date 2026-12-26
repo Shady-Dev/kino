@@ -216,6 +216,9 @@ def publish_site(mod, site, per_venue, now, order=0, confirmed=False):
     split = sum(bool(strands.apply(s)) for shows in per_venue.values() for s in shows)
     if split:
         print(f"[{label}] strand prefix split off {split} showtimes")
+    off = sum(bool(common.mark_cancelled(s)) for shows in per_venue.values() for s in shows)
+    if off:
+        print(f"[{label}] {off} showtime(s) marked cancelled from the title")
 
     # Nothing this site owns is published until all of it has serialized. `check_shows`
     # above is contract validation and catches a malformed venue before any write, but it

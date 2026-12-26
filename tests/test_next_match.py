@@ -82,7 +82,7 @@ class WiringTest(unittest.TestCase):
         body = HTML[HTML.index("function nextMatchInfo()"):HTML.index("function nextMatchLink()")]
         self.assertIn("jsonCache[state.area]", body)
         # The list's own predicate and the Helsinki date, not a UTC slice.
-        self.assertIn("nextMatch(all, state.filter, state.dateStr, new Date(), passFilters, fiDate)", body)
+        self.assertIn("nextMatch(all, state.filter, state.dateStr, new Date(), s => !s.cancelled && passFilters(s), fiDate)", body)
         self.assertNotIn("state.shows", body)          # the day-narrowed list is not the source
 
     def test_the_action_reuses_the_date_path_and_the_button_style(self):

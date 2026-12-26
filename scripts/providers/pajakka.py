@@ -20,8 +20,8 @@ What shapes the parser:
 - **Film and non-film stay apart.** Text after the clocks is a note, and a row with one is
   left out unless the note says the film starts: "MA 26.10. KLO 16:30 alkaen lukupiiri" is
   a reading circle and "MA 26.10. KLO 18:00 elokuva alkaa" is the screening.
-- **A cancelled row is struck through** (`<del>`) and followed by "PERUTTU!", and is left
-  out. So is a row whose clock is not set yet, "SU 1.11 KLO ? ilmoitetaan myöhemmin".
+- **A cancelled row is struck through** (`<del>`) and followed by "PERUTTU!", and is
+  published with `cancelled`. A struck row without that word is left out. So is a row whose clock is not set yet, "SU 1.11 KLO ? ilmoitetaan myöhemmin".
 - **The rating** is the `ikaraja_{n|s}` image, or the sentence "kielletty alle N" or
   "sallittu kaikenikäisille" where a post has no image.
 - **No poster of the site's own is published** (maintainer, 2026-10-21), so a poster comes
@@ -54,6 +54,7 @@ LIST_RE = re.compile(r"ESITYKSET\s*:", re.I)
 INLINE_RE = re.compile(r"</?(?:strong|b|em|i|u|span|a|font)\b[^>]*>", re.I)
 TAG_RE = re.compile(r"<[^>]+>")
 DEL_RE = re.compile(r"<del\b[^>]*>(.*?)</del>", re.S | re.I)
+OFF_RE = re.compile(r"\bPERUTTU\b!*", re.I)
 STRUCK, STRUCK_END = "\x01", "\x02"
 RUNTIME_RE = re.compile(r"\b(\d{1,2})\s*h\s*(\d{1,2})\s*min\b", re.I)
 DATE_RE = re.compile(r"^(ma|ti|ke|to|pe|la|su)\s+(\d{1,2})\.(\d{1,2})\.?(?:\s+(.*))?$", re.I)
@@ -119,32 +120,35 @@ def clocks(rest):
 
 
 def screenings(after, today, report):
-    """The list's lines -> [(date, hour, minute)]. Skipped rows are counted in `report`."""
+    """The list's lines -> [(date, hour, minute, cancelled)]. Skipped rows are counted in
+    `report`."""
     out, pending, struck = [], None, False
     for line in after:
-        here = struck or STRUCK in line or "PERUTTU" in line.upper()
+        off = bool(OFF_RE.search(line))
+        here = (struck or STRUCK in line) and not off
         struck = (struck or STRUCK in line) and STRUCK_END not in line
-        line = line.replace(STRUCK, " ").replace(STRUCK_END, " ").strip()
+        line = OFF_RE.sub(" ", line.replace(STRUCK, " ").replace(STRUCK_END, " ")).strip()
         d = DATE_RE.match(line)
         if d:
             day, month = int(d.group(2)), int(d.group(3))
             year = resolve_year(day, month, today, weekday_index(d.group(1)), WINDOW)
             pending = None
             if here:
-                report["cancelled"] += 1
+                report["struck"] += 1
                 continue
             if year is None:
                 report["undated"] += 1
                 continue
             date = datetime.date(year, month, day)
             if not d.group(4):
-                pending = date
+                pending = date, off
                 continue
             got = clocks(d.group(4))
         elif pending and KLO_RE.match(line):
-            date, got, pending = pending, clocks(line), None
+            (date, before), got, pending = pending, clocks(line), None
+            off = off or before
             if here:
-                report["cancelled"] += 1
+                report["struck"] += 1
                 continue
         else:
             continue
@@ -155,7 +159,8 @@ def screenings(after, today, report):
         if note and not STARTS_RE.match(note):
             report["noted"] += len(times)
             continue
-        out += [(date, h, m) for h, m in times]
+        report["cancelled"] += len(times) if off else 0
+        out += [(date, h, m, off) for h, m in times]
     return out
 
 
@@ -164,7 +169,7 @@ def rows(site, posts, today=None):
     today = today or datetime.datetime.now(FI).date()
     venue = site["venues"][0]
     out = []
-    report = {"posts": 0, "films": 0, "not_film": 0, "cancelled": 0, "untimed": 0,
+    report = {"posts": 0, "films": 0, "not_film": 0, "cancelled": 0, "struck": 0, "untimed": 0,
               "noted": 0, "undated": 0}
     for p in posts:
         report["posts"] += 1
@@ -180,7 +185,7 @@ def rows(site, posts, today=None):
         link = p.get("link") or ""
         slug = link.rstrip("/").rsplit("/", 1)[-1] or str(p.get("id") or "")
         rating = rating_of(content, lines(content))
-        for date, h, m in screenings(lines(content[split.end():]), today, report):
+        for date, h, m, off in screenings(lines(content[split.end():]), today, report):
             out.append({
                 "eventId": slug, "title": title, "original": "", "len": minutes,
                 "rating": rating, "genres": genres, "method": "", "theatre": venue["name"],
@@ -189,6 +194,7 @@ def rows(site, posts, today=None):
                                            tzinfo=FI).isoformat(),
                 "url": link, "img": "", "lang": lang, "soldOut": False, "price": "",
                 "provider": site["provider"], "venue": venue["id"],
+                **({"cancelled": True} if off else {}),
             })
     out.sort(key=lambda s: (s["start"], s["title"]))
     return out, report
@@ -221,7 +227,8 @@ def fetch_site(site, today=None):
           f"{len(days)} dates, {report['films']} film post(s) of {report['posts']}")
     for key, what in (("not_film", "post(s) with no screening list or no runtime, not read"),
                       ("noted", "row(s) whose note is not the film starting, left out"),
-                      ("cancelled", "cancelled row(s), left out"),
+                      ("cancelled", "row(s) marked cancelled"),
+                      ("struck", "struck row(s) that do not say cancelled, left out"),
                       ("untimed", "row(s) with no clock yet, left out"),
                       ("undated", "row(s) whose date no candidate year holds, left out")):
         if report[key]:

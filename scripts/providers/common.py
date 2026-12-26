@@ -538,6 +538,8 @@ class Show(typing.TypedDict):
     no `price`, which the client tolerated only because priceLabel reads `r.price || ''`.
     Every frontend bug on the day multi-provider landed came from a field only Finnkino
     populated, so a key present with an empty value is the rule and a missing key is not.
+    `cancelled: True` is an optional key: the source lists the screening and says it is off.
+    The client and the pages label it and neither links it nor offers a price.
     An adapter may add keys of its own (`_syn`, `age`, `movieUrl`); a TypedDict does not
     validate at runtime, so the test is the check, not this class.
     """
@@ -569,6 +571,35 @@ class Show(typing.TypedDict):
 
 
 SHOW_KEYS = tuple(Show.__annotations__)
+
+
+# "Teatteri Rajapinta: Monttu auki (PERUTTU)", Kannusali 2026-12-26. In capitals only, and
+# without brackets only after a title that is not all capitals itself.
+CANCELLED_WORD = "PERUTTU"
+
+
+def split_cancelled(title):
+    """`Monttu auki (PERUTTU)` -> ("Monttu auki", True); any other title comes back as is."""
+    t = (title or "").strip()
+    boxed = t.endswith(")")
+    word = ("(" if boxed else "") + CANCELLED_WORD
+    t = (t[:-1] if boxed else t).rstrip("!")
+    rest = t[:-len(word)]
+    if not t.endswith(word) or not (boxed or rest[-1:].isspace()):
+        return title, False
+    rest = rest.rstrip(" \u00a0-\u2013:")
+    if not rest or (not boxed and rest == rest.upper()):
+        return title, False
+    return rest, True
+
+
+def mark_cancelled(show):
+    """Move a title's closing PERUTTU into `cancelled`. -> whether it did."""
+    show["title"], off = split_cancelled(show.get("title"))
+    if off:
+        show["original"] = split_cancelled(show.get("original"))[0]
+        show.update(cancelled=True, soldOut=False, price="")
+    return off
 
 
 def has_future_shows(path, today_iso):
@@ -632,6 +663,10 @@ def check_shows(per_venue, label, venue_ids=()):
                     raise RuntimeError(f"{label}: venue {vid}: {k!r} is "
                                        f"{type(s[k]).__name__}, not {t.__name__} "
                                        f"(title {s.get('title')!r})")
+            if not isinstance(s.get("cancelled", False), bool):
+                raise RuntimeError(f"{label}: venue {vid}: 'cancelled' is "
+                                   f"{type(s['cancelled']).__name__}, not bool "
+                                   f"(title {s.get('title')!r})")
             if not s["start"] or not s["venue"] or s["venue"] != vid:
                 raise RuntimeError(f"{label}: venue {vid}: a show with start {s['start']!r} "
                                    f"filed under venue {s['venue']!r} (title {s['title']!r})")

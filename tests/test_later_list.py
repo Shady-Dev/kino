@@ -84,6 +84,11 @@ class LineTest(unittest.TestCase):
         self.assertNotIn("2D", html)
         self.assertNotIn("Loppuunmyyty", html)
 
+    def test_a_cancelled_screening_says_so_and_links_nowhere(self):
+        html = self.line(cancelled=True, aud="Sali 1")
+        self.assertIn('<span class="lf">peruttu, Sali 1</span>', html)
+        self.assertNotIn("<a ", html)
+
     def test_the_time_links_to_the_screenings_own_url_and_only_an_absolute_one(self):
         self.assertIn('href="https://example.fi/naytos" rel="nofollow noopener"', self.line())
         self.assertNotIn("<a ", self.line(url="/suhteellinen"))

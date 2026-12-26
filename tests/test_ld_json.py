@@ -83,6 +83,15 @@ class LdJsonOfferTest(unittest.TestCase):
         out = bp.ld_json(days_priced(*prices), TODAY, "Helsinki", {})
         return [n for n in json.loads(out)["@graph"] if n["@type"] == "ScreeningEvent"]
 
+    def test_a_cancelled_screening_is_marked_and_makes_no_offer(self):
+        days = days_priced("12€", "12€")
+        next(iter(days[TODAY.isoformat()].values()))[0]["cancelled"] = True
+        off, on = [n for n in json.loads(bp.ld_json(days, TODAY, "Helsinki", {}))["@graph"]
+                   if n["@type"] == "ScreeningEvent"]
+        self.assertEqual(off["eventStatus"], "https://schema.org/EventCancelled")
+        self.assertNotIn("offers", off)
+        self.assertNotIn("eventStatus", on)
+
     def test_a_zero_price_keeps_the_event_and_its_url_but_no_offer(self):
         for price in ("0€", "0,00€", "0.00€"):
             with self.subTest(price=price):

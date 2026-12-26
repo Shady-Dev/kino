@@ -105,6 +105,7 @@ h3{font-size:1.15rem;font-weight:800;line-height:1.25;letter-spacing:-.01em}
 .stub .price::before,.stub .price::after{content:"";position:absolute;left:-4px;width:8px;height:8px;border-radius:50%;background:var(--bg);border:1px solid var(--line)}
 .stub .price::before{top:-5px}.stub .price::after{bottom:-5px}
 .stub .price:empty{flex:0 0 16px;width:16px;padding:0}
+.stub.cancelled{filter:grayscale(1)}.stub.cancelled .time{text-decoration:line-through;color:var(--muted)}
 .grid .stub .price:empty{width:16px;min-width:16px;padding:0}
 .stub:hover,.stub:active,.stub:focus-visible{--sq:var(--accent);border-top-color:var(--accent);border-right-color:var(--accent);border-bottom-color:var(--accent)}
 .stub:not([class*="chain-"]):hover,.stub:not([class*="chain-"]):active,.stub:not([class*="chain-"]):focus-visible{border-left-color:var(--accent)}

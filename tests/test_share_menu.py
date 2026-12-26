@@ -75,7 +75,7 @@ class ShareMarkupTest(unittest.TestCase):
         stub = sheet_stub()
         self.assertIn('return `<div class="tk"><a class="stub${cls}${tint}"', stub)
         self.assertIn("</a>${more}</div>`;", stub)
-        self.assertIn("const more = past ? '' : `<button class=\"more\" type=\"button\" data-i=\"${s._i}\"", stub)
+        self.assertIn("const more = past || s.cancelled ? '' : `<button class=\"more\" type=\"button\" data-i=\"${s._i}\"", stub)
         self.assertIn('aria-haspopup="menu" aria-expanded="false">${DOTS}</button>', stub)
         self.assertIn('aria-label="${esc(L[lang].aActions)}"', stub)
         # cards and the Ajat list are untouched: one wrapper, in the sheet
@@ -189,7 +189,7 @@ class ShareMarkupTest(unittest.TestCase):
         """Added 2026-09-20. Beside the tickets, never on them: a ticket-level label
         would repeat the same instruction on every row of a long run."""
         self.assertEqual(len(re.findall(r'class="menuhint"', HTML)), 1)
-        self.assertIn("all.some(x => x.start >= now)", HTML,
+        self.assertIn("all.some(x => x.start >= now && !x.cancelled)", HTML,
                       "no cue where every screening has gone and no ticket has a menu")
         self.assertIn("${days ? hint : ''}", HTML, "no cue on a sheet with nothing in it")
         self.assertNotIn('class="stub"', re.search(r'const hint = .*?: \'\';', HTML, re.S).group(0))

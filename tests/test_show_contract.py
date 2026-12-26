@@ -694,6 +694,20 @@ class CheckShowsAtTheBoundaryTest(unittest.TestCase):
             self.run_with([self.show(), bad])
         self.assertEqual(list(run.OUT.iterdir()), [])
 
+    def test_a_title_closing_with_peruttu_is_published_as_cancelled(self):
+        self.run_with([self.show(title="Monttu auki (PERUTTU)", price="10\u20ac"),
+                       self.show(eventId="e2", title="Ilta PERUTTU!"),
+                       self.show(eventId="e3", title="Peruttu ilta"),
+                       self.show(eventId="e4", title="H\u00c4\u00c4T PERUTTU")])
+        shows = json.loads((run.OUT / "area-v1.json").read_text())["shows"]
+        self.assertEqual({s["title"]: (s.get("cancelled", False), s["price"]) for s in shows},
+                         {"Monttu auki": (True, ""), "Ilta": (True, ""),
+                          "Peruttu ilta": (False, ""), "H\u00c4\u00c4T PERUTTU": (False, "")})
+
+    def test_a_cancelled_that_is_not_a_bool_fails_the_site(self):
+        with self.assertRaisesRegex(RuntimeError, r"'cancelled' is str, not bool"):
+            self.run_with([self.show(cancelled="yes")])
+
     def test_a_wrong_type_fails_the_site(self):
         with self.assertRaisesRegex(RuntimeError, r"'soldOut' is str, not bool"):
             self.run_with([self.show(), self.show(soldOut="no")])

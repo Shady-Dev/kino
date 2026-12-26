@@ -8,7 +8,7 @@
 <html lang="fi">
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-A6TR8zZzqz1bQJXjHoNNe4jctLOZRIRkyBIcvvLHKx8=' 'sha256-rdkYs2oBjOxEOzulJRrOEKxqqIyKNtkzjlC0WUkTe9o=' 'sha256-X9qgmPtpqkIuICSBa4GuwHwFUHzYpgThs35h0Be984k=' https://eu-assets.i.posthog.com; connect-src 'self' https://eu.i.posthog.com; img-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; worker-src 'self'; manifest-src 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-A6TR8zZzqz1bQJXjHoNNe4jctLOZRIRkyBIcvvLHKx8=' 'sha256-rdkYs2oBjOxEOzulJRrOEKxqqIyKNtkzjlC0WUkTe9o=' 'sha256-eHhYmaYsPw5EJMM63VUnyu4VgwkQM1NNSxb5+Awsgdg=' https://eu-assets.i.posthog.com; connect-src 'self' https://eu.i.posthog.com; img-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; worker-src 'self'; manifest-src 'self'">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Leffavuoro – elokuvat ja näytösajat</title>
 <meta name="theme-color" content="#111318">
@@ -905,6 +905,8 @@
   .stub.sold{opacity:.55; pointer-events:none; filter:grayscale(1)}
   .stub.sold .time{text-decoration:line-through}
   .stub.past .time{color:var(--past)}
+  .stub.cancelled{pointer-events:none; filter:grayscale(1)}
+  .stub.cancelled .time{text-decoration:line-through; color:var(--past)}
   /* The sheet's ticket and its menu button, side by side in one wrapper: the button is
      outside the anchor (a button inside a link is neither), 40 px square, dots in
      currentColor, muted at rest and accent while its menu is open. A past ticket has
@@ -1450,7 +1452,7 @@
          vTheatres:'teatteria', aVenueView:'Selaa kaupunkeja tai alueita',
          favCta:'Tallenna', favCtaLong:'Tallenna oma teatteri',
          allIn:'{city} – kaikki teatterit', manySources:'useita lähteitä',
-         soldout:'loppuunmyyty', tFrom:'Alkaen', tAll:'Kaikki ajat', tFromA:'Näytä näytökset, jotka alkavat tähän aikaan tai sen jälkeen', tNone:'Valittuna aikana tai sen jälkeen ei ole näytöksiä.', staleOne:'näytöstiedot eivät ole päivittyneet', staleSite:'Tarkista ohjelmisto: {host}', staleStatus:'Katso palvelun tila', parkedOne:'Teatterin lipunmyyntij\u00e4rjestelm\u00e4n teknisten rajoitusten vuoksi ajantasaiset n\u00e4yt\u00f6sajat eiv\u00e4t t\u00e4ll\u00e4 hetkell\u00e4 n\u00e4y t\u00e4\u00e4ll\u00e4.', parkedSite:'Katso n\u00e4yt\u00f6sajat teatterin sivuilta', checking:'Tarkistetaan päivityksiä…',
+         soldout:'loppuunmyyty', cancelled:'peruttu', tFrom:'Alkaen', tAll:'Kaikki ajat', tFromA:'Näytä näytökset, jotka alkavat tähän aikaan tai sen jälkeen', tNone:'Valittuna aikana tai sen jälkeen ei ole näytöksiä.', staleOne:'näytöstiedot eivät ole päivittyneet', staleSite:'Tarkista ohjelmisto: {host}', staleStatus:'Katso palvelun tila', parkedOne:'Teatterin lipunmyyntij\u00e4rjestelm\u00e4n teknisten rajoitusten vuoksi ajantasaiset n\u00e4yt\u00f6sajat eiv\u00e4t t\u00e4ll\u00e4 hetkell\u00e4 n\u00e4y t\u00e4\u00e4ll\u00e4.', parkedSite:'Katso n\u00e4yt\u00f6sajat teatterin sivuilta', checking:'Tarkistetaan päivityksiä…',
          nomatch:'Valitulle päivälle ei löytynyt näytöksiä näillä hakuehdoilla.',
          searchCtx:'Hakusi: \u201d{query}\u201d', filtersCtx:'Suodattimet: {list}',
          widenTo:'Laajenna hakua: {area}', widenHelsinki:'Etsi Helsingistä',
@@ -1525,7 +1527,7 @@
          vTheatres:'biografer', aVenueView:'Bläddra bland städer eller områden',
          favCta:'Spara', favCtaLong:'Spara som startvy',
          allIn:'{city} – alla biografer', manySources:'flera källor',
-         soldout:'slutsåld', tFrom:'Från', tAll:'Alla tider', tFromA:'Visa visningar som börjar vid denna tid eller senare', tNone:'Inga visningar vid eller efter den valda tiden.', staleOne:'visningstiderna har inte uppdaterats', staleSite:'Kontrollera programmet: {host}', staleStatus:'Se tjänstens status', parkedOne:'P\u00e5 grund av tekniska begr\u00e4nsningar i biografens biljettsystem visas inga aktuella visningstider h\u00e4r just nu.', parkedSite:'Se visningstiderna p\u00e5 biografens webbplats', checking:'Kontrollerar visningstiderna…',
+         soldout:'slutsåld', cancelled:'inställd', tFrom:'Från', tAll:'Alla tider', tFromA:'Visa visningar som börjar vid denna tid eller senare', tNone:'Inga visningar vid eller efter den valda tiden.', staleOne:'visningstiderna har inte uppdaterats', staleSite:'Kontrollera programmet: {host}', staleStatus:'Se tjänstens status', parkedOne:'P\u00e5 grund av tekniska begr\u00e4nsningar i biografens biljettsystem visas inga aktuella visningstider h\u00e4r just nu.', parkedSite:'Se visningstiderna p\u00e5 biografens webbplats', checking:'Kontrollerar visningstiderna…',
          nomatch:'Inga visningar matchar dina filter på det valda datumet.',
          searchCtx:'Din sökning: \u201d{query}\u201d', filtersCtx:'Filter: {list}',
          widenTo:'Utöka sökningen: {area}', widenHelsinki:'Sök i Helsingfors',
@@ -1594,7 +1596,7 @@
          vTheatres:'cinemas', aVenueView:'Browse cities or areas',
          favCta:'Save', favCtaLong:'Save as home theatre',
          allIn:'{city} – all cinemas', manySources:'multiple sources',
-         soldout:'sold out', tFrom:'From', tAll:'All times', tFromA:'Show screenings starting at or after this time', tNone:'No screenings at or after the selected time.', staleOne:'schedule has not refreshed', staleSite:'Check the programme: {host}', staleStatus:'See service status', parkedOne:'Showtimes are currently unavailable here because of a technical limitation in the cinema\u2019s ticketing system.', parkedSite:'See showtimes on the cinema\u2019s website', checking:'Checking for updates…',
+         soldout:'sold out', cancelled:'cancelled', tFrom:'From', tAll:'All times', tFromA:'Show screenings starting at or after this time', tNone:'No screenings at or after the selected time.', staleOne:'schedule has not refreshed', staleSite:'Check the programme: {host}', staleStatus:'See service status', parkedOne:'Showtimes are currently unavailable here because of a technical limitation in the cinema\u2019s ticketing system.', parkedSite:'See showtimes on the cinema\u2019s website', checking:'Checking for updates…',
          nomatch:'No screenings match your filters on the selected date.',
          searchCtx:'Your search: \u201c{query}\u201d', filtersCtx:'Filters: {list}',
          widenTo:'Broaden search: {area}', widenHelsinki:'Search in Helsinki',
@@ -4109,10 +4111,11 @@
     main.innerHTML = timesLegend + bar + rows.map(s => {
       const past = s.start < now;
       const t = fiTime(s.start);
-      const cls = past ? ' past' : (s.soldOut ? ' sold' : '');
+      const cls = past ? ' past' : (s.cancelled ? ' cancelled' : s.soldOut ? ' sold' : '');
       const where = venueName(s);
       const tint = tinted && s.provider ? ` chain-${esc(s.provider)}` : '';
       const sold = s.soldOut && !past ? L[state.lang].soldout : '';
+      const off = s.cancelled ? L[state.lang].cancelled : '';
       // The screening's tags pass the stub rule: a format the room name already says
       // ("LUXE 6" and LUXE, "1 Plus" and Plus, IMAX and IMAX) is not said twice on one
       // line, and plain 2D goes as it does on every stub.
@@ -4121,7 +4124,7 @@
       // One fact each, the room kept on one line; the language's two parts last, as on
       // every ticket, with "Textning:" capitalised only when nothing precedes it.
       const pre = [['theatre-tag', multi ? esc(where) : ''], ['room', esc(s.aud || '')],
-                   ['', ageGlyph(s)], ['', esc(sold)], ['', esc(s.rating || '')],
+                   ['', ageGlyph(s)], ['', esc(off)], ['', esc(sold)], ['', esc(s.rating || '')],
                    ['', s.len ? esc(s.len)+' '+L[state.lang].min : ''],
                    ...tags.map(x => ['', esc(x)])].filter(x => x[1]);
       const facts = [...pre, ...langParts(s.lang, !pre.length).map(x => ['', esc(x)])];
@@ -4354,7 +4357,7 @@
     const cache = jsonCache[state.area];
     if(!cache || !Array.isArray(cache.shows)) return null;
     const all = cache.shows.map(s => ({ ...s, start: new Date(s.start) }));
-    const hit = nextMatch(all, state.filter, state.dateStr, new Date(), passFilters, fiDate);
+    const hit = nextMatch(all, state.filter, state.dateStr, new Date(), s => !s.cancelled && passFilters(s), fiDate);
     if(!hit) return null;
     const iso = fiDate(hit.start);
     const T = L[state.lang];
@@ -4743,20 +4746,20 @@
       const stubs = shown.map(t => {
         const clock = fiTime(t.start);
         const past = t.start < now;
-        const cls = past ? ' past' : (t.soldOut ? ' sold' : '');
+        const cls = past ? ' past' : (t.cancelled ? ' cancelled' : t.soldOut ? ' sold' : '');
         const where = venueName(t);
         const mine = ownTags(t, common);
         const own = mine.filter(f => !glyphOf(f));
         const glyphs = mine.map(glyphOf).join('') + ageGlyph(t);
-        const facts = [multiTheatre ? where : '', t.aud, ...own,
-                       t.soldOut && !past ? L[state.lang].soldout : ''].filter(Boolean);
+        const facts = [t.cancelled ? L[state.lang].cancelled : '', multiTheatre ? where : '', t.aud, ...own,
+                       t.soldOut && !t.cancelled && !past ? L[state.lang].soldout : ''].filter(Boolean);
         const tint = tintedList && t.provider ? ` chain-${esc(t.provider)}` : '';
         // The tooltip verb was hard-coded "Buy tickets" in every language and for every
         // provider, including the reserve- and door-mode ones the footer wording
         // already distinguishes through the registry's book field.
         const verb = L[state.lang][{ door:'tipDoor', reserve:'tipReserve', list:'tipList',
                                      admission:'tipAdmission' }[BOOK[t.provider]] || 'tipBuy'];
-        const tip = safeUrlRaw(t.url) ? `${verb} – ` : '';
+        const tip = safeUrlRaw(t.url) && !t.cancelled ? `${verb} – ` : '';
         // The screening's own price, or an empty compartment. Never the film's: see the
         // meta2 note.
         const own_price = priceLabel([t]);
@@ -4967,15 +4970,15 @@
     const stub = s => {
         const past = s.start < now;
         const clock = fiTime(s.start);
-        const cls = past ? ' past' : (s.soldOut ? ' sold' : '');
+        const cls = past ? ' past' : (s.cancelled ? ' cancelled' : s.soldOut ? ' sold' : '');
         const where = venueName(s);
         const mine = ownTags(s, shared);
-        const facts = [multi ? where : '', s.aud, ...mine.filter(f => !glyphOf(f))].filter(Boolean);
+        const facts = [s.cancelled ? L[lang].cancelled : '', multi ? where : '', s.aud, ...mine.filter(f => !glyphOf(f))].filter(Boolean);
         const tint = multi && s.provider ? ` chain-${esc(s.provider)}` : '';
         const own_price = priceLabel([s]);
-        // The menu button sits beside the ticket, outside the anchor; a past screening
-        // has nothing to share or add and gets none.
-        const more = past ? '' : `<button class="more" type="button" data-i="${s._i}" aria-label="${esc(L[lang].aActions)}" aria-haspopup="menu" aria-expanded="false">${DOTS}</button>`;
+        // The menu button sits beside the ticket, outside the anchor; a past or cancelled
+        // screening has nothing to share or add and gets none.
+        const more = past || s.cancelled ? '' : `<button class="more" type="button" data-i="${s._i}" aria-label="${esc(L[lang].aActions)}" aria-haspopup="menu" aria-expanded="false">${DOTS}</button>`;
         return `<div class="tk"><a class="stub${cls}${tint}" ${ticketHref(s.url)} data-prov="${esc(s.provider || '')}" data-i="${s._i}" title="${esc([...facts, ageOf(s)].filter(Boolean).join(', '))}">
                   <span class="time">${clock}</span>${audHtml(facts, mine.map(glyphOf).join('') + ageGlyph(s), s.lang, !multi)}<span class="price">${esc(own_price)}</span></a>${more}</div>`;
     };
@@ -5004,7 +5007,7 @@
     // instruction 50 times on a film with a long run. Drawn only where a ticket actually
     // has a menu, which past screenings do not get. The glyph is the button's own DOTS,
     // so it points at the control instead of describing it.
-    const hint = all.some(x => x.start >= now)
+    const hint = all.some(x => x.start >= now && !x.cancelled)
       ? `<p class="menuhint">`
         + esc(L[lang].menuHint).replace('{dots}', `<span class="hintdots">${DOTS}</span>`)
         + `</p>`

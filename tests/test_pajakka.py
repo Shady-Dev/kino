@@ -91,11 +91,19 @@ class PostTest(unittest.TestCase):
         self.assertEqual([s["start"][:16] for s in shows], ["2026-10-26T18:00"])
         self.assertEqual(report["noted"], 1)
 
-    def test_struck_stale_and_note_lines_are_not_screenings(self):
+    def test_a_cancelled_line_is_marked_and_stale_and_note_lines_are_not_screenings(self):
         shows, report = self.rows(STRUCK)
-        self.assertEqual([s["start"][:16] for s in shows], ["2026-10-24T15:30"])
+        self.assertEqual([(s["start"][:16], s.get("cancelled", False)) for s in shows],
+                         [("2026-10-23T15:30", True), ("2026-10-24T15:30", False)])
         self.assertEqual((report["cancelled"], report["undated"]), (1, 1))
-        self.assertEqual(shows[0]["rating"], "S")
+        self.assertEqual(shows[1]["rating"], "S")
+
+    def test_a_struck_row_that_does_not_say_cancelled_is_left_out(self):
+        bare = dict(STRUCK, content={"rendered": STRUCK["content"]["rendered"]
+                                     .replace(" PERUTTU!", "")})
+        shows, report = self.rows(bare)
+        self.assertEqual([s["start"][:16] for s in shows], ["2026-10-24T15:30"])
+        self.assertEqual((report["cancelled"], report["struck"]), (0, 1))
 
     def test_a_post_with_no_list_is_not_a_film(self):
         shows, report = self.rows(EVENT, LAPIN)

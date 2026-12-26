@@ -212,13 +212,21 @@ class FieldTest(unittest.TestCase):
                          ("Kerro kaikille", "K-12", True))
         self.assertFalse(self.one()["soldOut"])
 
-    def test_a_cancelled_or_postponed_row_is_counted_and_left_out(self):
+    def test_a_cancelled_row_is_published_as_cancelled(self):
         for kw in ({"name": "Kerro kaikille (12) PERUTTU – Kino Helios"},
-                   {"status": "EventCancelled"}, {"status": "EventPostponed"}):
+                   {"status": "EventCancelled"}):
             with self.subTest(**kw):
-                shows, report = H.rows(SITE, [event(**kw), second()], TODAY)
-                self.assertEqual(([s["title"] for s in shows], report["cancelled"]),
-                                 (["Hetki ennen valoa"], 1))
+                shows, _ = H.rows(SITE, [event(**kw), second()], TODAY)
+                self.assertEqual({s["title"]: (s["rating"], s.get("cancelled", False))
+                                  for s in shows if s["title"] == "Kerro kaikille"},
+                                 {"Kerro kaikille": ("K-12", True)})
+                self.assertEqual([s["title"] for s in shows if not s.get("cancelled")],
+                                 ["Hetki ennen valoa"])
+
+    def test_a_postponed_row_is_counted_and_left_out(self):
+        shows, report = H.rows(SITE, [event(status="EventPostponed"), second()], TODAY)
+        self.assertEqual(([s["title"] for s in shows], report["postponed"]),
+                         (["Hetki ennen valoa"], 1))
 
     def test_the_room_is_published_only_where_the_row_names_one(self):
         self.assertEqual(self.one()["aud"], "")

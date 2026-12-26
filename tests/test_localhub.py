@@ -12,8 +12,7 @@ What they exist to prove:
   rather than on its event-level sold-out flag, which all three live parents carried.
 - **`start` is a UTC instant and the published row is Helsinki local.** The three-hour
   offset is the fault that would otherwise ship every screening at the wrong time.
-- **A cancelled screening is not published at all**, because the show contract carries
-  `soldOut` and no cancelled state.
+- **A cancelled screening is published as cancelled**, with no price.
 - **Sold out is per date, with the event-level flag as the fallback.**
 - **`end - start` is a booking slot**, so `len` stays empty whatever the payload says.
 - **An empty search is not evidence of an empty programme**, so the site fails and the
@@ -129,16 +128,19 @@ class RowTest(unittest.TestCase):
         shows, report = self.rows(page(address=""))
         self.assertEqual((len(shows), report["elsewhere"]), (1, 0))
 
-    def test_a_cancelled_date_is_not_published_and_is_counted(self):
+    def test_a_cancelled_date_is_published_as_cancelled_and_is_counted(self):
         shows, report = self.rows(page(dates=[date(cancelled=True), date(
             "2026-10-04T10:00:00.000Z", "2026-10-04T12:00:00.000Z")]))
-        self.assertEqual([s["start"] for s in shows], ["2026-10-04T13:00:00+03:00"])
+        self.assertEqual([s["start"] for s in shows if not s.get("cancelled")],
+                         ["2026-10-04T13:00:00+03:00"])
+        self.assertEqual([s["price"] for s in shows if s.get("cancelled")], [""])
         self.assertEqual(report["cancelled"], 1)
 
-    def test_an_event_cancelled_as_a_whole_publishes_none_of_its_dates(self):
+    def test_an_event_cancelled_as_a_whole_marks_every_date(self):
         shows, report = self.rows(page(cancelled=True, dates=[date(), date(
             "2026-10-04T10:00:00.000Z", "2026-10-04T12:00:00.000Z")]))
-        self.assertEqual((shows, report["cancelled"]), ([], 2))
+        self.assertEqual(([s.get("cancelled") for s in shows], report["cancelled"]),
+                         ([True, True], 2))
 
     def test_sold_out_is_read_from_the_date(self):
         shows, _ = self.rows(page(dates=[date(sold=True), date(

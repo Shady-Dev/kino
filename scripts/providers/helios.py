@@ -62,9 +62,9 @@ What shapes the parser, measured on the live API 2026-10-21:
   that field or empty.
 - **The house writes state into the name.** Two other events at the place that day read
   `LOPPUUN MYYTY Antti Autio: ...` and `... kurssi PERUTTU`. On a film either would key
-  as another title, so a leading `LOPPUUN MYYTY` sets `soldOut` and comes off, and a row
-  saying `PERUTTU`, or whose `event_status` is cancelled or postponed, is left out and
-  counted. Every row read said `EventScheduled` or `EventRescheduled`, so the status is
+  as another title, so a leading `LOPPUUN MYYTY` sets `soldOut` and comes off. A row saying
+  `PERUTTU`, or whose `event_status` is cancelled, is published with `cancelled`. A
+  postponed row is left out and counted. Every row read said `EventScheduled` or `EventRescheduled`, so the status is
   not read for anything else.
 - **The images are `event_only`** and not published.
 
@@ -122,8 +122,7 @@ PAUSE = 1.0
 # A trailing age limit in brackets: `(7)`, `(12)`, `(S)`.
 AGE_RE = re.compile(r"\s*\((S|\d{1,2})\)\s*$", re.I)
 SOLD_OUT_RE = re.compile(r"^LOPPUUN\s*MYYTY\s*[:\-–]?\s*", re.I)
-CANCELLED_RE = re.compile(r"\bPERUTTU\b", re.I)
-OFF_STATUS = ("EventCancelled", "EventPostponed")
+CANCELLED_RE = re.compile(r"\s*\(?\bPERUTTU\b!*\)?", re.I)
 FIELD_RE = re.compile(r"(Kieli|Tekstitys)\s*:\s*([^<\r\n]+)", re.I)
 # The dubbed films say "Kieli: puhuttu suomeksi" (Unohdettu saari, 2026-10-21).
 SPOKEN_RE = re.compile(r"^puhuttu\s+", re.I)
@@ -208,7 +207,7 @@ def rows(site, events, today=None, place=None):
     place = f"/place/{place_cfg['place']}/"
     keyword = f"/keyword/{site['keyword']}/"
     out = []
-    report = {"rows": 0, "mine": 0, "unreadable": 0, "cancelled": 0}
+    report = {"rows": 0, "mine": 0, "unreadable": 0, "postponed": 0}
     for event in events:
         report["rows"] += 1
         if not isinstance(event, dict):
@@ -221,9 +220,11 @@ def rows(site, events, today=None, place=None):
                            for k in event.get("keywords") or [] if isinstance(k, dict))):
             continue
         report["mine"] += 1
-        if event.get("event_status") in OFF_STATUS or CANCELLED_RE.search(title):
-            report["cancelled"] += 1
+        if event.get("event_status") == "EventPostponed":
+            report["postponed"] += 1
             continue
+        off = event.get("event_status") == "EventCancelled" or bool(CANCELLED_RE.search(title))
+        title = CANCELLED_RE.sub("", title).strip() or title
         start = instant(event.get("start_time"))
         if start is None:
             report["unreadable"] += 1
@@ -246,11 +247,13 @@ def rows(site, events, today=None, place=None):
             "url": fi(offer.get("info_url")) or fi(event.get("info_url")),
             "img": "",
             "lang": language(fi(event.get("description"))),
-            "soldOut": sold,
-            "price": "Vapaa pääsy" if free else "",
+            "soldOut": sold and not off,
+            "price": "Vapaa pääsy" if free and not off else "",
             "provider": site["provider"],
             "venue": venue["id"],
         }
+        if off:
+            show["cancelled"] = True
         syn = plain(fi(event.get("short_description")))
         if syn:
             lang = syn_language(syn)
@@ -300,7 +303,7 @@ def fetch_site(site, today=None):
         print(f"[{pid}] {venue['name']}, {venue['city']}: {len(shows)} showtimes, "
               f"{len(days)} dates, {sum(1 for s in shows if s['lang'])} with a language, "
               f"{report['mine']} of {report['rows']} event(s) are this house's cinema")
-        for key, note in (("cancelled", "row(s) cancelled or postponed, left out"),
+        for key, note in (("postponed", "row(s) postponed, left out"),
                           ("unreadable", "row(s) whose start is not a timed instant, left out")):
             if report[key]:
                 print(f"[{pid}] {venue['name']}: {report[key]} {note}")

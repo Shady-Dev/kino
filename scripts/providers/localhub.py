@@ -34,9 +34,7 @@ dates:
   `{min, max, currency}` and every row read was `12/12/EUR`. A band with two ends publishes
   "alkaen {min}", and a currency other than EUR settles nothing.
 - **Sold out and cancelled are per date, with the event-level flag as the fallback.** A
-  cancelled screening is not published at all: the show contract carries `soldOut` and no
-  cancelled state, so publishing one as an ordinary row would be worse than omitting it.
-  The count goes in the log.
+  cancelled screening is published with `cancelled` and no price. The count goes in the log.
 - **The ticket link is per date first, then per event.** All ten rows read fell back to the
   event's, `verkkokauppa.ylivieska.fi/tuote/{slug}`, which is the shop the calendar itself
   sends a reader to; both it and the calendar's own page were fetched and answered 200 on
@@ -198,13 +196,12 @@ def rows(site, payload, today=None):
             report["no_price"] += 1
         syn = synopsis(page)
         for date in dates:
-            if date.get("isCancelled") or event.get("isCancelled"):
-                report["cancelled"] += 1
-                continue
             start = instant(date.get("start"))
             if start is None:
                 report["unreadable"] += 1
                 continue
+            off = bool(date.get("isCancelled") or event.get("isCancelled"))
+            report["cancelled"] += off
             sold = date.get("isSoldOut")
             if sold is None:
                 sold = event.get("isSoldOut")
@@ -224,11 +221,13 @@ def rows(site, payload, today=None):
                 "url": url,
                 "img": "",
                 "lang": language(page, start),
-                "soldOut": bool(sold),
-                "price": price,
+                "soldOut": bool(sold) and not off,
+                "price": "" if off else price,
                 "provider": site["provider"],
                 "venue": venue["id"],
             }
+            if off:
+                show["cancelled"] = True
             if syn:
                 show["_syn"] = syn
             out.append(show)
@@ -257,7 +256,7 @@ def fetch_site(site, today=None):
     print(f"[{pid}] {venue['name']}, {venue['city']}: {len(shows)} showtimes, "
           f"{len(days)} dates, {report['films']} of {report['pages']} page(s) are films")
     for key, note in (("undated", "film page(s) with no date, the calendar's own parents"),
-                      ("cancelled", "screening(s) the calendar marks cancelled, left out"),
+                      ("cancelled", "screening(s) the calendar marks cancelled"),
                       ("elsewhere", "film page(s) at another address, left out"),
                       ("other_tz", "film page(s) declaring another timezone, left out"),
                       ("unreadable", "date(s) whose start does not parse, left out"),

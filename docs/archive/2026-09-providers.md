@@ -4785,3 +4785,12 @@ The maintainer's decision. `k-kino.fi` answered the runner `403` with `Server: c
 25 cloud runs in a row from `d753b1404b` (2026-12-14 17:51Z). One read through the browser
 route from a home connection on 2026-12-19 got the same challenge. Registry
 `parked="2026-12-14"`, same notice. The cloud half still reads Bio Vuoksi and Kino Juha.
+
+### Cancelled screenings are shown (2026-12-26)
+
+A screening the source marks cancelled used to be left out. The maintainer asked for it to
+stay on the site and say so. It now carries the optional key `cancelled`. The app and the
+pages print "peruttu", "inställd" or "cancelled" on the ticket, strike the time and drop
+the link and the price. Kannusali, Helios, Ylivieska and Pajakkakino set it, and
+`common.mark_cancelled` reads a closing PERUTTU in any other adapter's title. Postponed
+Helios rows are still left out, because the source gives no new time.

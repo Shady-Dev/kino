@@ -180,6 +180,19 @@ class RowsTest(unittest.TestCase):
             ("Loppuunmyyty ilta", False, "tapahtuma-loppuunmyyty-ilta"),
         ])
 
+    def test_a_cancelled_event_is_marked_and_gives_way_to_another_at_its_minute(self):
+        titles = ("Monttu auki (PERUTTU)", "Monttu auki", "Ilta PERUTTU", "Peruttu ilta")
+        hits = [dict(CONCERT, id=f"event:espooevents:agqoff{n}", title=title,
+                     eventStartTime=f"2026-11-1{max(n, 1)}T17:00:00Z")
+                for n, title in enumerate(titles)]
+        shows, report = self.rows(*hits)
+        self.assertEqual([(s["title"], s.get("cancelled", False), s["eventId"]) for s in shows],
+                         [("Monttu auki", False, "tapahtuma-monttu-auki"),
+                          ("Ilta", True, "tapahtuma-ilta"),
+                          ("Peruttu ilta", False, "tapahtuma-peruttu-ilta")])
+        self.assertEqual(shows[1]["price"], "")
+        self.assertEqual(len(report["collapsed"]), 1)
+
     def test_two_hits_at_one_start_collapse_to_the_smallest_id_in_either_order(self):
         for order in ((FLOW_KIDS, FLOW), (FLOW, FLOW_KIDS)):
             with self.subTest(first=order[0]["id"]):

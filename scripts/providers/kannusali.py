@@ -9,9 +9,10 @@ hours, which is a festival row with no screening time, and a second hit at a sta
 already taken, since the one hall cannot hold two events at once (the smallest id is kept).
 A film's age rating is read from the mark that closes its title, the only place it is
 stated, and its published title leaves out that mark and a leading "Elokuva:". A closing
-"LOPPUUNMYYTY" comes off any title and sets `soldOut`. Each film's own event page is read
-once for the sentence that names its spoken and subtitle languages. One query to Espoo's
-Linked Events gives each non-film event its own picture, with its licence and photographer.
+"LOPPUUNMYYTY" comes off any title and sets `soldOut`, and a closing "PERUTTU" sets
+`cancelled`. Each film's own event page is read once for the sentence that names
+its spoken and subtitle languages. One query to Espoo's Linked Events gives each non-film
+event its own picture, with its licence and photographer.
 """
 import datetime
 import html
@@ -22,7 +23,8 @@ import time
 from urllib.parse import urlsplit
 from zoneinfo import ZoneInfo
 
-from common import NoScreenings, UA, capped, check_shows, fetch, get_text
+from common import (NoScreenings, UA, capped, check_shows, fetch, get_text,
+                    split_cancelled)
 from etiketti import strict_codes
 
 FI = ZoneInfo("Europe/Helsinki")
@@ -306,13 +308,15 @@ def rows(site, hits):
         if other is None:
             kept[minute] = row
             continue
-        keep, drop = (row, other) if hid < other[0] else (other, row)
+        # A cancelled event gives way to the one replacing it.
+        keep, drop = sorted((row, other), key=lambda r: (split_cancelled(r[1])[1], r[0]))
         kept[minute] = keep
         report["collapsed"].append(f"{drop[0]} ({drop[1]}), same start as {keep[0]}")
     out = []
     for hid, title, path, minute, free, topics in kept.values():
         film = site["topic"] in topics
-        name, sold = sold_out(title)
+        name, off = split_cancelled(title)
+        name, sold = sold_out(name)
         shown = shown_title(name) if film else name
         label = " \u00b7 ".join(t for t in topics if t not in GENERIC_TOPICS)
         show = {
@@ -330,13 +334,15 @@ def rows(site, hits):
             "url": site["base"] + path,
             "img": "",
             "lang": "",
-            "soldOut": sold,
-            "price": "Vapaa pääsy" if free else "",
+            "soldOut": sold and not off,
+            "price": "Vapaa pääsy" if free and not off else "",
             "provider": site["provider"],
             "venue": venue["id"],
         }
         if not film:
             show["nonFilm"] = True
+        if off:
+            show["cancelled"] = True
         out.append(show)
     out.sort(key=lambda s: (s["start"], s["title"]))
     return out, report
@@ -365,6 +371,9 @@ def fetch_site(site):
     if report["long"]:
         print(f"[{pid}] {len(report['long'])} hit(s) spanning over 24 h left out: "
               f"{', '.join(report['long'])}")
+    off = sum(1 for s in shows if s.get("cancelled"))
+    if off:
+        print(f"[{pid}] {off} showtime(s) marked cancelled")
     for note in report["collapsed"]:
         print(f"[{pid}] collapsed {note}")
     return per_venue

@@ -172,7 +172,7 @@ L = {
         "later_until": "Teatteri on julkaissut n\u00e4yt\u00f6ksi\u00e4 {d} asti.",
         "later_beyond_one": "Lis\u00e4ksi yksi n\u00e4yt\u00f6s {d} j\u00e4lkeen.",
         "later_beyond": "Lis\u00e4ksi {n} n\u00e4yt\u00f6st\u00e4 {d} j\u00e4lkeen.",
-        "mins": "min", "tmdb": "TMDB",
+        "mins": "min", "tmdb": "TMDB", "cancelled": "peruttu",
         "photo": "Kuva", "event_only": "k\u00e4ytt\u00f6 vain tapahtuman yhteydess\u00e4 (event only)",
         "venues_h": "Teatterit \u2013 {city}",
         "city_link": "Kaikki teatterit \u2013 {city}",
@@ -239,7 +239,7 @@ L = {
                   "inga aktuella visningstider h\u00e4r just nu.",
         "parked_link": "Se visningstiderna p\u00e5 biografens webbplats",
         "next_show": "N\u00e4sta visning: {when}",
-        "mins": "min", "tmdb": "TMDB",
+        "mins": "min", "tmdb": "TMDB", "cancelled": "inst\u00e4lld",
         "photo": "Bild", "event_only": "endast i samband med evenemanget (event only)",
         "venues_h": "Biografer \u2013 {city}",
         "city_link": "Alla biografer \u2013 {city}",
@@ -304,7 +304,7 @@ L = {
                   "in the cinema\u2019s ticketing system.",
         "parked_link": "See showtimes on the cinema\u2019s website",
         "next_show": "Next screening: {when}",
-        "mins": "min", "tmdb": "TMDB",
+        "mins": "min", "tmdb": "TMDB", "cancelled": "cancelled",
         "photo": "Photo", "event_only": "for use with this event only (event only)",
         "venues_h": "Cinemas \u2013 {city}",
         "city_link": "All cinemas \u2013 {city}",
@@ -689,6 +689,7 @@ h3{font-size:1.15rem;font-weight:800;line-height:1.25;letter-spacing:-.01em}
 .stub .price::before,.stub .price::after{content:"";position:absolute;left:-4px;width:8px;height:8px;border-radius:50%;background:var(--bg);border:1px solid var(--line)}
 .stub .price::before{top:-5px}.stub .price::after{bottom:-5px}
 .stub .price:empty{flex:0 0 16px;width:16px;padding:0}
+.stub.cancelled{filter:grayscale(1)}.stub.cancelled .time{text-decoration:line-through;color:var(--muted)}
 .grid .stub .price:empty{width:16px;min-width:16px;padding:0}
 .stub:hover,.stub:active,.stub:focus-visible{--sq:var(--accent);border-top-color:var(--accent);border-right-color:var(--accent);border-bottom-color:var(--accent)}
 .stub:not([class*="chain-"]):hover,.stub:not([class*="chain-"]):active,.stub:not([class*="chain-"]):focus-visible{border-left-color:var(--accent)}
@@ -1123,7 +1124,7 @@ def later_item(s, t, lang):
     facts = [x for _, x in stub_parts(s, False, lang, own_tags=tags)]
     facts += lang_parts(s.get("lang"), lang, lead=not facts)
     price = price_label([s], lang)
-    url = s.get("url") or ""
+    url = "" if s.get("cancelled") else s.get("url") or ""
     head = (f'<a href="{esc(url)}" rel="nofollow noopener">{esc(when)}</a>'
             if common.web_url(url) else esc(when))
     tail = f' <span class="lf">{esc(", ".join(facts))}</span>' if facts else ""
@@ -1227,7 +1228,7 @@ def stub_parts(s, with_venue, lang, own_tags=()):
     classes decide wrapping only: the cinema may break at its spaces, the room stays on
     one line.
     """
-    parts = []
+    parts = [("f", L[lang]["cancelled"])] if s.get("cancelled") else []
     if with_venue:
         parts.append(("v", s.get("venueLabel") or ""))
     parts.append(("a", s.get("aud") or ""))
@@ -1444,7 +1445,8 @@ def film_block(title, shows, extra, gmap, lang, t, with_venue, syn_seen, current
         price = f'<span class="price">{esc(own_price)}</span>'
         cls = f" chain-{esc(s['venueProvider'])}" if with_venue and s.get("venueProvider") else ""
         inner = f'<span class="time">{clock}</span>{aud}{price}'
-        url = s.get("url") or ""
+        cls += " cancelled" if s.get("cancelled") else ""
+        url = "" if s.get("cancelled") else s.get("url") or ""
         times.append(f'<li><a class="stub{cls}" href="{esc(url)}" rel="nofollow noopener">{inner}</a></li>'
                      if common.web_url(url) else f'<li><span class="stub{cls}">{inner}</span></li>')
 
@@ -1514,6 +1516,8 @@ def ld_json(days, today, city, extra):
                     "startDate": s.get("start"),
                     "location": {"@id": tid},
                 }
+                if s.get("cancelled"):
+                    ev["eventStatus"] = "https://schema.org/EventCancelled"
                 # Google validates a nested Movie against its own Movie requirements, and
                 # `image` is the one it treats as critical: without it the item is parsed,
                 # rejected and reported as invalid. A Movie with no poster is no use to it
@@ -1538,7 +1542,7 @@ def ld_json(days, today, city, extra):
                     # ticket draws no price for it either. The event and its url stay.
                     # A source's own free-admission label is the confirmation the zero
                     # lacked, so it gets `price: 0` with the ticket's label (2026-09-27).
-                    if s.get("price"):
+                    if s.get("price") and not s.get("cancelled"):
                         m = re.search(r"\d+([.,]\d+)?", str(s["price"]))
                         amount = (m.group(0).replace(",", ".") if m and float(
                             m.group(0).replace(",", ".")) > 0 else
