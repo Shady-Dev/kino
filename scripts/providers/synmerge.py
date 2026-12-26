@@ -62,6 +62,12 @@ NOTE_SENTENCES = tuple(re.compile(p, re.I) for p in (
     r"^admission\s+to\s+(?:the\s+screening|[^.!?]*\btalk)\b[^.!?]*\bis\s+free\b",
     r"^the\s+screening\s+will\s+(?:take\s+place|be\s+held)\s+on\b",
     r"\bare\s+organi[sz]ing\s+a\s+free\s+screening\b",
+    # Kotkan Leffat's terms for its opera and concert relays, read 2026-12-26.
+    r"^hintaan\s+sis\u00e4ltyy\b",
+    r"^varaathan\s+lipun\b",
+    r"^tilaamme\s+v\u00e4liaikatarjoilun\b",
+    r"^esitys\s+kuuluu\s+erikoisn\u00e4yt\u00e4nt\u00f6ihin\b",
+    r"lippuja\s+ei\s+voi\s+hy\u00f6dynt\u00e4\u00e4\s+lipun\s+hinnassa\b",
 ))
 
 

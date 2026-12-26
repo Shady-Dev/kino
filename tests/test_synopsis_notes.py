@@ -180,6 +180,19 @@ class NoteSentenceTest(unittest.TestCase):
                 "kyl\u00e4n talolla.")
         self.assertEqual(synmerge.drop_note_sentences(plot), (plot, 0))
 
+    def test_the_terms_of_an_opera_relay_leave_the_synopsis(self):
+        """Kotkan Leffat, read 2026-12-26."""
+        import synmerge
+        terms = ("Hintaan sis\u00e4ltyy lis\u00e4ksi paperinen k\u00e4siohjelma (mik\u00e4li saatavilla) "
+                 "ja v\u00e4liaikatarjoilu. Varaathan lipun edelliseen iltaan klo 18 menness\u00e4 "
+                 "verkossa tai puhelimitse. Tilaamme v\u00e4liaikatarjoilun siihen menness\u00e4 "
+                 "lipun varanneille. Esitys kuuluu erikoisn\u00e4yt\u00e4nt\u00f6ihin \u2013 alennuksia "
+                 "tai etuja. Kes\u00e4-, sarja-, joulu- ja vapaalippuja ei voi hy\u00f6dynt\u00e4\u00e4 "
+                 "lipun hinnassa.")
+        film = "Giuseppe Verdin viimeinen ooppera Falstaff saa uuden kehyksen."
+        self.assertEqual(synmerge.drop_note_sentences(f"{terms} {film}"), (film, 5))
+        self.assertEqual(synmerge.drop_note_sentences(terms), ("", 5))
+
     def test_a_similar_sentence_about_the_film_stays(self):
         import synmerge
         for kept in self.KEPT:
