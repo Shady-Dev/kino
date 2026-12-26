@@ -1,16 +1,20 @@
 [token] using FINNKINO_TOKEN from the environment
 [sites] 17 cinemas
-[schedule] 2026-12-25: 61 showtimes
 [schedule] 2026-12-26: 555 showtimes
 [schedule] 2026-12-27: 556 showtimes
 [schedule] 2026-12-28: 557 showtimes
 [schedule] 2026-12-29: 551 showtimes
 [schedule] 2026-12-30: 556 showtimes
 [schedule] 2026-12-31: 445 showtimes
+[poster] 91c4a19a-7613-4cc3-96c8-9c74f211e7dd: no Pillow here, kept the CDN's bytes unresized
+[poster] 678b21ef-191b-4420-a70d-b4f0383710e8: no Pillow here, kept the CDN's bytes unresized
+[schedule] 2027-01-01: 484 showtimes
 [tmdb] no TMDB match (2): BTS WORLD TOUR 'ARIRANG' IN JAKARTA: LIVE VIEWING | Uudenvuodenaaton konsertti 2026
-[tmdb] weak candidate kept, not searched until 2026-12-26 (1): Buddy -> Buddy
-[tmdb] 0 new lookups, 0 re-checks, cache 263, 163 mergeable by id
-[films] 44 film entries
+[tmdb] weak match, no exact title (1): Buddy -> Buddy
+[tmdb] rating held back, under 25 votes (1): Punaista lunta (5.3 / 3 votes)
+[tmdb] rating refresh: 8 scheduled, 8 re-read, 0 failed and still due, 0 deferred (budget 12)
+[tmdb] 3 new lookups, 18 re-checks, cache 265, 165 mergeable by id
+[films] 46 film entries
 [attrs] dropped, neither format nor language (8): IV | Maxim | OCAP | Pkseutu | SEVERAL | TKU & R | Tampere | Varaus20
 [schedule] 17 venue files written, 0 kept as-is
 done
