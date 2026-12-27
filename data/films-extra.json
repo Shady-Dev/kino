@@ -1046,19 +1046,6 @@
     "fi"
    ]
   },
-  "athimanoharam": {
-   "id": 1504729,
-   "img": "data/posters/faa2712c33166411.jpg",
-   "r": 0,
-   "s": {
-    "en": "Sub-Inspector T. S. Lovelajan and his family navigate the grueling psychological toll of law enforcement as demanding professional duties directly clash with domestic life.",
-    "fi": ""
-   },
-   "tr": "",
-   "ts": [
-    "en"
-   ]
-  },
   "atlantic city": {
    "id": 23954,
    "r": 0,
@@ -2429,7 +2416,6 @@
     "kuvatahti",
     "leffabuumi",
     "levisummit",
-    "lieksankino",
     "marita",
     "niagara",
     "orion",
@@ -2530,7 +2516,6 @@
     "kuvatahti",
     "leffabuumi",
     "levisummit",
-    "lieksankino",
     "marita",
     "niagara",
     "orion",
@@ -6982,8 +6967,7 @@
     "korjaamo",
     "kuvakukko",
     "niagara",
-    "orion",
-    "tapiola"
+    "orion"
    ],
    "r": 7.3,
    "s": {
