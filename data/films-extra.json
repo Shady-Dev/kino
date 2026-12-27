@@ -905,7 +905,6 @@
     "kuvatahti",
     "levisummit",
     "lieksankino",
-    "tapiola",
     "vaakuna"
    ],
    "r": 6.2,
@@ -1014,7 +1013,6 @@
     "kuvatahti",
     "levisummit",
     "lieksankino",
-    "tapiola",
     "vaakuna"
    ],
    "r": 6.2,
@@ -1573,7 +1571,6 @@
     "kotkanleffat",
     "leffabuumi",
     "levisummit",
-    "lieksankino",
     "savonkinot",
     "star",
     "studio123jarvenpaa",
@@ -2427,10 +2424,8 @@
     "kinotar",
     "kinotervakoski",
     "kinotoijala",
-    "kinovirta",
     "korjaamo",
     "kotkanleffat",
-    "kurikankino",
     "kuvatahti",
     "leffabuumi",
     "levisummit",
@@ -2530,10 +2525,8 @@
     "kinotar",
     "kinotervakoski",
     "kinotoijala",
-    "kinovirta",
     "korjaamo",
     "kotkanleffat",
-    "kurikankino",
     "kuvatahti",
     "leffabuumi",
     "levisummit",
@@ -6747,7 +6740,6 @@
    "krs": [
     "biosavoy",
     "kinoaurora",
-    "kinolaika",
     "kulttuurimylly",
     "tapiola",
     "vihdinkino"
@@ -9028,16 +9020,12 @@
   },
   "på svenska lilla spöket laban busar vidare": {
    "id": 1781923,
-   "img": "data/posters/8a9129f55b1b3d43.jpg",
    "r": 0,
    "s": {
-    "en": "Laban the Little Ghost is back with a new collection of cozy and just-spooky-enough adventures at the Good Morning Sun Castle. Together with his little sister Labolina and his best friend, the Little Prince, their days are filled with everything from trick-or-treating, birthday celebrations, and lost Christmas presents to unexpected guests and many other fun experiences.",
+    "en": "",
     "fi": "Yhdessä Lapaniinan, Pikkuprinssin ja ystäviensä kanssa hän joutuu hauskoihin, jännittäviin ja välillä hieman pelottaviinkin tilanteisiin, joissa ystävyys, rohkeus ja mielikuvitus ovat aina keskiössä."
    },
-   "tr": "",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "på svenska vaiana liveaction": {
    "id": 1108427,
