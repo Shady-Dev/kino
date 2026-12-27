@@ -1,12 +1,12 @@
 [token] using FINNKINO_TOKEN from the environment
 [sites] 17 cinemas
-[schedule] 2026-12-27: 556 showtimes
+[schedule] 2026-12-27: 348 showtimes
 [schedule] 2026-12-28: 557 showtimes
 [schedule] 2026-12-29: 550 showtimes
 [schedule] 2026-12-30: 556 showtimes
 [schedule] 2026-12-31: 445 showtimes
 [schedule] 2027-01-01: 484 showtimes
-[schedule] 2027-01-02: 556 showtimes
+[schedule] 2027-01-02: 555 showtimes
 [tmdb] 0 new lookups, 0 re-checks, cache 266, 169 mergeable by id
 [films] 47 film entries
 [attrs] dropped, neither format nor language (9): Ennakko | IV | Maxim | OCAP | Pkseutu | SEVERAL | TKU & R | Tampere | Varaus20
