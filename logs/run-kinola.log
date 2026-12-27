@@ -6,8 +6,8 @@
 [kinokilta] Kino Kilta: 38 showtimes, 17 dates
 [kinokilta] Kino Kilta: 38 showtimes, 17 dates
 [kinokilta] synopses merged: 0
-[kinolaika] 58 screening(s) listed, 31 film page(s) read
-[kinolaika] omitted 0 confirmed non-film(s) by evidence-backed exclusion over 0 screening(s), and 13 unresolved over 18
+[kinolaika] 57 screening(s) listed, 31 film page(s) read
+[kinolaika] omitted 0 confirmed non-film(s) by evidence-backed exclusion over 0 screening(s), and 13 unresolved over 17
 [kinolaika] unresolved: Antti Autio: 10 vuotta sateita - juhlakiertue, Avengers: Doomsday, Eternal Erection, Hopeasiivet, Mary Ann Hawkins, Pekka Laine & The Enchanted, Red Nose Company: Klovni vailla menneisyyttä, Sami Yaffa, Topi Saha, Tuomari Nurmio, Vagabond Trio: CHARLIE CHAPLIN -mykkäelokuvasäestys, Vesta
 [kinolaika] override a-fox-under-a-pink-moon: evidence-unavailable
 [kinolaika] override mina-ja-riikka-purra-2: evidence-unavailable
@@ -36,8 +36,8 @@
 [kinokonepaja] Kino Konepaja: 40 showtimes, 19 dates
 [kinokonepaja] Kino Konepaja: 40 showtimes, 19 dates
 [kinokonepaja] synopses merged: 0
-[run] http: 19 revalidated (304), 62 full, 15 not stored (origin said no-store), 0 cache entries written
+[run] http: 15 revalidated (304), 66 full, 15 not stored (origin said no-store), 4 cache entries written
 [run] hosts: 4 attempted -- kinokonepaja.fi, kinomyyri.fi, www.kinokilta.fi, www.kinolaika.fi
 [run] kinola: 4 venues, 136 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 4 site(s), 159.9s of fetching added up across workers that overlap, longest site 68.2s, longest queue wait 55.0s, 70.4s wall from this module's first fetch starting to its last ending
+[run] timing: 4 site(s), 181.7s of fetching added up across workers that overlap, longest site 76.9s, longest queue wait 54.5s, 79.1s wall from this module's first fetch starting to its last ending
 exit=0
