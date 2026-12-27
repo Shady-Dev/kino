@@ -6,11 +6,8 @@
 [schedule] 2026-12-30: 556 showtimes
 [schedule] 2026-12-31: 445 showtimes
 [schedule] 2027-01-01: 484 showtimes
-[poster] a560931d-9d8b-4854-a31b-47048c843a56: no Pillow here, kept the CDN's bytes unresized
 [schedule] 2027-01-02: 556 showtimes
-[tmdb] dropped 3 entries an alias replaces
-[tmdb] rating refresh: 1 scheduled, 1 re-read, 0 failed and still due, 0 deferred (budget 12)
-[tmdb] 4 new lookups, 10 re-checks, cache 266, 169 mergeable by id
+[tmdb] 0 new lookups, 0 re-checks, cache 266, 169 mergeable by id
 [films] 47 film entries
 [attrs] dropped, neither format nor language (9): Ennakko | IV | Maxim | OCAP | Pkseutu | SEVERAL | TKU & R | Tampere | Varaus20
 [schedule] 17 venue files written, 0 kept as-is
