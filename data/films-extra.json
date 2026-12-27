@@ -86,19 +86,6 @@
    },
    "tr": ""
   },
-  "aarne lähtee avaruuteen": {
-   "id": 1472679,
-   "img": "data/posters/947b4d6d31cc8f04.jpg",
-   "r": 0,
-   "s": {
-    "en": "Two small-town brothers are visited by an alien. Having crash-landed in the forests of Norrbotten, the visitor is named Roland. The brothers, Arne and Stefan, teach him everything important about life on Earth, including moonshine, hunting, and the mystery of love.",
-    "fi": ""
-   },
-   "tr": "",
-   "ts": [
-    "en"
-   ]
-  },
   "affection": {
    "id": 1339210,
    "r": 0,
@@ -810,7 +797,6 @@
    "img": "data/posters/947b4d6d31cc8f04.jpg",
    "kr": "K-7",
    "krs": [
-    "biopallas",
     "biorex",
     "biosavoy",
     "elavienkuvien",
@@ -854,7 +840,6 @@
    "img": "data/posters/947b4d6d31cc8f04.jpg",
    "kr": "K-7",
    "krs": [
-    "biopallas",
     "biorex",
     "biosavoy",
     "elavienkuvien",
@@ -1218,7 +1203,6 @@
     "bioforum",
     "biokaari",
     "biomarlon",
-    "biopallas",
     "biorex",
     "biosade",
     "biosalo",
@@ -1274,7 +1258,6 @@
     "bioforum",
     "biokaari",
     "biomarlon",
-    "biopallas",
     "biorex",
     "biosade",
     "biosalo",
@@ -1505,6 +1488,7 @@
    "kr": "K-12",
    "krs": [
     "engel",
+    "gilda",
     "kinokonepaja",
     "kinotervakoski"
    ],
@@ -2042,6 +2026,7 @@
    "kr": "K-16",
    "krs": [
     "engel",
+    "gilda",
     "kinokonepaja",
     "kinokulma",
     "orion",
@@ -3769,6 +3754,8 @@
     "bioforum",
     "biopallas",
     "biorex",
+    "gilda",
+    "kinohannikainen",
     "kinokonepaja",
     "kinolaika",
     "kuvakukko",
@@ -6400,6 +6387,7 @@
    "img": "data/posters/0e324543625be046.jpg",
    "kr": "K-12",
    "krs": [
+    "gilda",
     "kinolumo"
    ],
    "r": 0,
