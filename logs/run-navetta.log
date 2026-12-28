@@ -1,6 +1,8 @@
-[navettakino] FAILED: https://www.navettakino.fi/: the host served a bot-check page in place of the programme (11958 B served, titled "One moment, please...", Server: Apache)
-[run] http: 0 revalidated (304), 1 full, 1 not stored (origin said no-store), 0 cache entries written
+[navettakino] Navettakino, Konnevesi: 5 showtimes, 3 dates, 3 film(s), 5 with a synopsis
+[navettakino] Navettakino: 5 showtimes, 3 dates
+[navettakino] synopses merged: 0
+[run] http: 0 revalidated (304), 4 full, 0 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 1 attempted -- www.navettakino.fi
-[run] navetta: 0 venues, 0 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 1 failures
-[run] timing: 1 site(s), 0.5s of fetching added up across workers that overlap, longest site 0.5s, longest queue wait 99.6s, 0.5s wall from this module's first fetch starting to its last ending
-exit=1
+[run] navetta: 1 venues, 5 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
+[run] timing: 1 site(s), 6.4s of fetching added up across workers that overlap, longest site 6.4s, longest queue wait 119.0s, 6.4s wall from this module's first fetch starting to its last ending
+exit=0

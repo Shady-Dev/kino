@@ -297,7 +297,6 @@
     "kinotervakoski",
     "kinotoijala",
     "kinovirta",
-    "kirkkonummi",
     "kisakino",
     "korjaamo",
     "kulttuurimylly",
@@ -390,7 +389,6 @@
     "kinotervakoski",
     "kinotoijala",
     "kinovirta",
-    "kirkkonummi",
     "kisakino",
     "korjaamo",
     "kulttuurimylly",
@@ -457,7 +455,6 @@
     "kinotervakoski",
     "kinotoijala",
     "kinovirta",
-    "kirkkonummi",
     "kisakino",
     "korjaamo",
     "kulttuurimylly",
@@ -550,7 +547,6 @@
     "kinotervakoski",
     "kinotoijala",
     "kinovirta",
-    "kirkkonummi",
     "kisakino",
     "korjaamo",
     "kulttuurimylly",
@@ -617,7 +613,6 @@
     "kinotervakoski",
     "kinotoijala",
     "kinovirta",
-    "kirkkonummi",
     "kisakino",
     "korjaamo",
     "kulttuurimylly",
@@ -684,7 +679,6 @@
     "kinotervakoski",
     "kinotoijala",
     "kinovirta",
-    "kirkkonummi",
     "kisakino",
     "korjaamo",
     "kulttuurimylly",
@@ -1208,6 +1202,7 @@
     "kuvatahti",
     "levisummit",
     "marita",
+    "matintupa",
     "star",
     "vaakuna",
     "vihdinkino",
@@ -1264,6 +1259,7 @@
     "kuvatahti",
     "levisummit",
     "marita",
+    "matintupa",
     "star",
     "vaakuna",
     "vihdinkino",
@@ -3851,7 +3847,7 @@
    "img": "data/posters/73596c354ca24fcb.jpg",
    "r": 0,
    "s": {
-    "en": "After buying a struggling British tabloid in 1969, mogul Rupert Murdoch and editor Larry Lamb band together a group of misfits and visionaries to reshape the image of the news industry as we know it.",
+    "en": "In 1969, after buying a struggling British tabloid, mogul Rupert Murdoch and editor Larry Lamb band together a group of misfits and visionaries to reshape the image of the news industry as we know it.",
     "fi": ""
    },
    "tr": "https://www.youtube.com/watch?v=-IK_cCkRqfU",
@@ -9819,19 +9815,6 @@
     "fi": "Vuonna 1981 valmistunut elokuva kertoo suomirockin legendojen Juice Leskinen Slam -yhtyeen, Hassisen koneen ja Eppu Normaalin kesäisestä kiertueesta Heinävesi-laivalla. Lukuisia konserttitaltiointeja täydentävät hetket öisellä järvellä, musisointi ja henkilöhaastattelut, joissa Juice Leskinen, Ismo Alanko sekä Martti ja Pantse Syrjä kertovat elämää pienempiä viisauksia. Kaiken kaikkiaan meininki on hulvatonta ja eletään aikaa, jolloin hauskanpito oli rockissa bisnestä tärkeämpää. Elokuvassa kuullaan tuon aikakauden hittejä kuten Syksyn Sävel, Viidestoista Yö, Rappiolla, Puhtoinen lähiöni sekä monia muita kotimaisiksi rockklassikoiksi muodostuneita kappaleita. Saimaa-ilmiö kiertue päättyy komeasti Maamme-laulun yhteisesitykseen kesäisellä festivaalilavalla, jossa mukana on aimo annos tunnetta ja isänmaallisuutta. Nuoria ollaan vain kerran."
    },
    "tr": ""
-  },
-  "saiturin joulu": {
-   "id": 17979,
-   "img": "data/posters/353278a9630dd7d4.jpg",
-   "r": 6.9,
-   "s": {
-    "en": "",
-    "fi": "Ebenezer Scrooge (Jim Carrey) aloittaa joululoman tavanomaisen saidasti ja halveksuen, haukkuen uskollista alaistaan (Gary Oldman) ja iloista sukulaispoikaa (Colin Firth). Kun Menneiden joulujen henki, Nykyisen joulun henki ja Tulevien joulujen henki vievät hänet silmiä avaavalle matkalle ja paljastavat totuuksia, joita vanha Scrooge on haluton kohtaamaan, hänen täytyy avata sydämensä kumotakseen vuosien pahantahtoisuuden ennen kuin on liian myöhäistä."
-   },
-   "tr": "https://www.youtube.com/watch?v=HqK7ETwEE94",
-   "ts": [
-    "fi"
-   ]
   },
   "salaisuuksia ja valheita": {
    "id": 11159,
