@@ -291,6 +291,7 @@
     "kinolaika",
     "kinolumo",
     "kinomania",
+    "kinomyyri",
     "kinopiispanristi",
     "kinosampo",
     "kinoset",
@@ -383,6 +384,7 @@
     "kinolaika",
     "kinolumo",
     "kinomania",
+    "kinomyyri",
     "kinopiispanristi",
     "kinosampo",
     "kinoset",
@@ -449,6 +451,7 @@
     "kinolaika",
     "kinolumo",
     "kinomania",
+    "kinomyyri",
     "kinopiispanristi",
     "kinosampo",
     "kinoset",
@@ -541,6 +544,7 @@
     "kinolaika",
     "kinolumo",
     "kinomania",
+    "kinomyyri",
     "kinopiispanristi",
     "kinosampo",
     "kinoset",
@@ -607,6 +611,7 @@
     "kinolaika",
     "kinolumo",
     "kinomania",
+    "kinomyyri",
     "kinopiispanristi",
     "kinosampo",
     "kinoset",
@@ -673,6 +678,7 @@
     "kinolaika",
     "kinolumo",
     "kinomania",
+    "kinomyyri",
     "kinopiispanristi",
     "kinosampo",
     "kinoset",
@@ -789,6 +795,20 @@
   "arne goes to space": {
    "id": 1472679,
    "img": "data/posters/947b4d6d31cc8f04.jpg",
+   "kr": "K-7",
+   "krs": [
+    "biorex",
+    "biosavoy",
+    "elavienkuvien",
+    "engel",
+    "gilda",
+    "kinoaurora",
+    "kinometso",
+    "kinomyyri",
+    "kirkkonummi",
+    "kuvakukko",
+    "tapiola"
+   ],
    "r": 0,
    "s": {
     "en": "Brothers Arne and Stefan live in the village of Brobyn in northern Sweden, spending their days chopping wood and hanging out with the hunting party. When a peculiar alien makes an emergency landing behind the woodshed, their everyday lives are turned upside down – Stefan doesn’t want a single winged alien under his roof, whilst Arne welcomes the metre-tall creature and names him Roland.",
@@ -1199,6 +1219,7 @@
     "kinovirta",
     "korjaamo",
     "kotkanleffat",
+    "kurikankino",
     "kuvatahti",
     "levisummit",
     "marita",
@@ -1256,6 +1277,7 @@
     "kinovirta",
     "korjaamo",
     "kotkanleffat",
+    "kurikankino",
     "kuvatahti",
     "levisummit",
     "marita",
@@ -1821,7 +1843,6 @@
     "alatalo",
     "kinokulma",
     "kinolumo",
-    "kinopiispanristi",
     "kinotervakoski",
     "levisummit"
    ],
@@ -2382,6 +2403,7 @@
     "kinolumo",
     "kinomania",
     "kinomarilyn",
+    "kinomyyri",
     "kinopiispanristi",
     "kinopirtti",
     "kinosampo",
@@ -2389,6 +2411,7 @@
     "kinotar",
     "kinotervakoski",
     "kinotoijala",
+    "kinovirta",
     "korjaamo",
     "kotkanleffat",
     "kuvatahti",
@@ -2482,6 +2505,7 @@
     "kinolumo",
     "kinomania",
     "kinomarilyn",
+    "kinomyyri",
     "kinopiispanristi",
     "kinopirtti",
     "kinosampo",
@@ -2489,6 +2513,7 @@
     "kinotar",
     "kinotervakoski",
     "kinotoijala",
+    "kinovirta",
     "korjaamo",
     "kotkanleffat",
     "kuvatahti",
@@ -2547,6 +2572,19 @@
     "fi": "Oscar-ehdokas Denis Villeneuve (Arrival, Blade Runner 2049) ohjaa Warner Bros. Picturesin ja Legendary Picturesin elokuvan Dyyni, joka perustuu Frank Herbertin samannimiseen menetysromaaniin. Myyttisenä ja tunteellisesti ladattuna sankarimatkana Dyyni kertoo Paul Atreidesin tarinan. Älykäs ja lahjakas nuorimies on syntynyt täyttämään suuren kohtalon, joka ylittää hänen ymmärryksensä. Hän joutuu matkustamaan universumin vaarallisimmalle planeetalle varmistaakseen perheensä ja kansansa tulevaisuuden. Kun pahansuovat voimat ryhtyvät taisteluun planeetalta löytyvästä ainutlaatuisesta ja arvokkaimmasta tunnetusta raaka-aineesta – hyödykkeestä, joka voi toteuttaa ihmiskunnan suurimmat mahdollisuudet – vain pelkonsa voittavat selviävät."
    },
    "tr": "https://www.youtube.com/watch?v=w0HgHet0sxg"
+  },
+  "dyyni part three": {
+   "id": 438631,
+   "img": "data/posters/b09a2fd858bcd46f.jpg",
+   "r": 7.8,
+   "s": {
+    "en": "",
+    "fi": "Paul Atreides on syntynyt täyttämään suuren kohtalon, joka ylittää hänen ymmärryksensä. Hän joutuu matkustamaan universumin vaarallisimmalle planeetalle varmistaakseen perheensä ja kansansa tulevaisuuden. Kun pahansuovat voimat ryhtyvät taisteluun planeetalta löytyvästä ainutlaatuisesta ja arvokkaimmasta tunnetusta raaka-aineesta - hyödykkeestä, joka voi toteuttaa ihmiskunnan suurimmat mahdollisuudet - vain pelkonsa voittavat selviävät."
+   },
+   "tr": "https://www.youtube.com/watch?v=w0HgHet0sxg",
+   "ts": [
+    "fi"
+   ]
   },
   "earth song maan laulu": {
    "r": 0,
@@ -3668,6 +3706,11 @@
   "hösten med göran": {
    "id": 1530151,
    "img": "data/posters/0e7830083988960b.jpg",
+   "kr": "S",
+   "krs": [
+    "bioforum",
+    "biorex"
+   ],
    "r": 0,
    "s": {
     "en": "The film follows the narcissist and divorced father Göran as he tries to balance his life between having children, an expensive ADHD diagnosis and the search for love. At the same time, his best friend Alex struggles with a failing marriage. Together, they try to find joy in life, hope and maybe even love.",
@@ -3719,6 +3762,9 @@
     "kinohannikainen",
     "kinokonepaja",
     "kinolaika",
+    "kinomyyri",
+    "kinovirta",
+    "kirkkonummi",
     "kuvakukko",
     "orion",
     "tapiola"
@@ -4255,6 +4301,7 @@
    "kr": "K-7",
    "krs": [
     "gilda",
+    "kinomyyri",
     "star"
    ],
    "r": 7.1,
@@ -4459,7 +4506,7 @@
   "katti hatussa dub": {
    "id": 1117898,
    "img": "data/posters/661a16f929041273.jpg",
-   "r": 7.0,
+   "r": 7.1,
    "s": {
     "en": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
     "fi": "Tapaa vertaansa vailla oleva Hattukatti! Dr. Seussin vinkeään tyyliin temmeltävä Hattukatti saapuu valkokankaalle ensi kertaa animaatioversiona uudessa huikeassa seikkailussa, jossa Hattukatin koiruudet, taikuus ja vauhti pääsevät valloilleen. Katti on mestari tuomaan iloa lapsille hilpeällä, omintakeisella ja anarkistisella meiningillään, kiidättäen heidät ja yleisön ennen kokemattomalle mielikuvitukselliselle matkalle. Mielikuvituksen ja innoituksen instituutin instituutti heittää sankarimme eteen toistaiseksi hankalimman haasteen: hän saa tehtäväkseen piristää sisaruksia nimeltään Gabby ja Sebastian, jotka eivät tahdo sopeutua uuteen kotikaupunkiinsa. Katti, tuo ylilyönneistään tunnettu kaaoksen kätyri, saa kenties viimeisen tilaisuuden näyttää kyntensä... tai hän on vaarassa menettää taikahattunsa! Alessandro Carlonin ja Erica Rivinojan ohjaaman ja käsikirjoittaman elokuvan tarina on Caroline Williamsin käsialaa ja sen on tuottanut Daniela Mazzucato. Warner Bros. Pictures Animationin ensimmäinen pitkä animaatioelokuva Katti hatussa saa ensi-iltansa 4. joulukuuta. Elokuvan levittää maailmanlaajuisesti Warner Bros. Pictures."
@@ -5677,7 +5724,7 @@
   "kuin lammas laatikossa": {
    "id": 1553969,
    "img": "data/posters/a01abe5627d7534d.jpg",
-   "r": 6.6,
+   "r": 6.5,
    "s": {
     "en": "In the near future, architect Otone Komoto is married to Kensuke, who runs a construction company. The married couple decide to welcome a humanoid robot into their home as their son.",
     "fi": "Lähitulevaisuuden japanilaisessa pikkukaupungissa pariskunta elää surun varjossa menetettyään poikansa onnettomuudessa. Äiti Otone (Haruka Ayase) suunnittelee eteerisen esteettisiä asuntoja. Poikaa yhtä lailla kaipaava puuseppäisä Kensuke (Daigo Yamamoto) on luonteeltaan maanläheisempi. Eräänä päivänä drooni tuo mainoksen REBirth-yhtiöltä, joka tuottaa tekoälyn avulla humanoidireplikoita. Pariskunta päätyy hakemaan kotiinsa humanoidipojan, joka on aivan ilmetty kopio 7-vuotiaasta Kakerusta. Koreeda Hirokazun lempeän humanistiset elokuvat liikkuvat todellisuuksien ja moraalien rajamailla. Rauhallisen pinnan alla väreilee uhkaavia vaihtoehtoja, ja surun ajamana on helppo päätyä kaltevalle pinnalle. Voiko ihmislapsen kopio kokea kuuluvansa perheeseen?"
@@ -6018,6 +6065,7 @@
     "kinokilta",
     "kinokonepaja",
     "kinomarilyn",
+    "kinomyyri",
     "korjaamo",
     "kuvakukko",
     "niagara",
@@ -6169,12 +6217,13 @@
   },
   "lapin sota tekstitetty englanniksi": {
    "id": 1450460,
+   "img": "data/posters/c15d678a31ae397e.jpg",
    "r": 0,
    "s": {
     "en": "",
     "fi": "Tekstitetty englanniksi! Elokuvan tapahtumat sijoittuvat Lappiin syksyllä 1944, Suomen ja Saksan väliseen konfliktiin toisen maailmansodan loppuvaiheessa. Nuori sotamies Heikki taistelee Karjalan kannaksella ystävänsä Paulin kanssa. Komppaniaan liittyy vankilasta vapautunut Arvo, jonka maailmankuva haastaa muiden käsitykset sodasta ja velvollisuudesta. Aselepo herättää toivon kotiinpaluusta, mutta pian selviää, että Suomen on käännyttävä entisiä saksalaisia liittolaisiaan vastaan Lapissa. Samaan aikaan Rovaniemellä saksalaisten tulkkina työskentelevä Saara joutuu valitsemaan tulevaisuutensa: jäädä Suomeen vai paeta Saksaan rakastettunsa, majuri Duisbergin, kanssa. Lapin sota on vahvasti hahmojensa inhimillisiin kokemuksiin nojaava kertomus ihmisistä, jotka ajautuvat historiallisten mullistusten keskelle. Sodan kauheuksien keskeltä he etsivät merkitystä, inhimillisyyttä ja anteeksiantoa – ja kysyvät, miten armottomassa ympäristössä voidaan löytää armollisuutta. Elokuvateattereissa 23.10."
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=4WbyLHl3nQc"
   },
   "lapin sota väliaika": {
    "id": 1450460,
