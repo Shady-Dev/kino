@@ -893,6 +893,7 @@
     "kinohirvi",
     "kinojuha",
     "kinokulma",
+    "kinokuva",
     "kinolumo",
     "kinomania",
     "kinomyyri",
@@ -902,9 +903,9 @@
     "kinotervakoski",
     "kinotoijala",
     "kkino",
-    "kuvatahti",
     "levisummit",
     "lieksankino",
+    "tapiola",
     "vaakuna"
    ],
    "r": 6.2,
@@ -1001,6 +1002,7 @@
     "kinohirvi",
     "kinojuha",
     "kinokulma",
+    "kinokuva",
     "kinolumo",
     "kinomania",
     "kinomyyri",
@@ -1010,9 +1012,9 @@
     "kinotervakoski",
     "kinotoijala",
     "kkino",
-    "kuvatahti",
     "levisummit",
     "lieksankino",
+    "tapiola",
     "vaakuna"
    ],
    "r": 6.2,
@@ -1032,19 +1034,6 @@
     "fi": "Millaisia asteroidit ovat? Ovatko ne harmittomia Aurinkoa kiertäviä taivaankappaleita, mahdollisia uhkia maapallon elämälle vai keinoja selvittää maailmankaikkeuden salaisuudet? Asteroid Quest -planetaarioelokuvassa opit asteroideista, niiden salaisuuksista ja siitä, miten tutkijat opettelevat ohjaamaan asteroideja pois radaltaan katastrofaalisten törmäysten ehkäisemiseksi."
    },
    "tr": ""
-  },
-  "astrid lindgrenin joulutarinoita fi dub": {
-   "id": 1212199,
-   "img": "data/posters/5e8cfa5dadbce749.jpg",
-   "r": 0,
-   "s": {
-    "en": "",
-    "fi": "Astu Astrid Lindgrenin maagiseen joulumaailmaan. Astrid Lindgrenin joulutarinoita vie katsojansa seikkailulle Astrid Lindgrenin rakastetuimpien hahmojen matkassa ja luo joulutunnelmaa kaikenikäisille!"
-   },
-   "tr": "https://www.youtube.com/watch?v=3uwFyaJ3Fm0",
-   "ts": [
-    "fi"
-   ]
   },
   "atlantic city": {
    "id": 23954,
@@ -1481,7 +1470,9 @@
     "engel",
     "gilda",
     "kinokonepaja",
-    "kinotervakoski"
+    "kinotervakoski",
+    "korjaamo",
+    "tapiola"
    ],
    "r": 7.0,
    "s": {
@@ -2014,6 +2005,7 @@
     "gilda",
     "kinokonepaja",
     "kinokulma",
+    "korjaamo",
     "orion",
     "sheryl",
     "tapiola"
@@ -2692,6 +2684,16 @@
     "fi": "1900-luvun alun Pariisissa puolalainen kreivitär Elena (Ingrid Bergman) ajaa rakastuneita miehiä epätoivon partaalle. Saatuaan kuuluisan kenraalin huomion Elena löytää itsensä poliittisen juonittelun keskeltä. Panoksena ovat sekä useiden miesten sydämet että koko Ranskan tulevaisuus. Elena ja miehet oli ranskalaisen elämänmenon pulssin tuntevan Jean Renoirin älykkäin elokuva."
    },
    "tr": ""
+  },
+  "elämäni elokuva donnie darko": {
+   "id": 141,
+   "img": "data/posters/36eb35457f35b1fc.jpg",
+   "r": 7.8,
+   "s": {
+    "en": "",
+    "fi": "Donnie Darko (2001) 25th Anniversary juhlanäytös AJ Annilan 50 v syntymäpäivänä!\n\n\nKino Töölö juhlistaa teatterinpyörittäjä ja elokuvaohjaaja AJ Annilan syntymäpäivää tuomalla valkokankaalle 2000-luvun alun merkittävimmän kulttiklassikon. Richard Kellyn ohjaama Donnie Darko on harvinainen elokuvatapaus: se on yhtä aikaa tarkkanäköinen, 1980-luvun amerikkalaiseen lähiöidylliin sijoittuva kasvukertomus, hyytävä psykologinen trilleri ja filosofinen aikamatkustusmysteeri.\nVasta 26-vuotiaan Kellyn esikoisohjaus lumoaa tinkimättömällä visiollaan, unenomaisella estetiikallaan ja ikonisella ääniraidallaan, jossa soivat muun muassa Tears for Fears, Joy Division ja Echo & the Bunnymen. \n\nNuori Jake Gyllenhaal tekee läpimurtoroolinsa unissakävelevänä Donniena, jonka maailma suistuu raiteiltaan makuuhuoneen katon läpi putoavan suihkumoottorin – ja kuuden jalan mittaisen, maailmanloppua ennustavan Frank-jäniksen – myötä.\n \n\n\"Yksikään elokuva ei ole vaikuttanut omaan tekemiseeni enemmän kuin Donnie Darko. Siis alkuperäinen versio sillä Directors Cut on ainoa virhe tämän klassikon historiassa. \" - AJ"
+   },
+   "tr": "https://www.youtube.com/watch?v=iVdehGAy4zA"
   },
   "elämää kuoleman jälkeen": {
    "id": 571671,
@@ -3755,14 +3757,17 @@
    "kr": "K-12",
    "krs": [
     "bioforum",
+    "biomarlon",
     "biopallas",
     "biorex",
     "elokuviin",
     "gilda",
+    "kinoakseli",
     "kinohannikainen",
     "kinokonepaja",
     "kinolaika",
     "kinomyyri",
+    "kinoset",
     "kinovirta",
     "kirkkonummi",
     "kuvakukko",
@@ -3891,10 +3896,14 @@
   "ink": {
    "id": 1532610,
    "img": "data/posters/73596c354ca24fcb.jpg",
+   "kr": "K-12",
+   "krs": [
+    "korjaamo"
+   ],
    "r": 0,
    "s": {
     "en": "In 1969, after buying a struggling British tabloid, mogul Rupert Murdoch and editor Larry Lamb band together a group of misfits and visionaries to reshape the image of the news industry as we know it.",
-    "fi": ""
+    "fi": "Oscar-voittaja Danny Boylen (Trainspotting, Slumdog Millionaire) uusin elokuva Ink sai runsaasti mediahuomiota Venetsian elokuvajuhlilla, jossa se sai maailmanensi-iltansa.\n\nInk perustuu häkellyttävään tositarinaan joukosta visionäärejä, jotka alkavat tehdä uutisia täysin uudella tavalla The Sun -lehteen. Lehti haluaa tarjota lukijoille juuri sitä, mitä nämä himoitsevat. Päätoimittaja Larry Lambin johdolla rikotaan uutisjournalismin rajoja ja muutetaan pysyvästi uutismediaa, ja maailmaa sellaiseksi kuin me sen nykyään tunnemme. Mikään uutinen tai skandaali ei jää julkaisematta, seurauksista piittaamatta.\n\nPääosissa nähdään Jack O’Connell (Sinners, 28 vuotta myöhemmin: Luutemppeli), Claire Foy (The Crown) sekä Guy Pearce (The Brutalist), joka esittää legendaarista lehtimoguli Rupert Murdochia."
    },
    "tr": "https://www.youtube.com/watch?v=-IK_cCkRqfU",
    "ts": [
@@ -4243,6 +4252,7 @@
     "kinohirvi",
     "kinojuha",
     "kinokulma",
+    "kinokuva",
     "kinolumo",
     "kinomania",
     "kinomyyri",
@@ -4252,7 +4262,6 @@
     "kinotoijala",
     "kinovirta",
     "korjaamo",
-    "kurikankino",
     "kuvatahti",
     "levisummit",
     "vaakuna",
@@ -6092,6 +6101,10 @@
   "la grazia": {
    "id": 1397364,
    "img": "data/posters/6c8d0779f3581c89.jpg",
+   "kr": "K-7",
+   "krs": [
+    "engel"
+   ],
    "r": 7.3,
    "s": {
     "en": "Toni Servillo plays the widowed Italian President Mariano De Santis, who struggles with moral dilemmas and grieves whilst clinging to the memory of his wife. A judge specialising in criminal law, he would prefer not to convict anyone, even as his colleagues and political players at the pinnacle of power seek to pressure the President into doing their bidding. As the President’s term draws to its inevitable close, he seeks support from his daughter Dorotea (Anna Ferzetti). The President’s close friend Coco Valori (Milvia Marigliano) is a long-standing socialite who still finds the energy to criticise everyone and everything. LA GRAZIA, the opening film of the Venice Film Festival, marks the return to the top of Paolo Sorrentino, director of The Great Beauty. Sorrentino tackles big questions: what is the meaning of a life lived? Toni Servillo was awarded the prize for Best Actor in Venice.",
@@ -6369,8 +6382,11 @@
    "img": "data/posters/0e324543625be046.jpg",
    "kr": "K-12",
    "krs": [
+    "biorex",
     "gilda",
-    "kinolumo"
+    "kinolumo",
+    "korjaamo",
+    "kulttuurimylly"
    ],
    "r": 0,
    "s": {
@@ -6993,7 +7009,8 @@
     "korjaamo",
     "kuvakukko",
     "niagara",
-    "orion"
+    "orion",
+    "tapiola"
    ],
    "r": 7.3,
    "s": {
@@ -8410,12 +8427,10 @@
     "cinemantsala",
     "kinoakseli",
     "kinokulma",
-    "kinomyyri",
     "kinopirtti",
     "kulttuurimylly",
     "savonkinot",
-    "star",
-    "tapiola"
+    "star"
    ],
    "r": 0,
    "s": {
@@ -8754,7 +8769,7 @@
     "studio123jarvenpaa",
     "studio123kouvola"
    ],
-   "r": 6.7,
+   "r": 6.6,
    "s": {
     "en": "In 2006, To Catch a Predator host Chris Hansen sets out to make television history, turning an undercover investigation into one of the most controversial cultural phenomena of the decade.",
     "fi": "Vuonna 2006 juontaja Chris Hansen päättää tehdä televisiohistoriaa ryhtymällä yhteistyöhön kansalaisjärjestö Perverted Justicen kanssa toteuttaakseen televisioituja ansaoperaatioita sarjassa To Catch a Predator. Korkeiden katsojalukujen tavoittelu tekee Hansenista kulttuurisen ilmiön, mutta Texasissa toteutettu riskialtis operaatio päättyy kohtalokkaasti. PRIMETIME on A24:n tuottama elokuva, jonka on ohjannut Lance Oppenheim ja jonka pääosassa on Robert Pattinson."
@@ -9080,12 +9095,27 @@
    "img": "data/posters/71146446f948c8c4.jpg",
    "kr": "K-7",
    "krs": [
-    "engel"
+    "engel",
+    "korjaamo",
+    "tapiola"
    ],
    "r": 7.1,
    "s": {
     "en": "Acclaimed film director Esteban Martínez is a legend both for his films and for his past marked by violence and excess. For his latest project, he offers his daughter Emilia a role under the pretext of helping her with her stalled acting career. Living together on set will foster a closeness they haven’t shared for years, but it will also reopen old wounds that never healed.",
     "fi": "Moninkertaisesti Goya-palkitun Rodrigo Sorogoyenin RAKASTETTU on pistävän piinallinen ja karhean koskettava kuvaus isän ja tyttären suhteesta. Juhlittu, mutta ristiriitainen elokuvaohjaaja Esteban Martinez (Javier Bardem) tarjoaa aikuiselle tyttärelleen Emilialle (Victoria Luengo) suuren mahdollisuuden. Taiteilijaisä lähti Emilian elämästä kauan sitten, mutta nyt hän tarjoaa näyttelijäksi kasvaneelle tyttärelleen merkittävää roolia seuraavassa projektissaan. Onko tämä yritys hyvittää mennyttä aikaa?"
+   },
+   "tr": "https://www.youtube.com/watch?v=2I5LLG2XBco",
+   "ts": [
+    "en"
+   ]
+  },
+  "rakastettu ennakkonäytös": {
+   "id": 1074074,
+   "img": "data/posters/71146446f948c8c4.jpg",
+   "r": 7.1,
+   "s": {
+    "en": "Acclaimed film director Esteban Martínez is a legend both for his films and for his past marked by violence and excess. For his latest project, he offers his daughter Emilia a role under the pretext of helping her with her stalled acting career. Living together on set will foster a closeness they haven’t shared for years, but it will also reopen old wounds that never healed.",
+    "fi": "Moninkertaisesti Goya-palkitun Rodrigo Sorogoyenin RAKASTETTU on pistävän piinallinen ja karhean koskettava kuvaus isän ja tyttären suhteesta. Juhlittu, mutta ristiriitainen elokuvaohjaaja Esteban Martinez (Javier Bardem) tarjoaa aikuiselle tyttärelleen Emilialle (Victoria Luengo) suuren mahdollisuuden. Taiteilijaisä lähti Emilian elämästä kauan sitten, mutta nyt hän tarjoaa näyttelijäksi kasvaneelle tyttärelleen merkittävää roolia seuraavassa projektissaan. Onko tämä yritys hyvittää mennyttä aikaa? Sorogoyenin leppymätön katse kohdistuu kuvausryhmän ystävyys- ja valtasuhteisiin. Hiekkaerämaan suljetussa ympäristössä hitaasti kasvava paine saavuttaa vääjäämättä räjähdyspisteen. Säkenöivän tyylitelty elokuva sai maailman ensi-iltansa Cannesin festivaalin kilpasarjassa."
    },
    "tr": "https://www.youtube.com/watch?v=2I5LLG2XBco",
    "ts": [
@@ -11365,6 +11395,10 @@
   "tony": {
    "id": 1329016,
    "img": "data/posters/ef343d1fb55e5d1c.jpg",
+   "kr": "K-16",
+   "krs": [
+    "tapiola"
+   ],
    "r": 7.2,
    "s": {
     "en": "Tony follows 19-year-old Anthony Bourdain at a turning point in his life in 1970s Provincetown, Massachusetts. Restless and uncertain about his future, Tony takes a job in a restaurant kitchen and becomes immersed in the intense and chaotic world of professional cooking. Amid friendships, romance, drugs, and the pressures of kitchen life, he begins to discover discipline and a passion for food. The film captures a pivotal period in which a directionless young man begins to find his own voice and passion, setting him on the path to becoming a world-famous chef.",
@@ -12013,6 +12047,11 @@
   "vuono": {
    "id": 1401459,
    "img": "data/posters/45effcfecb836035.jpg",
+   "kr": "K-12",
+   "krs": [
+    "orion",
+    "tapiola"
+   ],
    "r": 7.3,
    "s": {
     "en": "Winner of the Palme d’Or at the Cannes Film Festival, The Fjord is an intense drama about two families whose friendship is increasingly overshadowed by suspicion. When the Gheorghiu family moves to a Norwegian fjord village they quickly find their place in the local community and befriend their new neighbours. But suspicions soon arise over the parenting methods of the couple (Renate Reinsve and Sebastian Stan), attracting the attention of the authorities and ultimately bringing them before the local justice system. Master filmmaker Cristian Mungiu’s The Fjord is a masterfully woven, tautly suspenseful drama that challenges viewers to continually reassess who is in the right and who is in the wrong.",
@@ -12047,7 +12086,9 @@
     "kinokilta",
     "kinokonepaja",
     "kinokulma",
-    "sheryl"
+    "korjaamo",
+    "sheryl",
+    "tapiola"
    ],
    "r": 0,
    "s": {
@@ -12139,7 +12180,8 @@
     "niagara",
     "savonkinot",
     "star",
-    "studio123kouvola"
+    "studio123kouvola",
+    "tapiola"
    ],
    "r": 7.4,
    "s": {
