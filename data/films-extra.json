@@ -1585,8 +1585,7 @@
     "levisummit",
     "savonkinot",
     "star",
-    "studio123jarvenpaa",
-    "vihdinkino"
+    "studio123jarvenpaa"
    ],
    "r": 6.5,
    "s": {
@@ -1759,16 +1758,12 @@
   },
   "bts world tour arirang in kaohsiung jakarta live viewing": {
    "id": 1820088,
-   "img": "data/posters/02e40f3cfd3f9707.jpg",
    "r": 0,
    "s": {
-    "en": "End the year with a spectacular finale: BTS LIVE in cinemas. The record-breaking journey continues as BTS’s history-making tour across Asia makes its way to the big screen. Join BTS for the grand year-end finale in Jakarta in December and experience the breathtaking performances and electrifying energy of BTS’s stadium tour. Don't miss your chance to witness BTS WORLD TOUR 'ARIRANG' in all its glory in cinemas worldwide.",
+    "en": "",
     "fi": "BTS WORLD TOUR ’ARIRANG’ IN KAOHSIUNG: LIVE-STRIIMAUS 21.11. klo 12:45. ja encore tallenne klo 17:00 BTS WORLD TOUR ’ARIRANG’ IN JAKARTA: LIVE STRIIMAUS 29.12. klo 13:45 Ennätyksiä rikkonut matka jatkuu, kun BTS:n historiaa tehnyt Aasian-kiertue saapuu valkokankaalle. Koe BTS:n stadionkiertueen henkeäsalpaavat esitykset ja sähköistävä energia 21. marraskuuta Kaohsiungissa kuultujen yleisön hurrausten ääniin ja 29. joulukuuta Jakartassa järjestettyyn upeaan vuodenpäätösfinaaliin asti. Älä missaa tilaisuutta nähdä BTS WORLD TOUR ‘ARIRANG’ koko loistossaan elokuvateattereissa ympäri maailmaa."
    },
-   "tr": "https://www.youtube.com/watch?v=xzTFYPnoum8",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "buddy": {
    "id": 1514026,
@@ -3703,6 +3698,10 @@
   "hyviä vuosia": {
    "id": 1798873,
    "img": "data/posters/924bd527bb676f07.jpg",
+   "kr": "K-7",
+   "krs": [
+    "biorex"
+   ],
    "r": 0,
    "s": {
     "en": "Three couples in their mid-60s spend their summers in Pärnu, Estonia. Everything is beautiful, except that Susanna and Ilkka fall in love. How to deal with that at this age? How is one “supposed to” spend your life when you have a limited number of good years ahead? A warm, romantic and funny movie about people who are still young at heart.",
@@ -3795,7 +3794,8 @@
     "kuvakukko",
     "orion",
     "tapiola",
-    "vaakuna"
+    "vaakuna",
+    "virtainpirtti"
    ],
    "r": 8.1,
    "s": {
@@ -4853,7 +4853,6 @@
    "img": "data/posters/133d5c0758982817.jpg",
    "kr": "K-12",
    "krs": [
-    "kinolaika",
     "kinomarilyn",
     "leffabuumi",
     "regina",
@@ -8454,9 +8453,7 @@
     "biosalo",
     "cinemantsala",
     "kinoakseli",
-    "kinokulma",
     "kinopirtti",
-    "kulttuurimylly",
     "savonkinot",
     "star"
    ],
@@ -10713,6 +10710,19 @@
     "fi": "Ei tekstitystä ”The Blob” on palannut tässä kauhistuttavassa tarinassa, joka kertoo iljettävästä ja pahansuovasta eliöstä. Se syöksyy maahan idyllisessä amerikkalaisessa pikkukaupungissa nimeltä Arborville. Olentoa ei vaivaa omatunto eikä äly; se tekee vain yhtä asiaa – ja tekee sen tehokkaasti. Se syö kaiken liikkuvan: miehiä, naisia ​​ja lapsia. Ja tänä yönä se aikoo nielaista koko Arborvillen."
    },
    "tr": ""
+  },
+  "the debut suuri ensi ilta": {
+   "id": 1391239,
+   "img": "data/posters/69e02804d8a4aaa4.jpg",
+   "r": 7.2,
+   "s": {
+    "en": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role—even if it means waging war against the show’s domineering director.",
+    "fi": ""
+   },
+   "tr": "https://www.youtube.com/watch?v=lF9n06SMDPU",
+   "ts": [
+    "en"
+   ]
   },
   "the decline of western civilization": {
    "id": 21137,

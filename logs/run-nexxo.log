@@ -1,23 +1,17 @@
-[kinoset] Kino 1-2 (Huittinen): 37 showtimes
-[kinoset] Kinema (Loimaa): 26 showtimes
-[kinoset] Bio (Sastamala): 25 showtimes
-[kinoset] Kino 1-2: 37 showtimes, 8 dates
-[kinoset] Kinema: 26 showtimes, 10 dates
-[kinoset] Bio: 25 showtimes, 9 dates
-[kinoset] synopses merged: 0
+[kinoset] locationid 1 FAILED: <urlopen error timed out>
+[kinoset] locationid 2 FAILED: <urlopen error timed out>
+[kinoset] locationid 3 FAILED: <urlopen error timed out>
+[kinoset] FAILED: https://kinoset.fi: no venue answered -- locationid 1: <urlopen error timed out>; locationid 2: <urlopen error timed out>; locationid 3: <urlopen error timed out>
 [kinoaurora] Kino Aurora (Jyväskylä): 10 showtimes
 [kinoaurora] Kino Aurora: 10 showtimes, 2 dates
 [kinoaurora] synopses merged: 0
-[kinohirvi] Kino Hirvi (Äänekoski): 23 showtimes
-[kinohirvi] Kino Hirvi: 23 showtimes, 4 dates
-[kinohirvi] synopses merged: 0
-[biosade] Bio Säde (Mänttä): 33 showtimes
-[biosade] Bio Säde: 33 showtimes, 6 dates
-[biosade] synopses merged: 0
-[kinoolympia] Kino Olympia (Hanko): 0 showtimes
-[kinoolympia] Kino Olympia: no programme at the moment (adapter confirmed the venue empty); publishing an empty file
-[kinoolympia] synopses merged: 0
-[kinoolympia] no programme published: https://kino-olympia.fi answered for 1 locationid(s) and listed no shows
+[kinohirvi] locationid 2 FAILED: <urlopen error timed out>
+[kinohirvi] FAILED: https://kinohirvi.fi: no venue answered -- locationid 2: <urlopen error timed out>
+[biosade] locationid 4 FAILED: <urlopen error timed out>
+[biosade] FAILED: https://kinohirvi.fi: no venue answered -- locationid 4: <urlopen error timed out>
+[http] 403 from kino-olympia.fi, gave up after 3 attempt(s) -- Server: Apache
+[kinoolympia] locationid 1 FAILED: HTTP Error 403: Forbidden
+[kinoolympia] FAILED: https://kino-olympia.fi: no venue answered -- locationid 1: HTTP Error 403: Forbidden
 [jarvelankino] locationid 1 FAILED: <urlopen error timed out>
 [jarvelankino] FAILED: https://jarvelankino.fi: no venue answered -- locationid 1: <urlopen error timed out>
 [kinometso] Muurame (Muurame): 8 showtimes
@@ -43,9 +37,9 @@
 [biostara] Bio Stara (Paimio): 37 showtimes
 [biostara] Bio Stara: 37 showtimes, 8 dates
 [biostara] synopses merged: 0
-[run] http: 0 revalidated (304), 10 full, 10 not stored (origin said no-store), 0 cache entries written
+[run] http: 0 revalidated (304), 4 full, 4 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 6 attempted -- biosalo.fi, jarvelankino.fi, kino-olympia.fi, kinoaurora.fi, kinohirvi.fi, kinoset.fi
 [run] pending: kinometso has 5 venue(s) with no programme yet: km-tikkakoski, km-vaajakoski, km-laukaa, km-toivakka, km-hankasalmi
-[run] nexxo: 11 venues, 284 showtimes, 0 stale, 0 unverified, 5 pending, 1 with no programme, 1 failures
-[run] timing: 9 site(s), 148.1s of fetching added up across workers that overlap, longest site 111.3s, longest queue wait 0.0s, 111.3s wall from this module's first fetch starting to its last ending
+[run] nexxo: 6 venues, 140 showtimes, 0 stale, 0 unverified, 5 pending, 0 with no programme, 5 failures
+[run] timing: 9 site(s), 671.2s of fetching added up across workers that overlap, longest site 302.5s, longest queue wait 0.0s, 302.5s wall from this module's first fetch starting to its last ending
 exit=1
