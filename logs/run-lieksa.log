@@ -1,5 +1,8 @@
-[lieksankino] FAILED: <urlopen error timed out>
+[lieksankino] Lieksan Kino, Lieksa: 7 showtimes, 2 dates, 4 film(s)
+[lieksankino] Lieksan Kino: 7 showtimes, 2 dates
+[lieksankino] synopses merged: 0
+[run] http: 0 revalidated (304), 1 full, 0 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 1 attempted -- www.lieksanelokuvat.net
-[run] lieksa: 0 venues, 0 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 1 failures
-[run] timing: 1 site(s), 105.9s of fetching added up across workers that overlap, longest site 105.9s, longest queue wait 146.3s, 105.9s wall from this module's first fetch starting to its last ending
-exit=1
+[run] lieksa: 1 venues, 7 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
+[run] timing: 1 site(s), 1.4s of fetching added up across workers that overlap, longest site 1.4s, longest queue wait 116.1s, 1.4s wall from this module's first fetch starting to its last ending
+exit=0

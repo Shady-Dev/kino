@@ -1,12 +1,12 @@
 [gilda] film pages indexed: 499
 [gilda] film pages read for a synopsis: 10, placed: 9
-[gilda] dropped 6 duplicate showtime(s)
-[gilda] strand prefix split off 7 showtimes
-[gilda] Gilda Kamppi: 132 showtimes, 23 dates
-[gilda] Bio Rex Lasipalatsi: 10 showtimes, 7 dates
+[gilda] dropped 5 duplicate showtime(s)
+[gilda] strand prefix split off 6 showtimes
+[gilda] Gilda Kamppi: 122 showtimes, 22 dates
+[gilda] Bio Rex Lasipalatsi: 9 showtimes, 6 dates
 [gilda] synopses merged: 0
 [run] http: 0 revalidated (304), 16 full, 0 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 1 attempted -- www.gilda.fi
-[run] gilda: 2 venues, 142 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 1 site(s), 34.3s of fetching added up across workers that overlap, longest site 34.3s, longest queue wait 3.8s, 34.3s wall from this module's first fetch starting to its last ending
+[run] gilda: 2 venues, 131 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
+[run] timing: 1 site(s), 30.3s of fetching added up across workers that overlap, longest site 30.3s, longest queue wait 3.3s, 30.3s wall from this module's first fetch starting to its last ending
 exit=0

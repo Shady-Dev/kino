@@ -1,8 +1,8 @@
-[http] 403 from kinojuha.fi, gave up after 3 attempt(s) -- Server: cloudflare; CF-Ray: a7137b81bfbd1ee8-MSP
+[http] 403 from kinojuha.fi, gave up after 3 attempt(s) -- Server: cloudflare; CF-Ray: a7149a31be0881ca-IAD
 [kinojuha] FAILED: HTTP Error 403: Forbidden
-[http] 403 from biovuoksi.fi, gave up after 3 attempt(s) -- Server: cloudflare; CF-Ray: a7137b838a9e1e27-MSP
+[http] 403 from biovuoksi.fi, gave up after 3 attempt(s) -- Server: cloudflare; CF-Ray: a7149a380e79c850-IAD
 [biovuoksi] FAILED: HTTP Error 403: Forbidden
 [run] hosts: 2 attempted -- biovuoksi.fi, kinojuha.fi
 [run] etiketti: 0 venues, 0 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 2 failures
-[run] timing: 2 site(s), 35.1s of fetching added up across workers that overlap, longest site 17.8s, longest queue wait 8.9s, 18.1s wall from this module's first fetch starting to its last ending
+[run] timing: 2 site(s), 34.1s of fetching added up across workers that overlap, longest site 17.1s, longest queue wait 7.5s, 17.9s wall from this module's first fetch starting to its last ending
 exit=1
