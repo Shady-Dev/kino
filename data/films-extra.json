@@ -291,6 +291,7 @@
     "kinolaika",
     "kinolumo",
     "kinomania",
+    "kinometso",
     "kinomyyri",
     "kinopiispanristi",
     "kinosampo",
@@ -385,6 +386,7 @@
     "kinolaika",
     "kinolumo",
     "kinomania",
+    "kinometso",
     "kinomyyri",
     "kinopiispanristi",
     "kinosampo",
@@ -453,6 +455,7 @@
     "kinolaika",
     "kinolumo",
     "kinomania",
+    "kinometso",
     "kinomyyri",
     "kinopiispanristi",
     "kinosampo",
@@ -560,6 +563,7 @@
     "kinolaika",
     "kinolumo",
     "kinomania",
+    "kinometso",
     "kinomyyri",
     "kinopiispanristi",
     "kinosampo",
@@ -628,6 +632,7 @@
     "kinolaika",
     "kinolumo",
     "kinomania",
+    "kinometso",
     "kinomyyri",
     "kinopiispanristi",
     "kinosampo",
@@ -696,6 +701,7 @@
     "kinolaika",
     "kinolumo",
     "kinomania",
+    "kinometso",
     "kinomyyri",
     "kinopiispanristi",
     "kinosampo",
@@ -3964,6 +3970,16 @@
    },
    "tr": ""
   },
+  "irandu vaanam": {
+   "id": 1318314,
+   "img": "data/posters/a2116ab29547c7fc.jpg",
+   "r": 0,
+   "s": {
+    "en": "Jeeva is living in 2022. Kayal, a warm-hearted radio jockey, is living in 2017. When both travel to the misty hills of Kodaikanal, something extraordinary connects them across time. But can love survive when you don't even share the same year?",
+    "fi": ""
+   },
+   "tr": ""
+  },
   "isäni tähtien takaa ohjaajavierailu": {
    "id": 403372,
    "r": 0,
@@ -6395,8 +6411,10 @@
    "kr": "K-12",
    "krs": [
     "biorex",
+    "cinemantsala",
     "gilda",
     "kinolumo",
+    "kinopiispanristi",
     "korjaamo",
     "kulttuurimylly"
    ],
