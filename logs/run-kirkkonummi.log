@@ -1,6 +1,6 @@
-[kirkkonummi] FAILED: https://kinokirkkonummi.fi/: the host served a bot-check page in place of the programme (11999 B served, titled "One moment, please...", Server: nginx/1.31.9)
+[kirkkonummi] FAILED: https://kinokirkkonummi.fi/: the host served a bot-check page in place of the programme (12010 B served, titled "One moment, please...", Server: nginx/1.31.9)
 [run] http: 0 revalidated (304), 1 full, 1 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 1 attempted -- kinokirkkonummi.fi
 [run] kirkkonummi: 0 venues, 0 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 1 failures
-[run] timing: 1 site(s), 0.8s of fetching added up across workers that overlap, longest site 0.8s, longest queue wait 146.7s, 0.8s wall from this module's first fetch starting to its last ending
+[run] timing: 1 site(s), 0.8s of fetching added up across workers that overlap, longest site 0.8s, longest queue wait 60.9s, 0.8s wall from this module's first fetch starting to its last ending
 exit=1

@@ -504,16 +504,12 @@
   },
   "angry birds elokuva 3 orig": {
    "id": 1300926,
-   "img": "data/posters/ce7f0ed16106d59e.jpg",
    "r": 0,
    "s": {
-    "en": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
+    "en": "",
     "fi": "Tänä jouluna yksi vihainen lintu kohtaa suurimman haasteensa koskaan. Vanhemmuudesta selviäminen… samalla kun pelastaa koko maailman!"
    },
-   "tr": "https://www.youtube.com/watch?v=FjYzudbOzlY",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "angry birds elokuva 3 puhumme suomea": {
    "id": 1300926,
@@ -907,6 +903,7 @@
    "img": "data/posters/ceae08b9495901db.jpg",
    "kr": "K-7",
    "krs": [
+    "biomarilyn",
     "biorex",
     "biosade",
     "biosalo",
@@ -916,7 +913,6 @@
     "engel",
     "isohannu",
     "kinoelo",
-    "kinohannikainen",
     "kinohirvi",
     "kinojuha",
     "kinokulma",
@@ -1017,6 +1013,7 @@
    "img": "data/posters/ceae08b9495901db.jpg",
    "kr": "K-7",
    "krs": [
+    "biomarilyn",
     "biorex",
     "biosade",
     "biosalo",
@@ -1026,7 +1023,6 @@
     "engel",
     "isohannu",
     "kinoelo",
-    "kinohannikainen",
     "kinohirvi",
     "kinojuha",
     "kinokulma",
@@ -1526,13 +1522,12 @@
   },
   "benedetta": {
    "id": 454527,
-   "img": "data/posters/7be54268dc905eb5.jpg",
-   "r": 6.6,
+   "r": 0,
    "s": {
     "en": "",
     "fi": "Eletään 1600-lukua ja rutto raivoaa Italiassa. Nunnanoviisi Benedetta näkee näkyjä Jeesuksesta, mikä sekä pelottaa että inspiroi kaikkialla läsnä olevaa katolista kirkkoa. Hän itse käyttää tilaisuutta hyväkseen saavuttaakseen valtaa ja seksuaalista tyydytystä. Mestariohjaaja Paul Verhoeven (Robocop, Basic Instinct, Elle) on tehnyt maksimalistisen ja barokkisen elokuvan, jossa mikään ei ole nunnaluostarissa pyhää. Pääosia esittävät Virginie Efira ja Charlotte Rampling. Tarina pohjautuu Judith C. Brownin kirjaan Immodest Acts: The Life of a Lesbian Nun in Renaissance Italy. Kohuttu Benedetta sai maailmanensi-iltansa kesällä Cannesin elokuvajuhlilla. ” Heittämällä kilpasarjan paras elokuva ” (-Voima.fi). Arvostettu Cahiers du Cinéma -lehti valitsi teoksen vuoden top teniin. ★★★★★ ”Benedetta on julkean seksuaalinen mestariteos naisruumiista miesvallan uskonnossa” -Kari Salminen/Turun Sanomat ★★★★½ ”huiman hauska, kamala, kantaa ottava, viihdyttävä, estoton, roisi, fiksu, hävytön ja rankka” -Aki Lehti/Muropaketti ★★★★ ”voi olla vuoden hauskin elokuva – – Verhoevenin parhaissa elokuvissa on korkea jännite” -Kalle Kinnunen/Suomen Kuvalehti ★★★★ ”Yksi vuoden parhaista elokuvista on terävää uskontokritiikkiä, arvoituksellinen ja kaunis. Ohjaaja Paul Verhoevenin Benedetta on yksi elokuvavuoden kohokohdista” -Jesse Raatikainen/Episodi ★★★★ ”Kuvat ovat komeita, epookki kohdillaan ja näyttelijäntyö on erinomaista kautta linjan” -Olli-Matti Oinonen/Savon Sanomat ★★★★ -Anna, Katso, Seiska, Karjalainen"
    },
-   "tr": "https://www.youtube.com/watch?v=jMpPVqyOTw8"
+   "tr": ""
   },
   "berliinin sankari": {
    "id": 1248217,
@@ -1863,6 +1858,28 @@
    "s": {
     "en": "When the entire social media faces an unprecedented wave of \"cancel culture,\" Santtu and Weksi are recruited to uncover the story behind the events, leading the duo on a fast-paced adventure.",
     "fi": "Elokuvassa supersuositut Santtu ja Weksi joutuvat taas tilanteeseen, jossa cancelöinnin uhka ulottuu koskemaan jo koko somea. Kaksikko rekrytoidaan etsimään syyllistä. Erilaisia johtolankoja seuratessa kaverukset ajautuvat vauhdikkaaseen seikkailuun, josta ei yllätyksiä puutu. Onnistuuko kaksikko muuttamaan kaiken vielä voitoksi ja pelastamaan niin oman, kollegoiden kuin kaikkien somea käyttävien ihmisten tulevaisuuden?"
+   },
+   "tr": "https://www.youtube.com/watch?v=9QfSk-OHd4s",
+   "ts": [
+    "en"
+   ]
+  },
+  "cancel 2 elokuvanäytös": {
+   "id": 1742895,
+   "img": "data/posters/88d3e7e5ff525ffe.jpg",
+   "kr": "K-7",
+   "krs": [
+    "alatalo",
+    "cinemantsala",
+    "kinokulma",
+    "kinolumo",
+    "kinotervakoski",
+    "levisummit"
+   ],
+   "r": 0,
+   "s": {
+    "en": "When the entire social media faces an unprecedented wave of \"cancel culture,\" Santtu and Weksi are recruited to uncover the story behind the events, leading the duo on a fast-paced adventure.",
+    "fi": ""
    },
    "tr": "https://www.youtube.com/watch?v=9QfSk-OHd4s",
    "ts": [
@@ -2362,13 +2379,12 @@
   },
   "dry leaf": {
    "id": 1057888,
-   "img": "data/posters/ed4f3968f406fe77.jpg",
    "r": 0,
    "s": {
     "en": "“A rebuke to the excessive sharpness and sterility of high-definition video and the maximalism of so much contemporary cinema.” Imogen Sara Smith, Film Comment",
     "fi": "Keski-ikäinen mies, Irakli, lähtee etsimään kadonnutta valokuvaajatytärtään Lisaa näkymättömän ystävän kanssa. Heidän ainoa johtolankansa on kierrellä syrjäseutujen jalkapallokenttiä, joita tytär on kuvannut."
    },
-   "tr": "https://www.youtube.com/watch?v=nx1D3hVbMgc"
+   "tr": ""
   },
   "dumbo": {
    "id": 11360,
@@ -2387,7 +2403,6 @@
     "bioforum",
     "biograni",
     "biokaari",
-    "biomarilyn",
     "biomarlon",
     "biopallas",
     "biorex",
@@ -2406,7 +2421,6 @@
     "kino123",
     "kinoakseli",
     "kinoelo",
-    "kinohannikainen",
     "kinohirvi",
     "kinojuha",
     "kinokilta",
@@ -2489,7 +2503,6 @@
     "bioforum",
     "biograni",
     "biokaari",
-    "biomarilyn",
     "biomarlon",
     "biopallas",
     "biorex",
@@ -2508,7 +2521,6 @@
     "kino123",
     "kinoakseli",
     "kinoelo",
-    "kinohannikainen",
     "kinohirvi",
     "kinojuha",
     "kinokilta",
@@ -3777,6 +3789,7 @@
    "kr": "K-12",
    "krs": [
     "bioforum",
+    "biomarilyn",
     "biomarlon",
     "biopallas",
     "biorex",
@@ -4638,7 +4651,6 @@
     "korjaamo",
     "kotkanleffat",
     "kulttuurimylly",
-    "kuvatahti",
     "leffabuumi",
     "marita",
     "matintupa",
@@ -6795,8 +6807,6 @@
    "kr": "K-7",
    "krs": [
     "kinoaurora",
-    "kulttuurimylly",
-    "tapiola",
     "vihdinkino"
    ],
    "r": 0,
@@ -7030,7 +7040,6 @@
     "gilda",
     "kinoiiris",
     "kinokilta",
-    "kinokonepaja",
     "kinolaika",
     "kinomarilyn",
     "kinopirtti",
@@ -7617,7 +7626,6 @@
     "isohannu",
     "kino123",
     "kinohirvi",
-    "kinolaika",
     "kinomarilyn",
     "kinopiispanristi",
     "kinopirtti",
@@ -8121,8 +8129,7 @@
    "krs": [
     "kinolaika",
     "savonkinot",
-    "studio123jarvenpaa",
-    "tapiola"
+    "studio123jarvenpaa"
    ],
    "r": 7.1,
    "s": {
@@ -11590,16 +11597,12 @@
   },
   "two seasons two strangers": {
    "id": 1462735,
-   "img": "data/posters/819e3e0324072544.jpg",
    "r": 0,
    "s": {
-    "en": "In summer, Nagisa and Natsuo meet by the sea. Their vacant gazes reflect each other as they exchange awkward words and wade into the rain-drenched ocean. In winter, Li, a screenwriter, travels to a snow-covered village. There, she finds a guesthouse run by Benzo.",
+    "en": "",
     "fi": "Eräänä kesänä nuori mies ja nuori nainen tapaavat rannalla pikkukaupungissa, joka on molemmille vieras. Ulkopuolisuus yhdistää heitä, mutta molempien kömpelösti tavoittelema romanssi ei tunnu ottavan alkaakseen. Eräänä talvena Japanissa asuva korealainen elokuvakäsikirjoittaja yrittää löytää inspiraationsa uudelleen lähtemällä matkalle lumiseen vuoristokylään, jossa hän päätyy jäyhän erakon yksin pitämään vanhaan majataloon. Sanat ovat vaikeita kaikille, ja kaikki ovat yksinäisiä – mutta kovin eri syistä. Two Seasons, Two Strangers on vähäeleisistä ja koskettavista draamoistaan tunnetun Sho Miyaken viides ohjaustyö. Se voitti vuoden 2025 Locarnon elokuvajuhlien Kultaisen leopardin pääpalkinnon."
    },
-   "tr": "https://www.youtube.com/watch?v=lC0xyNHI5fc",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "two seasons two strangers tabi to hibi": {
    "id": 1462735,
@@ -12247,7 +12250,6 @@
     "gilda",
     "kinoaurora",
     "kinokilta",
-    "kinokonepaja",
     "niagara",
     "savonkinot",
     "tapiola",
@@ -12363,8 +12365,7 @@
     "star",
     "studio123jarvenpaa",
     "studio123kouvola",
-    "tapiola",
-    "vihdinkino"
+    "tapiola"
    ],
    "r": 8.3,
    "s": {
