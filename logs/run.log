@@ -7,8 +7,7 @@
 [schedule] 2027-01-02: 554 showtimes
 [schedule] 2027-01-03: 506 showtimes
 [schedule] 2027-01-04: 503 showtimes
-[tmdb] rating refresh: 8 scheduled, 8 re-read, 0 failed and still due, 0 deferred (budget 12)
-[tmdb] 0 new lookups, 18 re-checks, cache 266, 169 mergeable by id
+[tmdb] 0 new lookups, 0 re-checks, cache 266, 169 mergeable by id
 [films] 45 film entries
 [attrs] dropped, neither format nor language (9): Ennakko | IV | Maxim | OCAP | Pkseutu | SEVERAL | TKU & R | Tampere | Varaus20
 [schedule] 17 venue files written, 0 kept as-is
