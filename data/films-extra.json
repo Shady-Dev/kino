@@ -283,7 +283,6 @@
     "kinoakseli",
     "kinoelo",
     "kinohamina",
-    "kinohannikainen",
     "kinohirvi",
     "kinojuha",
     "kinokulma",
@@ -377,7 +376,6 @@
     "kinoakseli",
     "kinoelo",
     "kinohamina",
-    "kinohannikainen",
     "kinohirvi",
     "kinojuha",
     "kinokulma",
@@ -445,7 +443,6 @@
     "kinoakseli",
     "kinoelo",
     "kinohamina",
-    "kinohannikainen",
     "kinohirvi",
     "kinojuha",
     "kinokulma",
@@ -548,7 +545,6 @@
     "kinoakseli",
     "kinoelo",
     "kinohamina",
-    "kinohannikainen",
     "kinohirvi",
     "kinojuha",
     "kinokulma",
@@ -616,7 +612,6 @@
     "kinoakseli",
     "kinoelo",
     "kinohamina",
-    "kinohannikainen",
     "kinohirvi",
     "kinojuha",
     "kinokulma",
@@ -684,7 +679,6 @@
     "kinoakseli",
     "kinoelo",
     "kinohamina",
-    "kinohannikainen",
     "kinohirvi",
     "kinojuha",
     "kinokulma",
@@ -1211,7 +1205,6 @@
     "kino123",
     "kinoelo",
     "kinohamina",
-    "kinohannikainen",
     "kinohirvi",
     "kinojuha",
     "kinolumo",
@@ -1270,7 +1263,6 @@
     "kino123",
     "kinoelo",
     "kinohamina",
-    "kinohannikainen",
     "kinohirvi",
     "kinojuha",
     "kinolumo",
@@ -1558,6 +1550,7 @@
     "biorex",
     "biorexkokkola",
     "biosalo",
+    "cinemantsala",
     "ihmekompleksi",
     "kino123",
     "kinohirvi",
@@ -4643,51 +4636,6 @@
     "en"
    ]
   },
-  "katti hatussa suomeksi puhuttu": {
-   "id": 1117898,
-   "img": "data/posters/0a4381fbfe4b427a.jpg",
-   "kr": "K-7",
-   "krs": [
-    "bioforum",
-    "biogrand",
-    "biorex",
-    "biorexkokkola",
-    "biosade",
-    "biosalo",
-    "biostara",
-    "cinemantsala",
-    "ihmekompleksi",
-    "isohannu",
-    "kino123",
-    "kinohirvi",
-    "kinojuha",
-    "kinolaika",
-    "kinolumo",
-    "kinomarilyn",
-    "kinopiispanristi",
-    "kinopirtti",
-    "kinotar",
-    "kinotervakoski",
-    "korjaamo",
-    "kotkanleffat",
-    "kulttuurimylly",
-    "leffabuumi",
-    "marita",
-    "savonkinot",
-    "star",
-    "studio123jarvenpaa",
-    "vihdinkino"
-   ],
-   "r": 7.0,
-   "s": {
-    "en": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
-    "fi": ""
-   },
-   "tr": "https://www.youtube.com/watch?v=tkZpcypT8Z4",
-   "ts": [
-    "en"
-   ]
-  },
   "kauha hiihto 1976 2026 yksittäisnäytös": {
    "r": 0,
    "s": {
@@ -6135,6 +6083,7 @@
     "kinomyyri",
     "korjaamo",
     "kuvakukko",
+    "kuvatahti",
     "niagara",
     "orion",
     "studio123kouvola",
@@ -8072,7 +8021,6 @@
   },
   "otsonkoulun ilmaisnäytös risto räppääjä ja kaksoisolento": {
    "id": 1262762,
-   "img": "data/posters/3d4cafb237b89648.jpg",
    "r": 0,
    "s": {
     "en": "",
@@ -9281,6 +9229,19 @@
    },
    "tr": ""
   },
+  "refugee film festival esittää maan laulu": {
+   "id": 1091371,
+   "img": "data/posters/802a8936821c4e7b.jpg",
+   "r": 0,
+   "s": {
+    "en": "With Olin's 85-year-old father as guide, we experience Norway's most adventurous valley, Oldedalen in Nordfjord. He grew up here, and here generations before him have lived in balance with nature.",
+    "fi": "Refugee Film Festivalin erikoisnäytöksessä paikalla ohjaaja Erol Mintas keskustelemassa yleisön kanssa elokuvan jälkeen. \n\nMaan laulu on lämmin ja koskettava perhetarina juurista, muistoista, sovinnosta ja rakkaudesta yli sukupolvien ja rajojen.\n\nMaan laulu on Erol Mintaşin ohjaama suomalainen elokuva, joka sai festivaaliensi-iltansa tammikuussa Rotterdamin elokuvajuhlilla. Kesäkuussa se nähtiin Sodankylän elokuvajuhlien jo perinteeksi muodostuneessa kotimaisessa yllätysennakossa. Elokuva palkittiin parhaan pitkän fiktioelokuvan palkinnolla Amsterdam Kurdish Film Festivalilla toukokuussa."
+   },
+   "tr": "https://www.youtube.com/watch?v=InpVP3fn7a8",
+   "ts": [
+    "en"
+   ]
+  },
   "resan till piemonte": {
    "id": 1545391,
    "img": "data/posters/de699abbfe84cdd0.jpg",
@@ -9799,19 +9760,6 @@
     "fi": "Salaperäinen sotilas (Sandra Hüller) ilmaantuu syrjäiseen protestanttiseen kylään Saksassa kolmikymmenvuotisen sodan riehuessa. Muukalainen, jonka kasvot ovat ampumahaavan ruhjomat, kertoo olevansa hylätyn tilan perijä ja todistaa tämän asiakirjalla. Markus Schleinzerin tositapahtumiin perustuva ankara elokuva kertoo naisesta, joka otti miehen roolin ja ansaitsi kyläläisten luottamuksen työteliäisyydellään ja teoillaan. Sandra Hüller voitti parhaan pääosanäyttelijän Hopeisen karhun tämänvuotisilla Berliinin elokuvajuhlilla. Luova Eurooppa -ohjelman - MEDIA -tuella."
    },
    "tr": ""
-  },
-  "royal ballet opera 2026 27 carmen": {
-   "id": 1702759,
-   "img": "data/posters/5c635632011ed12d.jpg",
-   "r": 0,
-   "s": {
-    "en": "Under the oppressive heat of the Spanish sun, the fiercely independent Carmen attracts the\r attention of Don José. She warns him not to fall in love with her, but his obsession knows no bounds.\r Damiano Michieletto’s searing production returns, casting scorching light on the lust, violence and\r destructive desire of Bizet’s ever-popular opera.\r An all-star cast brings this white-hot drama to life, with Ginger Costa-Jackson in the fiery title role,\r alongside Russell Thomas as the jealous and despairing Don José. Following his 2023 Royal Opera\r debut, Sesto Quatrini returns to conduct Bizet’s electrifying and sensual score.",
-    "fi": ""
-   },
-   "tr": "",
-   "ts": [
-    "en"
-   ]
   },
   "royal ballet opera 2026 27 così fan tutte": {
    "r": 0,
