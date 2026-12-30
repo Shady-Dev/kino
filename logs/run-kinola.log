@@ -1,10 +1,10 @@
-[kinokilta] 34 screening(s) listed, 18 film page(s) read
+[kinokilta] 30 screening(s) listed, 17 film page(s) read
 [kinokilta] omitted 0 confirmed non-film(s) by evidence-backed exclusion over 0 screening(s), and 1 unresolved over 1
 [kinokilta] unresolved: RetkiKino 2027
 [kinokilta] override retkikino-2026: evidence-unavailable
 [kinokilta] 1 film(s) with a language name not read, that part left blank: Maan laulu (kurdi)
-[kinokilta] Kino Kilta: 33 showtimes, 15 dates
-[kinokilta] Kino Kilta: 33 showtimes, 15 dates
+[kinokilta] Kino Kilta: 29 showtimes, 14 dates
+[kinokilta] Kino Kilta: 29 showtimes, 14 dates
 [kinokilta] synopses merged: 0
 [kinolaika] 45 screening(s) listed, 27 film page(s) read
 [kinolaika] omitted 0 confirmed non-film(s) by evidence-backed exclusion over 0 screening(s), and 13 unresolved over 16
@@ -35,8 +35,8 @@
 [kinokonepaja] Kino Konepaja: 33 showtimes, 16 dates
 [kinokonepaja] Kino Konepaja: 33 showtimes, 16 dates
 [kinokonepaja] synopses merged: 0
-[run] http: 15 revalidated (304), 62 full, 17 not stored (origin said no-store), 4 cache entries written
+[run] http: 2 revalidated (304), 74 full, 17 not stored (origin said no-store), 16 cache entries written
 [run] hosts: 4 attempted -- kinokonepaja.fi, kinomyyri.fi, www.kinokilta.fi, www.kinolaika.fi
-[run] kinola: 4 venues, 124 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 4 site(s), 156.0s of fetching added up across workers that overlap, longest site 60.2s, longest queue wait 84.2s, 62.3s wall from this module's first fetch starting to its last ending
+[run] kinola: 4 venues, 120 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
+[run] timing: 4 site(s), 172.5s of fetching added up across workers that overlap, longest site 68.9s, longest queue wait 60.4s, 70.6s wall from this module's first fetch starting to its last ending
 exit=0

@@ -287,7 +287,6 @@
     "kinohirvi",
     "kinojuha",
     "kinokulma",
-    "kinokuva",
     "kinolaika",
     "kinolumo",
     "kinomania",
@@ -382,7 +381,6 @@
     "kinohirvi",
     "kinojuha",
     "kinokulma",
-    "kinokuva",
     "kinolaika",
     "kinolumo",
     "kinomania",
@@ -451,7 +449,6 @@
     "kinohirvi",
     "kinojuha",
     "kinokulma",
-    "kinokuva",
     "kinolaika",
     "kinolumo",
     "kinomania",
@@ -555,7 +552,6 @@
     "kinohirvi",
     "kinojuha",
     "kinokulma",
-    "kinokuva",
     "kinolaika",
     "kinolumo",
     "kinomania",
@@ -624,7 +620,6 @@
     "kinohirvi",
     "kinojuha",
     "kinokulma",
-    "kinokuva",
     "kinolaika",
     "kinolumo",
     "kinomania",
@@ -693,7 +688,6 @@
     "kinohirvi",
     "kinojuha",
     "kinokulma",
-    "kinokuva",
     "kinolaika",
     "kinolumo",
     "kinomania",
@@ -928,11 +922,10 @@
     "kkino",
     "kuvatahti",
     "levisummit",
-    "lieksankino",
     "tapiola",
     "vaakuna"
    ],
-   "r": 6.2,
+   "r": 6.0,
    "s": {
     "en": "The irreductible Gauls are turned into harmless children after a rare youth elixir accidentally ends up into the magic potion. To find the antidote and save the village from the Romans attack, Asterix and Obelix embark on a crazy journey to the far away Kingdom of Nubia.",
     "fi": ""
@@ -959,7 +952,7 @@
   "asterix nubian valtakunta": {
    "id": 1084728,
    "img": "data/posters/ceae08b9495901db.jpg",
-   "r": 6.2,
+   "r": 6.0,
    "s": {
     "en": "The irreductible Gauls are turned into harmless children after a rare youth elixir accidentally ends up into the magic potion. To find the antidote and save the village from the Romans attack, Asterix and Obelix embark on a crazy journey to the far away Kingdom of Nubia.",
     "fi": "Harvinaisen nuoruuseliksiirin päädyttyä vahingossa taikajuomaan lannistumattomat gallialaiset muuttuvat harmittomiksi lapsiksi. Löytääkseen vastalääkkeen Asterix ja Obelix lähtevät hullunkuriselle matkalle kaukaiseen Nubian valtakuntaan."
@@ -972,7 +965,7 @@
   "asterix nubian valtakunta dub": {
    "id": 1084728,
    "img": "data/posters/ceae08b9495901db.jpg",
-   "r": 6.2,
+   "r": 6.0,
    "s": {
     "en": "The irreductible Gauls are turned into harmless children after a rare youth elixir accidentally ends up into the magic potion. To find the antidote and save the village from the Romans attack, Asterix and Obelix embark on a crazy journey to the far away Kingdom of Nubia.",
     "fi": "Harvinaisen nuoruuseliksiirin päädyttyä vahingossa taikajuomaan lannistumattomat gallialaiset muuttuvat harmittomiksi lapsiksi. Löytääkseen vastalääkkeen Asterix ja Obelix lähtevät hullunkuriselle matkalle kaukaiseen Nubian valtakuntaan. Elokuva on saanut Euroopan unionin Luova Eurooppa -ohjelman tuen."
@@ -1038,7 +1031,6 @@
     "kkino",
     "kuvatahti",
     "levisummit",
-    "lieksankino",
     "tapiola",
     "vaakuna"
    ],
@@ -1851,6 +1843,7 @@
     "cinemantsala",
     "kinokulma",
     "kinolumo",
+    "kinopiispanristi",
     "kinotervakoski",
     "levisummit"
    ],
@@ -1873,6 +1866,7 @@
     "cinemantsala",
     "kinokulma",
     "kinolumo",
+    "kinopiispanristi",
     "kinotervakoski",
     "levisummit"
    ],
@@ -2439,7 +2433,6 @@
     "kinotervakoski",
     "kinotoijala",
     "kinovirta",
-    "korjaamo",
     "kotkanleffat",
     "kuvatahti",
     "leffabuumi",
@@ -2539,7 +2532,6 @@
     "kinotervakoski",
     "kinotoijala",
     "kinovirta",
-    "korjaamo",
     "kotkanleffat",
     "kuvatahti",
     "leffabuumi",
@@ -2587,6 +2579,16 @@
    "ts": [
     "en"
    ]
+  },
+  "dyyni osa kolme ääniherkille": {
+   "id": 438631,
+   "img": "data/posters/b09a2fd858bcd46f.jpg",
+   "r": 7.8,
+   "s": {
+    "en": "",
+    "fi": "Ääniherkille tarkoitetussa näytöksessä äänet ovat hiljaisemmalla kuin muissa Dyyni-näytöksissä. Warner Bros. Picturesilta ja Legendarylta tulee Dyyni: Osa kolme, joka tuo Oscar-ehdokas, elokuvantekijä Denis Villeneuven eeppisen trilogian henkeäsalpaavaan päätökseensä. Dyyni: Osa kolme tapahtuu lähes kaksi vuosikymmentä sen jälkeen, kun Paul Atreides otti Imperiumin valtaansa. Nyt säälimättömänä … keisarina Paulin täytyy kohdata valtansa seuraukset kun vanhat liittolaiset palaavat, kauhistuttavia uusia uhkia ilmestyy ja petos vaanii jokaisessa varjossa. Imperiumin romahduksesta kertovien näkyjen piinatessa ja kauan kateissa olleen rakkaansa ilmestyessä Paul vedetään mukaan laajaan salaliittoon, Chani paljastuvan mysteerin ytimessä. Kapinan hautuessa ja vihollisen lähestyessä Paulin täytyy kohdata vallan todellinen hinta ja rakkaimpiensa kohtalo. Elokuvan pääosissa nähdään Oscar-ehdokas Timothée Chalamet, Zendaya, Jason Momoa, Oscar-ehdokas Florence Pugh, Rebecca Ferguson ja Isaach de Bankolé sekä Oscar-ehdokas Charlotte Rampling, Anya Taylor-Joy ja Robert Pattinson ja Oscar-voittaja Javier Bardem. Villeneuve ohjaa Villeneuven ja Brian K. Vaughanin käsikirjoituksesta, perustuen Frank Herbertin kirjoihin. Elokuvan tuottavat Oscar-ehdokkaat Mary Parent, Cale Boyter, Villeneuve ja Tanya Lapointe, ja Joe Caracciolo, vastaavina tuottajina Joshua Grode, Thomas Tull, Herbert W. Gains, Brian Herbert, Byron Merritt, Kim Herbert, Kevin J. Anderson, Richard P. Rubinstein, John Harrison ja Jessica Derhammer. Villeneuven rinnalla kameran takana ovat Oscar-voittaja, pääkuvaaja Linus Sandgren, Oscar-voittaja, lavastussuunnittelija Patrice Vermette, Oscar-voittaja, leikkaaja Joe Walker, Oscar-ehdokas, pukusuunnittelija Jacqueline West, Oscar-ehdokas, roolittaja Francine Maisler, ja Oscar-voittaja, säveltäjä Hans Zimmer. Warner Bros. Pictures ja Legendary Pictures esittävät Legendary Pictures -tuotannon, Denis Villeneuven elokuvan Dyyni: Osa kolme vain elokuvateattereissa ja IMAXissa kansainvälisesti alkaen 16. joulukuuta 2026. Elokuvan levittää Warner Bros. Pictures."
+   },
+   "tr": "https://www.youtube.com/watch?v=w0HgHet0sxg"
   },
   "dyyni osa yksi": {
    "id": 438631,
@@ -3745,6 +3747,11 @@
   "hösten med göran": {
    "id": 1530151,
    "img": "data/posters/0e7830083988960b.jpg",
+   "kr": "S",
+   "krs": [
+    "bioforum",
+    "biorex"
+   ],
    "r": 0,
    "s": {
     "en": "The film follows the narcissist and divorced father Göran as he tries to balance his life between having children, an expensive ADHD diagnosis and the search for love. At the same time, his best friend Alex struggles with a failing marriage. Together, they try to find joy in life, hope and maybe even love.",
@@ -3793,6 +3800,7 @@
     "biomarlon",
     "biopallas",
     "biorex",
+    "biosavoy",
     "cinemantsala",
     "elokuviin",
     "gilda",
@@ -3813,7 +3821,8 @@
    "r": 8.1,
    "s": {
     "en": "I Play Rocky tells the incredible true story behind the making of the iconic film Rocky and the rise of Sylvester Stallone to stardom. A struggling, unknown actor with partial facial paralysis and a speech impediment writes a screenplay that catches the attention of a major film studio. However, he refuses to sell it unless he is allowed to star in the film himself. Rather than accept a life-changing sum of money, he agrees to work for minimum wage to get the film made – with himself in the leading role.",
-    "fi": "I Play Rocky on uskomaton tositarina ikonisen Rocky-elokuvan synnystä ja Sylvester Stallonen tähden syttymisestä. I Play Rocky kertoo vuoden 1976 suurimmaksi kassamenestykseksi nousseen Rockyn syntytarinan – elokuvan, joka sai kymmenen Oscar-ehdokkuutta ja voitti parhaan elokuvan palkinnon. Rahavaikeuksissa oleva tuntematon näyttelijä, jonka kasvot ovat osittain halvaantuneet ja puhetta haittaa puhevika, kirjoittaa käsikirjoituksen, jonka suuri elokuvastudio haluaa ostaa. Hän kieltäytyy kuitenkin myymästä sitä, ellei saa itse näytellä elokuvan pääosaa. Elämää mullistavan rahatarjouksen sijaan hän työskentelee minimipalkalla saadakseen elokuvan toteutettua – itse sen pääroolissa."
+    "fi": "I Play Rocky on uskomaton tositarina ikonisen Rocky-elokuvan synnystä ja Sylvester Stallonen tähden syttymisestä. I Play Rocky kertoo vuoden 1976 suurimmaksi kassamenestykseksi nousseen Rockyn syntytarinan – elokuvan, joka sai kymmenen Oscar-ehdokkuutta ja voitti parhaan elokuvan palkinnon. Rahavaikeuksissa oleva tuntematon näyttelijä, jonka kasvot ovat osittain halvaantuneet ja puhetta haittaa puhevika, kirjoittaa käsikirjoituksen, jonka suuri elokuvastudio haluaa ostaa. Hän kieltäytyy kuitenkin myymästä sitä, ellei saa itse näytellä elokuvan pääosaa. Elämää mullistavan rahatarjouksen sijaan hän työskentelee minimipalkalla saadakseen elokuvan toteutettua – itse sen pääroolissa.",
+    "sv": "Ett fantastiskt drama om en av de största filmerna genom tiderna. \"I Play Rocky\" berättar den otroliga historien om hur en okänd men hårt arbetande skådespelare vid namn Sylvester Stallone, som mot alla odds, fick igenom det omöjliga som kom att bli ett av Hollywood-historiens största fenomen: ROCKY - där han själv spelar huvudrollen."
    },
    "tr": "https://www.youtube.com/watch?v=jq5oCjhQtIc"
   },
@@ -4411,6 +4420,15 @@
    },
    "tr": ""
   },
+  "jönsson ligen wall enberg": {
+   "r": 0,
+   "s": {
+    "en": "",
+    "fi": "",
+    "sv": "En ny Jönssonligan film kommer upp på stora duken! Efter att ha blivit lurade av Wall Enberg bestämmer sig Jönssonligan för att stjäla dennes mest kära ägodel: Ett konstverk i hans privata Franz Jäger-valv, värd 400 miljoner kronor. Innan allt är över kommer de att behöva konfrontera en fåfäng polischef, en misslyckad smågangster, och en mäktig Wall Enberg som inte skyr några medel för att få sin hämnd."
+   },
+   "tr": ""
+  },
   "jönssonligan och wall enberg": {
    "id": 1502173,
    "img": "data/posters/b9584e4ddb97f79f.jpg",
@@ -4653,7 +4671,6 @@
     "kulttuurimylly",
     "leffabuumi",
     "marita",
-    "matintupa",
     "savonkinot",
     "star",
     "studio123jarvenpaa",
@@ -6564,7 +6581,6 @@
   },
   "lumikuningatar": {
    "id": 64022,
-   "img": "data/posters/399e87bc7bf8368b.jpg",
    "r": 0,
    "s": {
     "en": "Finnish children’s cinema did not truly flourish until the 1980s. Among the decade’s most significant examples of the genre is Päivi Hartzell’s fantasy-tinged The Snow Queen, based on Hans Christian Andersen’s 1845 fairy tale of the same name. In one of her early leading film roles, Satu Silvo gives a chilling performance in the title role as a queen lusting after world domination. Jukka Linkola won a Jussi Award for his score.",
@@ -6806,7 +6822,7 @@
    "img": "data/posters/e753668f77270e2f.jpg",
    "kr": "K-7",
    "krs": [
-    "kinoaurora",
+    "biosavoy",
     "vihdinkino"
    ],
    "r": 0,
@@ -7354,13 +7370,17 @@
   },
   "nelly rapp porten till underjorden": {
    "id": 1749531,
+   "img": "data/posters/de9fb7507a1aa79e.jpg",
    "r": 0,
    "s": {
-    "en": "",
+    "en": "When Nelly reunites with her mother, she learns that an ancient vampire intends to open the gateway to the underworld—where a slumbering evil waits to be unleashed. Together with Valle and London, they must stop the vampire before disaster strikes.",
     "fi": "",
     "sv": "Svergies svar på Harry Potter är tillbaka i en ny film! När Nelly återförenas med sin mamma får hon veta att en uråldrig vampyr tänker öppna porten till underjorden - där en slumrande ondska väntar på att släppas fri. Tillsammans med Valle och London måste de stoppa vampyren innan katastrofen är ett faktum."
    },
-   "tr": ""
+   "tr": "",
+   "ts": [
+    "en"
+   ]
   },
   "nelly rapp porten till underjorden nelli rapp portti varjomaailmaan": {
    "id": 1749531,
@@ -8028,26 +8048,6 @@
     "en"
    ]
   },
-  "ortotopologian loputtomat alkeet elokuvanäytös": {
-   "id": 1753057,
-   "img": "data/posters/24b34ae212265b6a.jpg",
-   "kr": "K-7",
-   "krs": [
-    "kinolaika",
-    "kuvakukko",
-    "niagara",
-    "star"
-   ],
-   "r": 0,
-   "s": {
-    "en": "The story of Aapo Heikkilä, who served as a docent of orthotopology at the University of Oulu for nearly 30 years and was the world’s sole representative of this unique \"scientific field\" . In the 1980s, Heikkilä became a superstar in the scientific community and, at the same time, the University of Oulu’s most famous scholar.",
-    "fi": ""
-   },
-   "tr": "",
-   "ts": [
-    "en"
-   ]
-  },
   "ortotopologian loputtomat alkeet ohjaajavierailu": {
    "id": 1753057,
    "r": 0,
@@ -8459,7 +8459,6 @@
     "biorex",
     "biosalo",
     "cinemantsala",
-    "kinoakseli",
     "kinopirtti",
     "savonkinot",
     "star"
@@ -8791,7 +8790,6 @@
    "kr": "K-16",
    "krs": [
     "biorex",
-    "gilda",
     "kinoiiris",
     "kinopirtti",
     "niagara",
@@ -9283,13 +9281,17 @@
   },
   "resan till piemonte": {
    "id": 1545391,
+   "img": "data/posters/de699abbfe84cdd0.jpg",
    "r": 0,
    "s": {
     "en": "",
-    "fi": "",
+    "fi": "Matka Piemonteen (alkuperäiseltä nimeltään Resan till Piemonte) on lokakuussa 2026 Suomen elokuvateattereihin saapunut ruotsalainen draamakomedia. Elokuvan on ohjannut ja käsikirjoittanut Alexandra-Therese Keining. Tarina seuraa neljää vastikään eläkkeelle jäänyttä ruotsalaisystävää, jotka matkustavat Italiaan auttamaan Eva-nimistä ystäväänsä tämän perimän oliivitilan myynnissä. Piemonten auringon alla, hyvän ruuan ja tryffeleiden äärellä ystävykset alkavat kuitenkin kyseenalaistaa elämäänsä kotimaassa ja pohtia, olisiko nyt oikea hetki tarttua unelmiin ja aloittaa alusta.",
     "sv": "En av de mest hyllade svenska filmerna detta år kommer nu till Bio Savoy! Fyra vänner åker tillsammans till Italien där Eva ärvt en olivgård. Tanken är sälja gården, men väl där väcks frågan; vad har dom egentligen i Sverige att återvända till? Italien däremot har sol, god mat och charmiga bybor. Och är det inte nu man ska fånga dagen och se till att förverkliga alla sina drömmar."
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=9U5Kwlm4KcQ",
+   "ts": [
+    "fi"
+   ]
   },
   "resan till piemonte matka piemonteen": {
    "id": 1545391,
@@ -10742,13 +10744,12 @@
   },
   "the devils": {
    "id": 31767,
-   "img": "data/posters/1f8ec30de3187d84.jpg",
-   "r": 7.6,
+   "r": 0,
    "s": {
     "en": "Assembled from the original camera negative, this new 4K restoration presents Ken Russell’s definitive vision of THE DEVILS by referencing the edit he privately constructed in 2004. THE DEVILS is the uncut and unfiltered theatrical experience that Russell always envisioned – and the first time the film will be presented restored and in 4K",
     "fi": "Ainutlaatuinen elokuvataiteen mestariteos, jonka pääosissa nähdään Oscar®-voittaja Vanessa Redgrave ja Oliver Reed. THE DEVILS on eeppinen teos pakkomielteestä ja korruptiosta - sekä yhden elokuvahistorian merkittävimmän ohjaajan, Ken Russellin, taidonnäyte. Vuosikymmeniä kielletty teos nähdään nyt ensimmäistä kertaa juuri sellaisena kuin Russell sen alun perin tarkoitti: leikkaamattomana ja sensuroimattomana - ja nyt restauroituna sekä 4K-laatuisena."
    },
-   "tr": "https://www.youtube.com/watch?v=z_LVe_dUWKg"
+   "tr": ""
   },
   "the dialogue police dialogpolisen": {
    "r": 0,
@@ -11574,19 +11575,6 @@
    },
    "tr": ""
   },
-  "twin peaks kausi 1 1990": {
-   "id": 1851103,
-   "img": "data/posters/3c2565c0f05e145c.jpg",
-   "r": 0,
-   "s": {
-    "en": "The body of Laura Palmer is washed up on a beach near the small Washington state town of Twin Peaks. FBI Special Agent Dale Cooper is called in to investigate her strange demise only to uncover a web of mystery that ultimately leads him deep into the heart of the surrounding woodland and his very own soul.",
-    "fi": ""
-   },
-   "tr": "https://www.youtube.com/watch?v=yv3YidkMbNQ",
-   "ts": [
-    "en"
-   ]
-  },
   "twin peaks kausi 2": {
    "r": 0,
    "s": {
@@ -12248,8 +12236,6 @@
     "biograni",
     "engel",
     "gilda",
-    "kinoaurora",
-    "kinokilta",
     "niagara",
     "savonkinot",
     "tapiola",
@@ -12448,5 +12434,5 @@
    "tr": ""
   }
  },
- "generated": "2026-12-29"
+ "generated": "2026-12-30"
 }
