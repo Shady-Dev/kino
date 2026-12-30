@@ -2420,6 +2420,7 @@
     "kinotervakoski",
     "kinotoijala",
     "kinovirta",
+    "kisakino",
     "kotkanleffat",
     "kuvatahti",
     "leffabuumi",
@@ -2519,6 +2520,7 @@
     "kinotervakoski",
     "kinotoijala",
     "kinovirta",
+    "kisakino",
     "kotkanleffat",
     "kuvatahti",
     "leffabuumi",
@@ -2803,6 +2805,19 @@
     "fi": "Liput näytökseen täältä! Rays and Shadowsin tapa kuvata saksalaismiehittäjiä ja heidän kanssaan yhteistyöhön ryhtyneitä ranskalaisia on herättänyt kotimaassaan sekä kohua että kiitosta. Euroopan nimikkäiden tähtien Jean Dujardinin ja August Diehlin väkeviä suorituksia säestää Nastya Golubevan lupauksia herättävä roolityö Jeanin tyttärenä Corinnena. Tuomitsemisen tai puolustelun sijaan elokuva valaisee sitä inhmillistä kompleksisuutta kauniine ja rumine puolineen, jonka sanat ’historian väärällä puolella’ usein peittävät.” (Konsta Heikkinen)"
    },
    "tr": ""
+  },
+  "ettepanek": {
+   "id": 1774323,
+   "img": "data/posters/d0123a2e7f470493.jpg",
+   "r": 0,
+   "s": {
+    "en": "The story focuses on a married couple who have lived together for over twenty years. They share a home, a child, and a seemingly orderly daily life. Yet, over the years, silences and unspoken feelings have accumulated between them. When their new upstairs neighbors—who are open about their non-monogamous relationship—arrive for dinner, an ordinary evening takes an unexpected turn. In the course of a single night, everything that has been left unsaid for years comes to light, leaving one final question: after everything they have been through, can these two people still choose each other?",
+    "fi": "Kun yläkerran uudet naapurit Sander ja Laura tulevat illalliselle, edessä näyttää olevan tavallinen kohteliaisuusvierailu. Ilta saa kuitenkin yllättävän käänteen: vapaamieliset naapurit kertovat häpeilemättä avoimesta suhteestaan ja villistä seksielämästään – ja haluavat jakaa sängyn myös Juhanin ja Annan kanssa. Yhden illan aikana paljastuu kaikki, mistä on vuosia vaiettu. Lopulta kysymys ei ole enää siitä, lähtevätkö he naapureiden kanssa sänkyyn, vaan siitä, pystyvätkö he sen jälkeen vielä valitsemaan toisensa."
+   },
+   "tr": "",
+   "ts": [
+    "en"
+   ]
   },
   "european cinema night erikoisnäytös flow": {
    "r": 0,
@@ -7629,6 +7644,7 @@
     "biorexkokkola",
     "biosalo",
     "biosavoy",
+    "cinemantsala",
     "gilda",
     "isohannu",
     "kino123",
@@ -10064,7 +10080,7 @@
   "siinä hetkessä": {
    "id": 1476614,
    "img": "data/posters/21dfa6fbbcdda5af.jpg",
-   "r": 7.8,
+   "r": 7.9,
    "s": {
     "en": "Director of a care facility for the elderly, Marie-Lou strives to introduce an innovative care philosophy based on listening and respecting residents’ dignity, despite resistance from part of her staff. Her encounter with Mari, a Japanese theater director battling cancer, will profoundly reshape her path. By forming a deep, supportive friendship, the two women join forces in a shared struggle to make the impossible possible.",
     "fi": "Nykyelokuvan suurnimiin lukeutuvan japanilaisohjaaja Ryūsuke Hamaguchin ( Drive My Car , Evil Does Not Exist ) uusi elokuva Siinä hetkessä on draama elämän äkkikäänteistä, kohtaamisesta, joka on yhtä aikaa odotettu ja odottamaton, sekä itsepintaisesta halusta tehdä mahdottomasta mahdollista. Marie-Lou johtaa Pariisin laitamilla sijaitsevaa iäkkäiden ihmisten hoivakotia ja pyrkii muutosvastarinnasta ja vallitsevista rakenteista huolimatta ottamaan käyttöön metodin, joka perustuu asukkaiden kohtaamiseen heidän ehdoillaan. Sattumanvarainen tapaaminen ja keskustelut vakavasti sairaan japanilaisen teatteriohjaajan Marin kanssa auttavat molempia syventämään ajatuksiaan ja ymmärtämään, miksi elämme. Pääosien esittäjät Virginie Efira ja Tao Okamoto voittivat yhdessä parhaan naispääosan esittäjän palkinnon Cannesissa 2026. Filosofi Maho Isonon ja lääketieteellisen antropologin Makiko Miyanon yhteydenpitoon perustuva Siinä hetkessä on myös Japanin Oscar-ehdokas. Luova Eurooppa -ohjelman - MEDIA -tuella."
@@ -11957,7 +11973,7 @@
   "vettä kukille": {
    "id": 1421967,
    "img": "data/posters/0fe1e65fd131de5b.jpg",
-   "r": 7.1,
+   "r": 6.8,
    "s": {
     "en": "Violette Toussaint, a cemetery caretaker in a small town in Burgundy, is a unique observer and a compassionate listener. Her peaceful life is filled by conversations with quirky cemetery workers and the many visitors who share their stories of love, loss, and life. However, her routine is disrupted when a local police chief arrives at her door with an unusual request. As they grow closer, Violette comes to understand that the truth behind long-buried mysteries in her past must be uncovered if she wants to take another chance on life and, against all odds, love.",
     "fi": "Menestyselokuva Amélien ohjaajan Jean-Pierre Jeunetin kaunis ja sydämeenkäyvä Vettä kukille (Changer l’eau des fleurs) perustuu Valérie Perrinin samannimiseen menestysromaaniin. Elokuva kertoo naisesta, joka ei lakkaa uskomasta huomiseen. Violette on hoitanut pienen ranskalaiskylän hautausmaata jo kahdenkymmenen vuoden ajan. Hän tuntee kaikki haudoilla kävijät, ja usein nämä poikkeavat Violetten luo jakamaan elämän iloja ja suruja. Eräänä päivänä Violette saa vieraan, joka mullistaa hänen tutun ja turvallisen arkensa. Paikallinen poliisi haluaa laskea edesmenneen äitinsä tuhkat täysin tuntemattoman ihmisen haudalle. Pian selviää, että hautaan liittyy salainen rakkaustarina. Tarina on osa myös Violetten omaan menneisyyttä ja kipeää salaisuutta, joka liittyy hänen tyttäreensä. Pääparina nähdään Leïla Bekhti ja Matthias Schoenaerts."
@@ -12257,7 +12273,7 @@
   "wildwood sysimetsä": {
    "id": 791523,
    "img": "data/posters/3243e3129f13e25d.jpg",
-   "r": 8.3,
+   "r": 8.2,
    "s": {
     "en": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
     "fi": "Kun omapäisen teinitytön Prue McKeelin pikkuveli joutuu varisparven sieppaamaksi, Prue lähtee epätoivoiselle pelastusretkelle Tiettömään korpeen – lumottuun metsään, joka kätkeytyy aivan Oregonin Portlandin kupeeseen. Seurakseen Prue saa kömpelön mutta uskollisen luokkatoverinsa Curtis Mehlbergin. Tiettömässä korvessa kaksikko kohtaa puhuvia eläimiä, rosvoja ja mahtihahmoja, joiden tekoja ohjaavat suru ja kunnianhimo. Kun Prue ja Curtis tempautuvat keskelle konfliktia, joka uhkaa koko metsän tasapainoa, Pruen on löydettävä itsestään voimaa ja uskoa, joita hän ei tiennyt omaavansa. Pelastaakseen veljensä ja suojellakseen Sysimetsän haurasta tulevaisuutta Pruen on oltava valmis panemaan kaikki peliin. Oscar®-ehdokkuuden saaneen ja BAFTA®-palkitun LAIKA -studion Sysimetsä ( Wildwood ) on suuri seikkailutarina rakkaudesta, uhrauksista ja taikuudesta, joka paljastuu, kun uskallamme katsoa tutun maailman tuolle puolen."

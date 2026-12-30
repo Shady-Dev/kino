@@ -1,10 +1,10 @@
-[kinokilta] 30 screening(s) listed, 17 film page(s) read
+[kinokilta] 33 screening(s) listed, 17 film page(s) read
 [kinokilta] omitted 0 confirmed non-film(s) by evidence-backed exclusion over 0 screening(s), and 1 unresolved over 1
 [kinokilta] unresolved: RetkiKino 2027
 [kinokilta] override retkikino-2026: evidence-unavailable
 [kinokilta] 1 film(s) with a language name not read, that part left blank: Maan laulu (kurdi)
-[kinokilta] Kino Kilta: 29 showtimes, 14 dates
-[kinokilta] Kino Kilta: 29 showtimes, 14 dates
+[kinokilta] Kino Kilta: 32 showtimes, 14 dates
+[kinokilta] Kino Kilta: 32 showtimes, 14 dates
 [kinokilta] synopses merged: 0
 [kinolaika] 45 screening(s) listed, 27 film page(s) read
 [kinolaika] omitted 0 confirmed non-film(s) by evidence-backed exclusion over 0 screening(s), and 13 unresolved over 16
@@ -18,14 +18,14 @@
 [kinolaika] Kino Laika: 29 showtimes, 8 dates
 [kinolaika] Kino Laika: 29 showtimes, 8 dates
 [kinolaika] synopses merged: 0
-[kinomyyri] 29 screening(s) listed, 15 film page(s) read
+[kinomyyri] 31 screening(s) listed, 16 film page(s) read
 [kinomyyri] omitted 0 confirmed non-film(s) by evidence-backed exclusion over 0 screening(s), and 0 unresolved over 0
 [kinomyyri] override kojootti-vs-acme-dub: evidence-unavailable
 [kinomyyri] override must-pori-nakku: evidence-unavailable
 [kinomyyri] 2 film(s) with a language name not read, that part left blank: Fatherland (saksan); Lapin sota (saksan)
-[kinomyyri] Kino Myyri: 29 showtimes, 10 dates
-[kinomyyri] Kino Myyri: 29 showtimes, 10 dates
-[kinomyyri] synopses merged: 0
+[kinomyyri] Kino Myyri: 31 showtimes, 12 dates
+[kinomyyri] Kino Myyri: 31 showtimes, 12 dates
+[kinomyyri] synopses merged: 1
 [kinokonepaja] 35 screening(s) listed, 13 film page(s) read
 [kinokonepaja] omitted 0 confirmed non-film(s) by evidence-backed exclusion over 0 screening(s), and 2 unresolved over 2
 [kinokonepaja] unresolved: Everest: The Other Side, High Ground
@@ -35,8 +35,8 @@
 [kinokonepaja] Kino Konepaja: 33 showtimes, 16 dates
 [kinokonepaja] Kino Konepaja: 33 showtimes, 16 dates
 [kinokonepaja] synopses merged: 0
-[run] http: 2 revalidated (304), 74 full, 17 not stored (origin said no-store), 16 cache entries written
+[run] http: 2 revalidated (304), 75 full, 18 not stored (origin said no-store), 16 cache entries written
 [run] hosts: 4 attempted -- kinokonepaja.fi, kinomyyri.fi, www.kinokilta.fi, www.kinolaika.fi
-[run] kinola: 4 venues, 120 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 4 site(s), 142.2s of fetching added up across workers that overlap, longest site 54.3s, longest queue wait 45.5s, 56.5s wall from this module's first fetch starting to its last ending
+[run] kinola: 4 venues, 125 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
+[run] timing: 4 site(s), 157.8s of fetching added up across workers that overlap, longest site 57.1s, longest queue wait 54.9s, 60.7s wall from this module's first fetch starting to its last ending
 exit=0
