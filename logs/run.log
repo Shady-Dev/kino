@@ -7,9 +7,7 @@
 [schedule] 2027-01-03: 506 showtimes
 [schedule] 2027-01-04: 503 showtimes
 [schedule] 2027-01-05: 503 showtimes
-[tmdb] rating held back, under 25 votes (2): Angry Birds -elokuva 3 (7.1 / 17 votes) | Kerro kaikille (7.5 / 2 votes)
-[tmdb] rating refresh: 7 scheduled, 7 re-read, 0 failed and still due, 0 deferred (budget 12)
-[tmdb] 0 new lookups, 17 re-checks, cache 266, 169 mergeable by id
+[tmdb] 0 new lookups, 0 re-checks, cache 266, 169 mergeable by id
 [films] 44 film entries
 [attrs] dropped, neither format nor language (9): Ennakko | IV | Maxim | OCAP | Pkseutu | SEVERAL | TKU & R | Tampere | Varaus20
 [schedule] 17 venue files written, 0 kept as-is
