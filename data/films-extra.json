@@ -304,7 +304,6 @@
     "kurikankino",
     "kuvatahti",
     "levisummit",
-    "lieksankino",
     "marita",
     "navettakino",
     "pajakkakino",
@@ -397,7 +396,6 @@
     "kurikankino",
     "kuvatahti",
     "levisummit",
-    "lieksankino",
     "marita",
     "navettakino",
     "pajakkakino",
@@ -464,7 +462,6 @@
     "kurikankino",
     "kuvatahti",
     "levisummit",
-    "lieksankino",
     "marita",
     "navettakino",
     "pajakkakino",
@@ -566,7 +563,6 @@
     "kurikankino",
     "kuvatahti",
     "levisummit",
-    "lieksankino",
     "marita",
     "navettakino",
     "pajakkakino",
@@ -633,7 +629,6 @@
     "kurikankino",
     "kuvatahti",
     "levisummit",
-    "lieksankino",
     "marita",
     "navettakino",
     "pajakkakino",
@@ -700,7 +695,6 @@
     "kurikankino",
     "kuvatahti",
     "levisummit",
-    "lieksankino",
     "marita",
     "navettakino",
     "pajakkakino",
@@ -812,7 +806,6 @@
     "elavienkuvien",
     "engel",
     "gilda",
-    "kinoaurora",
     "kinometso",
     "kinomyyri",
     "kirkkonummi",
@@ -856,7 +849,6 @@
     "elavienkuvien",
     "engel",
     "gilda",
-    "kinoaurora",
     "kinometso",
     "kinomyyri",
     "kirkkonummi",
@@ -900,13 +892,11 @@
     "cinemantsala",
     "engel",
     "isohannu",
-    "kinoelo",
     "kinohirvi",
     "kinojuha",
     "kinokulma",
     "kinokuva",
     "kinolumo",
-    "kinomania",
     "kinomyyri",
     "kinopiispanristi",
     "kinosampo",
@@ -1009,13 +999,11 @@
     "cinemantsala",
     "engel",
     "isohannu",
-    "kinoelo",
     "kinohirvi",
     "kinojuha",
     "kinokulma",
     "kinokuva",
     "kinolumo",
-    "kinomania",
     "kinomyyri",
     "kinopiispanristi",
     "kinosampo",
@@ -1201,7 +1189,6 @@
     "gilda",
     "huvimylly",
     "isohannu",
-    "jarvelankino",
     "kino123",
     "kinoelo",
     "kinohamina",
@@ -1217,7 +1204,6 @@
     "kinotervakoski",
     "kinotoijala",
     "kinovirta",
-    "korjaamo",
     "kotkanleffat",
     "kurikankino",
     "kuvatahti",
@@ -1259,7 +1245,6 @@
     "gilda",
     "huvimylly",
     "isohannu",
-    "jarvelankino",
     "kino123",
     "kinoelo",
     "kinohamina",
@@ -1275,7 +1260,6 @@
     "kinotervakoski",
     "kinotoijala",
     "kinovirta",
-    "korjaamo",
     "kotkanleffat",
     "kurikankino",
     "kuvatahti",
@@ -1287,7 +1271,7 @@
     "vihdinkino",
     "virtainpirtti"
    ],
-   "r": 6.6,
+   "r": 6.5,
    "s": {
     "en": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
     "fi": "Marvel Studiosin Avengers: Doomsday -elokuvassa kolmen eri universumin rakastetut sankarit ajautuvat kohtalokkaalle törmäyskurssille ja kohtaavat koko olemassaoloaan uhkaavan vaaran, jollaista he eivät ole koskaan ennen kohdanneet."
@@ -1542,31 +1526,6 @@
   "billie maailmojen välissä": {
    "id": 1538497,
    "img": "data/posters/4634d78853ec8f0d.jpg",
-   "kr": "K-7",
-   "krs": [
-    "biogrand",
-    "biograni",
-    "biopallas",
-    "biorex",
-    "biorexkokkola",
-    "biosalo",
-    "cinemantsala",
-    "ihmekompleksi",
-    "kino123",
-    "kinohirvi",
-    "kinolumo",
-    "kinomarilyn",
-    "kinopiispanristi",
-    "kinopirtti",
-    "kinotar",
-    "kkino",
-    "kotkanleffat",
-    "leffabuumi",
-    "levisummit",
-    "savonkinot",
-    "star",
-    "studio123jarvenpaa"
-   ],
    "r": 6.5,
    "s": {
     "en": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
@@ -1825,7 +1784,8 @@
     "kinolumo",
     "kinopiispanristi",
     "kinotervakoski",
-    "levisummit"
+    "levisummit",
+    "lieksankino"
    ],
    "r": 0,
    "s": {
@@ -1848,7 +1808,8 @@
     "kinolumo",
     "kinopiispanristi",
     "kinotervakoski",
-    "levisummit"
+    "levisummit",
+    "lieksankino"
    ],
    "r": 0,
    "s": {
@@ -2321,13 +2282,12 @@
   },
   "donnie darko": {
    "id": 141,
-   "img": "data/posters/36eb35457f35b1fc.jpg",
-   "r": 7.8,
+   "r": 0,
    "s": {
     "en": "",
     "fi": "Kalifornialainen lukiolaispoika Donnie Darko (Jake Gyllenhaal) saattaa ulospäin vaikuttaa aivan tavalliselta amerikkalaiselta teini-ikäiseltä kaverilta, joka elelee perheensä kanssa uneliaassa lähiössä 80-luvun lopussa. Mikään ei voisi olla kauempana totuudesta. 18-vuotiaalla Donniella on mielikuvitusystävänä jättiläismäinen jänis nimeltä Frank, joka innoittaa hänet tekemään järjettömältä vaikuttavia tekoja. Frank pelastaa Donnien hengen kun valtava lentokoneen moottori tippuu keskelle pojan huonetta. Donnie tutkii outoa onnettomuutta ja saa selville uskomattomia asioita, joiden avulla hän voi muokata ajan ja kohtalon virtoja. Psykoterapeutti (Katharine Ross) koettaa ymmärtää Donnien aivoituksia. Donnien on selvitettävä aikamatkailun salaisuus, ennen kuin maailma tuhoutuu. Aikaa on 28 päivää, 6 tuntia, 42 minuuttia ja 12 sekuntia… Tämä science fictionia, fantasiaa, mustaa komediaa ja psykologista trilleriä ennennäkemättömällä tavalla yhdistelevä elokuva ei ilmestyessään ollut mikään kassamenestys, mutta on sittemmin kerännyt vakaan kulttimaineen. Jake Gyllenhaal (\"Highway\", \"Lokakuun taivas\") on ilmiömäinen Donnie Darkon roolissa. Palkitun elokuvan on ohjannut Richard Kelly ja taustavoimina toimivat elokuvan \"Memento\" tuottajat."
    },
-   "tr": "https://www.youtube.com/watch?v=iVdehGAy4zA"
+   "tr": ""
   },
   "dracula": {
    "id": 1323409,
@@ -2714,13 +2674,12 @@
   },
   "elämää kuoleman jälkeen": {
    "id": 571671,
-   "img": "data/posters/b8fb0982c8e4c41d.jpg",
    "r": 0,
    "s": {
     "en": "",
     "fi": "Klaus Härön henkilökohtaisin elokuva tarkastelee nimensä mukaisesti isän ja pojan elämää äidin kuoleman ja tämän hautajaisten välillä. Poika haluaisi puhua, mutta isä ja muut lähisukulaiset hukuttavat surun käytännön järjestelyihin. Elokuvan vuoden 2020 teatterikierros jäi epäonnisesti pandemiarajoitusten alle kahteen otteeseen."
    },
-   "tr": "https://www.youtube.com/watch?v=9jHI64w5xHg"
+   "tr": ""
   },
   "end of the century the story of the ramones": {
    "id": 16301,
@@ -3083,14 +3042,13 @@
   },
   "george michael the faith tour": {
    "id": 1649403,
-   "img": "data/posters/ab35e373af42f3c1.jpg",
    "r": 0,
    "s": {
     "en": "George Michael was one of the most influential stars of his generation; his voice and songwriting defined an era. Assembled from rediscovered, previously unseen and unheard 35mm footage of his 1988 performance at the Palais Omnisports de Paris-Bercy, this new concert film captures George at the height of his creative power during the record-breaking Faith Tour. Expertly restored and remastered, the film transforms a defining cultural moment into a spectacular cinema experience. An original short film by Mary McCartney opens the feature, using newly discovered audio and imagery from 1986–1988 – the Faith era – creating a rare and intimate ‘time capsule’, offering a vivid insight into George’s mindset at this pivotal moment in his life.",
     "fi": "George Michael oli sukupolvensa vaikutusvaltaisimpia tähtiä. Hänen äänensä ja lahjakkuutensa lauluntekijänä määrittelivät kokonaisen aikakauden. Ennennäkemättömästä 35 mm:n filmimateriaalista koottu konserttielokuva vangitsee George Michaelin vuoden 1988 esiintymisen Pariisin Palais Omnisports de Paris-Bercyssä. Upeasti restauroitu ja uudelleen masteroitu elokuva tallentaa yhden populaarikulttuurin merkittävimmistä hetkistä vaikuttavaksi elokuvateatterikokemukseksi. Elokuvan avaa Mary McCartneyn ohjaama alkuperäinen lyhytelokuva, joka hyödyntää vastikään löydettyä ääni- ja kuvamateriaalia vuosilta 1986-1988, tarjoten intiimin katsauksen Georgen ajatusmaailmaan hänen elämänsä käänteentekevällä hetkellä.",
     "sv": "En ny konsertfilm med och om legenden George Michael. George Michael var en av sin generations mest inflytelserika stjärnor; hans röst och låtskrivande definierade en era. Den här nya konsertfilmen, sammansatt av återupptäckt, aldrig tidigare sett eller hört 35mm-material från hans uppträdande på Palais Omnisports de Paris-Bercy 1988, fångar George på toppen av sin kreativa förmåga under den rekordbrytande Faith-turnén. Mästerligt återställd och remastrad, omvandlar filmen ett kulturdefinierande ögonblick till en spektakulär bioupplevelse. En originalkortfilm av Mary McCartney, som använder nyligen upptäckt ljud- och bildmaterial från 1986-1988 - Faith-eran - inleder filmen och skapar en ovanlig och intim \"tidskapsel\", som ger en levande inblick i hur George tänkte och kände under den här avgörande perioden av sitt liv."
    },
-   "tr": "https://www.youtube.com/watch?v=H_NwyHRY9yk"
+   "tr": ""
   },
   "george michael the faith tour yksittäisnäytös": {
    "id": 1649403,
@@ -4613,7 +4571,7 @@
   "katti hatussa på svenska": {
    "id": 1117898,
    "img": "data/posters/661a16f929041273.jpg",
-   "r": 7.0,
+   "r": 7.1,
    "s": {
     "en": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
     "fi": "Tapaa vertaansa vailla oleva Hattukatti! Dr. Seussin vinkeään tyyliin temmeltävä Hattukatti saapuu valkokankaalle ensi kertaa animaatioversiona uudessa huikeassa seikkailussa, jossa Hattukatin koiruudet, taikuus ja vauhti pääsevät valloilleen. Katti on mestari tuomaan iloa lapsille hilpeällä, omintakeisella ja anarkistisella meiningillään, kiidättäen heidät ja yleisön ennen kokemattomalle mielikuvitukselliselle matkalle. Mielikuvituksen ja innoituksen instituutin instituutti heittää sankarimme eteen toistaiseksi hankalimman haasteen: hän saa tehtäväkseen piristää sisaruksia nimeltään Gabby ja Sebastian, jotka eivät tahdo sopeutua uuteen kotikaupunkiinsa. Katti, tuo ylilyönneistään tunnettu kaaoksen kätyri, saa kenties viimeisen tilaisuuden näyttää kyntensä... tai hän on vaarassa menettää taikahattunsa! Alessandro Carlonin ja Erica Rivinojan ohjaaman ja käsikirjoittaman elokuvan tarina on Caroline Williamsin käsialaa ja sen on tuottanut Daniela Mazzucato. Warner Bros. Pictures Animationin ensimmäinen pitkä animaatioelokuva Katti hatussa saa ensi-iltansa 4. joulukuuta. Elokuvan levittää maailmanlaajuisesti Warner Bros. Pictures."
@@ -5728,13 +5686,12 @@
   },
   "kronos kairos": {
    "id": 1495096,
-   "img": "data/posters/da9d6fc127f77ff9.jpg",
    "r": 0,
    "s": {
     "en": "",
     "fi": "Avioero ja tinnitus taide-scifi-elokuvassa. Ohjaajan omiin kokemuksiin perustuva tarina avioerosta, joka johtaa tinnitukseen, miehiseen irrationaalisuuteen ja epätoivoiseen tasapainon etsimiseen. Päähenkilömme virheet johtavat vaurioihin, jotka voidaan korjata vain uudella tanssitangolla. Riittääkö sekään? Äyriäisille allerginen palkkamurhaaja on ainoa, joka voi auttaa häntä selvittämään asian. Kronos Kairos on rockmuusikkona ja taiteilijana tunnetun Herra Ylpön ensimmäinen pitkä ohjaus."
    },
-   "tr": "https://www.youtube.com/watch?v=yBeE2w8a-h4"
+   "tr": ""
   },
   "kuin lammas laatikossa": {
    "id": 1553969,
@@ -6081,7 +6038,6 @@
     "kinokonepaja",
     "kinomarilyn",
     "kinomyyri",
-    "korjaamo",
     "kuvakukko",
     "kuvatahti",
     "niagara",
@@ -7134,13 +7090,12 @@
   },
   "muumit rivieralla": {
    "id": 293271,
-   "img": "data/posters/ae0c65a83904dfcf.jpg",
-   "r": 5.8,
+   "r": 0,
    "s": {
     "en": "",
     "fi": "Niiskuneiti on haikaillut pääsevänsä matkoille, niinpä Muumit, Niiskuneiti ja Pikku Myy päättävät lähteä seikkailulle merelle. Myrskyn jälkeinen taifuuni lennättää heidän pienen purjeveneensä Rivieralle, missä he päätyvät Le Grandin kuninkaalliseen sviittiin. Muumipappa alkaa käyttää nimeä de Muumi ja pääsee piireihin. Niiskuneiti on imarreltu kosmopoliitin playboyn liehittelystä. Pinnallista elämänmenoa vierastava Muumimamma muuttaa mustasukkaisuuden kourissa kamppailevan Muumi kanssa asumaan perheen vanhan veneen alle. Ensimmäistä kertaa perheen yhtenäisyys on vaakalaudalla. Muumit Rivieralla -elokuva perustuu sarjakuvaan Familjen lever högt (Muumiperhe Rivieralla), joka pohjautuu Toven ja hänen äitinsä kokemuksiin Rivieran lomalla."
    },
-   "tr": "https://www.youtube.com/watch?v=KXv8YdvgZ50"
+   "tr": ""
   },
   "muutostiloja": {
    "id": 11542,
@@ -7592,7 +7547,6 @@
     "biorex",
     "biorexkokkola",
     "biosalo",
-    "biosavoy",
     "cinemantsala",
     "gilda",
     "isohannu",
@@ -9761,6 +9715,19 @@
    },
    "tr": ""
   },
+  "royal ballet opera 2026 27 carmen": {
+   "id": 1702759,
+   "img": "data/posters/5c635632011ed12d.jpg",
+   "r": 0,
+   "s": {
+    "en": "Under the oppressive heat of the Spanish sun, the fiercely independent Carmen attracts the\r attention of Don José. She warns him not to fall in love with her, but his obsession knows no bounds.\r Damiano Michieletto’s searing production returns, casting scorching light on the lust, violence and\r destructive desire of Bizet’s ever-popular opera.\r An all-star cast brings this white-hot drama to life, with Ginger Costa-Jackson in the fiery title role,\r alongside Russell Thomas as the jealous and despairing Don José. Following his 2023 Royal Opera\r debut, Sesto Quatrini returns to conduct Bizet’s electrifying and sensual score.",
+    "fi": ""
+   },
+   "tr": "",
+   "ts": [
+    "en"
+   ]
+  },
   "royal ballet opera 2026 27 così fan tutte": {
    "r": 0,
    "s": {
@@ -10782,17 +10749,13 @@
   },
   "the hunger games sunrise on the reaping": {
    "id": 1300968,
-   "img": "data/posters/08a418319b615a6e.jpg",
-   "r": 7.6,
+   "r": 0,
    "s": {
     "en": "Welcome to the Second Quarter Quell. Return to the world of Panem 24 years before the events of The Hunger Games, starting on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
-    "fi": "Tarina sijoittuu Panemin maailmaan 24 vuotta ennen alkuperäisen Nälkäpelin tapahtumia ja Katniss Everdeenin aikaa. On 50. Nälkäpelin - niin kutsutun toisen neljännesjuhlan - elonkorjuun aamu, joka on myös 16-vuotiaan vyöhyke 12:n asukkaan Haymitch Abernathyn syntymäpäivä. Juhlavuoden kunniaksi Capitol päättää valita areenalle kaksinkertaisen määrän tribuutteja: jokaiselta vyöhykkeeltä otetaan kaksi tyttöä ja kaksi poikaa, mikä pakottaa 48 nuorta taistelemaan elämästään kaikkien aikojen suurimmalla areenalla. Jouduttuaan eroon perheestään ja tyttöystävästään Lenore Dove Bairdista Haymitch solmii odottamattoman liiton samalta vyöhykkeeltä valitun Maysilee Donnerin kanssa. Yhdessä muiden liittolaisten kanssa Haymitch ryhtyy vaaralliseen yritykseen sabotoida pelit sisältäpäin ja haastaa presidentti Snow'n johtaman Capitolin vallan.",
+    "fi": "",
     "sv": "Äntligen kommer en ny film i det älskade Hunger Games-franchiset! Filmen tar sin början på morgonen av uttagningen till de 50:e hungerspelen där en ung man vid namn Haymitch Abernathy deltar. Dessa hungerspel, även kallade the Second Quarter Quell, äger rum hela 24 år innan Katniss kämpar för första gången."
    },
-   "tr": "https://www.youtube.com/watch?v=Dr060OLTodE",
-   "ts": [
-    "fi"
-   ]
+   "tr": ""
   },
   "the hunger games sunrise on the reaping nälkäpeli elonkorjuun sarastus": {
    "id": 1300968,
@@ -10886,19 +10849,6 @@
     "fi": "Rakastettuun lapsille suunnattuun The Faraway Tree -kirjasarjaan perustuva THE MAGIC FARAWAY TREE kertoo Pollysta ja Timistä sekä heidän lapsistaan Bethistä, Joesta ja Franista. Tämä nykyaikainen perhe joutuu muuttamaan syrjäiselle Englannin maaseudulle. Pian saapumisensa jälkeen lapset huomaavat, ettei uudessa kodissa ole wifi-yhteyttä eikä sähköä, jolla ladata … heidän rakkaita elektronisia laitteitaan. Niinpä heidän on löydettävä uusia kiinnostuksen kohteita luonnon keskeltä. Tutkiessaan uuden kotinsa ympäristöä lapset löytävät taianomaisen puun ja sen erikoiset, omalaatuiset asukkaat, joihin kuuluvat rakastetut hahmot Moonface, Silky, Dame Washalot ja Saucepan Man. Puunlatvasta he pääsevät matkustamaan toinen toistaan ihmeellisempiin fantasiamaailmoihin. Seikkailujensa ilojen ja haasteiden kautta perheenjäsenet oppivat löytämään uudelleen yhteyden toisiinsa ja arvostamaan toisiaan ensimmäistä kertaa vuosiin."
    },
    "tr": ""
-  },
-  "the man who fell to earth 1976": {
-   "id": 991,
-   "img": "data/posters/1a1e11c94ee7c5f2.jpg",
-   "r": 6.5,
-   "s": {
-    "en": "",
-    "fi": "Maahan jostakin ulkoavaruudesta saapuva muukalainen saapuu New Yorkiin. Hauraan oloinen mies kutsuu itseään  Newton:iksi. Hän myy kotiplaneetalle jääneen vaimonsa sormuksen ja sen rahan turvin, mutta ennen kaikkea ylivoimaisella tietämyksellään tekee itsestään upporikkaan miehen. Mitä lähemmin hän tutustuu maapallon elämään, sitä kaukaisemmalta ajatus kotiinpaluusta hänestä tuntuu. Hyvin vähän puhuvan, vedestä suunnattomasti nauttivan ja televisioon täysin hurahtavan Newtonin seuraan liittyy matkan varrella niin naisia kuin liikekumppaneita  ja alaisia, jotka eivät saa selvää siitä, mikä Newton on miehiään - vai onko hän ylipäätään edes ihminen. Newtonin rahanhimoonkin tuntuu olevan jokin muu syy kuin rikkaaksi tuleminen."
-   },
-   "tr": "https://www.youtube.com/watch?v=y72dBnyXUho",
-   "ts": [
-    "fi"
-   ]
   },
   "the mornings of a sensible youth": {
    "id": 452880,
@@ -11525,14 +11475,6 @@
    },
    "tr": ""
   },
-  "twin peaks kausi 2": {
-   "r": 0,
-   "s": {
-    "en": "",
-    "fi": ""
-   },
-   "tr": ""
-  },
   "two seasons two strangers": {
    "id": 1462735,
    "r": 0,
@@ -11986,7 +11928,7 @@
   "violent night 2": {
    "id": 1078446,
    "img": "data/posters/4add0a7e08c657bd.jpg",
-   "r": 7.1,
+   "r": 7.0,
    "s": {
     "en": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
     "fi": "Jos olet kiltti, Pukki tuo lahjoja. Jos olet tuhma, saat ansiosi mukaan. David Harbour nähdään jälleen Joulupukkina vauhdikkaan jouluisessa jatko-osassa. Elokuvan ovat tuottaneet 87Northin tekijät, joiden aiempiin menestyksiin kuuluvat Bullet Train, John Wick, The Fall Guy, Atomic Blonde ja Nobody. Ohjauksesta vastaa jälleen Tommy Wirkola. Vuoden 2022 kiihkeätempoisessa jouluhitissä Violent Night katkeroitunut Joulupukki käyttää tappavia taistelutaitojaan pelastaakseen pienen tytön ja tämän perheen palkkasotureiden kynsistä. Nyt entistä äkäisempi Pukki tarttuu jälleen aseisiin kohdatakseen armottoman gangsterin (Emmy- ja Golden Globe -ehdokas Jared Harris), joka pitää Silver Bell Mallin kauppiaita otteessaan. Unohdettuaan joulun todellisen merkityksen, Joulupukki löytää itsensä keskeltä eläväistä ostoskeskusyhteisöä, joka tarvitsee kipeästi hänen apuaan. Taikavoimiensa heikennyttyä hänen on löydettävä uusi tapa pysäyttää ostoskeskusta uhkaavat roistot, eikä aikaa ole hukattavaksi. Joulupukin on palautettava uskonsa hyvyyteen ja kutsuttava apuun ainoa henkilö, jota jokainen pahis pelkää: rouva Joulupukki (Emmy- ja Golden Globe -ehdokas Kristen Bell). David Harbourin, Jared Harrisin ja Kristen Bellin lisäksi näyttelijäkaartiin kuuluvat Emmy-palkittu veteraaninäyttelijä Joe Pantoliano (The Last of Us, The Sopranos), Daniela Melchior (Fast X, Guardians of the Galaxy Vol. 3), Andrew Bachelor (Greenland, The Walking Dead) sekä AEW:n showpainitähti Maxwell Friedman (The Iron Claw, Happy Gilmore 2). Violent Night 2: elokuvan ohjaa Tommy Wirkola, ja tuottajina toimivat 87Northin perustajat Kelly McCormick ja David Leitch. Elokuvan käsikirjoituksesta vastaavat Pat Casey ja Josh Miller. Elokuvan levittää Universal Pictures."
@@ -12066,6 +12008,7 @@
     "kinokonepaja",
     "kinokulma",
     "korjaamo",
+    "lieksankino",
     "sheryl",
     "tapiola"
    ],
@@ -12154,7 +12097,6 @@
    "img": "data/posters/aca6e1cdaad07a60.jpg",
    "kr": "K-12",
    "krs": [
-    "biorex",
     "kuvakukko",
     "niagara",
     "savonkinot",
@@ -12384,5 +12326,5 @@
    "tr": ""
   }
  },
- "generated": "2026-12-30"
+ "generated": "2026-12-31"
 }
