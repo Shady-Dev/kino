@@ -6050,7 +6050,6 @@
     "gilda",
     "joutsankino",
     "kinoiiris",
-    "kinokilta",
     "kinokonepaja",
     "kinomarilyn",
     "kinomyyri",
@@ -7292,7 +7291,7 @@
   },
   "nelly rapp porten till underjorden": {
    "id": 1749531,
-   "img": "data/posters/de9fb7507a1aa79e.jpg",
+   "img": "data/posters/5929d004eb08464d.jpg",
    "r": 0,
    "s": {
     "en": "When Nelly reunites with her mother, she learns that an ancient vampire intends to open the gateway to the underworld—where a slumbering evil waits to be unleashed. Together with Valle and London, they must stop the vampire before disaster strikes.",
@@ -8377,7 +8376,6 @@
    "kr": "S",
    "krs": [
     "biograni",
-    "biorex",
     "biosalo",
     "kinopirtti",
     "savonkinot",
@@ -8458,7 +8456,6 @@
   },
   "pirjo i sverige": {
    "id": 1729175,
-   "img": "data/posters/a8cdd21dca604433.jpg",
    "r": 0,
    "s": {
     "en": "",
@@ -12144,6 +12141,7 @@
     "biograni",
     "engel",
     "gilda",
+    "kinokonepaja",
     "niagara",
     "savonkinot",
     "tapiola",
