@@ -7,5 +7,5 @@
 [run] http: 0 revalidated (304), 15 full, 0 not stored (origin said no-store), 15 cache entries written
 [run] hosts: 1 attempted -- www.kuvakukko.fi
 [run] kuvakukko: 2 venues, 36 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 1 site(s), 39.5s of fetching added up across workers that overlap, longest site 39.5s, longest queue wait 37.2s, 39.5s wall from this module's first fetch starting to its last ending
+[run] timing: 1 site(s), 41.9s of fetching added up across workers that overlap, longest site 41.9s, longest queue wait 39.4s, 41.9s wall from this module's first fetch starting to its last ending
 exit=0
