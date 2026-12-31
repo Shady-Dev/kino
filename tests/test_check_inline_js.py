@@ -60,8 +60,8 @@ class CheckInlineJsTest(unittest.TestCase):
         # language; index.html gained the <head> theme script on 2026-09-25;
         # tietosuoja/index.html gained the same <head> theme script and its toggle on
         # 2026-09-28. pageview.js, the generated pages' analytics, joined on 2026-10-07.
-        # Ten.
-        self.assertIn("10 script(s) checked, 0 problem(s)", out.stdout)
+        # bot/index.html, with the <head> theme script, joined on 2026-12-31. Eleven.
+        self.assertIn("11 script(s) checked, 0 problem(s)", out.stdout)
 
     # -- what it has to catch ------------------------------------------------------------
 

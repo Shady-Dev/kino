@@ -119,6 +119,7 @@ Cinema Niagara and Bio Grani 403 the runner since 2026-12-09 and 12-11. The main
 parked those 19 on 2026-12-12 and K-Kino on 12-19. Venues and last programmes stay published
 with a theatre-page notice, and the browser route and its pacing stay declared, so unparking is one `parked`
 field per site. Record: [docs/archive/2026-09-providers.md](docs/archive/2026-09-providers.md).
+`/bot/` tells a site owner what the bot reads and how to stop it (2026-12-31).
 **Blocked on:** eTiketti. **Next action:** the maintainer contacts eTiketti.
 
 ### A way to read a generated page's full synopsis

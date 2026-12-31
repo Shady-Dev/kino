@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-A6TR8zZzqz1bQJXjHoNNe4jctLOZRIRkyBIcvvLHKx8=' https://eu-assets.i.posthog.com; connect-src 'self' https://eu.i.posthog.com; img-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; worker-src 'self'; manifest-src 'self'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#F6F7F9">
+<meta name="robots" content="index,follow">
+<title>Leffavuoro bot</title>
+<meta name="description" content="What the Leffavuoro bot reads, how often, and how to have a site left out.">
+<link rel="canonical" href="https://leffavuoro.fi/bot/">
+<link rel="icon" href="/icon-192.png">
+<script>(function(){var k=null;try{k=localStorage.getItem('kino-theme')}catch(e){}var t=(k==='dark'||k==='light')?k:(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t)})();</script>
+<style>
+  @font-face{font-family:'Archivo';font-style:normal;
+    font-weight:100 900;font-stretch:62% 125%;font-display:swap;
+    src:url(/fonts/archivo-latin-ext.woff2) format('woff2');
+    unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF}
+  @font-face{font-family:'Archivo';font-style:normal;
+    font-weight:100 900;font-stretch:62% 125%;font-display:swap;
+    src:url(/fonts/archivo-latin.woff2) format('woff2');
+    unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+  :root{
+    color-scheme:light;
+    --bg:#F6F7F9; --surface:#FFFFFF; --ink:#16181D; --muted:#5C6470;
+    --line:#E3E6EB; --accent:#B8860B; --accent-text:#8A6508;
+  }
+  @media (prefers-color-scheme:dark){
+    :root:not([data-theme="light"]){color-scheme:dark; --bg:#101216; --surface:#171A20; --ink:#EDEFF3; --muted:#AEB5C2; --line:#242833; --accent:#D6A52B; --accent-text:#E8B84B}
+  }
+  :root[data-theme="dark"]{color-scheme:dark; --bg:#101216; --surface:#171A20; --ink:#EDEFF3; --muted:#AEB5C2; --line:#242833; --accent:#D6A52B; --accent-text:#E8B84B}
+  *{box-sizing:border-box}
+  body{margin:0; background:var(--bg); color:var(--ink);
+       font-family:'Archivo',system-ui,sans-serif; line-height:1.55;
+       -webkit-text-size-adjust:100%}
+  .bar{display:flex; align-items:center; gap:16px; padding:14px 16px;
+       border-bottom:1px solid var(--line); background:var(--surface)}
+  .logo{font-weight:800; letter-spacing:-.02em; text-decoration:none; color:var(--ink)}
+  .logo span{color:var(--accent)}
+  .bar a.back{margin-left:auto; color:var(--muted); font-size:.95rem}
+  main{max-width:46rem; margin:0 auto; padding:24px 16px 64px}
+  h1{font-size:1.8rem; letter-spacing:-.02em; margin:.6em 0 .2em}
+  code{font-size:.9em; background:var(--surface); padding:.1em .35em; border-radius:4px;
+       border:1px solid var(--line); overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<div class="bar"><a class="logo" href="/">Leffavuoro<span>.</span></a></div>
+<main>
+<h1>Leffavuoro bot</h1>
+<p>Leffavuoro brings together showtimes from cinemas across Finland. Each showtime links to
+the cinema's own website.</p>
+<p>Our bot checks public programme pages a few times a day, one page at a time. It doesn't buy
+tickets, reserve seats, log in or collect personal data.</p>
+<p>You'll see it in your server logs as <code>Leffavuoro/1.0 (+https://leffavuoro.fi)</code>.</p>
+<p>If you run a cinema and would prefer us to leave your site out, email us at
+leffavuoro[@]gmail.com and we'll stop.</p>
+</main>
+</body>
+</html>
