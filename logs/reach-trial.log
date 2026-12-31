@@ -1,9 +1,9 @@
 # reach trial since 2026-11-29: one request per candidate per cloud run. Tally: python3 scripts/providers/reach_trial.py --tally
-2026-12-31T12:14:22+00:00 elavienkuvien ok
-2026-12-31T12:14:23+00:00 engel ok
-2026-12-31T12:14:23+00:00 haapamaki redirected status=301 to=other-host server=nginx
-2026-12-31T12:14:23+00:00 heureka ok
-2026-12-31T12:14:54+00:00 huvimylly error URLError(TimeoutError)
-2026-12-31T12:14:24+00:00 kinoakseli ok
-2026-12-31T12:14:25+00:00 kinohuovi ok
-2026-12-31T12:14:27+00:00 regina ok
+2026-12-31T18:01:41+00:00 elavienkuvien ok
+2026-12-31T18:01:42+00:00 engel ok
+2026-12-31T18:01:43+00:00 haapamaki redirected status=301 to=other-host server=nginx
+2026-12-31T18:01:43+00:00 heureka ok
+2026-12-31T18:02:13+00:00 huvimylly error URLError(TimeoutError)
+2026-12-31T18:01:44+00:00 kinoakseli ok
+2026-12-31T18:01:45+00:00 kinohuovi ok
+2026-12-31T18:01:47+00:00 regina ok

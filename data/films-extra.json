@@ -807,7 +807,6 @@
     "engel",
     "gilda",
     "kinometso",
-    "kinomyyri",
     "kirkkonummi",
     "kuvakukko",
     "tapiola"
@@ -850,7 +849,6 @@
     "engel",
     "gilda",
     "kinometso",
-    "kinomyyri",
     "kirkkonummi",
     "kuvakukko",
     "tapiola"
@@ -10791,10 +10789,6 @@
   "the invite": {
    "id": 950028,
    "img": "data/posters/2755bb2be0a0c120.jpg",
-   "kr": "K-12",
-   "krs": [
-    "tapiola"
-   ],
    "r": 7.2,
    "s": {
     "en": "",
@@ -12017,6 +12011,7 @@
    "img": "data/posters/4e07dafe25b1039a.jpg",
    "kr": "K-16",
    "krs": [
+    "gilda",
     "kinokilta",
     "kinokonepaja",
     "kinokulma",
