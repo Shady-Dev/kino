@@ -12,9 +12,11 @@ import re
 import sys
 import types
 import unittest
+from unittest import mock
 
 import _ctx
 import common
+import robots
 
 SCRIPTS = _ctx.ROOT / "scripts"
 
@@ -163,6 +165,19 @@ class LaunchTest(unittest.TestCase):
 
 
 class RequestDecisionTest(unittest.TestCase):
+
+    def setUp(self):
+        # The invented hosts below have a robots.txt with one rule, and are never asked.
+        rules = robots.parse("User-agent: *\nDisallow: /kielletty\n")
+        p = mock.patch.object(common, "robots_rules", lambda url: rules)
+        p.start()
+        self.addCleanup(p.stop)
+
+    def test_a_document_robots_txt_disallows_is_not_sent(self):
+        p = self.pages()
+        self.assertEqual(self.decided(p, event("https://a.fi/kielletty")), ["Fetch.failRequest"])
+        self.assertIsInstance(p._refused, common.RobotsRefused)
+        self.assertFalse(common._retryable(p._refused))
 
     def pages(self):
         with fake_playwright():

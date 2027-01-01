@@ -354,6 +354,7 @@ digits of the sha1 of the source URL.
 Every provider is read through the same public interface its own website uses, with an
 honest User-Agent and **on a schedule that no visitor can influence**. Different cinemas are
 read in parallel, but each cinema gets one request at a time, at the pace its adapter sets.
+The reader follows each site's `robots.txt`.
 The app has no code that contacts a cinema.
 
 Normally the local providers are read four times a day. The cloud providers are read after

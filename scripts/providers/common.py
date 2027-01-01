@@ -9,6 +9,7 @@ a site failure, and the worst case is 3*backoff seconds of extra wait per reques
 import contextlib
 import datetime
 import html as html_mod
+import http.client
 import email.message
 import email.utils
 import hashlib
@@ -23,6 +24,8 @@ import typing
 import urllib.error
 import urllib.parse
 import urllib.request
+
+import robots
 
 # Identifies the reader. Every adapter used to send a Chrome string, which is an
 # automated pipeline claiming to be a person at a keyboard -- the one thing in here a
@@ -1005,16 +1008,146 @@ class NoDowngradeRedirect(urllib.request.HTTPRedirectHandler):
         return super().redirect_request(req, fp, code, msg, headers, newurl)
 
 
+class RobotsRefused(RuntimeError):
+    """The host's robots.txt disallows the request, or could not be read. Raised before
+    anything is sent, and never retried."""
+
+
+# Hosts whose robots.txt is not asked for, each with its reason.
+ROBOTS_EXEMPT = {
+    "127.0.0.1": "this machine",
+    "localhost": "this machine",
+    "api.themoviedb.org": "an API called with the key it issued",
+    "api.espoo.fi": "answers 503 on every path it does not serve, read 2027-01-01",
+}
+ROBOTS_TIMEOUT = 15
+CRAWL_DELAY_MAX = 30            # a longer Crawl-delay is cut to this, as RETRY_AFTER_MAX is
+_robots = {}                    # (scheme, netloc) -> robots.Rules or the RobotsRefused met
+_robots_locks = {}
+_robots_last = {}               # netloc -> monotonic time its last paced request went out
+
+
+def _read_robots(scheme, netloc):
+    """-> the host's Rules. RFC 9309 2.3.1: a 4xx means no rules, and a 5xx, a 429 or no
+    answer means nothing may be read. Asked as often as `fetch` asks for a page."""
+    url, why = f"{scheme}://{netloc}/robots.txt", ""
+    for n in range(3):
+        if n:
+            _pause(5 * n, url)
+        try:
+            req = urllib.request.Request(url, headers={"user-agent": UA})
+            with _ROBOTS_OPENER.open(req, timeout=ROBOTS_TIMEOUT) as r:
+                return robots.parse(r.read(robots.MAX_BYTES).decode("utf-8", "replace"))
+        except urllib.error.HTTPError as e:
+            e.close()
+            if 300 <= e.code < 500 and e.code != 429:
+                return robots.Rules()
+            why = f"HTTP {e.code}"
+        except SiteDeadline:
+            raise
+        except Exception as e:
+            why = f"{type(e).__name__}: {e}"
+    raise RobotsRefused(f"{url} could not be read ({why}), so nothing is read from the host")
+
+
+def robots_rules(url):
+    """-> the Rules of `url`'s host, read once per process."""
+    u = urllib.parse.urlsplit(url)
+    key = (u.scheme.lower(), u.netloc.lower())
+    with _lock:
+        lock = _robots_locks.setdefault(key, threading.Lock())
+    with lock:
+        if key not in _robots:
+            try:
+                _robots[key] = _read_robots(*key)
+            except RobotsRefused as e:
+                _robots[key] = e
+        got = _robots[key]
+    if isinstance(got, RobotsRefused):
+        raise RobotsRefused(str(got))
+    return got
+
+
+def obey_robots(url):
+    """Raise RobotsRefused if the host's robots.txt disallows `url`, else wait out its
+    Crawl-delay."""
+    u = urllib.parse.urlsplit(url)
+    if (u.hostname or "") in ROBOTS_EXEMPT:
+        return
+    rules = robots_rules(url)
+    ok, rule = robots.allowed(rules, url)
+    if not ok:
+        raise RobotsRefused(f"{url}: robots.txt says `{rule}`, so it was not requested")
+    if rules.delay:
+        gap, key = min(rules.delay, CRAWL_DELAY_MAX), u.netloc.lower()
+        with _lock:             # reserved under the lock, as in _pace
+            now = time.monotonic()
+            start = max(now, _robots_last.get(key, now - gap) + gap)
+            _robots_last[key] = start
+        if start > now:
+            _pause(start - now, url)
+
+
+class _ObeyRobots(urllib.request.BaseHandler):
+    """Runs before every request an opener sends, a followed redirect's included."""
+
+    def http_request(self, req):
+        obey_robots(req.full_url)
+        return req
+
+    https_request = http_request
+
+
+class _InterimResponse(http.client.HTTPResponse):
+    """An HTTP response reader that skips interim 1xx responses.
+
+    Johku's storefronts answer with `103 Early Hints` followed by a 200; on 2026-10-05 all six
+    Johku hosts did. `http.client` skips `100 Continue` and nothing else, so urllib reports
+    the 103 as the status and `fetch` raises on it, while curl reads through to the
+    200. See docs/research/ticketing-platforms.md.
+    """
+
+    def _read_status(self):
+        while True:
+            version, status, reason = super()._read_status()
+            if status >= 200:
+                return version, status, reason
+            while True:                       # drain the interim response's own headers
+                line = self.fp.readline(http.client._MAXLINE + 1)
+                if line in (b"\r\n", b"\n", b""):
+                    break
+
+
+class _InterimConnection(http.client.HTTPSConnection):
+    response_class = _InterimResponse
+
+
+class InterimHTTPS(urllib.request.HTTPSHandler):
+    def https_open(self, req):
+        return self.do_open(_InterimConnection, req, context=self._context)
+
+
+class _RobotsRedirect(NoDowngradeRedirect):
+    """A robots.txt that redirects to anything but a robots.txt is a host without one:
+    api.hel.fi and johku.com send it to a home page (read 2027-01-01)."""
+
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        if not urllib.parse.urlsplit(newurl).path.endswith("/robots.txt"):
+            return None
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
+
+
 # What every opener holds: build_opener's defaults less FTPHandler, FileHandler and
 # DataHandler, since nothing here reads anything but http(s).
 _BASE_HANDLERS = (urllib.request.ProxyHandler, urllib.request.UnknownHandler,
                   urllib.request.HTTPHandler, urllib.request.HTTPSHandler,
                   urllib.request.HTTPDefaultErrorHandler, NoDowngradeRedirect,
-                  urllib.request.HTTPErrorProcessor)
+                  urllib.request.HTTPErrorProcessor, _ObeyRobots)
 
 
 def make_opener(*handlers):
-    """An opener that refuses the downgrade and opens http(s) only, with `handlers` added:
+    """An opener that obeys robots.txt, refuses the downgrade and opens http(s) only, with
+    `handlers` added:
     what an adapter with its own session (BioRex's cookie jar) builds. A handler that
     subclasses a base one replaces it, as in `urllib.request.build_opener`."""
     extra = [h() if isinstance(h, type) else h for h in handlers]
@@ -1029,6 +1162,12 @@ def make_opener(*handlers):
 
 # What `fetch` opens with when the caller passes no opener of its own.
 _OPENER = make_opener()
+# Reads robots.txt itself, which no robots.txt governs.
+_ROBOTS_OPENER = urllib.request.OpenerDirector()
+for _h in (urllib.request.ProxyHandler, urllib.request.UnknownHandler,
+           urllib.request.HTTPHandler, InterimHTTPS, urllib.request.HTTPDefaultErrorHandler,
+           _RobotsRedirect, urllib.request.HTTPErrorProcessor):
+    _ROBOTS_OPENER.add_handler(_h())
 
 
 def _read_capped(r, url, limit):
@@ -1233,7 +1372,7 @@ def fetch(url, headers=None, data=None, tries=3, backoff=5, timeout=30, opener=N
             wait = _throttle_wait(e, url, n, tries)
             if n + 1 < tries:
                 _pause(backoff * (n + 1) if wait is None else wait, url)
-        except (BodyTooLarge, DowngradeRefused, SiteDeadline):
+        except (BodyTooLarge, DowngradeRefused, RobotsRefused, SiteDeadline):
             raise
         except Exception as e:
             last = e
@@ -1536,7 +1675,8 @@ class _BrowserPages:
                 f"http(s) only, and never over cleartext once it was asked for over TLS"))
         try:
             _claim(url)
-        except HostBusy as e:
+            obey_robots(url)
+        except (HostBusy, RobotsRefused, SiteDeadline) as e:
             return self._fail(ev, e)
         self._from = url
         self.cdp.send("Fetch.continueRequest", {"requestId": ev["requestId"],

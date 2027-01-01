@@ -256,6 +256,11 @@ provider missing from it loses its venues, not just its label.
   in that test's `ALLOWED`. A site whose entry declares `"transport": "browser"` is read
   through `common.browser_session` instead, the one browser route, under the same rules: a
   headless Chromium with scripts off, one document per page, and a challenge fails the site.
+- **robots.txt is obeyed before anything is sent.** Every route above asks the host's
+  `robots.txt` once per process, refuses a disallowed address and keeps a `Crawl-delay`.
+  Read it before writing an adapter and pick an address it allows. A host left out is named
+  with its reason in `common.ROBOTS_EXEMPT`. Record:
+  [docs/research/robots-txt.md](docs/research/robots-txt.md).
 - **A published link's host is declared.** A ticket or trailer link must point to the
   registry `host`, a host the site entry names in `base`, `site` or `reads`, or one listed
   in the registry's `links`. `run.py` blanks any other and logs it as `undeclared link

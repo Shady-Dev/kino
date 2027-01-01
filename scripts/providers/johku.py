@@ -118,17 +118,16 @@ a timed screening still to come is not an empty programme, so the previous files
 """
 import datetime
 import html as html_mod
-import http.client
 import json
 import re
 import sys
 import time
-import urllib.request
 from decimal import Decimal
 from urllib.parse import urlsplit
 from zoneinfo import ZoneInfo
 
-from common import NoScreenings, EmptyProgramme, capped, check_shows, fetch, make_opener, syn_language
+from common import (EmptyProgramme, InterimHTTPS, NoScreenings, capped, check_shows, fetch,
+                    make_opener, syn_language)
 from etiketti import lang_codes, strict_codes
 
 FI = ZoneInfo("Europe/Helsinki")
@@ -325,37 +324,8 @@ NO_SUBS_SENTENCE_RE = re.compile(r"\belokuva\s+on\s+ilman\s+tekstityst\u00e4(?=\
 FINNISH_SPOKEN_RE = re.compile(r"\bpuhumme\s+suomea\b", re.I)
 
 
-class _Response(http.client.HTTPResponse):
-    """An HTTP response reader that skips interim 1xx responses.
-
-    These storefronts answer with `103 Early Hints` followed by a 200; on 2026-10-05 all six
-    Johku hosts did. `http.client` skips `100 Continue` and nothing else, so urllib reports
-    the 103 as the status and `common.fetch` raises on it, while curl reads through to the
-    200. See docs/research/ticketing-platforms.md.
-    """
-
-    def _read_status(self):
-        while True:
-            version, status, reason = super()._read_status()
-            if status >= 200:
-                return version, status, reason
-            while True:                       # drain the interim response's own headers
-                line = self.fp.readline(http.client._MAXLINE + 1)
-                if line in (b"\r\n", b"\n", b""):
-                    break
-
-
-class _Connection(http.client.HTTPSConnection):
-    response_class = _Response
-
-
-class _Handler(urllib.request.HTTPSHandler):
-    def https_open(self, req):
-        return self.do_open(_Connection, req, context=self._context)
-
-
 # Through common.make_opener, so a redirect from https to http is refused here too.
-OPENER = make_opener(_Handler())
+OPENER = make_opener(InterimHTTPS())
 
 
 class ListingRowError(RuntimeError):

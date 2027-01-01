@@ -80,7 +80,7 @@ class HandlerTest(unittest.TestCase):
 
     def test_johku_keeps_its_own_https_handler_in_place_of_the_plain_one(self):
         kinds = [type(h) for h in johku.OPENER.handlers]
-        self.assertIn(johku._Handler, kinds)
+        self.assertIn(common.InterimHTTPS, kinds)
         self.assertNotIn(urllib.request.HTTPSHandler, kinds)
 
 
