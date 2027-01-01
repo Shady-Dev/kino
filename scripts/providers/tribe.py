@@ -8,8 +8,13 @@ docs/research/ticketing-platforms.md.
     GET {base}/?rest_route=/tribe/events/v1/events
         &per_page=50&start_date=YYYY-MM-DD&categories={id}
 
-`?rest_route=` rather than `/wp-json/`, because Ritz serves its REST under a language
-prefix and this form is independent of the permalink shape.
+Ritz's robots.txt disallows every address with a `?` (read 2027-01-01), so it is read from
+its film category's page instead, `listing`: the page's `tribe-events-view-data` names the
+event ids and the next page, and each event is read at
+
+    GET {base}/wp-json/tribe/events/v1/events/{id}
+
+which answers the same object as the list. Its Crawl-delay of 3 seconds is kept by `common`.
 
 What shapes the parser:
 
@@ -73,7 +78,7 @@ import sys
 import time
 from zoneinfo import ZoneInfo
 
-from common import check_shows, fetch, syn_language
+from common import budget_or_raise, check_shows, fetch, syn_language
 from etiketti import strict_codes
 from synmerge import is_note
 
@@ -83,6 +88,7 @@ UA = "Leffavuoro/1.0 (+https://leffavuoro.fi)"
 SITES = [
     {"provider": "ritzvaasa", "label": "Ritz Vaasa", "base": "https://ritz.fi",
      "category": {"id": 19, "slug": "kino"}, "facts": True,
+     "listing": "/allevents/category/kino/",
      "venues": [{"id": "ritz-vaasa", "name": "Ritz Vaasa", "short": "Ritz Vaasa",
                  "city": "Vaasa"}]},
     {"provider": "tahtikino", "label": "Tähti Kino", "base": "https://muhos.fi",
@@ -312,14 +318,53 @@ def _page(site, start, page):
     return doc
 
 
+VIEW_DATA_RE = re.compile(r'<script\b[^>]*data-js="tribe-events-view-data"[^>]*>(.*?)</script>',
+                          re.S)
+LISTING_PAGES = 10
+
+
+def listed_events(site, sleep):
+    """Every event the film category's page lists. -> (events, pages read)."""
+    url, ids, pages = site["base"] + site["listing"], [], 0
+    while url:
+        if pages == LISTING_PAGES:
+            raise RuntimeError(f"{url}: over {LISTING_PAGES} listing pages, and a partial "
+                               f"read would publish a partial schedule")
+        if pages:
+            time.sleep(sleep)
+        m = VIEW_DATA_RE.search(get(url))
+        try:
+            doc = json.loads(m.group(1)) if m else None
+        except json.JSONDecodeError:
+            doc = None
+        if not isinstance(doc, dict) or not isinstance(doc.get("events"), list) \
+                or not isinstance(doc.get("next_url"), str):
+            raise RuntimeError(f"{url}: the page carries no event list, so this is a changed "
+                               f"page rather than an empty programme")
+        ids += [int(i) for i in doc["events"]]
+        pages += 1
+        url = doc["next_url"]
+        if url and not url.startswith(site["base"] + "/"):
+            raise RuntimeError(f"{url}: the next page is on another host")
+    events = []
+    for eid in budget_or_raise(dict.fromkeys(ids), site["provider"]):
+        time.sleep(sleep)
+        url = f"{site['base']}/wp-json/tribe/events/v1/events/{eid}"
+        doc = json.loads(get(url))
+        if not isinstance(doc, dict) or doc.get("id") != eid:
+            raise RuntimeError(f"{url}: the answer is not event {eid}")
+        events.append(doc)
+    return events, pages
+
+
 def category_exists(site):
     """-> True when the site still has the configured category under its configured slug.
 
     The one thing that makes an empty answer readable: a category that was renamed or
     deleted returns the same empty list as a cinema with nothing on.
     """
-    url = (f"{site['base'].rstrip('/')}/?rest_route=/tribe/events/v1/categories/"
-           f"{site['category']['id']}")
+    route = "/wp-json" if site.get("listing") else "/?rest_route="
+    url = f"{site['base']}{route}/tribe/events/v1/categories/{site['category']['id']}"
     try:
         doc = json.loads(get(url, tries=2))
     except Exception:
@@ -337,12 +382,15 @@ def fetch_site(site, sleep=1.2, today=None):
     pid = site["provider"]
     today = today or datetime.datetime.now(FI).date()
     start = today.isoformat()
-    first = _page(site, start, 1)
-    events = list(first.get("events") or [])
-    pages = int(first.get("total_pages") or 1)
-    for n in range(2, pages + 1):
-        time.sleep(sleep)
-        events += list(_page(site, start, n).get("events") or [])
+    if site.get("listing"):
+        events, pages = listed_events(site, sleep)
+    else:
+        first = _page(site, start, 1)
+        events = list(first.get("events") or [])
+        pages = int(first.get("total_pages") or 1)
+        for n in range(2, pages + 1):
+            time.sleep(sleep)
+            events += list(_page(site, start, n).get("events") or [])
     if not events:
         if category_exists(site):
             # A quiet week, evidenced by the category still answering under its own slug.
@@ -359,7 +407,7 @@ def fetch_site(site, sleep=1.2, today=None):
     per_venue, report = parse(site, events)
     check_shows(per_venue, pid, {v["id"] for v in site["venues"]})
     shows = per_venue[site["venues"][0]["id"]]
-    print(f"[{pid}] {first.get('total')} event(s) in category "
+    print(f"[{pid}] {len(events)} event(s) in category "
           f"{site['category']['slug']}, {pages} page(s) read")
     if report["all_day"]:
         print(f"[{pid}] {len(report['all_day'])} all-day event(s) left out, no clock: "

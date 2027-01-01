@@ -236,6 +236,17 @@ class RitzFactsTest(unittest.TestCase):
             self.assertNotIn("_syn", r)
 
 
+def ritz_listing(doc, n):
+    """A Ritz list answer as its category page, whose data names the ids and next page."""
+    data = {"next_url": f"https://ritz.fi/allevents/category/kino/page/{n + 1}/"
+            if n < doc.get("total_pages", 1) else ""}
+    if "events" in doc:
+        data["events"] = ([e["id"] for e in doc["events"]] if isinstance(doc["events"], list)
+                          else doc["events"])
+    return (f'<ul></ul><script type="application/json" data-js="tribe-events-view-data">\n'
+            f'{json.dumps(data)}</script>')
+
+
 class RunnerTest(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
@@ -250,8 +261,33 @@ class RunnerTest(unittest.TestCase):
         self.calls = []
 
     def serve(self, routes):
+        # Tests state Ritz's answers as the list route's pages, as Muhos's. Ritz itself is
+        # served the same events the way it is read: a category page, then one by one.
+        lists = {int(k.rsplit("=", 1)[1]): v for k, v in routes.items()
+                 if k.startswith("ritz.fi") and "&page=" in k}
+
+        def ritz(url):
+            path = url.removeprefix("https://ritz.fi")
+            if path.startswith("/allevents/category/kino/"):
+                n = int(path.rstrip("/").rsplit("/", 1)[1]) if "/page/" in path else 1
+                doc = lists[n]
+                if isinstance(doc, Exception):
+                    raise doc
+                return (ritz_listing(doc, n) if isinstance(doc, dict) else str(doc)).encode()
+            if path.startswith("/wp-json/tribe/events/v1/categories/"):
+                doc = next(v for k, v in routes.items() if k.startswith("ritz.fi")
+                           and "/categories/" in k)
+                if isinstance(doc, Exception):
+                    raise doc
+                return json.dumps(doc).encode()
+            eid = int(path.removeprefix("/wp-json/tribe/events/v1/events/"))
+            return json.dumps(next(e for d in lists.values() for e in d["events"]
+                                   if e["id"] == eid)).encode()
+
         def fetch(url, **kw):
             self.calls.append(url)
+            if url.startswith("https://ritz.fi/"):
+                return ritz(url)
             for key, body in routes.items():
                 if key in url:
                     if isinstance(body, Exception):
@@ -322,7 +358,10 @@ class RunnerTest(unittest.TestCase):
         shows = json.loads((run.OUT / "area-ritz-vaasa.json").read_text())["shows"]
         self.assertEqual(len(shows), 4)
         self.assertIn("2 page(s) read", log)
-        self.assertEqual(len([c for c in self.calls if "ritz.fi" in c and "page=" in c]), 2)
+        ritz = [c for c in self.calls if "ritz.fi" in c]
+        self.assertEqual(len([c for c in ritz if "/allevents/" in c]), 2)
+        self.assertEqual(len([c for c in ritz if "/events/v1/events/" in c]), 4)
+        self.assertFalse([c for c in ritz if "?" in c], "Ritz's robots.txt disallows them")
 
     # -- the quiet week, which publishes rather than preserving ------------------------
     #
@@ -456,11 +495,53 @@ class RunnerTest(unittest.TestCase):
                 self.serve(self.both(**over, **cat))
                 code, log = self.main()
                 self.assertEqual(code, 1, log)
-                self.assertIn("no 'events' list", log)
+                self.assertIn("the page carries no event list", log)
                 self.assertEqual(
                     json.loads((run.OUT / "area-ritz-vaasa.json").read_text()), prev)
                 self.assertTrue(json.loads(
                     (run.OUT / "area-tahtikino-muhos.json").read_text())["shows"])
+
+    def test_the_list_route_without_an_events_list_fails_the_site(self):
+        for name, doc in (("no key", {"total": 0}), ("null", {"events": None, "total": 0})):
+            with self.subTest(name):
+                self.serve(self.both(**{
+                    "muhos.fi/?rest_route=/tribe/events/v1/events&per_page=50&page=1": doc}))
+                code, log = self.main()
+                self.assertEqual(code, 1, log)
+                self.assertIn("no 'events' list", log)
+                self.assertFalse((run.OUT / "area-tahtikino-muhos.json").exists())
+
+    def listed(self, *pages, event=lambda eid: {"id": eid}):
+        """listed_events over hand-made pages: (ids, next_url) each."""
+        left = list(pages)
+
+        def fetch(url, **kw):
+            self.calls.append(url)
+            if "/wp-json/" in url:
+                return json.dumps(event(int(url.rsplit("/", 1)[1]))).encode()
+            ids, nxt = left.pop(0) if len(left) > 1 else left[0]
+            return ('<script type="application/json" data-js="tribe-events-view-data">'
+                    + json.dumps({"events": ids, "next_url": nxt}) + "</script>").encode()
+        T.fetch = fetch
+        return T.listed_events(RITZ, 0)
+
+    def test_an_event_listed_twice_is_read_once(self):
+        got = self.listed(([1, 2], "https://ritz.fi/allevents/category/kino/page/2/"),
+                          ([2, 3], ""))
+        self.assertEqual(([e["id"] for e in got[0]], got[1]), ([1, 2, 3], 2))
+
+    def test_a_listing_that_cannot_be_read_whole_fails(self):
+        more = "https://ritz.fi/allevents/category/kino/page/2/"
+        for name, pages, event, said in (
+                ("another host", [([1], "https://evil.test/x")], None, "another host"),
+                ("no end", [([1], more)], None, "listing pages"),
+                ("another event", [([1], "")], lambda eid: {"id": 9}, "is not event 1")):
+            with self.subTest(name), self.assertRaisesRegex(RuntimeError, said):
+                self.listed(*pages, **({"event": event} if event else {}))
+        self.calls.clear()
+        with self.assertRaises(RuntimeError):
+            self.listed(([1], more))
+        self.assertEqual(len(self.calls), T.LISTING_PAGES)
 
     def test_the_empty_answer_read_on_2026_09_24_is_a_quiet_week(self):
         """Tähti Kino's route that day: `events` an empty list, `total_pages` 0."""
