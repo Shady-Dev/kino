@@ -49,10 +49,17 @@
 <main>
 <h1>Leffavuoro bot</h1>
 <p>Leffavuoro brings together showtimes from cinemas across Finland. Each showtime links to
-the cinema's own website.</p>
+the cinema's own website. It's a free, non-commercial project.</p>
 <p>Our bot checks public programme pages a few times a day, one page at a time. It doesn't buy
 tickets, reserve seats, log in or collect personal data.</p>
+<p>We save showtimes, film details and posters. For a few cinemas we also open the public
+ticket page to read the price.</p>
+<p>The bot follows robots.txt, including Crawl-delay up to 30 seconds. It doesn't solve
+captchas or try to get around blocks.</p>
 <p>You'll see it in your server logs as <code>Leffavuoro/1.0 (+https://leffavuoro.fi)</code>.</p>
+<p>To block the bot, add this to your robots.txt:</p>
+<pre><code>User-agent: Leffavuoro
+Disallow: /</code></pre>
 <p>If you run a cinema and would prefer us to leave your site out, email us at
 leffavuoro[@]gmail.com and we'll stop.</p>
 </main>
