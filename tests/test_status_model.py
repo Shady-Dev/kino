@@ -105,6 +105,14 @@ class StatusModelTest(unittest.TestCase):
 
     # -- what cannot be read ----------------------------------------------------------------
 
+    def test_a_provider_with_nothing_new_has_no_programme_rather_than_a_delay(self):
+        r = self.row("quiet", "k13")
+        self.assertEqual(r["state"], "pending")
+        self.assertIn("Kino K13", r["detail"])
+        self.assertIn("1/1", r["meta"])
+        self.assertEqual(self.r["quiet"]["level"], "good")
+        self.assertEqual(self.row("quiet_old", "k13")["state"], "late")
+
     def test_an_unparseable_timestamp_is_unknown_rather_than_a_measured_delay(self):
         """healthState calls this `behind`, which would claim a delay nobody measured."""
         r = self.row("bad_stamp", "orion")

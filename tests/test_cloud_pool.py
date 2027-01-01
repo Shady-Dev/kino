@@ -1227,5 +1227,22 @@ class VenueListsTest(CloudTestCase):
         self.assertEqual(self.combined("cloud")["providers"], {"biorex": prev})
 
 
+class QuietPublishTest(unittest.TestCase):
+    """The cloud half stamps a read with no screening as run.run_site does."""
+
+    def test_a_read_with_no_screening_is_stamped(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            saved, run.OUT = run.OUT, pathlib.Path(tmp)
+            self.addCleanup(setattr, run, "OUT", saved)
+            (run.OUT / "venues-x.json").write_text('{"provider": "x"}', encoding="utf-8")
+            (run.OUT / "area-x-1.json").write_text('{"dates": ["2026-08-20"]}', encoding="utf-8")
+            it = types.SimpleNamespace(error=common.NoScreenings("none"), mod=None, order=0,
+                                       site={"provider": "x", "venues": [{"id": "x-1"}]})
+            run_cloud.publish(it, "2026-08-30T12:00:00+00:00")
+            self.assertEqual(json.loads((run.OUT / "venues-x.json").read_text(encoding="utf-8")),
+                             {"provider": "x", "quiet": "2026-08-30T12:00:00+00:00"})
+            self.assertIsInstance(it.error, common.NoScreenings)
+
+
 if __name__ == "__main__":
     unittest.main()

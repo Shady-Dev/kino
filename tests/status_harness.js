@@ -94,7 +94,7 @@ function M(opts) {
     pending: (opts.pendingIds || []).length,
     staleIds: opts.staleIds || [], unverifiedIds: opts.unverifiedIds || [],
     pendingIds: opts.pendingIds || [],
-    names: opts.names || {}, venues,
+    quiet: opts.quiet || '', names: opts.names || {}, venues,
     city: venues === 1 ? (opts.city || 'Helsinki') : '',
   };
 }
@@ -137,6 +137,15 @@ out.pending = shape(run(
   { kinometso: M({ oldest: iso(1), venues: 4, pendingIds: ['km-muurame', 'km-tikkakoski'],
                    names: { 'km-muurame': 'Muurame', 'km-tikkakoski': 'Tikkakoski' } }),
     orion: M({ oldest: iso(0.5) }) }));
+
+// -- a provider read lately with no new screening, and the same with an old stamp --------
+const K13 = quiet => shape(run(
+  [P('k13', 'Kino K13', 'ses.fi'), P('orion', 'Cinema Orion', 'cinemaorion.fi')],
+  { k13: M({ oldest: iso(300), quiet, status: 'partial', unverifiedIds: ['k13-helsinki'],
+             names: { 'k13-helsinki': 'Kino K13' } }),
+    orion: M({ oldest: iso(0.5) }) }));
+out.quiet = K13(iso(1));
+out.quiet_old = K13(iso(9));
 
 // -- a venue that has never parsed: partial, never pending -------------------------------
 out.unverified = shape(run(

@@ -777,6 +777,42 @@ class ParkedBanner(Browser):
         expect(stale).not_to_contain_text(self.WANT["fi"][0])
 
 
+class NothingNewPublished(Browser):
+    """A cinema read lately with no new screening says so, with no warning, in each
+    language (the maintainer, 2026-12-31). Once the last good read is past the stale
+    window the warning is back. Cinema Orion stands in."""
+
+    WANT = {"fi": "Uusia n\u00e4yt\u00f6ksi\u00e4 ei ole julkaistu.",
+            "sv": "Inga nya visningar har publicerats.",
+            "en": "No new screenings have been published."}
+
+    def setUp(self):
+        data = json.loads((FIXTURE / "data/area-or-helsinki.json").read_text(encoding="utf-8"))
+        data = {**data, "generated": "2026-09-01T00:00:00+00:00", "dates": ["2026-09-01"],
+                "horizon": "2026-09-01",
+                "shows": [{**s, "start": "2026-09-01" + s["start"][10:]} for s in data["shows"]]}
+        venues = json.loads((FIXTURE / "data/venues-orion.json").read_text(encoding="utf-8"))
+        old = self._testMethodName.endswith("old_read_warns")
+        venues["quiet"] = "2026-09-13T20:00:00+00:00" if old else "2026-09-14T07:00:00+00:00"
+        Handler.body = {"area-or-helsinki.json": json.dumps(data).encode("utf-8"),
+                        "venues-orion.json": json.dumps(venues).encode("utf-8")}
+        self.addCleanup(lambda: setattr(Handler, "body", {}))
+        super().setUp()
+        self.page.goto(self.origin + "/index.html?area=or-helsinki&lang=fi")
+
+    def test_it_says_nothing_new_is_published_and_warns_of_nothing(self):
+        for lang, sentence in self.WANT.items():
+            with self.subTest(lang=lang):
+                if lang != "fi":
+                    self.page.locator(f'#langSeg button[data-lang="{lang}"]').click()
+                expect(self.page.locator("#main .status")).to_contain_text(sentence)
+                expect(self.page.locator("#stale")).to_be_hidden()
+
+    def test_an_old_read_warns(self):
+        expect(self.page.locator("#stale")).to_contain_text("eiv\u00e4t ole p\u00e4ivittyneet")
+        expect(self.page.locator("#main .status")).not_to_contain_text(self.WANT["fi"])
+
+
 class FinnkinoUnpublishedGap(Browser):
     """One advance screening sits past Finnkino's published week. The days between say
     "not yet published", not "no shows": 16.-17.10.2026 at eight Finnkino venues, ahead of

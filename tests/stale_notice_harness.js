@@ -72,6 +72,12 @@ const cases = {
   // Strictly greater: exactly at the threshold is not late.
   exactly_at_threshold: [{ provider: 'finnkino', generated: at(8) }],
   just_over_threshold:  [{ provider: 'finnkino', generated: at(8.5) }],
+  // `quiet`: read lately with nothing new. Not late while that stamp is inside the window.
+  quiet_fresh:          [{ ...late12('k13'), quiet: at(2) }],
+  quiet_at_threshold:   [{ ...late12('k13'), quiet: at(8) }],
+  quiet_old:            [{ ...late12('k13'), quiet: at(9) }],
+  quiet_bad_stamp:      [{ ...late12('k13'), quiet: 'not-a-date' }],
+  quiet_beside_late:    [{ ...late12('k13'), quiet: at(2) }, late9('biorex')],
   // A provider with no id still reports; the caller maps an unknown id to a label.
   blank_provider:       [{ provider: '', generated: at(9) }],
 };

@@ -2,7 +2,7 @@
 <html lang="fi">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-7SEkPVNs9W2TF8AgWaKU1Gxh6RSnZA+f6AwRkXXM69c=' https://eu-assets.i.posthog.com; connect-src 'self' https://eu.i.posthog.com; img-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; worker-src 'self'; manifest-src 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-eWdEqAM8LGSlro8/MEAARA7esBKqMiAFM83EBVEX/xU=' https://eu-assets.i.posthog.com; connect-src 'self' https://eu.i.posthog.com; img-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; worker-src 'self'; manifest-src 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#F6F7F9">
 <meta name="robots" content="index,follow">
@@ -599,6 +599,8 @@
   function healthState(m, ageH){
     if(!m) return 'gone';
     if(m.gone) return 'gone';
+    // Read lately with no new screening: run.py's `quiet` (the maintainer, 2026-12-31).
+    if(m.quietFresh) return 'pending';
     if(ageH === null || ageH > STALE_H) return 'behind';
     if(m.stale > 0 || m.unverified > 0 || m.status === 'partial') return 'partial';
     if(m.pending > 0) return 'pending';
@@ -620,8 +622,12 @@
   function statusModel(providers, meta, now, T, collate){
     const rank = { unknown:0, late:1, partial:2, pending:3, ok:4 };
     const rows = providers.map(p => {
-      const m = meta[p.id];
-      const iso = m && (m.oldest || m.generated);
+      const held = meta[p.id];
+      const qh = held && held.quiet ? ageHours(held.quiet, now) : null;
+      const quiet = qh !== null && qh <= STALE_H;
+      const m = quiet ? { ...held, quietFresh: true, pendingIds: Object.keys(held.names || {}) }
+                      : held;
+      const iso = m && (quiet ? m.quiet : m.oldest || m.generated);
       const h = ageHours(iso, now);
       const hs = healthState(m, h);
       const venues = (m && m.venues) || 0;
@@ -720,7 +726,7 @@
       const list = (j.venues || []).filter(v => v && v.id);
       return {
         generated: j.generated || '', oldest: j.oldest || j.generated || '',
-        status: j.status || '',
+        status: j.status || '', quiet: j.quiet || '',
         stale: Array.isArray(j.stale) ? j.stale.length : 0,
         unverified: Array.isArray(j.unverified) ? j.unverified.length : 0,
         pending: Array.isArray(j.pending) ? j.pending.length : 0,
@@ -771,7 +777,7 @@
     // produced identical bytes, and a render that changes nothing is what the burst
     // folding is trying to avoid in the first place.
     const key = m => m ? [m.generated, m.oldest, m.status, m.stale, m.unverified,
-                          m.pending, m.venues].join('|') : '';
+                          m.pending, m.venues, m.quiet].join('|') : '';
     // `key` says whether two entries differ; it does not say which way round they are, so
     // on its own it will happily write an older payload over a newer one. `generated` is
     // the pipeline's write time and only moves forward, and ISO-8601 in a fixed offset

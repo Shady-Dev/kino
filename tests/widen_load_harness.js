@@ -61,6 +61,7 @@ const PRELUDE = `
   const main = { innerHTML: '' };
   const L = { fi: { loadingSchedule: 'Ladataan' } };
   const venueIndex = { v1: { id: 'v1', provider: 'finnkino' }, v2: { id: 'v2', provider: 'gilda' } };
+  const QUIET = {};
   const GROUPS = { 'city:C': ['v1', 'v2'] };
   const groupIdsOf = (a) => GROUPS[a] || null;
   let payloads = {};

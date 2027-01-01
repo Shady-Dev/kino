@@ -171,7 +171,32 @@ def run_site(mod, site, now, order=0, claim=None):
     except common.EmptyProgramme:
         publish_empty(mod, site, now, order)
         raise
+    except common.NoScreenings:
+        mark_quiet(site, now)
+        raise
     return publish_site(mod, site, per_venue, now, order)
+
+
+def mark_quiet(site, now):
+    """Stamp `quiet` on the provider file of a site read without finding a screening.
+
+    Every other key and every area file stand. The app, the pages and /status/ say that
+    nothing new is published while the stamp is fresh, and warn again once it ages.
+    A kept screening from today on is unexplained, and the site is not marked.
+    """
+    path = OUT / f"venues-{site['provider']}.json"
+    try:
+        doc = json.loads(path.read_text(encoding="utf-8"))
+        days = [d for v in site["venues"] for d in json.loads(
+            (OUT / f"area-{v['id']}.json").read_text(encoding="utf-8")).get("dates", [])]
+    except (OSError, ValueError):
+        return
+    today = datetime.datetime.fromisoformat(now).astimezone(
+        ZoneInfo("Europe/Helsinki")).date().isoformat()
+    doc.pop("quiet", None)
+    if not any(d >= today for d in days):
+        doc["quiet"] = now
+    common.write_json(path, doc)
 
 
 def publish_empty(mod, site, now, order=0):

@@ -4802,3 +4802,15 @@ from 2026-12-28, and Haapamäen Elokuvat the local half from 2026-12-29, 12 loca
 a row. One read of each through the browser route from the local machine on 2026-12-31 got the
 same challenge. Registry `parked="2026-12-28"` and `"2026-12-29"`, same notice. All 23 eTiketti
 sites are parked. Both halves still run the module, which has no site to read and logs `exit=0`.
+
+### Nothing new published is not a late update (2027-01-01)
+
+Kino K13 and the Helsinki culture centres were read in every run and had listed nothing since
+2026-12-18 and 12-20, and the site warned that their schedules had not refreshed. The maintainer
+asked for it to say that nothing new is published. On `NoScreenings`, `run.mark_quiet` now writes
+`quiet`, the time of the read, in the provider file. The area files and `generated` stay. While
+the stamp is fresh the app, the pages and `/status/` give no warning. A failed read leaves the
+stamp to age, and the warning returns past the usual limit. A site whose kept files hold a
+screening from today on gets no stamp, because nothing explains why the listing dropped it.
+The cost is that a listing the parser no longer reads looks quiet too. `check_runs.py` still
+names both sites on every run.

@@ -1697,7 +1697,7 @@ class LatePopulatedPageTest(unittest.TestCase):
             single = sorted(p for p, vs in by_prov.items() if p != "finnkino" and len(vs) == 1
                             and vs[0]["city"] not in multi and providers[p].get("host")
                             and not providers[p].get("parked"))
-            used, cities = set(single[:7]), []
+            used, cities = set(single[:8]), []
             for c in sorted(multi):
                 provs = {v["provider"] for v in multi[c]}
                 if "finnkino" in provs or provs & used or len(provs) != len(multi[c]):
@@ -1709,6 +1709,7 @@ class LatePopulatedPageTest(unittest.TestCase):
             cls.retained, cls.fresh, cls.old_area, cls.unverified, cls.pending = (
                 by_prov[p][0] for p in single[:5])
             cls.parked, cls.parked_empty = by_prov[single[5]][0], by_prov[single[6]][0]
+            cls.quiet = by_prov[single[7]][0]
             cls.mixed, cls.both = cities
             cls.providers = providers
             fresh = datetime.combine(today, time(6), tzinfo=bp.FI).isoformat()
@@ -1743,6 +1744,8 @@ class LatePopulatedPageTest(unittest.TestCase):
             provider(cls.retained, stale=[cls.retained["id"]])
             area(cls.fresh, fresh)
             provider(cls.fresh)
+            area(cls.quiet, old, shows=False)
+            provider(cls.quiet, generated=old, quiet=fresh, unverified=[cls.quiet["id"]])
             area(cls.old_area, old)
             provider(cls.old_area)
             area(cls.unverified, fresh, shows=False)
@@ -1860,8 +1863,19 @@ class LatePopulatedPageTest(unittest.TestCase):
         for v in self.both_vs:
             self.assertIn(v["label"], note)
 
+    def test_a_quiet_stamp_counts_only_while_it_is_recent(self):
+        today = date(2026, 12, 31)
+        v = {**self.quiet, "fetched": "2026-12-18T06:07:15+00:00"}
+        for stamp, want in (("2026-12-31T04:00:00+00:00", False), ("2026-12-28T04:00:00+00:00", True),
+                            ("", True)):
+            with self.subTest(stamp=stamp):
+                self.assertIs(bool(bp.late({**v, "quiet": stamp}, today)), want)
+                self.assertIs(bool(bp.unproven({**v, "quiet": stamp, "unverified": True}, today)),
+                              want)
+
     def test_unverified_and_confirmed_empty_pages_keep_their_own_lines(self):
-        for v, key in ((self.unverified, "no_shows_unchecked"), (self.pending, "no_shows")):
+        for v, key in ((self.unverified, "no_shows_unchecked"), (self.pending, "no_shows"),
+                       (self.quiet, "no_shows")):
             with self.subTest(venue=v["id"]):
                 page = (self.root / self.venue_path(v, "fi").strip("/")
                         / "index.html").read_text(encoding="utf-8")

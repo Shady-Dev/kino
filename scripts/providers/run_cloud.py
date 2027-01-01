@@ -272,6 +272,12 @@ def publish(it, now):
         except Exception as e:
             it.error = e
         return
+    if isinstance(it.error, common.NoScreenings):
+        try:
+            run.mark_quiet(it.site, now)
+        except Exception as e:
+            it.error = e
+        return
     if it.error is not None:
         return
     try:

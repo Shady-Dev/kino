@@ -118,6 +118,7 @@ class PoolMod:
     stagger = {}
     fail = ()
     empty = ()
+    noshow = ()
     syn = False
     shared = False        # True, or the providers that also publish one title in common
     chatty = False
@@ -141,6 +142,8 @@ class PoolMod:
             raise RuntimeError("connection reset")
         if prov in self.empty:
             raise common.EmptyProgramme("the listing renders its empty state")
+        if prov in self.noshow:
+            raise common.NoScreenings("no screening line")
         out = {v["id"]: [show(f"{prov} film",
                               syn=f"{prov} synopsis" if self.syn else "")]
                for v in site["venues"]}
@@ -597,6 +600,48 @@ class FailureAccountingTest(PoolTestCase):
         code, text = self.main(mod)
         self.assertEqual(code, 0)
         self.assertIn("1 with no programme, 0 failures", text)
+
+    def quiet_site(self, last_day, **state):
+        """p0 read with no screening over files written earlier. -> its provider file."""
+        h = self.hosts(1, delay=0)
+        s = site("p0", h.base(0))
+        old = {"generated": "2026-08-20T00:00:00+00:00", "stale": [], "provider": "p0",
+               "venues": [], **state}
+        (self.out / "venues-p0.json").write_text(json.dumps(old), encoding="utf-8")
+        for v in s["venues"]:
+            (self.out / f"area-{v['id']}.json").write_text(json.dumps(
+                {"generated": old["generated"], "dates": [last_day], "shows": []}),
+                encoding="utf-8")
+        before = {p.name: p.read_bytes() for p in self.out.glob("area-*.json")}
+        self.drain(PoolMod([s], requests=1, noshow=("p0",)))
+        self.assertEqual({p.name: p.read_bytes() for p in self.out.glob("area-*.json")}, before)
+        return old, json.loads((self.out / "venues-p0.json").read_text(encoding="utf-8"))
+
+    def test_a_read_with_no_screening_stamps_quiet_and_nothing_else(self):
+        old, got = self.quiet_site("2026-08-29")
+        self.assertEqual(got, {**old, "quiet": NOW})
+
+    def test_a_kept_screening_still_ahead_is_not_quiet(self):
+        """The listing dropped a day it used to carry, which nothing explains. An older
+        stamp goes too."""
+        for day in ("2026-08-30", "2026-09-02"):
+            with self.subTest(day=day):
+                old, got = self.quiet_site(day, quiet="2026-08-30T06:00:00+00:00")
+                self.assertNotIn("quiet", got)
+
+    def test_a_failed_read_leaves_the_stamp_to_age(self):
+        h = self.hosts(1, delay=0)
+        f = self.out / "venues-p0.json"
+        f.write_text('{"quiet": "2026-08-30T06:00:00+00:00"}', encoding="utf-8")
+        self.drain(PoolMod([site("p0", h.base(0))], requests=1, fail=("p0",)))
+        self.assertEqual(f.read_text(encoding="utf-8"), '{"quiet": "2026-08-30T06:00:00+00:00"}')
+
+    def test_a_read_with_screenings_drops_the_stamp(self):
+        h = self.hosts(1, delay=0)
+        f = self.out / "venues-p0.json"
+        f.write_text('{"quiet": "2026-08-30T06:00:00+00:00"}', encoding="utf-8")
+        self.drain(PoolMod([site("p0", h.base(0))], requests=1))
+        self.assertNotIn("quiet", json.loads(f.read_text(encoding="utf-8")))
 
     def test_a_site_that_wrote_nothing_is_still_one_failure_not_two(self):
         """`not v` and a raise are two different routes to the same count, and a pool

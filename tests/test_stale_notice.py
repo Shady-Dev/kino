@@ -72,6 +72,17 @@ class StaleNoticeTest(unittest.TestCase):
                 self.assertEqual(self.r[key]["only"], "",
                                  "with two, the status page is the honest destination")
 
+    def test_a_provider_with_nothing_new_is_not_late(self):
+        for key in ("quiet_fresh", "quiet_at_threshold"):
+            with self.subTest(key):
+                self.assertIsNone(self.r[key])
+        self.assertEqual(self.r["quiet_beside_late"]["providers"], ["biorex"])
+
+    def test_an_old_or_unreadable_quiet_stamp_brings_the_warning_back(self):
+        for key in ("quiet_old", "quiet_bad_stamp"):
+            with self.subTest(key):
+                self.assertEqual(self.r[key]["providers"], ["k13"])
+
     def test_the_age_reported_is_the_oldest(self):
         self.assertEqual(self.r["two_late"]["ageH"], 12)
 

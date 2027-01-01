@@ -802,7 +802,8 @@ def load_venues():
         for v in d.get("venues", []):
             out.append({**v, "provider": d["provider"], "fetched": d.get("generated", ""),
                         "retained": v["id"] in d.get("stale", []),
-                        "unverified": v["id"] in d.get("unverified", [])})
+                        "unverified": v["id"] in d.get("unverified", []),
+                        "quiet": d.get("quiet", "")})
     if orphans:
         print(f"[pages] {len(orphans)} venue file(s) for providers the registry does not "
               f"list, skipped: {', '.join(orphans)}")
@@ -836,12 +837,24 @@ def load_shows(vid):
     return load_area(vid).get("shows", [])
 
 
+def quiet(v, today):
+    """Whether the provider was read lately and had no new screening (run.mark_quiet)."""
+    return bool(v.get("quiet")) and not unchecked(v["quiet"], today)
+
+
 def late(v, today):
     """Whether a venue's programme is older than a page for `today` can show as current:
     its last read failed and kept the previous file, or its own file or its provider's is
     past `PAGE_STALE_DAYS`. The provider's stamp alone is new whenever any venue was read."""
+    if quiet(v, today):
+        return False
     return v.get("retained", False) or any(
         unchecked(s, today) for s in (load_area(v["id"]).get("generated"), v.get("fetched")) if s)
+
+
+def unproven(v, today):
+    """An empty venue nothing explains: unverified, and its provider not quiet."""
+    return v.get("unverified", False) and not quiet(v, today)
 
 
 def late_note(vs, t, providers, status_href):
@@ -1992,7 +2005,7 @@ def main(today=None) -> int:
                     if x),
                 days=days, today=today, t=t, extra=extra, gmap=gmap, city=v["city"], native=native,
                 with_venue=False, legend="", also=also, og_image=og,
-                next_day=next_day, stale=not days and (is_late or v.get("unverified", False)),
+                next_day=next_day, stale=not days and (is_late or unproven(v, today)),
                 late=("" if parked else
                       late_note([v] if is_late else [], t, providers, status_href(v["id"], lang))),
                 parked=parked_note(v, t, prov) if parked else "",
@@ -2071,7 +2084,7 @@ def main(today=None) -> int:
                 days=days, today=today, t=t, extra=extra, gmap=gmap, city=c, native=native,
                 with_venue=True, legend=legend, also=also, og_image=og,
                 next_day=next_day,
-                stale=not days and any(late(v, today) or v.get("unverified", False) for v in vs),
+                stale=not days and any(late(v, today) or unproven(v, today) for v in vs),
                 late=late_note(late_vs, t, providers, status_href("city:" + c, lang)),
                 app_href="/?area=" + urllib.parse.quote("city:" + c) + "&lang=" + lang,
                 area="city:" + c, chain_css=chain_css, kind="city")

@@ -8,7 +8,7 @@
 <html lang="fi">
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-A6TR8zZzqz1bQJXjHoNNe4jctLOZRIRkyBIcvvLHKx8=' 'sha256-rdkYs2oBjOxEOzulJRrOEKxqqIyKNtkzjlC0WUkTe9o=' 'sha256-kdXmPIDJZdJdYc9T2Cuotl0ObPcWDndrJimcy3AJD1s=' https://eu-assets.i.posthog.com; connect-src 'self' https://eu.i.posthog.com; img-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; worker-src 'self'; manifest-src 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-A6TR8zZzqz1bQJXjHoNNe4jctLOZRIRkyBIcvvLHKx8=' 'sha256-rdkYs2oBjOxEOzulJRrOEKxqqIyKNtkzjlC0WUkTe9o=' 'sha256-wzAD2LYHisaCTVsOLe2gohinuAN9Y20ld3Hk4p8hdd4=' https://eu-assets.i.posthog.com; connect-src 'self' https://eu.i.posthog.com; img-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; worker-src 'self'; manifest-src 'self'">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Leffavuoro – elokuvat ja näytösajat</title>
 <meta name="theme-color" content="#111318">
@@ -1500,6 +1500,7 @@
          partialMissing:'Ei saatu ladattua: {names}.',
          allFresh:'Näytöstiedot ajan tasalla ({m} lähdettä)', behind:'Vanhentuneet näytöstiedot',
          partialSources:'Osa näytöstiedoista ei päivittynyt',
+         noNew:'Uusia näytöksiä ei ole julkaistu.',
          noProgYet:'Ei ohjelmistoa juuri nyt',
          noProgUnchecked:'Ohjelmistoa ei voitu tarkistaa',
          unverifiedOf:'{n}/{m} teatterilta ei ole vielä saatu näytöstietoja',
@@ -1572,6 +1573,7 @@
          partialMissing:'Kunde inte laddas: {names}.',
          allFresh:'Alla {m} källor är aktuella', behind:'Inaktuella uppgifter',
          partialSources:'Vissa biografer uppdaterades inte',
+         noNew:'Inga nya visningar har publicerats.',
          noProgYet:'Inget program just nu',
          noProgUnchecked:'Programmet kunde inte kontrolleras',
          unverifiedOf:'Inga uppgifter har ännu kommit från {n}/{m} biografer',
@@ -1641,6 +1643,7 @@
          partialMissing:'Could not load: {names}.',
          allFresh:'All {m} sources up to date', behind:'Sources behind',
          partialSources:'Some cinemas did not refresh',
+         noNew:'No new screenings have been published.',
          noProgYet:'No programme right now',
          noProgUnchecked:'The programme could not be checked',
          unverifiedOf:'{n}/{m} cinemas have not yet returned showtimes',
@@ -2233,9 +2236,13 @@
   // called late -- unknown stays unknown. `only` is the single late provider, and it is
   // what decides whether a cinema's own site can be offered: with two, neither is "the"
   // affected cinema and the status page is the honest destination.
+  // `quiet` is when run.py last read the provider and found no new screening. While that
+  // stamp is fresh the old data is not late.
+  const isQuiet = (stamp, nowMs, staleH) =>
+    !!stamp && (nowMs - Date.parse(stamp)) / 36e5 <= staleH;
   const staleNotice = (sources, nowMs, staleH) => {
     const late = (sources || [])
-      .filter(s => s && s.generated)
+      .filter(s => s && s.generated && !isQuiet(s.quiet, nowMs, staleH))
       .map(s => ({ provider: s.provider || '', ageH: (nowMs - Date.parse(s.generated)) / 36e5 }))
       .filter(s => s.ageH > staleH)
       .sort((a, b) => b.ageH - a.ageH);
@@ -2614,6 +2621,8 @@
   let PROVIDERS = [];
   // PARKED: providers the registry sets aside (`parked`), read by neither half.
   const CHAIN = {}, SOURCE = {}, BOOK = {}, PARKED = {};
+  // QUIET: provider id -> run.py's `quiet` stamp, filled with the venue lists.
+  const QUIET = {};
   function applyProviders(list){
     PROVIDERS = (Array.isArray(list) && list.length) ? list : PROV_FALLBACK;
     for(const o of [CHAIN, SOURCE, BOOK, PARKED]) for(const k of Object.keys(o)) delete o[k];
@@ -3425,6 +3434,7 @@
       // having failed. Read off the file already in hand; nothing extra is requested.
       // A provider file written before the field existed simply has none, and every
       // venue in it reads false, which is the old behaviour.
+      QUIET[prov] = j.quiet || '';
       const pend = new Set(Array.isArray(j.pending) ? j.pending : []);
       for(const v of vs) extra.push({ ...v, provider: prov, pending: pend.has(v.id) });
     });
@@ -3641,6 +3651,7 @@
         : (cache.generated
            ? [{ provider: (venueIndex[state.area] || {}).provider || '', generated: cache.generated }]
            : []);
+      state.sources = state.sources.map(s => ({ ...s, quiet: QUIET[s.provider] || '' }));
       state.dates = Array.isArray(cache.dates) ? cache.dates : null;
       state.horizon = cache.horizon || '';
       state.missing = Array.isArray(cache.missing) ? cache.missing : [];
@@ -4247,6 +4258,12 @@
     const provs = [...new Set(viewVenueIds().map(id => (venueIndex[id] || {}).provider))];
     return provs.length === 1 && PARKED[provs[0]] ? provs[0] : '';
   }
+  // Every provider in view was read lately and had nothing new.
+  function quietView(){
+    const ids = viewVenueIds();
+    return ids.length > 0 && ids.every(id =>
+      isQuiet(QUIET[(venueIndex[id] || {}).provider], Date.now(), STALE_H));
+  }
   // The maintainer's sentence and a link to the cinema's own site, in the stale banner.
   function parkedBanner(pid){
     const T = L[state.lang];
@@ -4276,6 +4293,7 @@
     const t = L[state.lang];
     // A parked provider with no row left: the reason, not an empty-state guess.
     if(parkedView() && !(state.shows || []).length) return t.parkedOne;
+    if(quietView() && !(state.shows || []).length) return t.noNew;
     // Ahead of the filter and date messages.
     const ids = viewVenueIds();
     if(pendingNotice(ids, ids.filter(id => (venueIndex[id] || {}).pending),
