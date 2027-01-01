@@ -300,7 +300,6 @@
     "kisakino",
     "korjaamo",
     "kulttuurimylly",
-    "kurikankino",
     "kuvatahti",
     "levisummit",
     "marita",
@@ -391,7 +390,6 @@
     "kisakino",
     "korjaamo",
     "kulttuurimylly",
-    "kurikankino",
     "kuvatahti",
     "levisummit",
     "marita",
@@ -456,7 +454,6 @@
     "kisakino",
     "korjaamo",
     "kulttuurimylly",
-    "kurikankino",
     "kuvatahti",
     "levisummit",
     "marita",
@@ -556,7 +553,6 @@
     "kisakino",
     "korjaamo",
     "kulttuurimylly",
-    "kurikankino",
     "kuvatahti",
     "levisummit",
     "marita",
@@ -621,7 +617,6 @@
     "kisakino",
     "korjaamo",
     "kulttuurimylly",
-    "kurikankino",
     "kuvatahti",
     "levisummit",
     "marita",
@@ -686,7 +681,6 @@
     "kisakino",
     "korjaamo",
     "kulttuurimylly",
-    "kurikankino",
     "kuvatahti",
     "levisummit",
     "marita",
@@ -1488,19 +1482,6 @@
    "tr": "",
    "ts": [
     "en"
-   ]
-  },
-  "big lebowski brunssi näytös": {
-   "id": 115,
-   "img": "data/posters/d3fd4b5aa6215f59.jpg",
-   "r": 7.9,
-   "s": {
-    "en": "",
-    "fi": "Kaikki alkaa siitä, kun Jeff Lebowski sekoitetaan toiseen Lebowskiin, ökyrikkaaseen miljonääriin. Sekaannuksen takia Lebowskin matto saa kyytiä ja hän päättää hakea korvausta kaimansa luota. Vierailun seurauksena Big Lebowski eli \"The Dude\" ja hänen kaverinsa Walter vedetään mukaan kiristyksen, kavalluksen, seksin ja huumeiden maailmaan vaika he mieluiten olisivat keilaamassa!"
-   },
-   "tr": "https://www.youtube.com/watch?v=GiwMMziJdqg",
-   "ts": [
-    "fi"
    ]
   },
   "billie maailmojen välissä": {
@@ -4367,13 +4348,25 @@
    "tr": ""
   },
   "jönsson ligen wall enberg": {
+   "id": 1502173,
+   "img": "data/posters/b9584e4ddb97f79f.jpg",
+   "kr": "K-7",
+   "krs": [
+    "bioforum",
+    "biopallas",
+    "biorex",
+    "engel"
+   ],
    "r": 0,
    "s": {
-    "en": "",
+    "en": "After being deceived by Wall Enberg, the Jönsson Gang decides to strike back with their most daring heist yet: to snatch Walls beloved artwork 'Pluto's Throne'—worth 400 million kronor, locked away in his private Franz Jäger vault. To succeed, they must outsmart a vain police chief, a desperate small-time gangster known as the 'The Shrimp', and Wall Enberg himself—who will stop at nothing to get his revenge.",
     "fi": "",
     "sv": "En ny Jönssonligan film kommer upp på stora duken! Efter att ha blivit lurade av Wall Enberg bestämmer sig Jönssonligan för att stjäla dennes mest kära ägodel: Ett konstverk i hans privata Franz Jäger-valv, värd 400 miljoner kronor. Innan allt är över kommer de att behöva konfrontera en fåfäng polischef, en misslyckad smågangster, och en mäktig Wall Enberg som inte skyr några medel för att få sin hämnd."
    },
-   "tr": ""
+   "tr": "",
+   "ts": [
+    "en"
+   ]
   },
   "jönssonligan och wall enberg": {
    "id": 1502173,
@@ -4421,12 +4414,17 @@
    "tr": ""
   },
   "kana": {
-   "r": 0,
+   "id": 1382513,
+   "img": "data/posters/dc5e520bc374e233.jpg",
+   "r": 6.9,
    "s": {
-    "en": "",
+    "en": "Escaping from a chicken farm, a hen finds refuge in the courtyard of a crumbling restaurant. There, she discovers love, confronts the pecking order, and fights to protect her eggs from a greedy owner. Her droll yet touching quest for motherhood mirrors the messy compromises and silent struggles of human lives.",
     "fi": "Rohkea kana pakenee tehdasfarmin ahtaista oloista. Se päätyy kreikkalaiselle maaseudulle ja löytää yllättävän turvapaikan ränsistyneen ravintolan pihapiiristä. Rikkonaisten tuolien ja särkyneiden ihmissuhteiden keskellä kana löytää paitsi rakkautta, myös todellisen maailman kanalan armottoman nokkimisjärjestyksen."
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=Zd9CGEUsIFA",
+   "ts": [
+    "en"
+   ]
   },
   "kansainvälinen animaatiopäivä 2026": {
    "r": 0,
