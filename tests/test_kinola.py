@@ -869,7 +869,8 @@ class LanguageNamesTest(unittest.TestCase):
         for value, want in (("ukraina", "UK-A"), ("malayalam", "ML-A"),
                             ("japanilainen", "JA-A"), ("japanilainen, korealainen", "JA-A, KO-A"),
                             ("sinhala", "SI-A"), ("saami", "SE-A"),
-                            ("ranskan, bulgarialainen", "FR-A, BG-A")):
+                            ("ranskan, bulgarialainen", "FR-A, BG-A"),
+                            ("saksan", "DE-A"), ("kurdi", "KU-A")):
             with self.subTest(value=value):
                 self.assertEqual(K._lang({"kieli": value}), (want, []))
 
