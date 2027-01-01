@@ -297,7 +297,6 @@
     "kinotervakoski",
     "kinotoijala",
     "kinovirta",
-    "kirkkonummi",
     "kisakino",
     "korjaamo",
     "kulttuurimylly",
@@ -389,7 +388,6 @@
     "kinotervakoski",
     "kinotoijala",
     "kinovirta",
-    "kirkkonummi",
     "kisakino",
     "korjaamo",
     "kulttuurimylly",
@@ -455,7 +453,6 @@
     "kinotervakoski",
     "kinotoijala",
     "kinovirta",
-    "kirkkonummi",
     "kisakino",
     "korjaamo",
     "kulttuurimylly",
@@ -556,7 +553,6 @@
     "kinotervakoski",
     "kinotoijala",
     "kinovirta",
-    "kirkkonummi",
     "kisakino",
     "korjaamo",
     "kulttuurimylly",
@@ -622,7 +618,6 @@
     "kinotervakoski",
     "kinotoijala",
     "kinovirta",
-    "kirkkonummi",
     "kisakino",
     "korjaamo",
     "kulttuurimylly",
@@ -688,7 +683,6 @@
     "kinotervakoski",
     "kinotoijala",
     "kinovirta",
-    "kirkkonummi",
     "kisakino",
     "korjaamo",
     "kulttuurimylly",
@@ -807,7 +801,6 @@
     "engel",
     "gilda",
     "kinometso",
-    "kirkkonummi",
     "kuvakukko",
     "tapiola"
    ],
@@ -849,7 +842,6 @@
     "engel",
     "gilda",
     "kinometso",
-    "kirkkonummi",
     "kuvakukko",
     "tapiola"
    ],
@@ -857,19 +849,6 @@
    "s": {
     "en": "Two small-town brothers are visited by an alien. Having crash-landed in the forests of Norrbotten, the visitor is named Roland. The brothers, Arne and Stefan, teach him everything important about life on Earth, including moonshine, hunting, and the mystery of love.",
     "fi": "Veljekset Arne ja Stefan elelevät pohjoisruotsalaisessa Brobyn kylässä halkojen hakkuun ja metsästysporukan nokittelun merkeissä. Kun eriskummallinen avaruusolento tekee puuliiterin taakse pakkolaskun, arki kääntyy päälaelleen – Stefan ei halua kattonsa alle yhtäkään siivellä elävää avaruusukkoa, kun taas Arne toivottaa metrinmittaisen otuksen tervetulleeksi ja nimeää tämän Rolandiksi."
-   },
-   "tr": "",
-   "ts": [
-    "en"
-   ]
-  },
-  "arne lähtee avaruuteen arne goes to space": {
-   "id": 1472679,
-   "img": "data/posters/947b4d6d31cc8f04.jpg",
-   "r": 0,
-   "s": {
-    "en": "Two small-town brothers are visited by an alien. Having crash-landed in the forests of Norrbotten, the visitor is named Roland. The brothers, Arne and Stefan, teach him everything important about life on Earth, including moonshine, hunting, and the mystery of love.",
-    "fi": ""
    },
    "tr": "",
    "ts": [
