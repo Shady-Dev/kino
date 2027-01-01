@@ -16,6 +16,7 @@ import shutil
 import tempfile
 import types
 import unittest
+from unittest import mock
 
 import _ctx                                                # noqa: F401
 import build_pages as bp
@@ -189,6 +190,27 @@ class ScheduleTest(unittest.TestCase):
 
     def test_an_empty_window_parses_to_nothing(self):
         self.assertEqual(regina.parse_schedule(WINDOW_EMPTY), [])
+
+
+class StoredPosterTest(unittest.TestCase):
+    def test_a_listed_film_takes_its_poster_only_while_the_file_exists(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            saved = regina.ROOT
+            self.addCleanup(setattr, regina, "ROOT", saved)
+            regina.ROOT = pathlib.Path(tmp)
+            self.assertEqual(regina.stored_poster("167978"), "")
+            f = regina.ROOT / regina.POSTERS["167978"]
+            f.parent.mkdir(parents=True)
+            f.write_bytes(b"x")
+            self.assertEqual(regina.stored_poster("167978"), regina.POSTERS["167978"])
+            self.assertEqual(regina.stored_poster("558445"), "")
+
+    def test_the_schedule_row_carries_it(self):
+        fid = regina.parse_schedule(WINDOW_1)[0]["eventId"]
+        with mock.patch.object(regina, "stored_poster", lambda f: "p.jpg" if f == fid else ""):
+            got = {s["eventId"]: s["img"] for s in regina.parse_schedule(WINDOW_1)}
+        self.assertEqual(got.pop(fid), "p.jpg")
+        self.assertEqual(set(got.values()), {""})
 
 
 class RecaseTest(unittest.TestCase):

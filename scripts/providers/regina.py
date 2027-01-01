@@ -58,6 +58,7 @@ for the homepage, so the address is refused for the whole host and a retry canno
 """
 import datetime
 import html as html_mod
+import pathlib
 import re
 import sys
 import time
@@ -73,6 +74,18 @@ LISTING = BASE + "/ohjelmisto/elokuvat/"
 FI = ZoneInfo("Europe/Helsinki")
 UA = "Leffavuoro/1.0 (+https://leffavuoro.fi)"
 HEADERS = {"user-agent": UA, "accept-language": "fi-FI,fi;q=0.9"}
+
+# KAVI film id -> our copy of a TMDB poster, for a film TMDB holds as a TV series, which the
+# TMDB pass does not read. 167978 is Urpo & Turpo (1996, Liisa Helminen), TMDB tv/337381.
+POSTERS = {"167978": "data/posters/bfaec90b80831174.jpg"}
+ROOT = pathlib.Path(__file__).resolve().parents[2]
+
+
+def stored_poster(fid):
+    """The film's stored poster, or "" once mirror_posters has deleted the file."""
+    rel = POSTERS.get(fid, "")
+    return rel if rel and (ROOT / rel).is_file() else ""
+
 
 VENUE = {"id": "regina-helsinki", "provider": "regina", "providerId": "1",
          "name": "Kino Regina", "short": "Kino Regina", "city": "Helsinki"}
@@ -209,7 +222,7 @@ def parse_schedule(page):
             "start": start,
             # The show's own KAVI ticket page; the film page when a row carries none.
             "url": t.group(1) if t else f"{BASE}/elokuva/{fid}/",
-            "img": "",
+            "img": stored_poster(fid),
             "lang": "",
             "soldOut": False,
             "price": "",

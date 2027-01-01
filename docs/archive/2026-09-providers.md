@@ -4814,3 +4814,9 @@ stamp to age, and the warning returns past the usual limit. A site whose kept fi
 screening from today on gets no stamp, because nothing explains why the listing dropped it.
 The cost is that a listing the parser no longer reads looks quiet too. `check_runs.py` still
 names both sites on every run.
+
+### A poster for Urpo & Turpo (2027-01-01)
+
+Kino Regina's 1996 film is a TV series on TMDB, tv/337381, with the same year and director,
+Liisa Helminen. The TMDB pass reads film records only. `regina.POSTERS` ties KAVI's film id to
+our stored copy of that poster. No score, genre or link comes with it.
