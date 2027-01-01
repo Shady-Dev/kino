@@ -196,13 +196,12 @@
   },
   "amélie": {
    "id": 194,
-   "img": "data/posters/1ac21b43b150a022.jpg",
-   "r": 7.9,
+   "r": 0,
    "s": {
     "en": "",
     "fi": "Améliella on epätavallinen kotitausta, vilkas mielikuvitus ja unelmoiva sielu. Vaikka näyttää elävän omassa maailmassaan, hän tekee jatkuvasti pieniä hyviä tekoja tuodakseen iloa muille ihmisille. Mutta voiko huoleton elämänasenne johtaa omaan onneen ja rakkauteen? AMÉLIE valloitti maailman myrskyn lailla, kun elokuvan ainutlaatuinen estetiikka ja lämminhenkinen tarina avasivat jälleen yleisön silmät ranskalaiselle elokuvalle."
    },
-   "tr": "https://www.youtube.com/watch?v=555A7T_kmIc"
+   "tr": ""
   },
   "andré wickström 30 vuotta lavalla eikä loppua näy": {
    "r": 0,
@@ -788,6 +787,7 @@
    "img": "data/posters/947b4d6d31cc8f04.jpg",
    "kr": "K-7",
    "krs": [
+    "bioforum",
     "biopallas",
     "biorex",
     "biosavoy",
@@ -808,12 +808,16 @@
   },
   "arne goes to space arne lähtee avaruuteen": {
    "id": 1472679,
+   "img": "data/posters/2169eb1a0d3f098e.jpg",
    "r": 0,
    "s": {
-    "en": "",
+    "en": "Two small-town brothers are visited by an alien. Having crash-landed in the forests of Norrbotten, the visitor is named Roland. The brothers, Arne and Stefan, teach him everything important about life on Earth, including moonshine, hunting, and the mystery of love.",
     "fi": "Veljekset Arne ja Stefan elelevät pohjoisruotsalaisessa Brobyn kylässä halkojen hakkuun ja metsästysporukan nokittelun merkeissä. Kun eriskummallinen avaruusolento tekee puuliiterin taakse pakkolaskun, arki kääntyy päälaelleen – Stefan ei halua kattonsa alle yhtäkään siivellä elävää avaruusukkoa, kun taas Arne toivottaa metrinmittaisen otuksen tervetulleeksi ja nimeää tämän Rolandiksi."
    },
-   "tr": ""
+   "tr": "",
+   "ts": [
+    "en"
+   ]
   },
   "arne goes to spece arne lähtee avaruuteen": {
    "id": 1472679,
@@ -829,6 +833,7 @@
    "img": "data/posters/947b4d6d31cc8f04.jpg",
    "kr": "K-7",
    "krs": [
+    "bioforum",
     "biopallas",
     "biorex",
     "biosavoy",
@@ -1435,6 +1440,7 @@
    "img": "data/posters/ea03f8f2597658d3.jpg",
    "kr": "K-12",
    "krs": [
+    "bioforum",
     "engel",
     "gilda",
     "kinohannikainen",
@@ -2333,13 +2339,11 @@
     "kinotar",
     "kinotervakoski",
     "kinotoijala",
-    "kinovirta",
     "kisakino",
     "kotkanleffat",
     "kuvatahti",
     "leffabuumi",
     "levisummit",
-    "marita",
     "niagara",
     "orion",
     "savonkinot",
@@ -2433,13 +2437,11 @@
     "kinotar",
     "kinotervakoski",
     "kinotoijala",
-    "kinovirta",
     "kisakino",
     "kotkanleffat",
     "kuvatahti",
     "leffabuumi",
     "levisummit",
-    "marita",
     "niagara",
     "orion",
     "savonkinot",
@@ -2595,6 +2597,37 @@
     "fi": "Ryhmä Haun laiva joutuu mystisen myrskyn kouriin ja haaksirikkoutuu trooppiselle saarelle, joka kuhisee dinosauruksia. He tapaavat Rexin – pennun, joka on jo vuosia ollut saarella jumissa ja josta on kehkeytynyt melkoinen dinosaurusekspertti. Kun Ryhmä Haun arkkivihollinen, Pormestari Hanttinen, aloittaa valtavat kaivuutyöt voidakseen hyödyntää saaren luonnonvaroja, hän saa vahingossa valtavan nukuksissa olleen tulivuoren purkautumaan. Pennut tempautuvat mukaan riskialttiiseen, dinon kokoiseen, kaikkien aikojen suurimpaan pelastusoperaatioonsa tavoitteenaan pysäyttää Hanttinen ennen kuin kaikki saarella katoaa ikiajoiksi."
    },
    "tr": ""
+  },
+  "ekenäs filmfest bowie the final act": {
+   "id": 1571485,
+   "img": "data/posters/14546af4956445bb.jpg",
+   "r": 0,
+   "s": {
+    "en": "The final creative chapter of one of music’s most iconic artists. Featuring rare interviews with those who knew and worked alongside Bowie as well as famous fans and figures who have been inspired by his artistry, the film will uncover the strategy behind Bowie’s artistic resurrection and the inexhaustible extraordinary creativity that defined his final decade, in which he released his critically acclaimed album Blackstar just two days before he died. This was an emergence from the turbulence of the 1990s, when Bowie had found himself at odds with a changing industry but pushed on to headline Glastonbury in 2000.",
+    "fi": ""
+   },
+   "tr": "https://www.youtube.com/watch?v=30JupZYWCCA",
+   "ts": [
+    "en"
+   ]
+  },
+  "ekenäs filmfest dry leaf": {
+   "r": 0,
+   "s": {
+    "en": "",
+    "fi": "Keski-ikäinen mies, Irakli, lähtee etsimään kadonnutta valokuvaajatytärtään Lisaa näkymättömän ystävän kanssa. Heidän ainoa johtolankansa on kierrellä syrjäseutujen jalkapallokenttiä, joita tytär on kuvannut."
+   },
+   "tr": ""
+  },
+  "ekenäs filmfest fjord vuono": {
+   "id": 1401459,
+   "img": "data/posters/30b65fd47aeb220a.jpg",
+   "r": 7.3,
+   "s": {
+    "en": "",
+    "fi": "Elokuvan äänisuunnittelija Pietu Korhonen ja pukusuunnittelija Kirsi Gum ovat paikalla kertomassa työstään elokuvan parissa sekä vastaamassa yleisön kysymyksiin."
+   },
+   "tr": "https://www.youtube.com/watch?v=frg59VOungA"
   },
   "ekenäs filmfest minotaur": {
    "id": 848700,
@@ -4340,33 +4373,26 @@
   },
   "jävla karlar miehenpuolet": {
    "id": 1481789,
+   "img": "data/posters/3387dca3b41ca836.jpg",
    "r": 0,
    "s": {
-    "en": "",
+    "en": "In 1980s Sweden, we follow a boy’s love for a mother who tries her best, all the bloody men who come and go, and about not becoming one yourself.",
     "fi": "Jälleen yhden rajun riidan jälkeen seitsemänvuotiaan Andrevin äiti paljastaa hänelle salaisuuden: hänen isänsä ei todellisuudessa olekaan hänen isänsä. Sen sijaan että Andrev järkyttyisi, hän innostuu paljastuksen avaamista mahdollisuuksista. Lapsen sitkeydellä hän luovii läpi elämän ja äitinsä enemmän tai vähemmän tuhoisien miessuhteiden."
    },
-   "tr": ""
-  },
-  "jönsson ligen wall enberg": {
-   "id": 1502173,
-   "img": "data/posters/b9584e4ddb97f79f.jpg",
-   "kr": "K-7",
-   "krs": [
-    "bioforum",
-    "biopallas",
-    "biorex",
-    "engel"
-   ],
-   "r": 0,
-   "s": {
-    "en": "After being deceived by Wall Enberg, the Jönsson Gang decides to strike back with their most daring heist yet: to snatch Walls beloved artwork 'Pluto's Throne'—worth 400 million kronor, locked away in his private Franz Jäger vault. To succeed, they must outsmart a vain police chief, a desperate small-time gangster known as the 'The Shrimp', and Wall Enberg himself—who will stop at nothing to get his revenge.",
-    "fi": "",
-    "sv": "En ny Jönssonligan film kommer upp på stora duken! Efter att ha blivit lurade av Wall Enberg bestämmer sig Jönssonligan för att stjäla dennes mest kära ägodel: Ett konstverk i hans privata Franz Jäger-valv, värd 400 miljoner kronor. Innan allt är över kommer de att behöva konfrontera en fåfäng polischef, en misslyckad smågangster, och en mäktig Wall Enberg som inte skyr några medel för att få sin hämnd."
-   },
-   "tr": "",
+   "tr": "https://www.youtube.com/watch?v=tJLobkre14Y",
    "ts": [
     "en"
    ]
+  },
+  "jönsson ligen wall enberg": {
+   "id": 1502173,
+   "r": 0,
+   "s": {
+    "en": "",
+    "fi": "",
+    "sv": "En ny Jönssonligan film kommer upp på stora duken! Efter att ha blivit lurade av Wall Enberg bestämmer sig Jönssonligan för att stjäla dennes mest kära ägodel: Ett konstverk i hans privata Franz Jäger-valv, värd 400 miljoner kronor. Innan allt är över kommer de att behöva konfrontera en fåfäng polischef, en misslyckad smågangster, och en mäktig Wall Enberg som inte skyr några medel för att få sin hämnd."
+   },
+   "tr": ""
   },
   "jönssonligan och wall enberg": {
    "id": 1502173,
@@ -4388,7 +4414,8 @@
    "r": 0,
    "s": {
     "en": "After being deceived by Wall Enberg, the Jönsson Gang decides to strike back with their most daring heist yet: to snatch Walls beloved artwork 'Pluto's Throne'—worth 400 million kronor, locked away in his private Franz Jäger vault. To succeed, they must outsmart a vain police chief, a desperate small-time gangster known as the 'The Shrimp', and Wall Enberg himself—who will stop at nothing to get his revenge.",
-    "fi": "Kun Wall Enberg huijaa Jönssonligania, jengi päättää iskeä takaisin varastamalla tämän kaikkein rakkaimman omaisuuden: 400 miljoonan kruunun arvoisen taideteoksen, joka on kätketty hänen yksityiseen Franz Jäger -holviinsa."
+    "fi": "Kun Wall Enberg huijaa Jönssonligania, jengi päättää iskeä takaisin varastamalla tämän kaikkein rakkaimman omaisuuden: 400 miljoonan kruunun arvoisen taideteoksen, joka on kätketty hänen yksityiseen Franz Jäger -holviinsa.",
+    "sv": "En ny Jönssonligan film kommer upp på stora duken! Efter att ha blivit lurade av Wall Enberg bestämmer sig Jönssonligan för att stjäla dennes mest kära ägodel: Ett konstverk i hans privata Franz Jäger-valv, värd 400 miljoner kronor. Innan allt är över kommer de att behöva konfrontera en fåfäng polischef, en misslyckad smågangster, och en mäktig Wall Enberg som inte skyr några medel för att få sin hämnd."
    },
    "tr": "",
    "ts": [
@@ -6719,8 +6746,8 @@
    "img": "data/posters/e753668f77270e2f.jpg",
    "kr": "K-7",
    "krs": [
-    "biosavoy",
-    "vihdinkino"
+    "bioforum",
+    "biosavoy"
    ],
    "r": 0,
    "s": {
@@ -7543,7 +7570,6 @@
     "kino123",
     "kinohirvi",
     "kinomarilyn",
-    "kinopiispanristi",
     "kinopirtti",
     "kinotar",
     "kotkanleffat",
@@ -9199,12 +9225,16 @@
   },
   "resan till piemonte matka piemonteen": {
    "id": 1545391,
+   "img": "data/posters/e753668f77270e2f.jpg",
    "r": 0,
    "s": {
-    "en": "",
+    "en": "The film follows four newly retired people who travel to Italy to help Eva sell an olive farm she inherited. But during their sunny stay, new thoughts arise about life, freedom and the dreams they have yet to realize. The trip becomes a chance to reevaluate what really matters when you reach the second half of life.",
     "fi": "Neljä ystävää matkustaa yhdessä Italiaan, missä Eva on perinyt oliivitilan. Tarkoituksena on myydä tila, mutta perillä herää kysymys: mitä heillä oikeastaan on Ruotsissa, minkä vuoksi palata takaisin? Italiassa sen sijaan on aurinkoa, hyvää ruokaa ja hurmaavia kyläläisiä. Eikö juuri nyt olisi aika tarttua hetkeen ja toteuttaa kaikki unelmansa?"
    },
-   "tr": ""
+   "tr": "https://www.youtube.com/watch?v=9U5Kwlm4KcQ",
+   "ts": [
+    "en"
+   ]
   },
   "resident evil": {
    "id": 1423191,
@@ -11949,6 +11979,7 @@
    "img": "data/posters/45effcfecb836035.jpg",
    "kr": "K-12",
    "krs": [
+    "bioforum",
     "orion",
     "tapiola"
    ],
@@ -11983,6 +12014,7 @@
    "img": "data/posters/4e07dafe25b1039a.jpg",
    "kr": "K-16",
    "krs": [
+    "bioforum",
     "gilda",
     "kinokilta",
     "kinokonepaja",
