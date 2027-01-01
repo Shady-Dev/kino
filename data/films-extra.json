@@ -8374,7 +8374,6 @@
    "kr": "S",
    "krs": [
     "biograni",
-    "biosalo",
     "kinopirtti",
     "savonkinot",
     "star"
@@ -10799,16 +10798,12 @@
   },
   "the lair of the white worm": {
    "id": 11347,
-   "img": "data/posters/a969ea23aea3fc9b.jpg",
-   "r": 5.9,
+   "r": 0,
    "s": {
-    "en": "When an archaeologist uncovers a strange skull in a foreign land, the residents of a nearby town begin to disappear, leading to further inexplicable occurrences.",
+    "en": "",
     "fi": "Lohikäärmeen kaltaisen jättimadon legenda riivaa pikkukylää Bram Stoker -filmatisoinnissa. Levottomia näkyjä vyöryttävän kauhufantasian miespääosassa nähdään nuori Hugh Grant. Todellinen tähti on käärmekultin räväkkä papitar Amanda Donohue. Persoonallinen elokuva teki vaikutuksen Tähtivaeltaja-lehden Toni Jerrmaniin: ”Tosi hieno, pimeä, ihastuttava, ihana.”"
    },
-   "tr": "https://www.youtube.com/watch?v=H9QSDuew2eo",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "the lapland war lapin sota": {
    "r": 0,
@@ -12335,5 +12330,5 @@
    "tr": ""
   }
  },
- "generated": "2026-12-31"
+ "generated": "2027-01-01"
 }

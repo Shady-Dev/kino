@@ -1,16 +1,16 @@
-[kinoset] Kino 1-2 (Huittinen): 28 showtimes
-[kinoset] Kinema (Loimaa): 20 showtimes
-[kinoset] Bio (Sastamala): 19 showtimes
-[kinoset] Kino 1-2: 28 showtimes, 6 dates
-[kinoset] Kinema: 20 showtimes, 8 dates
-[kinoset] Bio: 19 showtimes, 7 dates
+[kinoset] Kino 1-2 (Huittinen): 24 showtimes
+[kinoset] Kinema (Loimaa): 18 showtimes
+[kinoset] Bio (Sastamala): 17 showtimes
+[kinoset] Kino 1-2: 24 showtimes, 5 dates
+[kinoset] Kinema: 18 showtimes, 7 dates
+[kinoset] Bio: 17 showtimes, 6 dates
 [kinoset] synopses merged: 0
 [kinoaurora] Kino Aurora (Jyväskylä): 0 showtimes
 [kinoaurora] Kino Aurora: no programme at the moment (adapter confirmed the venue empty); publishing an empty file
 [kinoaurora] synopses merged: 0
 [kinoaurora] no programme published: https://kinoaurora.fi answered for 1 locationid(s) and listed no shows
-[kinohirvi] Kino Hirvi (Äänekoski): 53 showtimes
-[kinohirvi] Kino Hirvi: 53 showtimes, 8 dates
+[kinohirvi] Kino Hirvi (Äänekoski): 50 showtimes
+[kinohirvi] Kino Hirvi: 50 showtimes, 7 dates
 [kinohirvi] synopses merged: 0
 [biosade] Bio Säde (Mänttä): 27 showtimes
 [biosade] Bio Säde: 27 showtimes, 5 dates
@@ -39,8 +39,8 @@
 [kinometso] Toivakka: no programme at the moment (adapter confirmed the venue empty); publishing an empty file
 [kinometso] Hankasalmi: no programme at the moment (adapter confirmed the venue empty); publishing an empty file
 [kinometso] synopses merged: 0
-[biosalo] Bio-Salo (Salo): 63 showtimes
-[biosalo] Bio-Salo: 63 showtimes, 7 dates
+[biosalo] Bio-Salo (Salo): 57 showtimes
+[biosalo] Bio-Salo: 57 showtimes, 6 dates
 [biosalo] synopses merged: 0
 [biostara] Bio Stara (Paimio): 27 showtimes
 [biostara] Bio Stara: 27 showtimes, 6 dates
@@ -48,6 +48,6 @@
 [run] http: 0 revalidated (304), 11 full, 11 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 6 attempted -- biosalo.fi, jarvelankino.fi, kino-olympia.fi, kinoaurora.fi, kinohirvi.fi, kinoset.fi
 [run] pending: kinometso has 5 venue(s) with no programme yet: km-tikkakoski, km-vaajakoski, km-laukaa, km-toivakka, km-hankasalmi
-[run] nexxo: 11 venues, 255 showtimes, 0 stale, 0 unverified, 5 pending, 2 with no programme, 0 failures
-[run] timing: 9 site(s), 42.3s of fetching added up across workers that overlap, longest site 12.2s, longest queue wait 0.0s, 12.2s wall from this module's first fetch starting to its last ending
+[run] nexxo: 11 venues, 238 showtimes, 0 stale, 0 unverified, 5 pending, 2 with no programme, 0 failures
+[run] timing: 9 site(s), 39.6s of fetching added up across workers that overlap, longest site 11.4s, longest queue wait 0.0s, 11.4s wall from this module's first fetch starting to its last ending
 exit=0

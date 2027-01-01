@@ -10,5 +10,5 @@
 [run] http: 0 revalidated (304), 37 full, 0 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 3 attempted -- www.kinolumo.fi, www.kinopiispanristi.fi, www.laitilankino.fi
 [run] cinemahouse: 3 venues, 241 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 3 site(s), 68.8s of fetching added up across workers that overlap, longest site 32.9s, longest queue wait 12.2s, 32.9s wall from this module's first fetch starting to its last ending
+[run] timing: 3 site(s), 63.4s of fetching added up across workers that overlap, longest site 30.6s, longest queue wait 21.4s, 30.6s wall from this module's first fetch starting to its last ending
 exit=0
