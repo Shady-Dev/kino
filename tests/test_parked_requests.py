@@ -89,7 +89,8 @@ class ParkedRequestTest(unittest.TestCase):
 
     def test_no_request_reaches_a_parked_provider(self):
         hosts = self.parked_hosts()
-        self.assertIn("kotkanleffat.fi", hosts)
+        for host in ("kotkanleffat.fi", "kinojuha.fi", "biovuoksi.fi", "haapamaenelokuvat.fi"):
+            self.assertIn(host, hosts)
         self.run_halves()
         self.assertEqual(sorted(set(self.seen) & hosts), [])
 

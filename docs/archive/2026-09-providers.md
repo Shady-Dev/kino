@@ -4794,3 +4794,11 @@ pages print "peruttu", "inställd" or "cancelled" on the ticket, strike the time
 the link and the price. Kannusali, Helios, Ylivieska and Pajakkakino set it, and
 `common.mark_cancelled` reads a closing PERUTTU in any other adapter's title. Postponed
 Helios rows are still left out, because the source gives no new time.
+
+### The last three eTiketti sites parked (2027-01-01)
+
+The maintainer's decision. Kino Juha and Bio Vuoksi answered the runner `403` from Cloudflare
+from 2026-12-28, and Haapamäen Elokuvat the local half from 2026-12-29, 12 local runs in
+a row. One read of each through the browser route from the local machine on 2026-12-31 got the
+same challenge. Registry `parked="2026-12-28"` and `"2026-12-29"`, same notice. All 23 eTiketti
+sites are parked. Both halves still run the module, which has no site to read and logs `exit=0`.

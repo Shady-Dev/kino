@@ -706,8 +706,9 @@ class ParkedTest(unittest.TestCase):
     def test_no_url_is_collected_from_a_parked_provider_s_rows(self):
         parked = mirror_posters.parked_ids()
         self.assertIn("niagara", parked, "the real registry parks Cinema Niagara")
+        self.assertLessEqual({"kinojuha", "biovuoksi", "haapamaki"}, parked)
         shows = [{"provider": "niagara", "img": "https://cdn.example/n.jpg"},
-                 {"provider": "biovuoksi", "img": "https://cdn.example/v.jpg"}]
+                 {"provider": "orion", "img": "https://cdn.example/v.jpg"}]
         self.assertEqual(mirror_posters.collect([("area-x.json", shows)], parked),
                          {"https://cdn.example/v.jpg"})
 

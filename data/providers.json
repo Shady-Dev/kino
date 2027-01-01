@@ -170,7 +170,8 @@
    "host": "kinojuha.fi",
    "accent": "#A6431F",
    "accentDark": "#A2533A",
-   "book": "buy"
+   "book": "buy",
+   "parked": "2026-12-28"
   },
   {
    "id": "biogrand",
@@ -187,7 +188,8 @@
    "host": "biovuoksi.fi",
    "accent": "#3E6FA8",
    "accentDark": "#3E6FA8",
-   "book": "buy"
+   "book": "buy",
+   "parked": "2026-12-28"
   },
   {
    "id": "kinoiiris",
@@ -636,7 +638,8 @@
    "host": "haapamaenelokuvat.fi",
    "accent": "#E542FD",
    "accentDark": "#E644FE",
-   "book": "buy"
+   "book": "buy",
+   "parked": "2026-12-29"
   },
   {
    "id": "elavienkuvien",

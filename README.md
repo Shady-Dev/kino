@@ -361,7 +361,7 @@ each local run and on GitHub's schedule, which sometimes runs late or not at all
 enforces these times. You can also start a run by hand. Booking, payment and admin endpoints
 are never called.
 
-Some cinemas on eTiketti are paused because the platform started showing bot checks. They are
+All cinemas on eTiketti are paused because the platform started showing bot checks. They are
 marked `parked` in the registry, and nothing is fetched from them.
 
 This is a personal, non-commercial project and is not affiliated with any cinema. A cinema

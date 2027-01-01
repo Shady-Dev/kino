@@ -35,11 +35,13 @@ def ids(sites):
 
 
 # Parked 2026-12-12: the 17 browser-route sites and the cloud half's Niagara and Bio Grani.
-# K-Kino was added on 2026-12-19, refused on the cloud half since 2026-12-14.
+# K-Kino was added on 2026-12-19, refused on the cloud half since 2026-12-14, and the
+# last three eTiketti sites on 2027-01-01.
 PARKED = sorted(["kotkanleffat", "biorexkokkola", "savonkinot", "kinopirtti", "leffabuumi",
                  "studio123jarvenpaa", "studio123kouvola", "ihmekompleksi", "kino123",
                  "kinotar", "biogrand", "kinoiiris", "joutsankino", "cine", "star",
-                 "kinokaustinen", "kinomarilyn", "niagara", "biograni", "kkino"])
+                 "kinokaustinen", "kinomarilyn", "niagara", "biograni", "kkino",
+                 "kinojuha", "biovuoksi", "haapamaki"])
 
 
 class SitesForTest(unittest.TestCase):
@@ -214,7 +216,7 @@ class LiveRegistryTest(unittest.TestCase):
         self.assertEqual(p["module"], "etiketti")
         etiketti = importlib.import_module("etiketti")
         self.assertNotIn("joutsankino", ids(run.sites_for(etiketti, "cloud")))
-        self.assertGreater(len(run.sites_for(etiketti, "cloud")), 1)
+        self.assertEqual(run.sites_for(etiketti, "cloud"), [], "every eTiketti site is parked")
 
     def test_the_local_etiketti_sites_are_the_ones_that_403_a_runner_and_haapamaki(self):
         """Savon Kinot joined the local half on 2026-09-04, Cine and Star on 2026-09-08,
@@ -225,13 +227,13 @@ class LiveRegistryTest(unittest.TestCase):
         it. Kinopirtti and Kinotar 123 followed on 2026-11-29, for the same 403 at the
         edge, and Kino Marilyn that evening, when its host joined eTiketti's Cloudflare
         front. Kino Iiris joined the front on 2026-12-03 and followed, and Bio Rex Kokkola
-        and Kino Kaustinen on 2026-12-04. All but Haapamäen Elokuvat are parked since
-        2026-12-12 and stay routed local, so unparking one is one field. The list is explicit
+        and Kino Kaustinen on 2026-12-04. All are parked, Haapamäen Elokuvat
+        since 2027-01-01, and stay routed local, so unparking one is one field. The list is explicit
         so a site drifting between halves is a failing test and a decision, never a side
         effect of a registry edit."""
         etiketti = importlib.import_module("etiketti")
-        self.assertEqual(ids(run.sites_for(etiketti, "local")), ["haapamaki"])
-        for pid in ("savonkinot", "cine", "star", "kotkanleffat", "leffabuumi",
+        self.assertEqual(run.sites_for(etiketti, "local"), [])
+        for pid in ("haapamaki", "savonkinot", "cine", "star", "kotkanleffat", "leffabuumi",
                     "studio123jarvenpaa", "studio123kouvola", "ihmekompleksi", "kino123",
                     "biogrand", "kinopirtti", "kinotar", "kinomarilyn", "kinoiiris",
                     "biorexkokkola", "kinokaustinen"):

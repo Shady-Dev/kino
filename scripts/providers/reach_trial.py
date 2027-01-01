@@ -55,8 +55,9 @@ STARTED = "2026-11-29"
 # on 2026-11-29. Finnkino and the Cloudflare-fronted eTiketti hosts were refused that day.
 # Cinema Sheryl is left out: its listing URL answers 302 to a language path on the same
 # host (read 2026-11-29), so the adapter's read is two requests and no single one is it.
-CANDIDATES = ("elavienkuvien", "engel", "haapamaki", "heureka", "huvimylly", "kinoakseli",
-              "kinohuovi", "regina")
+# Haapamäen Elokuvat left the list when it was parked on 2027-01-01.
+CANDIDATES = ("elavienkuvien", "engel", "heureka", "huvimylly", "kinoakseli", "kinohuovi",
+              "regina")
 # Proposed end condition: after this many cloud runs a site with no refusal moves to
 # `where="cloud"` and a site with any refusal stays local.
 RUNS_WANTED = 40

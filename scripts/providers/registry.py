@@ -150,14 +150,16 @@ PROVIDERS = [
          accentDark="#2E7D5B", book="buy", module="etiketti", where="local",
          parked="2026-12-06", site="https://www.jamsankinotar.fi/"),
     dict(id="kinojuha", label="Kino Juha", host="kinojuha.fi", accent="#A6431F",
-         accentDark="#A2533A", book="buy", module="etiketti", where="cloud"),
+         accentDark="#A2533A", book="buy", module="etiketti", where="cloud",
+         parked="2026-12-28"),
     # Vantaa already has Finnkino Flamingo, so this one is measured against Finnkino's
     # orange. Green is what it must not be: 13.6 dE00 under the harsher deutan model.
     dict(id="biogrand", label="Bio Grand", host="biogrand.fi", accent="#67338D",
          accentDark="#EF64FF", book="buy", module="etiketti", where="local",
          parked="2026-12-06"),
     dict(id="biovuoksi", label="Bio Vuoksi", host="biovuoksi.fi", accent="#3E6FA8",
-         accentDark="#3E6FA8", book="buy", module="etiketti", where="cloud"),
+         accentDark="#3E6FA8", book="buy", module="etiketti", where="cloud",
+         parked="2026-12-28"),
     # Lahti already has Finnkino Kuvapalatsi. Same constraint, same measurement. Local
     # since 2026-12-04: its host refused the runner behind eTiketti's Cloudflare front.
     dict(id="kinoiiris", label="Kino Iiris", host="kinoiiris.com", accent="#2F6FD0",
@@ -653,7 +655,8 @@ PROVIDERS = [
     # Moved to eTiketti 2026-09-29: the site now serves that platform's listing and the
     # Johku parser read no screening from it. Same venue id, same accent.
     dict(id="haapamaki", label="Haapamäen Elokuvat", host="haapamaenelokuvat.fi",
-         accent="#E542FD", accentDark="#E644FE", book="buy", module="etiketti", where="local"),
+         accent="#E542FD", accentDark="#E644FE", book="buy", module="etiketti", where="local",
+         parked="2026-12-29"),
     # Forssan Elävienkuvien teatteri, 2026-09-19. Finland's oldest operating countryside
     # cinema, 1906, 77 seats, on its own Foxy CMS and on none of the platforms. `book="buy"`:
     # each row links to the cinema's own `lipunvaraus/` seat picker for that screening.

@@ -23,6 +23,7 @@ import re
 import tempfile
 import threading
 import time
+import types
 import unittest
 
 import _ctx                                                # noqa: F401
@@ -264,7 +265,10 @@ class LiveSelectionTest(unittest.TestCase):
         for m in mods:
             with self.subTest(module=m.name):
                 self.assertIsNone(m.error)
-                self.assertTrue(m.sites, "a cloud module selected no cloud site")
+                # A module whose cloud sites are all parked still runs and logs exit=0.
+                live = [p for p in registry.PROVIDERS if p.get("module") == m.name
+                        and p.get("where") == "cloud" and not p.get("parked")]
+                self.assertEqual(len(m.sites), len(live))
 
     def test_no_cloud_site_leaves_its_host_inside_the_adapter(self):
         """A site with no `base` shares the conservative group with every other one, which
