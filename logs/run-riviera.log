@@ -1,12 +1,12 @@
 [riviera] price page 1000242: RobotsRefused: https://tickets.rivieracinemas.fi/websales/show/1000242: robots.txt says `Disall
 [riviera] price page 1000237: RobotsRefused: https://tickets.rivieracinemas.fi/websales/show/1000237: robots.txt says `Disall
 [riviera] price page 1000238: RobotsRefused: https://tickets.rivieracinemas.fi/websales/show/1000238: robots.txt says `Disall
-[riviera] prices: 113 screenings, 103 priced, 0 pages read, 110 reused, 9 without an ordinary ticket, 3 failed, 0 deferred, 108 with page fields
+[riviera] prices: 113 screenings, 103 priced, 0 pages read, 74 reused, 9 without an ordinary ticket, 3 failed, 36 deferred, 108 with page fields
 [riviera] strand prefix split off 8 showtimes
 [riviera] Riviera Kallio: 39 showtimes, 19 dates
 [riviera] Riviera Punavuori: 79 showtimes, 23 dates
 [riviera] synopses merged: 0
 [run] hosts: 2 attempted -- tickets.rivieracinemas.fi, www.rivieracinemas.fi
 [run] riviera: 2 venues, 118 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 1 site(s), 4.7s of fetching added up across workers that overlap, longest site 4.7s, longest queue wait 0.0s, 4.7s wall from this module's first fetch starting to its last ending
+[run] timing: 1 site(s), 4.2s of fetching added up across workers that overlap, longest site 4.2s, longest queue wait 0.0s, 4.2s wall from this module's first fetch starting to its last ending
 exit=0
