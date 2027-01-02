@@ -1,10 +1,10 @@
-[kinohamina] 23 screening(s) over 6 film(s)
+[kinohamina] 17 screening(s) over 4 film(s)
 [kinohamina] 2 screening line(s) naming a date no row was read for, left out: Violent Night 2: Suljettu Pe 1.1.2027 ja Ke 6.1.2027 | Violent Night 2: Raittiustalossa elokuvatoiminta aloitettiin H.R.Y:n (Haminan
-[kinohamina] Kino Hamina: 23 showtimes, 8 dates
-[kinohamina] Kino Hamina: 23 showtimes, 8 dates
+[kinohamina] Kino Hamina: 17 showtimes, 5 dates
+[kinohamina] Kino Hamina: 17 showtimes, 5 dates
 [kinohamina] synopses merged: 0
 [run] http: 0 revalidated (304), 1 full, 0 not stored (origin said no-store), 0 cache entries written
 [run] hosts: 1 attempted -- www.hamina.fi
-[run] hamina: 1 venues, 23 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
-[run] timing: 1 site(s), 2.6s of fetching added up across workers that overlap, longest site 2.6s, longest queue wait 88.0s, 2.6s wall from this module's first fetch starting to its last ending
+[run] hamina: 1 venues, 17 showtimes, 0 stale, 0 unverified, 0 pending, 0 with no programme, 0 failures
+[run] timing: 1 site(s), 2.1s of fetching added up across workers that overlap, longest site 2.1s, longest queue wait 88.8s, 2.1s wall from this module's first fetch starting to its last ending
 exit=0

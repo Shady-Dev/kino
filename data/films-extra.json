@@ -1184,7 +1184,6 @@
     "isohannu",
     "kino123",
     "kinoelo",
-    "kinohamina",
     "kinohirvi",
     "kinojuha",
     "kinolumo",
@@ -1240,7 +1239,6 @@
     "isohannu",
     "kino123",
     "kinoelo",
-    "kinohamina",
     "kinohirvi",
     "kinojuha",
     "kinolumo",
@@ -2382,19 +2380,6 @@
     "fi": ""
    },
    "tr": ""
-  },
-  "dyyni osa 3": {
-   "id": 438631,
-   "img": "data/posters/b09a2fd858bcd46f.jpg",
-   "r": 7.8,
-   "s": {
-    "en": "",
-    "fi": "Paul Atreides on syntynyt täyttämään suuren kohtalon, joka ylittää hänen ymmärryksensä. Hän joutuu matkustamaan universumin vaarallisimmalle planeetalle varmistaakseen perheensä ja kansansa tulevaisuuden. Kun pahansuovat voimat ryhtyvät taisteluun planeetalta löytyvästä ainutlaatuisesta ja arvokkaimmasta tunnetusta raaka-aineesta - hyödykkeestä, joka voi toteuttaa ihmiskunnan suurimmat mahdollisuudet - vain pelkonsa voittavat selviävät."
-   },
-   "tr": "https://www.youtube.com/watch?v=w0HgHet0sxg",
-   "ts": [
-    "fi"
-   ]
   },
   "dyyni osa kaksi": {
    "id": 693134,
