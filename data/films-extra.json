@@ -232,7 +232,7 @@
   "angry birds": {
    "id": 1300926,
    "img": "data/posters/ce7f0ed16106d59e.jpg",
-   "r": 0,
+   "r": 6.9,
    "s": {
     "en": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
     "fi": ""
@@ -309,7 +309,7 @@
     "vihdinkino",
     "virtainpirtti"
    ],
-   "r": 0,
+   "r": 6.9,
    "s": {
     "en": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
     "fi": ""
@@ -322,7 +322,7 @@
   "angry birds 3 fi dub": {
    "id": 1300926,
    "img": "data/posters/ce7f0ed16106d59e.jpg",
-   "r": 0,
+   "r": 6.9,
    "s": {
     "en": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
     "fi": ""
@@ -795,6 +795,7 @@
     "engel",
     "gilda",
     "kinometso",
+    "kirkkonummi",
     "kuvakukko",
     "tapiola"
    ],
@@ -841,6 +842,7 @@
     "engel",
     "gilda",
     "kinometso",
+    "kirkkonummi",
     "kuvakukko",
     "tapiola"
    ],
@@ -848,6 +850,19 @@
    "s": {
     "en": "Two small-town brothers are visited by an alien. Having crash-landed in the forests of Norrbotten, the visitor is named Roland. The brothers, Arne and Stefan, teach him everything important about life on Earth, including moonshine, hunting, and the mystery of love.",
     "fi": "Veljekset Arne ja Stefan elelevät pohjoisruotsalaisessa Brobyn kylässä halkojen hakkuun ja metsästysporukan nokittelun merkeissä. Kun eriskummallinen avaruusolento tekee puuliiterin taakse pakkolaskun, arki kääntyy päälaelleen – Stefan ei halua kattonsa alle yhtäkään siivellä elävää avaruusukkoa, kun taas Arne toivottaa metrinmittaisen otuksen tervetulleeksi ja nimeää tämän Rolandiksi."
+   },
+   "tr": "",
+   "ts": [
+    "en"
+   ]
+  },
+  "arne lähtee avaruuteen arne goes to space": {
+   "id": 1472679,
+   "img": "data/posters/947b4d6d31cc8f04.jpg",
+   "r": 0,
+   "s": {
+    "en": "Two small-town brothers are visited by an alien. Having crash-landed in the forests of Norrbotten, the visitor is named Roland. The brothers, Arne and Stefan, teach him everything important about life on Earth, including moonshine, hunting, and the mystery of love.",
+    "fi": ""
    },
    "tr": "",
    "ts": [
@@ -1135,7 +1150,7 @@
   "avengers": {
    "id": 1003596,
    "img": "data/posters/b1eae52d6a765de3.jpg",
-   "r": 6.6,
+   "r": 6.5,
    "s": {
     "en": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
     "fi": ""
@@ -1944,6 +1959,7 @@
    "krs": [
     "engel",
     "gilda",
+    "isohannu",
     "kinokonepaja",
     "kinokulma",
     "korjaamo",
@@ -1960,16 +1976,12 @@
   },
   "club kid ennakkonäytös": {
    "id": 1585239,
-   "img": "data/posters/7c39d16b0caa1bbd.jpg",
-   "r": 7.8,
+   "r": 0,
    "s": {
-    "en": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
+    "en": "",
     "fi": "Aloita vuotesi mitä parhaassa seurassa! Cannesissa kaikki syystäkin hurmannut ilmiöleffa Club kid sekä särkee että korjaa sydämesi! Juhlintaa rakastavan New Yorkin kuumimman klubipromoottorin, Peterin (Jordan Firstman), elämä on valojen, musiikin ja aamuun asti kestävien bileiden loputon pyörremyrsky – kunnes kaiken keskelle ilmestyy hänen 10-vuotias poikansa, jonka olemassaolosta Peter ei ole tiennyt. Yhtäkkiä isyyteen pakotettuna Peterin on kohdattava elämä, jota hän on paennut, ja selvitettävä, voiko aikuiseksi kasvaminen tarkoittaa aivan uudenlaisen perheen, tarkoituksen ja rakkauden löytämistä."
    },
-   "tr": "https://www.youtube.com/watch?v=guKEdb_iRXw",
-   "ts": [
-    "en"
-   ]
+   "tr": ""
   },
   "colony": {
    "id": 1375646,
@@ -4724,7 +4736,7 @@
   "ke kino paper tiger": {
    "id": 1381273,
    "img": "data/posters/bbda87a41c61eb80.jpg",
-   "r": 7.1,
+   "r": 7.0,
    "s": {
     "en": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
     "fi": "Cannesin elokuvajuhlien kilpasarjassa ensi-iltansa saanut Paper Tiger on intensiivinen ja koskettava rikosdraama kahdesta veljeksestä, jotka tavoittelevat amerikkalaista unelmaa, mutta ajautuvat vaaralliseen juoneen. Kun veljekset yrittävät selviytyä venäläismafian vaarallisessa maailmassa, perhesiteet alkavat rakoilla kohtalokkain seurauksin. Tapahtumat uhkaavat heidän perhettään ja koettelevat veljesten välistä luottamusta. Pääosissa ovat Adam Driver, Miles Teller ja Scarlett Johansson. ELokuvan on ohjannut James Gray, joka muistetaan muun muassa elokuvista Ad Astra, Pikku Odessa ja Maahanmuuttaja."
@@ -9670,6 +9682,19 @@
    },
    "tr": ""
   },
+  "rolling loud the movie": {
+   "id": 1336166,
+   "img": "data/posters/6ed90529ea5588a2.jpg",
+   "r": 0,
+   "s": {
+    "en": "Desperate to reconnect with his 13-year-old son, Hank secretly takes him to Rolling Loud against his wife's wishes. When Zion disappears inside the massive festival, Hank teams with two unlikely allies and plunges into an increasingly insane search.",
+    "fi": ""
+   },
+   "tr": "https://www.youtube.com/watch?v=M2qnXhL5YxE",
+   "ts": [
+    "en"
+   ]
+  },
   "romeo juliet": {
    "id": 454,
    "r": 0,
@@ -10022,6 +10047,14 @@
     "en"
    ]
   },
+  "siinä hetkessä ljuva framtid": {
+   "r": 0,
+   "s": {
+    "en": "",
+    "fi": "Nykyelokuvan suurnimiin lukeutuvan japanilaisohjaaja Ryūsuke Hamaguchin (Drive My Car, Evil Does Not Exist) uusi elokuva SIINÄ HETKESSÄ on draama elämän äkkikäänteistä, kohtaamisesta, joka on yhtä aikaa odotettu ja odottamaton, sekä itsepintaisesta halusta tehdä mahdottomasta mahdollista. Marie-Lou johtaa Pariisin laitamilla sijaitsevaa iäkkäiden ihmisten hoivakotia ja pyrkii muutosvastarinnasta ja vallitsevista rakenteista huolimatta ottamaan käyttöön metodin, joka perustuu asukkaiden kohtaamiseen heidän ehdoillaan. Sattumanvarainen tapaaminen ja keskustelut vakavasti sairaan japanilaisen teatteriohjaajan Marin kanssa auttavat molempia syventämään ajatuksiaan ja ymmärtämään, miksi elämme."
+   },
+   "tr": ""
+  },
   "siirtyy teijo lindström milana misic syysillan syleilyssä": {
    "r": 0,
    "s": {
@@ -10230,16 +10263,12 @@
   },
   "strange days": {
    "id": 281,
-   "img": "data/posters/95f728140b302a6e.jpg",
-   "r": 7.0,
+   "r": 0,
    "s": {
     "en": "In the last days of 1999, ex-cop turned street hustler Lenny Nero receives a disc which contains the memories of the murder of a prostitute. With the help of bodyguard Mace, he starts to investigate and is pulled deeper and deeper in a whirl of murder, blackmail and intrigue.",
-    "fi": "Tulevaisuuden maailmassa rikkaiden ja köyhien erot ovat kärjistyneet äärimmilleen ja kerrostumia pidetään yllä tarjoamalla köyhälistölle aivot turruttavaa viihdettä, joka harhauttaa, mutta ei tee onnelliseksi. Aivokuoreen kytkettävä laite mahdollistaa toisen henkilön tallentamien kokemusten toistamisen, yhtä todenmukaisesti koettuna. Äärielämykset, kuten ryöstö, murhat ja tietysti seksi, ovat mustilla markkinoilla kovaa valuuttaa. Lenny Nero diilailee kaduilla laittomia tallenteita tällaisia kokemuksia varten. Lennyn käsiin päätyy tallenne, jossa joku on kuvannut prostituoidun raa’an raiskausmurhan. Lenny joutuu tallenteen takia hengenvaaraan ja vedetään mukaan rikollisen mielen psykoottiseen maailmaan. Lennyn entinen rakastettu Faith on myös vaarassa. Tämän henkensä kaupalla pakenevalla ystävällä on todisteita liittyen suositun rap-artistin murhaan. Paljastuessaan nämä voisivat yllyttää kaupungeissa kuplivat rotukärhämät mittaviksi väkivallanteoiksi."
+    "fi": ""
    },
-   "tr": "https://www.youtube.com/watch?v=t3vX5XRpV9c",
-   "ts": [
-    "fi"
-   ]
+   "tr": ""
   },
   "street fighter": {
    "id": 1153576,
@@ -12016,6 +12045,7 @@
    "krs": [
     "bioforum",
     "gilda",
+    "isohannu",
     "kinokilta",
     "kinokonepaja",
     "kinokulma",
@@ -12339,5 +12369,5 @@
    "tr": ""
   }
  },
- "generated": "2027-01-01"
+ "generated": "2027-01-02"
 }
