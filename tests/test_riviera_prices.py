@@ -90,6 +90,8 @@ class FakeFetch:
     def __call__(self, url, headers=None, data=None, **kw):
         if data is not None:
             return json.dumps({"success": True, "data": {"movies": self.page}}).encode()
+        if url == LISTING:                                  # the film filter, other tests' job
+            return b""
         self.gets.append(url)
         sid = url.rsplit("/", 1)[1]
         if sid in self.fail:

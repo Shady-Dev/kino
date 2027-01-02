@@ -15,6 +15,7 @@ import unittest
 from unittest import mock
 
 import _ctx                                                # noqa: F401
+import common
 import prices
 
 PREFIX = "https://tickets.example.fi/show/"
@@ -157,6 +158,23 @@ class EnrichTest(unittest.TestCase):
         self.assertEqual(len(fake.gets), 3)
         self.assertEqual((st["failed"], st["deferred"]), (3, 2))
         self.assertEqual([s["price"] for s in shows], [""] * 5)
+
+    def test_a_page_robots_txt_disallows_ends_the_pass_and_keeps_what_was_read(self):
+        self.run_it([show("1"), show("2")], {"1": "20€", "2": "22€"})
+        later = NOW + datetime.timedelta(hours=prices.TTL_H + 1)
+        shows, asked = [show("1"), show("2"), show("3")], []
+
+        def refuse(url, headers=None, **kw):
+            asked.append(url)
+            raise common.RobotsRefused("robots.txt says `Disallow: /`")
+        with mock.patch.object(prices, "fetch", refuse), \
+             mock.patch.object(prices.time, "sleep"):
+            st = prices.enrich(shows, provider="x", prefix=PREFIX, parse=parse,
+                               path=self.path, now=later)
+        self.assertEqual(len(asked), 1)
+        self.assertEqual([s["price"] for s in shows], ["20€", "22€", ""])
+        self.assertEqual((st["failed"], st["deferred"]), (0, 3))
+        self.assertEqual(sorted(self.cache()), ["1", "2"])
 
     def test_the_cache_is_written_only_when_it_changed(self):
         self.run_it([show("1")], {"1": "20€"})

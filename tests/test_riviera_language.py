@@ -13,6 +13,7 @@ import unittest
 from unittest import mock
 
 import _ctx
+import common
 import prices
 import riviera
 from test_riviera_links import TICKETS, button, item, listing
@@ -103,6 +104,59 @@ class FetchSiteLanguageTest(unittest.TestCase):
                               fail=("1",))
         self.assertEqual(len(shows), 2)
         self.assertEqual([(s["price"], s["lang"]) for s in shows], [("", ""), ("22€", "FI-A")])
+
+class FilmPageLanguageTest(unittest.TestCase):
+    """Ticket pages refused by robots.txt: the language comes from the film's own page."""
+    FILTER = ('<select name="select-movie" id="" class="select-movie p-4">'
+              '<option selected value="">Kaikki elokuvat</option>'
+              '<option value="32323" >Odyssey</option><option value="9" >Tom &amp; Jerry</option>'
+              '<option value="5" >Twice</option><option value="6" >Twice</option></select>')
+    FILM = ("<table><tr>\n<th>Kieli</th>\n  <td>{}</td></tr><tr><th>Tekstitys</th>\n"
+            "<td>{}</td></tr></table>")
+
+    def run_site(self, films, saved=None):
+        page = listing(item("Odyssey", "Ma 14.9.2026", "18:00", "Kallio, Sali 1", button(1)),
+                       item("Odyssey", "Ti 15.9.2026", "20:00", "Kallio, Sali 1", button(2)),
+                       item("Tom &amp; Jerry", "Ke 16.9.2026", "20:00", "Kallio, Sali 1", button(3)),
+                       item("Twice", "To 17.9.2026", "20:00", "Kallio, Sali 1", button(4)))
+        gets = []
+
+        def fake(url, headers=None, data=None, **kw):
+            if data is not None:
+                return json.dumps({"success": True, "data": {"movies": page}}).encode()
+            gets.append(url)
+            if "tickets." in url:
+                raise common.RobotsRefused("robots.txt says no")
+            return (self.FILTER if url.endswith("/elokuvat/")
+                    else films[url.split("/Event/")[1]]).encode()
+        with tempfile.TemporaryDirectory() as tmp:
+            path = pathlib.Path(tmp) / "prices-riviera.json"
+            path.write_text(json.dumps(saved or {}))
+            with mock.patch.object(riviera, "fetch", fake), \
+                 mock.patch.object(prices.time, "sleep"):
+                out = riviera.fetch_site(riviera.SITE, prices_path=path, now=NOW)
+        return sorted((s for v in out.values() for s in v), key=lambda s: s["start"]), gets
+
+    def test_a_saved_answer_stays_and_the_rest_take_the_film_s_language(self):
+        shows, gets = self.run_site(
+            {"32323/": self.FILM.format("suomi", "englanti"),
+             "9/": self.FILM.format("englanti", "suomi, ruotsi")},
+            {"1": {"price": "20€", "at": "2026-09-01T00:00:00+00:00",
+                   "fields": {"lang": "FI-A"}}})
+        self.assertEqual([(s["price"], s["lang"]) for s in shows],
+                         [("20€", "FI-A"), ("", "FI-A, EN-S"), ("", "EN-A, FI-S, SV-S"),
+                          ("", "")])
+        self.assertEqual(len([g for g in gets if "tickets." in g]), 1)
+        self.assertEqual(len([g for g in gets if "/Event/" in g]), 2, "one page per film")
+
+    def test_a_film_page_that_cannot_be_read_leaves_the_schedule_whole(self):
+        shows, _ = self.run_site({})
+        self.assertEqual([s["lang"] for s in shows], [""] * 4)
+
+    def test_a_value_that_is_no_language_says_nothing(self):
+        self.assertEqual(riviera.film_page_language(self.FILM.format("suomi", "No Subtitles")),
+                         "FI-A")
+        self.assertEqual(riviera.film_page_language("<th>Kesto</th><td>1h</td>"), "")
 
 
 if __name__ == "__main__":

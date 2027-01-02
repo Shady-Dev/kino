@@ -21,8 +21,13 @@ Language (2026-09-23): the same page states the screening's audio and subtitles,
 price pass takes them too (`page_fields`) from the pages it already reads. Entries cached
 before this are re-read once, ahead of their expiry, and keep their price until then. A
 line that is missing or names anything but languages publishes nothing for that line.
+
+Since 2027-01-01 robots.txt is obeyed, and the ticket host's disallows `/websales/show/`.
+Prices read before then stay until the screening passes. A screening without a language
+takes its film's, from `/Event/{id}/` on the main site: the listing page's film filter names
+each film's id beside the title the listing uses.
 """
-import datetime, html as html_mod, json, re, urllib.parse
+import datetime, html as html_mod, json, pathlib, re, time, urllib.parse
 from zoneinfo import ZoneInfo
 
 import prices
@@ -223,6 +228,59 @@ def page_fields(page_html):
     return {"lang": screening_language(page_html)}
 
 
+# The film page's facts table, read 2027-01-02: <th>Kieli</th> <td>suomi</td>
+FILM_ROW_RE = re.compile(r"<th>(Kieli|Tekstitys)</th>\s*<td>([^<]*)</td>")
+FILM_SELECT_RE = re.compile(r'<select\b[^>]*\bselect-movie\b[^>]*>(.*?)</select>', re.S)
+FILM_OPTION_RE = re.compile(r'<option\b[^>]*\bvalue="(\d+)"[^>]*>([^<]*)</option>')
+FILM_CACHE = "film-lang-riviera.json"
+
+
+def film_page_language(page_html):
+    """A film page's languages -> "FI-A, EN-S", or "" for what it does not state."""
+    rows = dict(FILM_ROW_RE.findall(page_html or ""))
+    return ", ".join([f"{c}-A" for c in strict_codes(_txt(rows.get("Kieli")))]
+                     + [f"{c}-S" for c in strict_codes(_txt(rows.get("Tekstitys")))])
+
+
+def film_ids(page_html):
+    """The film filter's options -> {title: id}. A title two films share names neither."""
+    select = FILM_SELECT_RE.search(page_html or "")
+    out = {}
+    for fid, title in FILM_OPTION_RE.findall(select.group(1)) if select else ():
+        title = _txt(title)
+        out[title] = "" if title in out else fid
+    return {t: fid for t, fid in out.items() if fid}
+
+
+def film_languages(shows, site, listing, *, path, now=None, sleep=1.0):
+    """Put the film's language on screenings that have none. Never raises."""
+    bare = [s for s in shows if not s["lang"]]
+    if not bare:
+        return
+    pid = site["provider"]
+    films = site["base"].rstrip("/") + "/Event/"
+    get = lambda url, headers=None: fetch(url, headers=headers or {          # noqa: E731
+        "user-agent": UA, "accept": "text/html"}, tries=2, timeout=20)
+    try:
+        ids = film_ids(get(listing).decode("utf-8", "replace"))
+        asks = {t: {"url": f"{films}{ids[t]}/", "price": ""}
+                for t in sorted({s["title"] for s in bare}) if t in ids}
+        if asks:
+            time.sleep(sleep)
+        st = prices.enrich(list(asks.values()), provider=pid, prefix=films,
+                           parse=lambda page: "", path=path, now=now, sleep=sleep,
+                           fields=lambda page: {"lang": film_page_language(page)},
+                           fetch_fn=get, label="film pages")
+    except Exception as e:                         # noqa: BLE001 -- the language is optional
+        print(f"[{pid}] film languages skipped: {type(e).__name__}: {str(e)[:80]}")
+        return
+    for s in bare:
+        s["lang"] = asks.get(s["title"], {}).get("lang", "")
+    print(f"[{pid}] film languages: {sum(1 for s in bare if s['lang'])} of {len(bare)} "
+          f"screenings filled, {len(asks)} films, {st['fetched']} pages read, "
+          f"{st['failed']} failed")
+
+
 def fetch_site(site=SITE, tries=3, price_sleep=1.0, prices_path=None, now=None):
     base = site["base"].rstrip("/")
     ajax = base + site.get("ajax", "/wp/wp-admin/admin-ajax.php")
@@ -273,9 +331,12 @@ def fetch_site(site=SITE, tries=3, price_sleep=1.0, prices_path=None, now=None):
             s["eventId"] = re.sub(r"[^\w]+", "-", s["title"].lower()).strip("-")
     # After the schedule is complete, and never able to take it down: a failure here
     # publishes the showtimes without prices, which is what the site did before.
-    prices.run([s for v in per_venue.values() for s in v], provider=site["provider"],
+    shows = [s for v in per_venue.values() for s in v]
+    prices.run(shows, provider=site["provider"],
                prefix=site.get("tickets", ""), parse=ordinary_price, fields=page_fields,
                referer=base + "/",
                path=prices_path, now=now, sleep=price_sleep,
                fetch_fn=lambda url, headers: fetch(url, headers=headers, tries=2, timeout=20))
+    out = pathlib.Path(prices_path).parent if prices_path else prices._out()
+    film_languages(shows, site, listing, path=out / FILM_CACHE, now=now, sleep=price_sleep)
     return {k: v for k, v in per_venue.items() if v}

@@ -399,6 +399,8 @@ paced, read-only GETs of each screening's public detail page on their MyCloudCin
 host (`websales/show/{id}`), through `prices.py`, for the price and the language it states.
 Since 2026-11-22 Korjaamo's `websales/show/{id}` page and Kino Regina's `kauppa.kavi.fi`
 `event_buybox/show/{id}` page are read the same way, for the price.
+Riviera's and Korjaamo's robots.txt disallow those pages, so since 2027-01-01 nothing is read
+there: prices read before then stay until the screening passes, and a new screening has none.
 Nothing past those pages is requested: checkout, seat reservation, payment and administrative
 actions stay off limits for every provider. A link that could only be obtained by calling
 such an endpoint, or with a credential a visitor is not issued, is not published.

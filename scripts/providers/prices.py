@@ -15,6 +15,8 @@ so a price change reaches the site within that time and a screening is otherwise
 once for its life on the listing. Never-read keys go first, then the oldest. Three
 consecutive failures end the pass for the run; a failed page is not cached, so it is
 retried next run, while a page with no usable price is cached as "" and waits the TTL.
+A page robots.txt disallows ends the pass at once: what was read before stays on its rows
+until the screening leaves the listing, and a new screening gets nothing.
 
 Parsers are the adapters' own (`riviera.ordinary_price`, `regina.ordinary_price`,
 `vista.ordinary_price`): each names the ordinary ticket category explicitly, so a
@@ -28,7 +30,7 @@ import pathlib
 import re
 import time
 
-from common import UA, fetch, write_json
+from common import RobotsRefused, UA, fetch, write_json
 
 TTL_H = float(os.environ.get("KINO_PRICE_TTL_H") or 48)
 FETCH_MAX = int(os.environ.get("KINO_PRICE_MAX") or 40)
@@ -164,6 +166,10 @@ def enrich(shows, *, provider, prefix, parse, referer="", path=None, now=None,
                     else fetch(url, headers=hdrs, tries=2, timeout=20))
             if isinstance(page, bytes):
                 page = page.decode("utf-8", "replace")
+        except RobotsRefused as e:
+            deferred += len(todo) - n
+            print(f"[{provider}] {page_word}s not read, earlier answers kept: {e}")
+            break
         except Exception as e:                     # noqa: BLE001 -- the price is optional
             failed += 1
             streak += 1

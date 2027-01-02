@@ -78,7 +78,8 @@ SITES = [{"provider": "korjaamo", "label": "Korjaamo Kino",
 # sells "HelAFF"), so the rule is by exclusion: drop the restricted categories by name,
 # and the remaining ones must agree on one amount. Probed 2026-09-13 on two Korjaamo
 # screenings: "HelAFF 14,00 €" alone, and "HelAFF" plus "Pyörätuolipaikka" at the same
-# amount. The fetch, cache and pacing are prices.py's.
+# amount. The fetch, cache and pacing are prices.py's. Korjaamo's robots.txt disallows
+# /websales/, so nothing is read there since 2027-01-01 and earlier prices stay.
 ITEM_RE = re.compile(r'<li class="ticket-list__item"[^>]*>(.*?)</li>', re.S)
 LABEL_RE = re.compile(r'class="ticket-list__label[^"]*"[^>]*>(.*?)</p>', re.S)
 PRICE_RE = re.compile(r'class="ticket-list__price"[^>]*>(.*?)</span>', re.S)
