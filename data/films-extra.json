@@ -886,10 +886,8 @@
     "kinohannikainen",
     "kinohirvi",
     "kinojuha",
-    "kinokulma",
     "kinokuva",
     "kinolumo",
-    "kinomyyri",
     "kinopiispanristi",
     "kinosampo",
     "kinoset",
@@ -994,10 +992,8 @@
     "kinohannikainen",
     "kinohirvi",
     "kinojuha",
-    "kinokulma",
     "kinokuva",
     "kinolumo",
-    "kinomyyri",
     "kinopiispanristi",
     "kinosampo",
     "kinoset",
@@ -3431,19 +3427,6 @@
     "en": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
     "fi": "",
     "sv": "En lite udda tonåring och hennes ordningsamma mamma inser att hennes egenheter kanske egentligen är magiska krafter - något som förändrar deras liv och avslöjar en dold magisk värld. Före huvudfilmen visas den 6 minuter långa Disneykortfilmen Lilo & Scratch."
-   },
-   "tr": "https://www.youtube.com/watch?v=9ke5KSOUl-U",
-   "ts": [
-    "en"
-   ]
-  },
-  "hexed": {
-   "id": 1538497,
-   "img": "data/posters/4634d78853ec8f0d.jpg",
-   "r": 6.5,
-   "s": {
-    "en": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
-    "fi": ""
    },
    "tr": "https://www.youtube.com/watch?v=9ke5KSOUl-U",
    "ts": [
